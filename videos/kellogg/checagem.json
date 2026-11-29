@@ -100,19 +100,6 @@
   "em": ""
  },
  {
-  "frase": "E dizia que a humanidade precisava de uma nova raça.",
-  "situacao": "Confirmado",
-  "fonte": "Atas da 1ª Conferência sobre Melhoria da Raça, 1914 (Internet Archive); Escola de Saúde Pública da U. Michigan, texto de aluna (2022)",
-  "links": [
-   "https://archive.org/details/proceedingsoffir14nati",
-   "https://sph.umich.edu/pursuit/2022posts/the-impact-of-dr-john-harvey-kelloggs-stand-for-eugenics.html#:~:text=Needed"
-  ],
-  "trecho": "Atas de 1914, índice: \"Needed—A New Human Race ... Dr. J. H. Kellogg 431-450\".",
-  "obs": "Paráfrase do título do texto de Kellogg.",
-  "conferido": false,
-  "em": ""
- },
- {
   "frase": "O sobrenome dele está hoje numa caixa de cereal que quase todo brasileiro conhece.",
   "situacao": "Interpretação",
   "fonte": "Kellogg v. Kellogg Toasted Corn Flake Co., 1920 (CourtListener); Britannica",
@@ -126,17 +113,16 @@
   "em": ""
  },
  {
-  "frase": "Só que, no tribunal, esse nome deixou de ser dele.",
-  "situacao": "Interpretação",
-  "fonte": "Kellogg v. Kellogg Toasted Corn Flake Co., 1920 (CourtListener); Britannica",
-  "links": [
-   "https://www.courtlistener.com/opinion/7997233/kellogg-v-kellogg-toasted-corn-flake-co/#:~:text=in%20spite%20of%20him",
-   "https://www.britannica.com/biography/John-Harvey-Kellogg"
-  ],
-  "trecho": "Decisão de 1920: a corte confirmou a sentença que deu o nome comercial \"Kellogg\" à empresa de Will.",
-  "obs": "\"Esse nome deixou de ser dele\" é leitura do roteiro: o tribunal decidiu sobre o uso do nome como marca, não sobre o sobrenome dele.",
+  "frase": "Só que, na Justiça, a marca com esse nome ficou com a empresa do irmão.",
   "conferido": false,
-  "em": ""
+  "em": "",
+  "situacao": "Confirmado",
+  "fonte": "Kellogg v. Kellogg Toasted Corn Flake Co., 1920 (CourtListener)",
+  "links": [
+   "https://www.courtlistener.com/opinion/7997233/kellogg-v-kellogg-toasted-corn-flake-co/#:~:text=granted%20relief%20to%20defendants"
+  ],
+  "trecho": "Decisão de 1920: \"the court below properly dismissed plaintiffs' bill and granted relief to defendants on their cross-bill\".",
+  "obs": "Corrigido a pedido do Filipe."
  },
  {
   "frase": "Este é o dossiê de John Harvey Kellogg.",
@@ -1466,208 +1452,6 @@
   "em": ""
  },
  {
-  "frase": "A mancha no terno branco.",
-  "situacao": "Texto autoral",
-  "fonte": "",
-  "links": [],
-  "trecho": "",
-  "obs": "Título de capítulo ou chamada do canal.",
-  "conferido": false,
-  "em": ""
- },
- {
-  "frase": "Há um lado de Kellogg que costuma ficar fora das histórias sobre cereal.",
-  "situacao": "Interpretação",
-  "fonte": "Markel na NPR Fresh Air (transcrição WFAE); Escola de Saúde Pública da U. Michigan, texto de aluna (2022); Britannica",
-  "links": [
-   "https://www.wfae.org/2018-07-06/how-the-battling-kellogg-brothers-revolutionized-american-breakfast#:~:text=bloody%20stain",
-   "https://sph.umich.edu/pursuit/2022posts/the-impact-of-dr-john-harvey-kelloggs-stand-for-eugenics.html#:~:text=leader%20of%20the%20eugenics%20movement",
-   "https://www.britannica.com/biography/John-Harvey-Kellogg#:~:text=promoted%20eugenics"
-  ],
-  "trecho": "NPR (Markel): ele fundou uma fundação e \"three huge national conferences on race betterment\". Texto da SPH: \"Kellogg was a leader of the eugenics movement\". Britannica: a fundação \"promoted eugenics and racial segregation\".",
-  "obs": "\"Um dos grandes promotores nos Estados Unidos\" é a leitura do roteiro sobre essas fontes. A definição de eugenia segue a SPH.",
-  "conferido": false,
-  "em": ""
- },
- {
-  "frase": "Ele foi um dos grandes promotores da eugenia nos Estados Unidos: a ideia de melhorar a espécie humana controlando quem deveria ter filhos.",
-  "situacao": "Interpretação",
-  "fonte": "Markel na NPR Fresh Air (transcrição WFAE); Escola de Saúde Pública da U. Michigan, texto de aluna (2022); Britannica",
-  "links": [
-   "https://www.wfae.org/2018-07-06/how-the-battling-kellogg-brothers-revolutionized-american-breakfast#:~:text=bloody%20stain",
-   "https://sph.umich.edu/pursuit/2022posts/the-impact-of-dr-john-harvey-kelloggs-stand-for-eugenics.html#:~:text=leader%20of%20the%20eugenics%20movement",
-   "https://www.britannica.com/biography/John-Harvey-Kellogg#:~:text=promoted%20eugenics"
-  ],
-  "trecho": "NPR (Markel): ele fundou uma fundação e \"three huge national conferences on race betterment\". Texto da SPH: \"Kellogg was a leader of the eugenics movement\". Britannica: a fundação \"promoted eugenics and racial segregation\".",
-  "obs": "\"Um dos grandes promotores nos Estados Unidos\" é a leitura do roteiro sobre essas fontes. A definição de eugenia segue a SPH.",
-  "conferido": false,
-  "em": ""
- },
- {
-  "frase": "De oito a doze de janeiro de mil novecentos e catorze, o sanatório recebeu a Primeira Conferência Nacional sobre a Melhoria da Raça.",
-  "situacao": "Confirmado",
-  "fonte": "Atas da 1ª Conferência sobre Melhoria da Raça, 1914 (Internet Archive)",
-  "links": [
-   "https://archive.org/details/proceedingsoffir14nati"
-  ],
-  "trecho": "Atas: \"Proceedings of the first National Conference on Race Betterment, January 8, 9, 10, 11, 12, 1914. Battle Creek, Michigan\"; \"The attendance of the meeting so far exceeded the expectations of the organizers that some two hundred people were unable to enter the auditorium.\"",
-  "obs": "Corrigido: antes dizia \"segundo a escola de saúde pública da U. Michigan, mais de quatrocentos especialistas\". Essa fonte é um texto de aluna de mestrado e erra o ano (diz 1913). Troquei pelo dado das próprias atas.",
-  "conferido": false,
-  "em": ""
- },
- {
-  "frase": "Segundo as atas, o público da abertura foi tão grande que cerca de duzentas pessoas ficaram fora do auditório.",
-  "situacao": "Confirmado",
-  "fonte": "Atas da 1ª Conferência sobre Melhoria da Raça, 1914 (Internet Archive)",
-  "links": [
-   "https://archive.org/details/proceedingsoffir14nati"
-  ],
-  "trecho": "Atas: \"Proceedings of the first National Conference on Race Betterment, January 8, 9, 10, 11, 12, 1914. Battle Creek, Michigan\"; \"The attendance of the meeting so far exceeded the expectations of the organizers that some two hundred people were unable to enter the auditorium.\"",
-  "obs": "Corrigido: antes dizia \"segundo a escola de saúde pública da U. Michigan, mais de quatrocentos especialistas\". Essa fonte é um texto de aluna de mestrado e erra o ano (diz 1913). Troquei pelo dado das próprias atas.",
-  "conferido": false,
-  "em": ""
- },
- {
-  "frase": "Kellogg apresentou um texto chamado: Precisa-se de uma nova raça humana.",
-  "situacao": "Confirmado",
-  "fonte": "Atas da 1ª Conferência sobre Melhoria da Raça, 1914 (Internet Archive); Escola de Saúde Pública da U. Michigan, texto de aluna (2022)",
-  "links": [
-   "https://archive.org/details/proceedingsoffir14nati",
-   "https://sph.umich.edu/pursuit/2022posts/the-impact-of-dr-john-harvey-kelloggs-stand-for-eugenics.html#:~:text=Needed"
-  ],
-  "trecho": "Atas, índice: \"Needed—A New Human Race ... Dr. J. H. Kellogg 431-450\".",
-  "obs": "Título traduzido.",
-  "conferido": false,
-  "em": ""
- },
- {
-  "frase": "Vieram outras conferências, em mil novecentos e quinze e em mil novecentos e vinte e oito.",
-  "situacao": "Confirmado",
-  "fonte": "Eugenics Archive, Cold Spring Harbor; Britannica",
-  "links": [
-   "https://eugenicsarchive.org/html/eugenics/static/themes/19.html#:~:text=three%20national%20conferences",
-   "https://www.britannica.com/biography/John-Harvey-Kellogg#:~:text=promoted%20eugenics%20and%20racial%20segregation"
-  ],
-  "trecho": "Eugenics Archive: \"The Foundation sponsored three national conferences on race betterment (1914, 1915, and 1928) and started its own eugenics registry in cooperation with the ERO.\" Britannica: \"an organization that promoted eugenics and racial segregation\".",
-  "obs": "Corrigido: tirei \"de famílias\", que não está na fonte.",
-  "conferido": false,
-  "em": ""
- },
- {
-  "frase": "Segundo o arquivo sobre o movimento eugênico do laboratório Cold Spring Harbor, a fundação de Kellogg criou um registro eugênico.",
-  "situacao": "Confirmado",
-  "fonte": "Eugenics Archive, Cold Spring Harbor; Britannica",
-  "links": [
-   "https://eugenicsarchive.org/html/eugenics/static/themes/19.html#:~:text=three%20national%20conferences",
-   "https://www.britannica.com/biography/John-Harvey-Kellogg#:~:text=promoted%20eugenics%20and%20racial%20segregation"
-  ],
-  "trecho": "Eugenics Archive: \"The Foundation sponsored three national conferences on race betterment (1914, 1915, and 1928) and started its own eugenics registry in cooperation with the ERO.\" Britannica: \"an organization that promoted eugenics and racial segregation\".",
-  "obs": "Corrigido: tirei \"de famílias\", que não está na fonte.",
-  "conferido": false,
-  "em": ""
- },
- {
-  "frase": "A enciclopédia Britannica resume: a organização promovia a eugenia e a segregação racial.",
-  "situacao": "Confirmado",
-  "fonte": "Eugenics Archive, Cold Spring Harbor; Britannica",
-  "links": [
-   "https://eugenicsarchive.org/html/eugenics/static/themes/19.html#:~:text=three%20national%20conferences",
-   "https://www.britannica.com/biography/John-Harvey-Kellogg#:~:text=promoted%20eugenics%20and%20racial%20segregation"
-  ],
-  "trecho": "Eugenics Archive: \"The Foundation sponsored three national conferences on race betterment (1914, 1915, and 1928) and started its own eugenics registry in cooperation with the ERO.\" Britannica: \"an organization that promoted eugenics and racial segregation\".",
-  "obs": "Corrigido: tirei \"de famílias\", que não está na fonte.",
-  "conferido": false,
-  "em": ""
- },
- {
-  "frase": "Até a faculdade que ele fundou em Battle Creek tinha a melhoria da raça como missão principal.",
-  "situacao": "Atribuído à fonte",
-  "fonte": "Escola de Saúde Pública da U. Michigan, texto de aluna (2022); Britannica; Markel na NPR Fresh Air (transcrição WFAE)",
-  "links": [
-   "https://sph.umich.edu/pursuit/2022posts/the-impact-of-dr-john-harvey-kelloggs-stand-for-eugenics.html#:~:text=Battle%20Creek%20College%20defined%20race%20betterment",
-   "https://www.britannica.com/biography/John-Harvey-Kellogg#:~:text=founder%20and%20first%20president",
-   "https://www.wfae.org/2018-07-06/how-the-battling-kellogg-brothers-revolutionized-american-breakfast#:~:text=bloody%20stain%20on%20his%20white%20suit"
-  ],
-  "trecho": "SPH: \"Battle Creek College defined race betterment through eugenics as the primary and essential job of the college\". Britannica: \"founder and first president (1923–26) of Battle Creek College\". NPR (Markel): \"That's the bloody stain on his white suit.\"",
-  "obs": "A frase sobre a faculdade vem do texto da SPH (aluna); a Wikipédia cita o estatuto com o mesmo sentido.",
-  "conferido": false,
-  "em": ""
- },
- {
-  "frase": "Markel chama isso de a mancha de sangue no terno branco de Kellogg.",
-  "situacao": "Atribuído à fonte",
-  "fonte": "Escola de Saúde Pública da U. Michigan, texto de aluna (2022); Britannica; Markel na NPR Fresh Air (transcrição WFAE)",
-  "links": [
-   "https://sph.umich.edu/pursuit/2022posts/the-impact-of-dr-john-harvey-kelloggs-stand-for-eugenics.html#:~:text=Battle%20Creek%20College%20defined%20race%20betterment",
-   "https://www.britannica.com/biography/John-Harvey-Kellogg#:~:text=founder%20and%20first%20president",
-   "https://www.wfae.org/2018-07-06/how-the-battling-kellogg-brothers-revolutionized-american-breakfast#:~:text=bloody%20stain%20on%20his%20white%20suit"
-  ],
-  "trecho": "SPH: \"Battle Creek College defined race betterment through eugenics as the primary and essential job of the college\". Britannica: \"founder and first president (1923–26) of Battle Creek College\". NPR (Markel): \"That's the bloody stain on his white suit.\"",
-  "obs": "A frase sobre a faculdade vem do texto da SPH (aluna); a Wikipédia cita o estatuto com o mesmo sentido.",
-  "conferido": false,
-  "em": ""
- },
- {
-  "frase": "E há o contraste.",
-  "situacao": "Confirmado",
-  "fonte": "TIME, 18/01/1926",
-  "links": [
-   "https://time.com/archive/6659164/medicine-two-kelloggs#:~:text=Ella%20E.%20Eaton"
-  ],
-  "trecho": "TIME: \"In 1879 he paused to marry her who was Ella E. Eaton ... Together this couple have taken into their home in Battle Creek 42 youngsters\".",
-  "obs": "",
-  "conferido": false,
-  "em": ""
- },
- {
-  "frase": "John e a mulher, Ella Eaton Kellogg, criaram dezenas de crianças.",
-  "situacao": "Confirmado",
-  "fonte": "TIME, 18/01/1926",
-  "links": [
-   "https://time.com/archive/6659164/medicine-two-kelloggs#:~:text=Ella%20E.%20Eaton"
-  ],
-  "trecho": "TIME: \"In 1879 he paused to marry her who was Ella E. Eaton ... Together this couple have taken into their home in Battle Creek 42 youngsters\".",
-  "obs": "",
-  "conferido": false,
-  "em": ""
- },
- {
-  "frase": "Segundo a revista Time, em mil novecentos e vinte e seis, o casal tinha acolhido quarenta e duas e adotado legalmente treze.",
-  "situacao": "Confirmado",
-  "fonte": "TIME, 18/01/1926; Gale / Encyclopedia.com",
-  "links": [
-   "https://time.com/archive/6659164/medicine-two-kelloggs#:~:text=legally%20adopted%2013",
-   "https://www.encyclopedia.com/food/news-wires-white-papers-and-books/kellogg-john-harvey#:~:text=legally%20adopting%20four%20or%20five"
-  ],
-  "trecho": "TIME: \"taken into their home in Battle Creek 42 youngsters; of them have legally adopted 13\". Gale: \"They assumed responsibility for forty-two children, legally adopting four or five of them.\"",
-  "obs": "",
-  "conferido": false,
-  "em": ""
- },
- {
-  "frase": "Outras fontes falam em menos adoções formais.",
-  "situacao": "Confirmado",
-  "fonte": "TIME, 18/01/1926; Gale / Encyclopedia.com",
-  "links": [
-   "https://time.com/archive/6659164/medicine-two-kelloggs#:~:text=legally%20adopted%2013",
-   "https://www.encyclopedia.com/food/news-wires-white-papers-and-books/kellogg-john-harvey#:~:text=legally%20adopting%20four%20or%20five"
-  ],
-  "trecho": "TIME: \"taken into their home in Battle Creek 42 youngsters; of them have legally adopted 13\". Gale: \"They assumed responsibility for forty-two children, legally adopting four or five of them.\"",
-  "obs": "",
-  "conferido": false,
-  "em": ""
- },
- {
-  "frase": "Capítulo sete.",
-  "situacao": "Texto autoral",
-  "fonte": "",
-  "links": [],
-  "trecho": "",
-  "obs": "Título de capítulo ou chamada do canal.",
-  "conferido": false,
-  "em": ""
- },
- {
   "frase": "A carta.",
   "situacao": "Texto autoral",
   "fonte": "",
@@ -1915,43 +1699,28 @@
   "em": ""
  },
  {
-  "frase": "Kellogg acertou em coisas que hoje parecem óbvias, como exercício, ar livre e distância do cigarro.",
-  "situacao": "Interpretação",
-  "fonte": "Markel na PBS NewsHour (2018); Markel na NPR Fresh Air (transcrição WFAE)",
-  "links": [
-   "https://www.pbs.org/newshour/show/how-the-kellogg-brothers-transformed-breakfast-and-pioneered-wellness#:~:text=He%20advised%20against%20nicotine",
-   "https://www.wfae.org/2018-07-06/how-the-battling-kellogg-brothers-revolutionized-american-breakfast#:~:text=bloody%20stain"
-  ],
-  "trecho": "PBS (Markel): \"He advised against nicotine or smoking of any kind ... And he prescribed lots of exercise and fresh air\".",
-  "obs": "Avaliação do roteiro; a pergunta final é texto autoral.",
+  "frase": "Segundo Markel, Kellogg receitava exercício e ar livre quando quase ninguém fazia isso, e condenava o cigarro.",
   "conferido": false,
-  "em": ""
+  "em": "",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Markel na PBS NewsHour (2018)",
+  "links": [
+   "https://www.pbs.org/newshour/show/how-the-kellogg-brothers-transformed-breakfast-and-pioneered-wellness#:~:text=He%20advised%20against%20nicotine"
+  ],
+  "trecho": "PBS (Markel): \"He advised against nicotine or smoking of any kind ... And he prescribed lots of exercise and fresh air, when people were not doing that at all.\"",
+  "obs": "Reescrito a pedido do Filipe."
  },
  {
-  "frase": "E errou de forma grave em outras, como a eugenia.",
-  "situacao": "Interpretação",
-  "fonte": "Markel na PBS NewsHour (2018); Markel na NPR Fresh Air (transcrição WFAE)",
-  "links": [
-   "https://www.pbs.org/newshour/show/how-the-kellogg-brothers-transformed-breakfast-and-pioneered-wellness#:~:text=He%20advised%20against%20nicotine",
-   "https://www.wfae.org/2018-07-06/how-the-battling-kellogg-brothers-revolutionized-american-breakfast#:~:text=bloody%20stain"
-  ],
-  "trecho": "PBS (Markel): \"He advised against nicotine or smoking of any kind ... And he prescribed lots of exercise and fresh air\".",
-  "obs": "Avaliação do roteiro; a pergunta final é texto autoral.",
+  "frase": "A Biblioteca Bentley, da Universidade de Michigan, resume: ele defendia o que hoje chamamos de bem-estar.",
   "conferido": false,
-  "em": ""
- },
- {
-  "frase": "Fica a pergunta: quanto do que hoje chamamos de vida saudável ainda carrega as ideias de um homem de terno branco?",
-  "situacao": "Interpretação",
-  "fonte": "Markel na PBS NewsHour (2018); Markel na NPR Fresh Air (transcrição WFAE)",
+  "em": "",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Bentley Historical Library, Citizen Grain (2018)",
   "links": [
-   "https://www.pbs.org/newshour/show/how-the-kellogg-brothers-transformed-breakfast-and-pioneered-wellness#:~:text=He%20advised%20against%20nicotine",
-   "https://www.wfae.org/2018-07-06/how-the-battling-kellogg-brothers-revolutionized-american-breakfast#:~:text=bloody%20stain"
+   "https://bentley.umich.edu/about/collections-magazine/spring-2018/citizen-grain/#:~:text=what%20we%20would%20now%20call"
   ],
-  "trecho": "PBS (Markel): \"He advised against nicotine or smoking of any kind ... And he prescribed lots of exercise and fresh air\".",
-  "obs": "Avaliação do roteiro; a pergunta final é texto autoral.",
-  "conferido": false,
-  "em": ""
+  "trecho": "Bentley: \"John Harvey Kellogg championed what we would now call wellness.\"",
+  "obs": "Substitui a pergunta final."
  },
  {
   "frase": "Se você gosta de dossiês sobre os estrangeiros por trás das marcas do nosso dia a dia, se inscreva no canal.",

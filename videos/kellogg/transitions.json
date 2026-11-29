@@ -26,22 +26,22 @@
  {
   "from": 4,
   "to": 5,
-  "kind": "zoom",
-  "params": {}
+  "kind": "decrypt",
+  "params": {
+   "text": "CAPÍTULO 01",
+   "sub": "POPDOCSBRASIL · DOSSIÊ JOHN HARVEY KELLOGG"
+  }
  },
  {
   "from": 5,
   "to": 6,
-  "kind": "decrypt",
-  "params": {
-   "text": "CAP\u00cdTULO 01",
-   "sub": "POPDOCSBRASIL \u00b7 DOSSI\u00ca JOHN HARVEY KELLOGG"
-  }
+  "kind": "scan",
+  "params": {}
  },
  {
   "from": 6,
   "to": 7,
-  "kind": "scan",
+  "kind": "zoom",
   "params": {}
  },
  {
@@ -65,25 +65,25 @@
  {
   "from": 10,
   "to": 11,
-  "kind": "zoom",
-  "params": {}
- },
- {
-  "from": 11,
-  "to": 12,
   "kind": "terminal",
   "params": {
    "lines": [
     "> acessar /arquivos/popdocs/kellogg",
     "> abrir capitulo_02.dossie"
    ],
-   "ok": "CAP\u00cdTULO 02 ENCONTRADO"
+   "ok": "CAPÍTULO 02 ENCONTRADO"
   }
+ },
+ {
+  "from": 11,
+  "to": 12,
+  "kind": "scan",
+  "params": {}
  },
  {
   "from": 12,
   "to": 13,
-  "kind": "scan",
+  "kind": "zoom",
   "params": {}
  },
  {
@@ -101,13 +101,13 @@
  {
   "from": 15,
   "to": 16,
-  "kind": "zoom",
+  "kind": "flash",
   "params": {}
  },
  {
   "from": 16,
   "to": 17,
-  "kind": "flash",
+  "kind": "zoom",
   "params": {}
  },
  {
@@ -119,28 +119,28 @@
  {
   "from": 18,
   "to": 19,
-  "kind": "zoom",
+  "kind": "flash",
   "params": {}
  },
  {
   "from": 19,
   "to": 20,
-  "kind": "flash",
-  "params": {}
+  "kind": "decrypt",
+  "params": {
+   "text": "CAPÍTULO 03",
+   "sub": "POPDOCSBRASIL · DOSSIÊ JOHN HARVEY KELLOGG"
+  }
  },
  {
   "from": 20,
   "to": 21,
-  "kind": "decrypt",
-  "params": {
-   "text": "CAP\u00cdTULO 03",
-   "sub": "POPDOCSBRASIL \u00b7 DOSSI\u00ca JOHN HARVEY KELLOGG"
-  }
+  "kind": "scan",
+  "params": {}
  },
  {
   "from": 21,
   "to": 22,
-  "kind": "scan",
+  "kind": "zoom",
   "params": {}
  },
  {
@@ -176,25 +176,25 @@
  {
   "from": 27,
   "to": 28,
-  "kind": "zoom",
-  "params": {}
- },
- {
-  "from": 28,
-  "to": 29,
   "kind": "terminal",
   "params": {
    "lines": [
     "> acessar /arquivos/popdocs/kellogg",
     "> abrir capitulo_04.dossie"
    ],
-   "ok": "CAP\u00cdTULO 04 ENCONTRADO"
+   "ok": "CAPÍTULO 04 ENCONTRADO"
   }
+ },
+ {
+  "from": 28,
+  "to": 29,
+  "kind": "scan",
+  "params": {}
  },
  {
   "from": 29,
   "to": 30,
-  "kind": "scan",
+  "kind": "zoom",
   "params": {}
  },
  {
@@ -206,13 +206,13 @@
  {
   "from": 31,
   "to": 32,
-  "kind": "zoom",
+  "kind": "paper",
   "params": {}
  },
  {
   "from": 32,
   "to": 33,
-  "kind": "paper",
+  "kind": "zoom",
   "params": {}
  },
  {
@@ -236,22 +236,22 @@
  {
   "from": 36,
   "to": 37,
-  "kind": "zoom",
-  "params": {}
+  "kind": "decrypt",
+  "params": {
+   "text": "CAPÍTULO 05",
+   "sub": "POPDOCSBRASIL · DOSSIÊ JOHN HARVEY KELLOGG"
+  }
  },
  {
   "from": 37,
   "to": 38,
-  "kind": "decrypt",
-  "params": {
-   "text": "CAP\u00cdTULO 05",
-   "sub": "POPDOCSBRASIL \u00b7 DOSSI\u00ca JOHN HARVEY KELLOGG"
-  }
+  "kind": "scan",
+  "params": {}
  },
  {
   "from": 38,
   "to": 39,
-  "kind": "scan",
+  "kind": "zoom",
   "params": {}
  },
  {
@@ -275,37 +275,37 @@
  {
   "from": 42,
   "to": 43,
-  "kind": "zoom",
-  "params": {}
- },
- {
-  "from": 43,
-  "to": 44,
   "kind": "terminal",
   "params": {
    "lines": [
     "> acessar /arquivos/popdocs/kellogg",
     "> abrir capitulo_06.dossie"
    ],
-   "ok": "CAP\u00cdTULO 06 ENCONTRADO"
+   "ok": "CAPÍTULO 06 ENCONTRADO"
   }
+ },
+ {
+  "from": 43,
+  "to": 44,
+  "kind": "scan",
+  "params": {}
  },
  {
   "from": 44,
   "to": 45,
-  "kind": "scan",
+  "kind": "zoom",
   "params": {}
  },
  {
   "from": 45,
   "to": 46,
-  "kind": "zoom",
+  "kind": "flash",
   "params": {}
  },
  {
   "from": 46,
   "to": 47,
-  "kind": "zoom",
+  "kind": "flash",
   "params": {}
  },
  {
@@ -335,63 +335,6 @@
  {
   "from": 51,
   "to": 52,
-  "kind": "decrypt",
-  "params": {
-   "text": "CAP\u00cdTULO 07",
-   "sub": "POPDOCSBRASIL \u00b7 DOSSI\u00ca JOHN HARVEY KELLOGG"
-  }
- },
- {
-  "from": 52,
-  "to": 53,
-  "kind": "scan",
-  "params": {}
- },
- {
-  "from": 53,
-  "to": 54,
-  "kind": "zoom",
-  "params": {}
- },
- {
-  "from": 54,
-  "to": 55,
-  "kind": "flash",
-  "params": {}
- },
- {
-  "from": 55,
-  "to": 56,
-  "kind": "flash",
-  "params": {}
- },
- {
-  "from": 56,
-  "to": 57,
-  "kind": "zoom",
-  "params": {}
- },
- {
-  "from": 57,
-  "to": 58,
-  "kind": "zoom",
-  "params": {}
- },
- {
-  "from": 58,
-  "to": 59,
-  "kind": "zoom",
-  "params": {}
- },
- {
-  "from": 59,
-  "to": 60,
-  "kind": "zoom",
-  "params": {}
- },
- {
-  "from": 60,
-  "to": 61,
   "kind": "dissolve",
   "params": {}
  }

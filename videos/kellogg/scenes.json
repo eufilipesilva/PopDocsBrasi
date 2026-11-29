@@ -25,21 +25,12 @@
   "n": "Ela começa com um médico de terno branco. Ele receitava enemas em série, banhos de luz elétrica e cadeiras que tremiam até sessenta vezes por segundo. Ele condenava o açúcar."
  },
  {
-  "t": "fact",
-  "kicker": "BATTLE CREEK · MICHIGAN · EUA",
-  "big": "NOVA RAÇA",
-  "sub": "Ele foi um dos grandes promotores da eugenia nos Estados Unidos.",
-  "src": "Britannica · U. Michigan SPH",
-  "bg": "eugenia_comite",
-  "n": "E dizia que a humanidade precisava de uma nova raça."
- },
- {
   "t": "name",
   "name": "JOHN HARVEY KELLOGG",
   "role": "Médico adventista · 1852-1943",
   "src": "Britannica",
   "bg": "jhk_1914",
-  "n": "O sobrenome dele está hoje numa caixa de cereal que quase todo brasileiro conhece. Só que, no tribunal, esse nome deixou de ser dele. Este é o dossiê de John Harvey Kellogg."
+  "n": "O sobrenome dele está hoje numa caixa de cereal que quase todo brasileiro conhece. Só que, na Justiça, a marca com esse nome ficou com a empresa do irmão. Este é o dossiê de John Harvey Kellogg."
  },
  {
   "t": "title",
@@ -427,88 +418,9 @@
  {
   "t": "chapter",
   "num": "06",
-  "name": "A mancha no terno branco",
-  "bg": "jhk_1914b",
-  "n": "Capítulo seis. A mancha no terno branco."
- },
- {
-  "t": "fact",
-  "kicker": "O LADO ESQUECIDO",
-  "big": "EUGENIA",
-  "sub": "A ideia de “melhorar” a espécie humana controlando quem deveria ter filhos.",
-  "src": "Britannica · U. Michigan SPH",
-  "bg": "jhk_1914b",
-  "n": "Há um lado de Kellogg que costuma ficar fora das histórias sobre cereal. Ele foi um dos grandes promotores da eugenia nos Estados Unidos: a ideia de melhorar a espécie humana controlando quem deveria ter filhos."
- },
- {
-  "t": "fact",
-  "kicker": "08 A 12.01.1914 · NO SANATÓRIO",
-  "big": "~200",
-  "sub": "pessoas ficaram fora do auditório na abertura da 1ª Conferência Nacional sobre a Melhoria da Raça.",
-  "src": "Atas da conferência, 1914",
-  "bg": "eugenia_comite",
-  "n": "De oito a doze de janeiro de mil novecentos e catorze, o sanatório recebeu a Primeira Conferência Nacional sobre a Melhoria da Raça. Segundo as atas, o público da abertura foi tão grande que cerca de duzentas pessoas ficaram fora do auditório."
- },
- {
-  "t": "quote",
-  "q": "Precisa-se de uma nova raça humana.",
-  "who": "JOHN HARVEY KELLOGG, TÍTULO DO SEU TEXTO",
-  "src": "Atas, 1914 · “Needed: A New Human Race” · tradução livre",
-  "bg": "eugenia_conferencias",
-  "n": "Kellogg apresentou um texto chamado: Precisa-se de uma nova raça humana."
- },
- {
-  "t": "timeline",
-  "kicker": "AS CONFERÊNCIAS DE EUGENIA",
-  "ev": [
-   [
-    "1914",
-    "Conferência em Battle Creek"
-   ],
-   [
-    "1915",
-    "Conferência em São Francisco"
-   ],
-   [
-    "1928",
-    "Conferência em Battle Creek"
-   ]
-  ],
-  "cur": 1,
-  "src": "Eugenics Archive (Cold Spring Harbor) · Britannica",
-  "bg": "san_1938",
-  "n": "Vieram outras conferências, em mil novecentos e quinze e em mil novecentos e vinte e oito. Segundo o arquivo sobre o movimento eugênico do laboratório Cold Spring Harbor, a fundação de Kellogg criou um registro eugênico. A enciclopédia Britannica resume: a organização promovia a eugenia e a segregação racial."
- },
- {
-  "t": "quote",
-  "q": "É a mancha de sangue no terno branco dele.",
-  "who": "HOWARD MARKEL, HISTORIADOR",
-  "src": "NPR Fresh Air, 2017 · tradução livre",
-  "bg": "jhk_bain",
-  "n": "Até a faculdade que ele fundou em Battle Creek tinha a melhoria da raça como missão principal. Markel chama isso de a mancha de sangue no terno branco de Kellogg."
- },
- {
-  "t": "name",
-  "name": "ELLA EATON KELLOGG",
-  "role": "Mulher de John · casados em 1879",
-  "src": "TIME, 18/01/1926",
-  "bg": "ella_1893",
-  "n": "E há o contraste. John e a mulher, Ella Eaton Kellogg, criaram dezenas de crianças."
- },
- {
-  "t": "fact",
-  "kicker": "O CONTRASTE",
-  "big": "42 CRIANÇAS",
-  "sub": "acolhidas pelo casal; 13 adotadas legalmente, segundo a TIME. Outras fontes falam em menos adoções formais.",
-  "src": "TIME, 18/01/1926 · Gale",
-  "n": "Segundo a revista Time, em mil novecentos e vinte e seis, o casal tinha acolhido quarenta e duas e adotado legalmente treze. Outras fontes falam em menos adoções formais."
- },
- {
-  "t": "chapter",
-  "num": "07",
   "name": "A carta",
   "bg": "san_torre",
-  "n": "Capítulo sete. A carta."
+  "n": "Capítulo seis. A carta."
  },
  {
   "t": "photo",
@@ -588,12 +500,12 @@
  },
  {
   "t": "fact",
-  "kicker": "FICA A PERGUNTA",
-  "big": "VIDA SAUDÁVEL?",
-  "sub": "Quanto dela ainda carrega as ideias de um homem de terno branco?",
-  "src": "PopDocsBrasil, com base nas fontes do dossiê",
+  "kicker": "O LEGADO",
+  "big": "BEM-ESTAR",
+  "sub": "Exercício, ar livre e nada de cigarro, quando quase ninguém pregava isso.",
+  "src": "Howard Markel, PBS · Bentley Library",
   "bg": "federal_center",
-  "n": "Kellogg acertou em coisas que hoje parecem óbvias, como exercício, ar livre e distância do cigarro. E errou de forma grave em outras, como a eugenia. Fica a pergunta: quanto do que hoje chamamos de vida saudável ainda carrega as ideias de um homem de terno branco?"
+  "n": "Segundo Markel, Kellogg receitava exercício e ar livre quando quase ninguém fazia isso, e condenava o cigarro. A Biblioteca Bentley, da Universidade de Michigan, resume: ele defendia o que hoje chamamos de bem-estar."
  },
  {
   "t": "end",
