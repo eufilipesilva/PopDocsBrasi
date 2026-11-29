@@ -22,7 +22,7 @@
   "cap": "John Harvey Kellogg de terno branco",
   "date": "c. 1910-1915",
   "bg": "jhk_bain",
-  "n": "Ela começa com um médico de terno branco. Ele receitava enemas em série, banhos de luz elétrica e cadeiras que tremiam sessenta vezes por segundo. Ele condenava o açúcar."
+  "n": "Ela começa com um médico de terno branco. Ele receitava enemas em série, banhos de luz elétrica e cadeiras que tremiam até sessenta vezes por segundo. Ele condenava o açúcar."
  },
  {
   "t": "fact",
@@ -144,7 +144,7 @@
   "sub": "Também Amelia Earhart, Rockefeller, Taft e Harding. E o ator do Tarzan, que abria o jantar com o grito do personagem.",
   "src": "Science History Institute · PBS · Markel, NPR",
   "bg": "san_palmgarden",
-  "n": "Era hospital, hotel de luxo e spa ao mesmo tempo. Passaram por lá Henry Ford, Thomas Edison, Amelia Earhart, John D. Rockefeller e os presidentes Taft e Harding. Segundo Markel, Johnny Weissmuller, o Tarzan do cinema, abria o jantar com o grito de Tarzan."
+  "n": "Era hospital, hotel de luxo e spa ao mesmo tempo. Passaram por lá Henry Ford, Thomas Edison, Amelia Earhart, John D. Rockefeller Júnior e os presidentes Taft e Harding. Segundo Markel, Johnny Weissmuller, o Tarzan do cinema, abria o jantar com o grito de Tarzan."
  },
  {
   "t": "fact",
@@ -165,7 +165,7 @@
  {
   "t": "fact",
   "kicker": "OS TRATAMENTOS",
-  "big": "60 POR SEGUNDO",
+  "big": "ATÉ 60 POR SEGUNDO",
   "sub": "vibrações da cadeira. E corrente elétrica na pele e cavalos mecânicos, como o de Coolidge na Casa Branca.",
   "src": "History.com",
   "bg": "cavalo_mecanico",
@@ -185,7 +185,7 @@
   "cap": "Cartão-postal com foto de Kellogg, sempre de branco",
   "date": "c. 1915",
   "bg": "jhk_postal",
-  "n": "Às vezes, o enema era de iogurte. O próprio doutor só andava de terno branco. Dizia que era para ver a sujeira na hora e trocar de roupa."
+  "n": "Às vezes, o enema era de iogurte. O próprio doutor só andava de terno branco. Segundo Markel, era para ver a sujeira na hora e trocar de roupa."
  },
  {
   "t": "chapter",
@@ -248,7 +248,7 @@
   "sub": "Trigo cozido descansou, passou no rolo e foi ao forno. Saíram flocos.",
   "src": "Michiganology (Arquivos de Michigan)",
   "bg": "protose",
-  "n": "Kellogg passou a buscar grãos mais fáceis de mastigar. A versão mais contada, registrada pelos Arquivos de Michigan, diz que em mil oitocentos e noventa e quatro John e o irmão caçula, Will, deixaram trigo cozido parado por quase dois dias. Passaram no rolo, assaram, e saíram flocos."
+  "n": "Kellogg passou a buscar grãos mais fáceis de mastigar. A versão mais contada, registrada pelos Arquivos de Michigan, diz que em mil oitocentos e noventa e quatro John e o irmão mais novo, Will, deixaram trigo cozido parado por quase dois dias. Passaram no rolo, assaram, e saíram flocos."
  },
  {
   "t": "cols",
@@ -277,7 +277,7 @@
   "sub": "“Cereais em flocos”, em nome de John Harvey Kellogg: alimento para doentes e convalescentes.",
   "src": "Google Patents · Snopes",
   "bg": "assinatura_jhk",
-  "n": "O dado firme é este: em catorze de abril de mil oitocentos e noventa e seis, John Harvey Kellogg recebeu a patente número quinhentos e cinquenta e oito mil, trezentos e noventa e três. Título: cereais em flocos. O texto apresenta o produto como alimento para doentes e convalescentes."
+  "n": "O dado firme é este: em catorze de abril de mil oitocentos e noventa e seis, John Harvey Kellogg recebeu a patente número quinhentos e cinquenta e oito mil, trezentos e noventa e três. Título: cereais em flocos e processo de preparo. O texto apresenta o produto como alimento para doentes e convalescentes."
  },
  {
   "t": "chapter",
@@ -289,7 +289,7 @@
  {
   "t": "name",
   "name": "WILL KEITH KELLOGG",
-  "role": "Irmão caçula de John · 1860-1951",
+  "role": "Irmão mais novo de John · 1860-1951",
   "src": "Bentley Library · The Henry Ford",
   "bg": "wk_retrato",
   "n": "Will Keith Kellogg era oito anos mais novo. Começou a trabalhar aos seis, numa fábrica de vassouras da família."
@@ -319,7 +319,7 @@
   "mark": "One Life Lost",
   "url": "oregonnews.uoregon.edu",
   "bg": "san_incendio",
-  "n": "Em dezoito de fevereiro de mil novecentos e dois, um incêndio destruiu o prédio principal em cerca de duas horas. Dos quatrocentos hóspedes, só um não escapou. O sanatório foi reconstruído, maior."
+  "n": "Em dezoito de fevereiro de mil novecentos e dois, um incêndio destruiu o prédio principal em cerca de duas horas. Havia cerca de quatrocentas pessoas lá dentro. Segundo um jornal da época, uma morreu. O sanatório foi reconstruído, maior."
  },
  {
   "t": "fact",
@@ -337,16 +337,16 @@
   "sub": "Funda a Battle Creek Toasted Corn Flake Company: milho, malte, açúcar, sal e a assinatura dele em cada caixa.",
   "src": "Michiganology · The Henry Ford",
   "bg": "wk_assinatura",
-  "n": "Em fevereiro de mil novecentos e seis, aos quarenta e seis anos, Will saiu e fundou a própria empresa, a Battle Creek Toasted Corn Flake Company. Usou milho, malte, açúcar e sal. E colocou a própria assinatura em cada caixa."
+  "n": "Em fevereiro de mil novecentos e seis, Will saiu e fundou a própria empresa, a Battle Creek Toasted Corn Flake Company. Usou milho, malte, açúcar e sal. E colocou a própria assinatura em cada caixa."
  },
  {
   "t": "fact",
   "kicker": "1909",
   "big": "120 MIL",
-  "sub": "caixas de Corn Flakes despachadas por dia.",
+  "sub": "caixotes de Corn Flakes despachados por dia.",
   "src": "The Henry Ford · Howard Markel",
   "bg": "anuncio_1909b",
-  "n": "Ele apostou em propaganda como poucos. Em mil novecentos e nove, a fábrica já despachava cento e vinte mil caixas por dia."
+  "n": "Ele apostou em propaganda como poucos. Em mil novecentos e nove, a fábrica já despachava cento e vinte mil caixotes de Corn Flakes por dia."
  },
  {
   "t": "name",
@@ -410,10 +410,10 @@
  {
   "t": "quote",
   "q": "O nome foi comercializado não pelo doutor Kellogg, mas apesar dele.",
-  "who": "SUPREMA CORTE DE MICHIGAN",
+  "who": "JUIZ DA 1ª INSTÂNCIA, CITADO PELA SUPREMA CORTE DE MICHIGAN",
   "src": "Kellogg v. Kellogg Toasted Corn Flake Co., 1920 · tradução livre",
   "bg": "jhk_1910",
-  "n": "Os juízes lembraram que ela já tinha gasto milhões de dólares em propaganda. E escreveram que o nome virou marca não por causa do doutor Kellogg, mas apesar dele. Depois disso, segundo Markel, John só podia pôr o próprio nome em letras miúdas no pé das caixas dos cereais que criava."
+  "n": "A decisão reproduz o texto do juiz da primeira instância. Ele lembrou que a empresa de Will já tinha gasto milhões de dólares em propaganda. E escreveu que o nome virou marca não por causa do doutor Kellogg, mas apesar dele. Depois disso, segundo Markel, John só podia pôr o próprio nome em letras miúdas no pé das caixas dos cereais que criava."
  },
  {
   "t": "fact",
@@ -443,11 +443,11 @@
  {
   "t": "fact",
   "kicker": "08 A 12.01.1914 · NO SANATÓRIO",
-  "big": "+400",
-  "sub": "participantes da 1ª Conferência Nacional sobre a Melhoria da Raça.",
-  "src": "Atas da conferência, 1914 · U. Michigan SPH",
+  "big": "~200",
+  "sub": "pessoas ficaram fora do auditório na abertura da 1ª Conferência Nacional sobre a Melhoria da Raça.",
+  "src": "Atas da conferência, 1914",
   "bg": "eugenia_comite",
-  "n": "De oito a doze de janeiro de mil novecentos e catorze, o sanatório recebeu a Primeira Conferência Nacional sobre a Melhoria da Raça. Segundo a escola de saúde pública da Universidade de Michigan, mais de quatrocentos especialistas participaram."
+  "n": "De oito a doze de janeiro de mil novecentos e catorze, o sanatório recebeu a Primeira Conferência Nacional sobre a Melhoria da Raça. Segundo as atas, o público da abertura foi tão grande que cerca de duzentas pessoas ficaram fora do auditório."
  },
  {
   "t": "quote",
@@ -477,7 +477,7 @@
   "cur": 1,
   "src": "Eugenics Archive (Cold Spring Harbor) · Britannica",
   "bg": "san_1938",
-  "n": "Vieram outras conferências, em mil novecentos e quinze e em mil novecentos e vinte e oito. Segundo o arquivo sobre o movimento eugênico do laboratório Cold Spring Harbor, a fundação de Kellogg criou um registro eugênico de famílias. A enciclopédia Britannica resume: a organização promovia a eugenia e a segregação racial."
+  "n": "Vieram outras conferências, em mil novecentos e quinze e em mil novecentos e vinte e oito. Segundo o arquivo sobre o movimento eugênico do laboratório Cold Spring Harbor, a fundação de Kellogg criou um registro eugênico. A enciclopédia Britannica resume: a organização promovia a eugenia e a segregação racial."
  },
  {
   "t": "quote",
@@ -490,7 +490,7 @@
  {
   "t": "name",
   "name": "ELLA EATON KELLOGG",
-  "role": "Mulher de John · 1853-1920",
+  "role": "Mulher de John · casados em 1879",
   "src": "TIME, 18/01/1926",
   "bg": "ella_1893",
   "n": "E há o contraste. John e a mulher, Ella Eaton Kellogg, criaram dezenas de crianças."
