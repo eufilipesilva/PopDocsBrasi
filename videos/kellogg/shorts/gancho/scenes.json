@@ -1,0 +1,41 @@
+[
+ {
+  "t": "fact",
+  "kicker": "A LENDA",
+  "big": "ANTIDESEJO?",
+  "sub": "Diz a internet que os flocos de milho foram criados para conter o desejo sexual.",
+  "src": "Mental Floss, 2012 (origem da frase)",
+  "bg": "anuncio_1909b",
+  "n": "Existe uma lenda que circula na internet há anos. Ela diz que os flocos de milho foram inventados para acabar com o desejo sexual dos americanos."
+ },
+ {
+  "t": "fact",
+  "kicker": "CHECAGEM",
+  "big": "FALSO",
+  "sub": "Nenhum documento da época diz que os flocos foram inventados para isso.",
+  "src": "Snopes · Lead Stories, 2023",
+  "bg": "anuncio_1910",
+  "n": "Não é verdade. Mas a história real é ainda mais estranha."
+ },
+ {
+  "t": "photo",
+  "cap": "John Harvey Kellogg de terno branco",
+  "date": "c. 1915",
+  "bg": "jhk_branco",
+  "n": "Ela começa com um médico de terno branco. Ele receitava enemas em série, banhos de luz elétrica e cadeiras que tremiam até sessenta vezes por segundo. Ele condenava o açúcar."
+ },
+ {
+  "t": "name",
+  "name": "JOHN HARVEY KELLOGG",
+  "role": "Médico adventista · 1852-1943",
+  "src": "Britannica",
+  "bg": "jhk_1914",
+  "n": "O sobrenome dele está hoje numa caixa de cereal que quase todo brasileiro conhece. Só que, na Justiça, a marca com esse nome ficou com a empresa do irmão. Este é o dossiê de John Harvey Kellogg."
+ },
+ {
+  "t": "title",
+  "dur": 6,
+  "bg": "jhk_branco",
+  "n": "O dossiê completo está no canal. Me conta o que você achou."
+ }
+]
