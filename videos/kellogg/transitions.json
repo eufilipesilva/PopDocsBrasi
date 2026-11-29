@@ -26,16 +26,13 @@
  {
   "from": 4,
   "to": 5,
-  "kind": "decrypt",
-  "params": {
-   "text": "CAPÍTULO 01",
-   "sub": "POPDOCSBRASIL · DOSSIÊ JOHN HARVEY KELLOGG"
-  }
+  "kind": "dissolve",
+  "params": {}
  },
  {
   "from": 5,
   "to": 6,
-  "kind": "scan",
+  "kind": "dissolve",
   "params": {}
  },
  {
@@ -65,19 +62,13 @@
  {
   "from": 10,
   "to": 11,
-  "kind": "terminal",
-  "params": {
-   "lines": [
-    "> acessar /arquivos/popdocs/kellogg",
-    "> abrir capitulo_02.dossie"
-   ],
-   "ok": "CAPÍTULO 02 ENCONTRADO"
-  }
+  "kind": "dissolve",
+  "params": {}
  },
  {
   "from": 11,
   "to": 12,
-  "kind": "scan",
+  "kind": "dissolve",
   "params": {}
  },
  {
@@ -125,16 +116,13 @@
  {
   "from": 19,
   "to": 20,
-  "kind": "decrypt",
-  "params": {
-   "text": "CAPÍTULO 03",
-   "sub": "POPDOCSBRASIL · DOSSIÊ JOHN HARVEY KELLOGG"
-  }
+  "kind": "dissolve",
+  "params": {}
  },
  {
   "from": 20,
   "to": 21,
-  "kind": "scan",
+  "kind": "dissolve",
   "params": {}
  },
  {
@@ -176,19 +164,13 @@
  {
   "from": 27,
   "to": 28,
-  "kind": "terminal",
-  "params": {
-   "lines": [
-    "> acessar /arquivos/popdocs/kellogg",
-    "> abrir capitulo_04.dossie"
-   ],
-   "ok": "CAPÍTULO 04 ENCONTRADO"
-  }
+  "kind": "dissolve",
+  "params": {}
  },
  {
   "from": 28,
   "to": 29,
-  "kind": "scan",
+  "kind": "dissolve",
   "params": {}
  },
  {
@@ -236,16 +218,13 @@
  {
   "from": 36,
   "to": 37,
-  "kind": "decrypt",
-  "params": {
-   "text": "CAPÍTULO 05",
-   "sub": "POPDOCSBRASIL · DOSSIÊ JOHN HARVEY KELLOGG"
-  }
+  "kind": "dissolve",
+  "params": {}
  },
  {
   "from": 37,
   "to": 38,
-  "kind": "scan",
+  "kind": "dissolve",
   "params": {}
  },
  {
@@ -275,19 +254,13 @@
  {
   "from": 42,
   "to": 43,
-  "kind": "terminal",
-  "params": {
-   "lines": [
-    "> acessar /arquivos/popdocs/kellogg",
-    "> abrir capitulo_06.dossie"
-   ],
-   "ok": "CAPÍTULO 06 ENCONTRADO"
-  }
+  "kind": "dissolve",
+  "params": {}
  },
  {
   "from": 43,
   "to": 44,
-  "kind": "scan",
+  "kind": "dissolve",
   "params": {}
  },
  {
