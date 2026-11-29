@@ -2,9 +2,30 @@
 
 Ferramenta que transforma um roteiro aprovado em vídeo pronto para o YouTube: narração, cenas, fotos, transições, música, legendas e thumbnail.
 
-- **Estúdio (mesa de montagem):** https://claude.ai/artifact/3txeBgjugpph9zRvP5Xq2x
-- **Motor (código):** esta pasta, `/mnt/project-files/popdocs/motor/`
-- **Vídeos:** `/mnt/project-files/popdocs/videos/<slug>/`
+O fluxo completo do canal, da pesquisa à publicação, está no [`LEIA-ME.md`](../LEIA-ME.md) da raiz. Este arquivo é o manual técnico.
+
+- **Estúdio local (no PC):** `python motor/estudio_local/servidor.py`, abre `http://localhost:8765`
+- **Estúdio da nuvem (artifact):** https://claude.ai/artifact/3txeBgjugpph9zRvP5Xq2x (sincronizado por `studio.py`)
+- **Motor (código):** esta pasta, `motor/`
+- **Vídeos:** `videos/<slug>/`
+
+## Arquivos do motor
+
+| Arquivo | O que faz |
+|---|---|
+| `motor.py` | Comando principal: narração, tempos, desenho das cenas, clipes, transições, mixagem, legendas, thumbnail, prévias, cópia para celular, prévia de uma cena |
+| `comum.py` | Peças usadas por todos: hash da narração em cache, leitura e gravação de JSON, chave da ElevenLabs, voz grátis de teste, busca de narração já gerada (no episódio e nos Shorts) |
+| `shorts.py` | Shorts verticais a partir de um episódio (chamado por `motor.py ... shorts`) |
+| `align.py` | Plano de tempos: duração das cenas, revelação por frase, cortes das legendas |
+| `clips.py` | Um clipe por cena (zoom lento nas fotos, vídeos de fundo, luz viva). Roda dentro da pasta de trabalho |
+| `trans.py` | Transições entre cenas e legendas gravadas na imagem. Roda dentro da pasta de trabalho |
+| `deftrans.py` | Transições padrão, nomes das transições, cores e paletas prontas |
+| `templates/` | Páginas HTML que desenham as cenas (`frame.html`), as transições de espionagem (`spy.html`) e a thumbnail (`thumb.html`) |
+| `shots.js`, `spyshots.js`, `png.js` | Tiram as fotos dessas páginas com o Chromium (Playwright) |
+| `studio.py` | Converte a pasta do vídeo para o banco do Estúdio e de volta (usado pelo Estúdio local e pelo da nuvem) |
+| `estudio.html`, `estudio_local/` | O Estúdio: a página, o servidor local, o adaptador e as prévias das transições |
+| `baixar_imagens.py` | Baixa as fotos de `fotos-candidatas.json` para `img/` e preenche `fotos.json` |
+| `previas_transicoes.py` | Refaz os vídeos curtos de prévia das transições com as cores de um vídeo |
 
 ## Fluxo de um vídeo novo
 
@@ -69,7 +90,7 @@ Padrão: pasta ou terminal na entrada dos capítulos, scanner na saída, papel n
 
 Cuidado editorial: transições como impressão digital, escuta e radar sugerem investigação. Use só onde o roteiro sustenta a ideia e escreva textos neutros (por exemplo "PERFIL EM ANÁLISE", nunca "ESPIÃO CONFIRMADO" sem prova).
 
-`python3 previas_transicoes.py ../videos/<slug>` refaz os vídeos curtos de prévia (em `estudio_local/transicoes/`) com as cores do vídeo.
+`python motor/previas_transicoes.py videos/<slug>` refaz os vídeos curtos de prévia (em `estudio_local/transicoes/`) com as cores do vídeo.
 
 ### Cores
 
@@ -77,23 +98,26 @@ Cuidado editorial: transições como impressão digital, escuta e radar sugerem 
 
 ## Comandos (para o Claude)
 
+Rodar da raiz do repositório (no Windows, `python`; na nuvem, `python3`):
+
 ```bash
-cd /mnt/project-files/popdocs/motor
-python3 motor.py ../videos/<slug>                 # tudo: tts plan shots clips trans mix srt thumb
-python3 motor.py ../videos/<slug> trans mix       # só alguns passos
-python3 studio.py export ../videos/<slug> /tmp/estudio [assets.json]   # gera lotes para o Estúdio (ArtifactData batch)
-python3 studio.py import ../videos/<slug> /tmp/dump                     # lê o Estúdio (ArtifactData list com out_dir)
+python motor/motor.py videos/<slug>                 # tudo: tts plan shots clips trans mix srt thumb previas
+python motor/motor.py videos/<slug> trans mix       # só alguns passos
+python motor/studio.py export videos/<slug> <pasta> [assets.json]   # gera lotes para o Estúdio da nuvem (ArtifactData batch)
+python motor/studio.py import videos/<slug> <dump>                  # lê o Estúdio da nuvem (ArtifactData list com out_dir)
 ```
 
-Cada passo só refaz as cenas que mudaram. Os arquivos pesados ficam em `/tmp/popdocs-work/<slug>`. Esse diretório some quando o ambiente é reciclado, e aí a primeira renderização refaz tudo (cerca de 25 minutos para 12 minutos de vídeo).
+Cada passo só refaz as cenas que mudaram. Os arquivos pesados ficam na pasta temporária do sistema, em `popdocs-work/<slug>` (ou em `$POPDOCS_WORK`). Na nuvem essa pasta some quando o ambiente é reciclado, e aí a primeira renderização refaz tudo (cerca de 25 minutos para 12 minutos de vídeo).
+
+A versão de teste (`--teste`) grava `saidas/<slug>-TESTE.mp4` e `saidas/<slug>-TESTE-legendas.srt`, sem mexer nos arquivos do vídeo final. Sem a chave da ElevenLabs (caso do PC), o motor para com uma mensagem clara quando falta narração nova.
 
 Requisitos do ambiente: `ffmpeg`, Python com `opencv-python numpy soundfile`, Node com `playwright` (Chromium já instalado). Hosts liberados na rede: `api.elevenlabs.io`, `commons.wikimedia.org`, `upload.wikimedia.org`, `www.flickr.com`, `live.staticflickr.com`, `api.openverse.org` (busca de fotos livres; usar User-Agent honesto e nunca contornar bloqueios). A chave da ElevenLabs fica como segredo de rede do ambiente e nunca vai para o chat.
 
 ### Shorts (vídeos verticais de um episódio)
 
 ```bash
-python3 motor.py ../videos/<slug> shorts                  # todos os Shorts do episódio (shorts.json)
-python3 motor.py ../videos/<slug> shorts escrito --teste  # um Short, com voz grátis
+python motor/motor.py videos/<slug> shorts                  # todos os Shorts do episódio (shorts.json)
+python motor/motor.py videos/<slug> shorts escrito --teste  # um Short, com voz grátis
 ```
 
 - Os Shorts de cada episódio ficam em `videos/<slug>/shorts.json`: `[{nome, titulo, nota, cenas: [{cena, n}]}]`. `cena` é o número da cena do episódio como no Estúdio (o Short usa o desenho e a foto dela); `n` é a narração nova daquela parte (vazio = narração original da cena, sem custo). No Estúdio local, a aba **Shorts** edita esse arquivo e tem os botões de renderizar.

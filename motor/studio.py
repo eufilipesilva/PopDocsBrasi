@@ -9,19 +9,16 @@ Used by the Claude flow (ArtifactData batches) and by the local Studio (estudio_
       dump_dir is an ArtifactData out_dir dump (videos/<slug>.json, videos/<slug>/scenes/*.json, videos/<slug>/fotos/*.json).
       Rewrites scenes.json, transitions.json, fotos.json and the editable parts of video.json; prints what changed.
 """
-import json, os, sys, glob, shutil, time, tempfile
+import os, sys, glob, shutil, time
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from comum import jload, jsave, work_dir as _wd  # noqa: E402,F401  (jload/jsave are used by the local Studio through this module)
+from clips import find_bg  # noqa: E402
 
 META_KEYS = ('t', 'n', 'bg', 'dur', 'pre', 'post')
 VIDEO_EDIT = ('title', 'subtitle', 'titleKick', 'brand', 'archive', 'photoTag', 'endTitle', 'endNote', 'endCredits', 'music_volume', 'thumb', 'cores', 'music', 'musicas', 'checagem', 'ambiente', 'ritmo_voz', 'gancho')
 
-def jload(p, default=None):
-    return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else default
-
-def jsave(obj, p):
-    json.dump(obj, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-
 def work_dir(cfg):
-    return os.environ.get('POPDOCS_WORK', os.path.join(tempfile.gettempdir(), 'popdocs-work', cfg['slug']))
+    return _wd(cfg['slug'])
 
 def keep_order(new, old):
     """`new` with its keys in the order they have in `old` (new keys go last), so that saving does not shuffle the files."""
@@ -127,9 +124,8 @@ def imp(V, D):
     slug = jload(f'{V}/video.json')['slug']
     ch = docs_to_files(V, load_dump(D, 'videos').get(slug, {}), load_dump(D, f'videos/{slug}/scenes'), load_dump(D, f'videos/{slug}/fotos'))
     F = jload(f'{V}/fotos.json', {})
-    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from clips import find_bg
     up = {k: {'asset': f.get('asset'), 'salvar_como': f'img/{k}.' + ('mp4' if f.get('tipo') == 'video' else 'jpg')} for k, f in F.items() if f.get('origin') == 'upload' and not find_bg(f'{V}/img', k)}
-    print(json.dumps({'changes': ch, 'uploads_to_fetch': up}, ensure_ascii=False, indent=1))
+    import json; print(json.dumps({'changes': ch, 'uploads_to_fetch': up}, ensure_ascii=False, indent=1))
 
 if __name__ == '__main__':
     if sys.argv[1] == 'export': export(sys.argv[2], sys.argv[3], sys.argv[4] if len(sys.argv) > 4 else None)

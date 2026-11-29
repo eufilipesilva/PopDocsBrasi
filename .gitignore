@@ -21,3 +21,5 @@ videos/*/shorts/*/vert/
 videos/*/shorts/*/previas/
 videos/*/shorts/*/audio-teste/
 videos/*/saidas/shorts/*.mp4
+# Material de estudo (inclui vídeo de terceiros baixado para análise): fica só no PC
+videos/_referencias/

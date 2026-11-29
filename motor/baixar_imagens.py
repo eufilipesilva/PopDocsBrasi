@@ -1,12 +1,10 @@
 """Baixa as imagens livres de videos/<slug>/fotos-candidatas.json para videos/<slug>/img/ e cria fotos.json (com credito e licenca).
 Uso: python motor/baixar_imagens.py diesel eastman kellogg
 Pode ser interrompido e rodado de novo: pula o que ja foi baixado. Precisa de: pip install -r motor/requirements.txt"""
-import json, os, sys, time, urllib.request, urllib.parse, io
+import json, os, sys, time, urllib.request, urllib.parse
 import cv2, numpy as np
 UA = "PopDocsBrasil/1.0 (documentario sem fins de assedio; imagens livres com credito)"
-import os as _os
-BASE = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "videos")
-SRC = BASE
+BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "videos")
 PAUSA = 4.0
 def get(url, tries=6):
     for t in range(tries):
@@ -55,7 +53,7 @@ def pequena(p):
     h, w = im.shape[:2]; return max(PRECISA[0] / w, PRECISA[1] / h)   # a foto cobre a tela inteira (corte do motor)
 REFAZER = "--refazer" in sys.argv   # baixa de novo as fotos já salvas que ficam esticadas na tela (mantém legenda e crédito do fotos.json)
 for slug in [a for a in sys.argv[1:] if not a.startswith("--")]:
-    cand = json.load(open(f"{SRC}/{slug}/fotos-candidatas.json"))
+    cand = json.load(open(f"{BASE}/{slug}/fotos-candidatas.json"))
     os.makedirs(f"{BASE}/{slug}/img", exist_ok=True)
     fp = f"{BASE}/{slug}/fotos.json"
     fotos = json.load(open(fp)) if os.path.exists(fp) else {}

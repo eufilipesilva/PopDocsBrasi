@@ -25,26 +25,13 @@ monta o vertical com cabeçalho, legenda grande e cartão final do dossiê compl
   videos/<slug>/saidas/shorts/<slug>-<nome>[-TESTE]-vertical.mp4
 Se passar de 60 s, o cartão final entra por cima dos últimos 4 s da narração (FIM=0) em vez de depois dela.
 """
-import json, os, re, subprocess, sys, html, hashlib, glob
+import os, re, subprocess, sys, html, shutil
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from comum import ENV, jload, jsave, chave_narracao, achar_narracao  # noqa: E402
 KICKER = 'POPDOCSBRASIL · DOSSIÊ'
 LIMITE = 60.0   # Shorts do YouTube: até 60 s para entrar no feed com segurança
-ENV = dict(os.environ, PYTHONUTF8='1', NODE_PATH=os.path.join(HERE, 'node_modules') + os.pathsep + os.environ.get('NODE_PATH', ''))
-
-
-def jload(p, default=None):
-    return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else default
-
-
-def jsave(o, p):
-    tmp = p + '.tmp'; json.dump(o, open(tmp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1); os.replace(tmp, p)
-
-
-def H(*objs):   # same hash as motor.py
-    h = hashlib.sha1()
-    for o in objs: h.update(json.dumps(o, sort_keys=True, ensure_ascii=False).encode())
-    return h.hexdigest()[:16]
 
 
 def nome_ok(nome):
@@ -88,15 +75,13 @@ def narracoes(E, sh):
 def estado(E):
     """Resumo de cada Short para o Estúdio: duração estimada, narração que falta gerar, vídeos prontos."""
     cfg = jload(os.path.join(E, 'video.json'), {}); slug = cfg.get('slug', os.path.basename(E))
-    voice = cfg.get('voice_id'); model = cfg.get('voice_model', 'eleven_multilingual_v2'); vs = cfg.get('voice_settings', {"stability": 0.5, "similarity_boost": 0.75})
     out = []
     for sh in lista(E):
         try: N = narracoes(E, sh)
         except (ValueError, KeyError) as e: out.append({'nome': sh.get('nome'), 'erro': str(e)}); continue
         D = os.path.join(E, 'shorts', sh['nome']); chars = sum(len(n) for _, n, _ in N); pend = 0
         for _, n, _ in N:
-            key = H(n, voice, model, vs)
-            if not any(os.path.exists(os.path.join(d, 'audio', key + '.mp3')) for d in (D, E)) and                not glob.glob(os.path.join(os.path.dirname(E), '*', 'shorts', '*', 'audio', key + '.mp3')): pend += len(n)
+            if not achar_narracao(chave_narracao(n, cfg), (D, E), E): pend += len(n)   # also counts a line already voiced in another Short
         sai = {}
         for k, suf in (('video', ''), ('teste', '-TESTE')):
             p = os.path.join(E, 'saidas', 'shorts', f'{slug}-{sh["nome"]}{suf}-vertical.mp4')
@@ -119,7 +104,7 @@ def montar(E, sh):
     mus = (cfg.get('musicas') or [dict(cfg['music'], cena=1)] if cfg.get('musicas') or cfg.get('music') else [])
     if mus: v['musicas'] = [dict(mus[0], cena=1)]   # um Short usa só a primeira música
     sc = []
-    for k, n, novo in N:
+    for k, n, _ in N:
         s = dict(S[k - 1]); s['n'] = n; sc.append(s)
     tr = []
     for i in range(len(cenas) - 1):
@@ -128,14 +113,12 @@ def montar(E, sh):
         if t['kind'] in ('decrypt', 'terminal') and t.get('params'): t = {'kind': 'zoom', 'params': {}}   # textos de capítulo não cabem num Short
         t['from'] = i; t['to'] = i + 1; tr.append(t)
     # narração já gerada em outro Short (ex.: a CHAMADA, igual em todo episódio): copia em vez de gerar de novo
-    import glob, shutil
     os.makedirs(os.path.join(D, 'audio'), exist_ok=True)
-    vs = cfg.get('voice_settings', {"stability": 0.5, "similarity_boost": 0.75})
     for _, n, _ in N:
-        key = H(n, cfg.get('voice_id'), cfg.get('voice_model', 'eleven_multilingual_v2'), vs) + '.mp3'
-        if any(os.path.exists(os.path.join(d, 'audio', key)) for d in (D, E)): continue
-        achado = glob.glob(os.path.join(os.path.dirname(E), '*', 'shorts', '*', 'audio', key))
-        if achado: shutil.copy(achado[0], os.path.join(D, 'audio', key))
+        key = chave_narracao(n, cfg)
+        if achar_narracao(key, (D, E)): continue
+        achado = achar_narracao(key, (), E)
+        if achado: shutil.copy(achado, os.path.join(D, 'audio', key + '.mp3'))   # copied so the Short folder (in Git) has its own voice
     for arq, obj in (('video.json', v), ('scenes.json', sc), ('transitions.json', tr),
                      ('short.json', dict(episodio=slug, kicker=sh.get('kicker') or KICKER, titulo=sh.get('titulo') or titulo_padrao(cfg), nota=sh.get('nota', '')))):
         p = os.path.join(D, arq)
@@ -157,7 +140,7 @@ def vertical(D, teste=False):
     END = float(os.environ['FIM']) if os.environ.get('FIM') else (3.5 if dur + 3.5 <= LIMITE else 0.0)
     def t(s): h, m, rest = s.split(':'); sec, ms = rest.split(','); return int(h) * 3600 + int(m) * 60 + int(sec) + int(ms) / 1000
     subs = []
-    for blk in open(f'{D}/saidas/{slug}-legendas.srt', encoding='utf-8').read().strip().split('\n\n'):
+    for blk in open(f'{D}/saidas/{slug}{SUF}-legendas.srt', encoding='utf-8').read().strip().split('\n\n'):
         ln = blk.split('\n'); a, b = ln[1].split(' --> '); subs.append((t(a), t(b), ' '.join(ln[2:])))
     NOTA = ('<div style="font-family:IBM Plex Mono,monospace;font-size:26px;line-height:1.4;margin-top:60px;opacity:.85">' + html.escape(ep['nota']) + '</div>') if ep.get('nota') else ''
     FONT = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=IBM+Plex+Mono:wght@500&display=swap">'

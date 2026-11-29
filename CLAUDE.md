@@ -2,6 +2,7 @@
 
 Canal de documentários no YouTube, estilo dossiê, sem rosto. Um vídeo por semana. Narração com a voz Leonardo da ElevenLabs.
 
+- O fluxo completo (pesquisa → roteiro → checagem → voz → render → Short → publicação) e o mapa das pastas estão em `LEIA-ME.md`.
 - O motor e o Estúdio estão em `motor/`. O manual completo está em `motor/LEIA-ME.md`, e a instalação em `motor/INSTALAR.md`.
 - Cada vídeo tem uma pasta em `videos/<slug>/` (cenas, fotos, transições, cores, narração em cache, saídas).
 - Renderizar: `python motor/motor.py videos/<slug>`. Estúdio local: `python motor/estudio_local/servidor.py`.

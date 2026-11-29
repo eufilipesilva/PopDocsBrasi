@@ -151,5 +151,4 @@ if __name__=='__main__':
     else:
         with Pool(4) as pl:
             for i in pl.imap_unordered(job,only or range(len(S))): print(i,end=' ',flush=True)
-    pass #.write(''.join(f"file '{i:02d}.mp4'\n" for i in range(len(S))))
     print('\ntotal',cum[-1])

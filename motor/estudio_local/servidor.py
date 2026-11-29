@@ -8,7 +8,7 @@ It reads and writes the video folders directly and has a Render button that runs
 Only the standard library is needed for the server itself; the engine needs ffmpeg, Node + Playwright,
 and the Python packages listed in INSTALAR.md.
 """
-import json, os, sys, threading, subprocess, webbrowser, argparse, base64, re, time, mimetypes, hashlib
+import json, os, sys, threading, subprocess, webbrowser, argparse, base64, re, time, mimetypes
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from urllib.parse import urlparse, unquote
 
@@ -17,6 +17,7 @@ MOTOR = os.path.dirname(AQUI)
 sys.path.insert(0, MOTOR)
 import studio  # noqa: E402
 import shorts  # noqa: E402
+from comum import chave_narracao  # noqa: E402
 
 ap = argparse.ArgumentParser()
 ap.add_argument('--pasta', default=os.path.join(os.path.dirname(MOTOR), 'videos'), help='pasta com os vídeos (uma subpasta por vídeo)')
@@ -37,22 +38,15 @@ def media_url(slug, rel):
     p = os.path.join(VIDEOS, slug, rel)
     return f'/media/{slug}/{rel}?v={int(os.path.getmtime(p))}' if os.path.exists(p) else ''
 
-def nhash(*objs):   # same hash as motor.py (narration cache names), without importing the engine
-    h = hashlib.sha1()
-    for o in objs: h.update(json.dumps(o, sort_keys=True, ensure_ascii=False).encode())
-    return h.hexdigest()[:16]
-
 def size_of(p): return os.path.getsize(p) if os.path.exists(p) else 0
 
 def extras(slug, V, vdoc, scenes):
     """What only the local Studio knows: narration still to be generated (credits), music files, outputs, YouTube text."""
-    voice = vdoc.get('voice_id'); model = vdoc.get('voice_model', 'eleven_multilingual_v2')
-    vs = vdoc.get('voice_settings', {"stability": 0.5, "similarity_boost": 0.75})
     total = pend = npend = 0
     for sid, d in scenes:
         n = d.get('n') or ''
         if not n: continue
-        total += len(n); key = nhash(n, voice, model, vs)
+        total += len(n); key = chave_narracao(n, vdoc)
         if os.path.exists(os.path.join(V, 'audio', key + '.mp3')): d['audio'] = f'/media/{slug}/audio/{key}.mp3'
         else: pend += len(n); npend += 1
     mus = []
@@ -184,7 +178,9 @@ class H(BaseHTTPRequestHandler):
             m = re.fullmatch(r'/api/shorts/([^/]+)', p)
             if m: V = vdir(m.group(1)); return self.send(200, {'shorts': shorts.lista(V), 'estado': shorts.estado(V)})
             m = re.fullmatch(r'/media/([A-Za-z0-9_\-]+)/((?:img|previas|saidas|musica|audio|saidas/shorts)/[^/]+)', p)
-            if m: return self.file(os.path.join(vdir(m.group(1)), *m.group(2).split('/')))
+            if m:
+                if '\\' in m.group(2) or '..' in m.group(2): return self.send(404, {'erro': 'não encontrado'})   # never leave the video folder (Windows also takes a backslash as a separator)
+                return self.file(os.path.join(vdir(m.group(1)), *m.group(2).split('/')))
             self.send(404, {'erro': 'não encontrado'})
         except FileNotFoundError: self.send(404, {'erro': 'vídeo não encontrado'})
         except Exception as e: self.send(500, {'erro': str(e)})
