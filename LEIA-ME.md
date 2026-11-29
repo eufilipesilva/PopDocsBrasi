@@ -84,10 +84,6 @@ Estas pastas são rascunhos e testes do PC. Não vão para o GitHub e nenhuma fe
 |---|---|
 | `_blender-teste\` | Teste de cenas especiais no Blender (abertura, linha do tempo) com material do Eastman. O script `cenas_eastman.py` usa este caminho fixo. |
 | `_checagem\` | Scripts das planilhas de checagem. `_checagem\kellogg\montar.py` gera o `checagem.json` do episódio e a planilha com links que abrem no trecho |
-| `_estudio-dump\`, `_estudio-thumbs\` | Cópias do banco do Estúdio da nuvem e das miniaturas enviadas a ele (`motor/studio.py`) |
-| `_eastman\` | Quadros soltos do Eastman (`filme-V01.jpg` e outros) |
-| `_paginas\` | Páginas de entrega para ver os vídeos no celular |
-| `_paletas\`, `_trilhas\`, `_trilhas2\` | Prévias para comparar paletas de cor e trilhas |
-| `diesel-*.jpg`, `_*.jpg` | Capturas de conferência do Diesel (enquadramento, zoom) |
+| `_rascunhos\` | Rascunhos e testes já usados: cópias do banco do Estúdio da nuvem e das miniaturas (`_estudio-dump`, `_estudio-thumbs`), quadros do Eastman (`_eastman`), páginas de entrega no celular (`_paginas`), prévias de paletas e trilhas (`_paletas`, `_trilhas`, `_trilhas2`) e capturas de conferência do Diesel (`*.jpg`) |
 
 As outras pastas (`guerra-fps`, `sobradinho-gta`, `videos_hiper`, `video_mixamo`) são de outros projetos.
