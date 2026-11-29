@@ -27,7 +27,7 @@ CAPÍTULOS
 
 Aviso: este canal não tem ligação com a Kellogg's, a Kellanova ou a Mars. Marcas citadas pertencem aos seus donos e aparecem só como referência histórica.
 
-Narração: voz sintetizada por IA (OmniVoice) a partir da base emoUERJ, "emoUERJ: an emotional speech database in Portuguese" (Bastos Germano, R. G.; Pompeu Tcheou, M.; da Rocha Henriques, F.; Pinto Gomes Junior, S., 2021), licença CC BY 4.0: https://doi.org/10.5281/zenodo.5427549
+Narração: voz sintética (ElevenLabs).
 Música: "Gnossienne nº 1" e "Gymnopédie nº 1", Erik Satie, gravações de La Pianista e Robin Alciatore (Musopen), domínio público, via Wikimedia Commons.
 Imagens: Wikimedia Commons e acervos públicos, com crédito no comentário fixado.
 
@@ -112,4 +112,4 @@ CRÉDITOS DAS IMAGENS (Wikimedia Commons)
 - O prédio hoje: Hart-Dole-Inouye Federal Center (séc. XXI): Gpwitteveen / Wikimedia Commons · CC BY-SA 3.0 · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Hart-Dole-Inouye_Federal_Center.jpg
 
 Música: "Gnossienne nº 1" e "Gymnopédie nº 1", Erik Satie, gravações de La Pianista e Robin Alciatore (Musopen), domínio público, via Wikimedia Commons.
-Narração: voz sintetizada por IA (OmniVoice) a partir da base emoUERJ, "emoUERJ: an emotional speech database in Portuguese" (Bastos Germano, R. G.; Pompeu Tcheou, M.; da Rocha Henriques, F.; Pinto Gomes Junior, S., 2021), licença CC BY 4.0: https://doi.org/10.5281/zenodo.5427549
+Narração: voz sintética (ElevenLabs).
