@@ -51,6 +51,8 @@ Ou dois cliques em `motor\iniciar-estudio.bat`. Os botões do Estúdio rodam os 
 | Um Short só (ex.: o do gancho) | `python motor\motor.py videos\<ep> shorts gancho` |
 | Baixar as fotos candidatas | `python motor\baixar_imagens.py <ep>` |
 
+Se o disco C estiver cheio, mande os arquivos pesados para o F: antes de renderizar: `$env:POPDOCS_WORK = "F:\popdocs-work\<ep>"`.
+
 Só as cenas que mudaram são refeitas. Se faltar narração nova e o PC não tiver a chave, o motor para com uma mensagem dizendo para fazer a versão de teste ou pedir a voz na nuvem.
 
 ## Mapa das pastas
@@ -81,7 +83,7 @@ Estas pastas são rascunhos e testes do PC. Não vão para o GitHub e nenhuma fe
 | Pasta | O que tem |
 |---|---|
 | `_blender-teste\` | Teste de cenas especiais no Blender (abertura, linha do tempo) com material do Eastman. O script `cenas_eastman.py` usa este caminho fixo. |
-| `_checagem\` | Scripts e dados usados para montar as planilhas de checagem do Eastman e do Kellogg |
+| `_checagem\` | Scripts das planilhas de checagem. `_checagem\kellogg\montar.py` gera o `checagem.json` do episódio e a planilha com links que abrem no trecho |
 | `_estudio-dump\`, `_estudio-thumbs\` | Cópias do banco do Estúdio da nuvem e das miniaturas enviadas a ele (`motor/studio.py`) |
 | `_eastman\` | Quadros soltos do Eastman (`filme-V01.jpg` e outros) |
 | `_paginas\` | Páginas de entrega para ver os vídeos no celular |
