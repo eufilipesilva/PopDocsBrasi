@@ -27,8 +27,8 @@ CAPÍTULOS
 
 Aviso: este canal não tem ligação com a Kellogg's, a Kellanova ou a Mars. Marcas citadas pertencem aos seus donos e aparecem só como referência histórica.
 
-Narração: voz sintética (ElevenLabs).
-Música: "Constance", Kevin MacLeod (incompetech.com), licença CC BY 4.0.
+Narração: voz sintetizada por IA (OmniVoice) a partir da base emoUERJ, "emoUERJ: an emotional speech database in Portuguese" (Bastos Germano, R. G.; Pompeu Tcheou, M.; da Rocha Henriques, F.; Pinto Gomes Junior, S., 2021), licença CC BY 4.0: https://doi.org/10.5281/zenodo.5427549
+Música: "Gnossienne nº 1" e "Gymnopédie nº 1", Erik Satie, gravações de La Pianista e Robin Alciatore (Musopen), domínio público, via Wikimedia Commons.
 Imagens: Wikimedia Commons e acervos públicos, com crédito no comentário fixado.
 
 Se você gosta de dossiês sobre os estrangeiros por trás das marcas do nosso dia a dia, se inscreva no canal.
@@ -71,7 +71,7 @@ O que é dúvida: a origem exata dos flocos (várias versões; o dado firme é a
 CRÉDITOS DAS IMAGENS (Wikimedia Commons)
 - Anúncio de Kellogg's Toasted Corn Flakes, 1908 (1908): Judge Company / Wikimedia Commons · Domínio público · Public domain · https://commons.wikimedia.org/wiki/File:Kellogg%27s_TOASTED_CORN_FLAKES_advertisement,_United_States,_1908.webp
 - Anúncio de Corn Flakes na revista Life, 1910 (1910): Autor desconhecido / Wikimedia Commons · Domínio público · Public domain · https://commons.wikimedia.org/wiki/File:AdvertisementKelloggsToastedCornFlakesMotherGuess1910.jpg
-- Kellogg de terno branco, por volta de 1910-1915 (c. 1910-1915): Bain News Service / Wikimedia Commons · Domínio público · Public domain · https://commons.wikimedia.org/wiki/File:John_Harvey_Kellogg_ggbain.15047.jpg
+- Kellogg de terno branco (c. 1915): F. E. Doty / Wikimedia Commons · Domínio público · Public domain · https://commons.wikimedia.org/wiki/File:Portrait_of_Dr._John_Harvey_Kellogg.jpg
 - John Harvey Kellogg em 1914 (1914): E. E. Doty / Wikimedia Commons · Domínio público · Public domain · https://commons.wikimedia.org/wiki/File:John_Harvey_Kellogg_cph.3b33669.jpg
 - Dr. J. H. Kellogg, 1910 (Bain News Service) (1910): Bain News Service, publisher / Wikimedia Commons · Domínio público · Public domain · https://commons.wikimedia.org/wiki/File:Dr._J.H._Kellogg_LCCN2014695017.jpg
 - Censo de 1870: John, 18 anos, em Battle Creek (1870): Censo dos EUA, 1870 / Wikimedia Commons · Domínio público · Public domain · https://commons.wikimedia.org/wiki/File:John_Harvey_Kellogg_in_the_1870_census_living_in_Battle_Creek,_Michigan_at_age_18.jpg
@@ -111,5 +111,5 @@ CRÉDITOS DAS IMAGENS (Wikimedia Commons)
 - Anúncio de Corn Flakes num jornal australiano, 1942 (1942): The Courier-Mail (Brisbane) / Wikimedia Commons · Domínio público · Public domain · https://commons.wikimedia.org/wiki/File:StateLibQld_2_107808_Advertisement_for_Kellogg%27s_corn_flakes,_1942.jpg
 - O prédio hoje: Hart-Dole-Inouye Federal Center (séc. XXI): Gpwitteveen / Wikimedia Commons · CC BY-SA 3.0 · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Hart-Dole-Inouye_Federal_Center.jpg
 
-Música: "Constance", Kevin MacLeod (incompetech.com), licença CC BY 4.0.
-Narração: voz sintética, ElevenLabs.
+Música: "Gnossienne nº 1" e "Gymnopédie nº 1", Erik Satie, gravações de La Pianista e Robin Alciatore (Musopen), domínio público, via Wikimedia Commons.
+Narração: voz sintetizada por IA (OmniVoice) a partir da base emoUERJ, "emoUERJ: an emotional speech database in Portuguese" (Bastos Germano, R. G.; Pompeu Tcheou, M.; da Rocha Henriques, F.; Pinto Gomes Junior, S., 2021), licença CC BY 4.0: https://doi.org/10.5281/zenodo.5427549

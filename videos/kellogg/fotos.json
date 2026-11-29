@@ -7,7 +7,7 @@
   "file": "File:John Harvey Kellogg cph.3b33669.jpg"
  },
  "jhk_bain": {
-  "cap": "Kellogg de terno branco, por volta de 1910-1915",
+  "cap": "John Harvey Kellogg, por volta de 1910-1915",
   "credit": "Foto: Bain News Service / Wikimedia Commons · Domínio público",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:John_Harvey_Kellogg_ggbain.15047.jpg",
@@ -363,5 +363,12 @@
   "source": "https://commons.wikimedia.org/wiki/File:Kellogg%27s_Corn_Flakes_kid%27s_commercial_(1950s).webm",
   "file": "File:Kellogg's Corn Flakes kid's commercial (1950s).webm",
   "tipo": "video"
+ },
+ "jhk_branco": {
+  "cap": "John Harvey Kellogg de terno branco, por volta de 1915",
+  "credit": "Foto: F. E. Doty / Wikimedia Commons · Domínio público",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Dr._John_Harvey_Kellogg.jpg",
+  "file": "File:Portrait of Dr. John Harvey Kellogg.jpg"
  }
 }
