@@ -25,7 +25,7 @@ monta o vertical com cabeçalho, legenda grande e cartão final do dossiê compl
   videos/<slug>/saidas/shorts/<slug>-<nome>[-TESTE]-vertical.mp4
 Se passar de 60 s, o cartão final entra por cima dos últimos 4 s da narração (FIM=0) em vez de depois dela.
 """
-import json, os, re, subprocess, sys, html, hashlib
+import json, os, re, subprocess, sys, html, hashlib, glob
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 KICKER = 'POPDOCSBRASIL · DOSSIÊ'
@@ -96,7 +96,7 @@ def estado(E):
         D = os.path.join(E, 'shorts', sh['nome']); chars = sum(len(n) for _, n, _ in N); pend = 0
         for _, n, _ in N:
             key = H(n, voice, model, vs)
-            if not any(os.path.exists(os.path.join(d, 'audio', key + '.mp3')) for d in (D, E)): pend += len(n)
+            if not any(os.path.exists(os.path.join(d, 'audio', key + '.mp3')) for d in (D, E)) and                not glob.glob(os.path.join(os.path.dirname(E), '*', 'shorts', '*', 'audio', key + '.mp3')): pend += len(n)
         sai = {}
         for k, suf in (('video', ''), ('teste', '-TESTE')):
             p = os.path.join(E, 'saidas', 'shorts', f'{slug}-{sh["nome"]}{suf}-vertical.mp4')
