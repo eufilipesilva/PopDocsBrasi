@@ -89,6 +89,19 @@ Cada passo só refaz as cenas que mudaram. Os arquivos pesados ficam em `/tmp/po
 
 Requisitos do ambiente: `ffmpeg`, Python com `opencv-python numpy soundfile`, Node com `playwright` (Chromium já instalado). Hosts liberados na rede: `api.elevenlabs.io`, `commons.wikimedia.org`, `upload.wikimedia.org`, `www.flickr.com`, `live.staticflickr.com`, `api.openverse.org` (busca de fotos livres; usar User-Agent honesto e nunca contornar bloqueios). A chave da ElevenLabs fica como segredo de rede do ambiente e nunca vai para o chat.
 
+### Shorts (vídeos verticais de um episódio)
+
+```bash
+python3 motor.py ../videos/<slug> shorts                  # todos os Shorts do episódio (shorts.json)
+python3 motor.py ../videos/<slug> shorts escrito --teste  # um Short, com voz grátis
+```
+
+- Os Shorts de cada episódio ficam em `videos/<slug>/shorts.json`: `[{nome, titulo, nota, cenas: [{cena, n}]}]`. `cena` é o número da cena do episódio como no Estúdio (o Short usa o desenho e a foto dela); `n` é a narração nova daquela parte (vazio = narração original da cena, sem custo). No Estúdio local, a aba **Shorts** edita esse arquivo e tem os botões de renderizar.
+- Estilo **gancho** (`shorts gancho`, ou "+ Short do gancho" no Estúdio): as cenas antes da cena de título, com a narração original palavra por palavra, fechando na cena de título com a frase falada "O dossiê completo está no canal. Me conta o que você achou." (`CHAMADA` em shorts.py) e o cartão final. Só a chamada precisa de voz nova, e é a mesma em todo episódio. CVV na nota quando a abertura fala de suicídio.
+- Estilo **escrito**, formato aprovado pelo Filipe (26/11/2026): resumo escrito novo, cerca de 600 caracteres, só fatos do roteiro checado, final que chama para o dossiê completo e pede comentário. Morte por suicídio fica fora; se a hipótese aparecer, CVV na nota do cartão final.
+- Cada Short vira `videos/<slug>/shorts/<nome>/` só com textos e narração nova (`"base": "../.."` no video.json: fotos, música e narração já gerada vêm do episódio; `"legendas": false`: sem legenda pequena). A narração nova é gerada na nuvem (o PC não tem a chave) e chega por git.
+- Saída: `videos/<slug>/saidas/shorts/<slug>-<nome>[-TESTE]-vertical.mp4` (1080x1920, cabeçalho, legenda grande, cartão final do dossiê completo). Se passar de 60 s, o cartão entra sobre os últimos 4 s (`FIM=<segundos>` força outro valor).
+
 ### Estúdio: banco de dados
 
 - `videos/<slug>`: configurações do vídeo, `cores`, `render.requested`, `thumbUrl`

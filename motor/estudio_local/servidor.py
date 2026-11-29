@@ -16,6 +16,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 MOTOR = os.path.dirname(AQUI)
 sys.path.insert(0, MOTOR)
 import studio  # noqa: E402
+import shorts  # noqa: E402
 
 ap = argparse.ArgumentParser()
 ap.add_argument('--pasta', default=os.path.join(os.path.dirname(MOTOR), 'videos'), help='pasta com os vídeos (uma subpasta por vídeo)')
@@ -90,17 +91,18 @@ def list_videos():
     return out
 
 PASSOS = {'tts': 'Narração', 'plan': 'Tempos e legendas', 'shots': 'Desenho das cenas', 'clips': 'Clipes das cenas', 'trans': 'Transições',
-          'mix': 'Som e vídeo final', 'srt': 'Legendas', 'thumb': 'Thumbnail', 'previas': 'Prévias', 'celular': 'Cópia para celular', 'cena': 'Prévia da cena'}
+          'mix': 'Som e vídeo final', 'srt': 'Legendas', 'thumb': 'Thumbnail', 'previas': 'Prévias', 'celular': 'Cópia para celular', 'cena': 'Prévia da cena', 'vertical': 'Vídeo vertical'}
 
-def start_render(slug, modo='final', cena=1):
-    V = vdir(slug); extra = {'teste': ['--teste'], 'celular': ['celular'], 'cena': ['cena', str(int(cena))]}.get(modo, [])
+def start_render(slug, modo='final', cena=1, short=''):
+    V = vdir(slug); extra = {'teste': ['--teste'], 'celular': ['celular'], 'cena': ['cena', str(int(cena))],
+                             'short': ['shorts', short], 'short-teste': ['shorts', short, '--teste']}.get(modo, [])
     with LOCK:
         r = RENDER.get(slug)
         if r and not r.get('ended'): return False
         log = os.path.join(V, 'saidas', 'previa-cena.log' if modo == 'cena' else 'renderizacao.log'); os.makedirs(os.path.dirname(log), exist_ok=True)
         f = open(log, 'w', encoding='utf-8')
-        proc = subprocess.Popen([sys.executable, '-u', os.path.join(MOTOR, 'motor.py'), V, *extra], stdout=f, stderr=subprocess.STDOUT, cwd=MOTOR, **({} if os.name == 'nt' else {'start_new_session': True}))
-        RENDER[slug] = {'proc': proc, 'log': log, 'started': time.time(), 'modo': modo, 'cena': int(cena)}
+        proc = subprocess.Popen([sys.executable, '-u', os.path.join(MOTOR, 'motor.py'), V, *extra], stdin=subprocess.DEVNULL, stdout=f, stderr=subprocess.STDOUT, cwd=MOTOR, **({} if os.name == 'nt' else {'start_new_session': True}))
+        RENDER[slug] = {'proc': proc, 'log': log, 'started': time.time(), 'modo': modo, 'cena': int(cena), 'short': short}
     def wait():
         code = proc.wait(); f.close()
         RENDER[slug].update(ended=time.time(), ok=(code == 0))
@@ -116,11 +118,13 @@ def render_status(slug):
     try:
         lines = open(r['log'], encoding='utf-8', errors='replace').readlines(); tail = ''.join(lines[-14:])
         for ln in lines:
-            if ln.startswith('== passos:'): steps = ln.split(':', 1)[1].split()
+            if ln.startswith('== passos:'): steps = steps or ln.split(':', 1)[1].split()   # the first list wins (a Short runs the engine inside)
             elif ln.startswith('== '): done.append(ln[3:].strip())
     except OSError: pass
-    cur = done[-1] if done else ''; m = r.get('modo', 'final'); arq = f"previas/cena-{r.get('cena', 1) - 1:02d}.mp4" if m == 'cena' else 'saidas/' + {'final': slug, 'teste': slug + '-TESTE', 'celular': slug + '-celular'}[m] + '.mp4'
-    return {'running': not r.get('ended'), 'ok': r.get('ok'), 'cancelado': bool(r.get('cancelado')), 'modo': m, 'cena': r.get('cena'),
+    cur = done[-1] if done else ''; m = r.get('modo', 'final'); sh = r.get('short', '')
+    arq = (f"previas/cena-{r.get('cena', 1) - 1:02d}.mp4" if m == 'cena' else f"saidas/shorts/{slug}-{sh}{'-TESTE' if m == 'short-teste' else ''}-vertical.mp4" if m.startswith('short')
+           else 'saidas/' + {'final': slug, 'teste': slug + '-TESTE', 'celular': slug + '-celular'}[m] + '.mp4')
+    return {'running': not r.get('ended'), 'ok': r.get('ok'), 'cancelado': bool(r.get('cancelado')), 'modo': m, 'cena': r.get('cena'), 'short': sh,
             'elapsed': int((r.get('ended') or time.time()) - r['started']), 'log': tail,
             'passos': [{'id': k, 'nome': PASSOS.get(k, k), 'estado': 'feito' if (k in done and k != cur) or (r.get('ok') and k in done) else 'agora' if k == cur else 'espera'} for k in steps],
             'video': f'/media/{slug}/{arq}?v={int(time.time())}' if r.get('ok') else ''}
@@ -177,7 +181,9 @@ class H(BaseHTTPRequestHandler):
             if m: return self.send(200, render_status(m.group(1)))
             m = re.fullmatch(r'/transicoes/([a-z]+)\.mp4', p)
             if m: return self.file(os.path.join(AQUI, 'transicoes', m.group(1) + '.mp4'))
-            m = re.fullmatch(r'/media/([A-Za-z0-9_\-]+)/((?:img|previas|saidas|musica|audio)/[^/]+)', p)
+            m = re.fullmatch(r'/api/shorts/([^/]+)', p)
+            if m: V = vdir(m.group(1)); return self.send(200, {'shorts': shorts.lista(V), 'estado': shorts.estado(V)})
+            m = re.fullmatch(r'/media/([A-Za-z0-9_\-]+)/((?:img|previas|saidas|musica|audio|saidas/shorts)/[^/]+)', p)
             if m: return self.file(os.path.join(vdir(m.group(1)), *m.group(2).split('/')))
             self.send(404, {'erro': 'não encontrado'})
         except FileNotFoundError: self.send(404, {'erro': 'vídeo não encontrado'})
@@ -223,13 +229,23 @@ class H(BaseHTTPRequestHandler):
                 itens = self.body().get('itens')
                 if not isinstance(itens, list): return self.send(400, {'erro': 'lista inválida'})
                 studio.jsave(itens, os.path.join(vdir(m.group(1)), 'checagem.json')); return self.send(200, {'ok': True})
+            m = re.fullmatch(r'/api/shorts/([^/]+)', p)
+            if m:   # save the episode's Shorts (shorts.json): [{nome, titulo, nota, cenas: [{cena, n}]}]
+                V = vdir(m.group(1)); L = self.body().get('shorts')
+                if not isinstance(L, list): return self.send(400, {'erro': 'lista inválida'})
+                nomes = [shorts.nome_ok(x.get('nome')) for x in L]
+                if len(set(nomes)) != len(nomes): return self.send(400, {'erro': 'dois Shorts com o mesmo nome'})
+                L = [{'nome': x['nome'], **({'estilo': x['estilo']} if x.get('estilo') in ('escrito', 'gancho') else {}), 'titulo': str(x.get('titulo') or ''), 'nota': str(x.get('nota') or ''),
+                      'cenas': [{'cena': int(c['cena']), 'n': str(c.get('n') or '')} for c in x.get('cenas', [])]} for x in L]
+                shorts.jsave(L, os.path.join(V, 'shorts.json')); return self.send(200, {'ok': True, 'estado': shorts.estado(V)})
             m = re.fullmatch(r'/api/render/([^/]+)/cancelar', p)
             if m: return self.send(200, {'cancelado': cancel_render(m.group(1))})
             m = re.fullmatch(r'/api/render/([^/]+)', p)
             if m:
                 b = self.body(); modo = b.get('modo', 'final')
-                if modo not in ('final', 'teste', 'celular', 'cena'): modo = 'final'
-                return self.send(200, {'iniciado': start_render(m.group(1), modo, b.get('cena') or 1)})
+                if modo not in ('final', 'teste', 'celular', 'cena', 'short', 'short-teste'): modo = 'final'
+                sh = shorts.nome_ok(b.get('short')) if modo.startswith('short') else ''
+                return self.send(200, {'iniciado': start_render(m.group(1), modo, b.get('cena') or 1, sh)})
             self.send(404, {'erro': 'não encontrado'})
         except FileNotFoundError: self.send(404, {'erro': 'vídeo não encontrado'})
         except Exception as e: self.send(500, {'erro': str(e)})

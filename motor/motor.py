@@ -4,6 +4,7 @@
 usage:  python3 motor.py <video_dir> [--teste] [step ...]
 steps:  tts plan shots clips trans mix srt thumb previas   (default: all, in that order)
         celular   (not in the default list) makes a light 540p copy of the final video for phones
+        shorts [nome ...]  vertical Shorts from this episode, configured in shorts.json (see shorts.py)
 --teste renders a draft with a free synthetic voice (edge-tts): no ElevenLabs credits are spent.
         The draft has its own work dir and narration cache and is saved as saidas/<slug>-TESTE.mp4.
 
@@ -15,6 +16,9 @@ steps:  tts plan shots clips trans mix srt thumb previas   (default: all, in tha
   img/<key>.jpg      the photos (or img/<key>.mp4 / .webm: a short silent clip used like a photo)
   audio/<hash>.mp3   cached narration, named by text+voice (only generated when a text is new)
   saidas/            final video, subtitles, thumbnail
+A Short (see shorts.py) is a small video folder whose video.json has "base": "../.." (the episode folder):
+photos, photo library, music and the episode's narration cache are read from there, so nothing is copied.
+"legendas": false in video.json renders without the small burned-in subtitles.
 Heavy intermediate files go to the work dir ($POPDOCS_WORK or /tmp/popdocs-work/<slug>).
 Each step only redoes scenes whose inputs changed (hashes in the work dir).
 """
@@ -50,12 +54,14 @@ class Video:
     def __init__(self, vdir, teste=False, sufixo=''):
         self.V = os.path.abspath(vdir); self.teste = teste
         self.cfg = json.load(open(f'{self.V}/video.json'))
+        self.B = os.path.normpath(os.path.join(self.V, self.cfg['base'])) if self.cfg.get('base') else self.V   # where photos and music live
         self.slug = self.cfg['slug']
         self.WD = os.environ.get('POPDOCS_WORK', os.path.join(tempfile.gettempdir(), 'popdocs-work', self.slug)) + ('-teste' if teste else '') + sufixo
         self.out = self.slug + ('-TESTE' if teste else '')
         os.makedirs(self.WD, exist_ok=True); os.makedirs(f'{self.V}/saidas', exist_ok=True); os.makedirs(f'{self.V}/audio', exist_ok=True)
         self.S = json.load(open(f'{self.V}/scenes.json'))
-        self.fotos = json.load(open(f'{self.V}/fotos.json')) if os.path.exists(f'{self.V}/fotos.json') else {}
+        fp = next((f for f in (f'{self.V}/fotos.json', f'{self.B}/fotos.json') if os.path.exists(f)), None)
+        self.fotos = json.load(open(fp)) if fp else {}
         hp = f'{self.WD}/hashes.json'
         self.hashes = json.load(open(hp)) if os.path.exists(hp) else {}
 
@@ -96,12 +102,13 @@ class Video:
 
     def bgpath(self, key):
         sys.path.insert(0, HERE); from clips import find_bg
-        return find_bg(f'{self.V}/img', key)
+        return find_bg(f'{self.B}/img', key)
 
     def prepare(self):
         for t in ('frame.html', 'spy.html', 'thumb.html'): shutil.copy(f'{HERE}/templates/{t}', self.w(t))
         for t in ('shots.js', 'spyshots.js', 'clips.py', 'trans.py'): shutil.copy(f'{HERE}/{t}', self.w(t))
-        ENV['POPDOCS_IMG'] = os.path.join(self.V, 'img')
+        ENV['POPDOCS_IMG'] = os.path.join(self.B, 'img')
+        ENV['POPDOCS_LEGENDAS'] = '0' if self.cfg.get('legendas') is False else '1'
         json.dump(self.resolved(), open(self.w('scenes.json'), 'w'), ensure_ascii=False)
         json.dump(self.meta(), open(self.w('meta.json'), 'w'), ensure_ascii=False)
         json.dump(self.cores(), open(self.w('cores.json'), 'w'), ensure_ascii=False)
@@ -148,6 +155,7 @@ class Video:
         for i, s in enumerate(self.S):
             if not s.get('n'): continue
             key = H(s['n'], voice, model, vs); mp3 = f'{self.V}/audio/{key}.mp3'   # cached by content: reordering scenes costs nothing
+            if not os.path.exists(mp3) and os.path.exists(f'{self.B}/audio/{key}.mp3'): mp3 = f'{self.B}/audio/{key}.mp3'   # a Short reusing the episode's narration
             if not os.path.exists(mp3):
                 body = json.dumps({"text": s['n'], "model_id": model, "voice_settings": vs}).encode()
                 r = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{voice}?output_format=mp3_44100_128",
@@ -232,7 +240,7 @@ class Video:
         for i in range(n):
             k = H(self.hashes.get(f'clip{i:02d}'), self.hashes.get(f'clip{i-1:02d}'), self.hashes.get(f'clip{i+1:02d}'),
                   T[i - 1] if i > 0 else None, T[i] if i < n - 1 else None,
-                  self.hashes.get(f'ov{i-1:02d}'), self.hashes.get(f'ov{i:02d}'), fhash(f'{HERE}/trans.py'), self.cores())
+                  self.hashes.get(f'ov{i-1:02d}'), self.hashes.get(f'ov{i:02d}'), fhash(f'{HERE}/trans.py'), self.cores(), ENV['POPDOCS_LEGENDAS'])
             if self.hashes.get(f'tr{i:02d}') != k or not os.path.exists(self.w('trans', f'{i:02d}.mp4')): todo.append((i, k))
         if todo:
             run([sys.executable, 'trans.py', '--edges', *[str(i) for i, _ in todo]], cwd=self.WD)
@@ -242,7 +250,7 @@ class Video:
 
     def music_loop(self, file, length, out):
         """Repeat one music file (4 s crossfade between repeats) to `length` seconds."""
-        src = file if os.path.isabs(file) else f"{self.V}/{file}"
+        src = file if os.path.isabs(file) else f"{self.B}/{file}"
         ln = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src], capture_output=True, text=True).stdout)
         loops = int(length // (ln - 4)) + 1
         ins = sum([['-i', src] for _ in range(loops)], [])
@@ -389,7 +397,7 @@ class Video:
             if os.path.exists(p):
                 cv2.imwrite(f'{self.V}/previas/cena-{i:02d}.jpg', cv2.resize(cv2.imread(p), (480, 270), interpolation=cv2.INTER_AREA), [cv2.IMWRITE_JPEG_QUALITY, 80])
         sys.path.insert(0, HERE); from clips import still, IMG_EXT, VID_EXT
-        for f in os.listdir(f'{self.V}/img'):
+        for f in (os.listdir(f'{self.V}/img') if os.path.isdir(f'{self.V}/img') else []):   # a Short has no photos of its own
             key, ext = os.path.splitext(f)
             if ext.lower() not in IMG_EXT + VID_EXT: continue
             out = f'{self.V}/previas/foto-{key}.jpg'
@@ -404,6 +412,8 @@ if __name__ == '__main__':
     if not sys.flags.utf8_mode:  # Windows opens files as cp1252 by default; the project files are UTF-8
         sys.exit(subprocess.call([sys.executable, '-X', 'utf8'] + sys.argv))
     args = [a for a in sys.argv[2:] if a != '--teste']; teste = '--teste' in sys.argv
+    if args[:1] == ['shorts']:   # python motor.py videos/<slug> shorts [nome ...] [--teste]  (see shorts.py)
+        sys.path.insert(0, HERE); import shorts; shorts.fazer(sys.argv[1], args[1:], teste); sys.exit(0)
     if args[:1] == ['cena']:   # python motor.py videos/<slug> cena 12  (scene number as shown in the Studio)
         print('== passos: cena\n== cena', flush=True); Video(sys.argv[1], sufixo='-cena').cena(int(args[1]) - 1); sys.exit(0)
     v = Video(sys.argv[1], teste=teste)

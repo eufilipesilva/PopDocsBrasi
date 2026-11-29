@@ -46,21 +46,30 @@
   "credit": "Foto: Dudley Hoyt / Wikimedia Commons · domínio público",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:George_Eastman_at_his_desk.jpg",
-  "file": "File:George Eastman at his desk.jpg"
+  "file": "File:George Eastman at his desk.jpg",
+  "foco": [
+   0.57,
+   0.198
+  ]
  },
  "eastman_velho": {
   "cap": "Retrato de George Eastman",
   "credit": "Foto: autor desconhecido / Wikimedia Commons · domínio público",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:George_eastman.jpg",
-  "file": "File:George eastman.jpg"
+  "file": "File:George eastman.jpg",
+  "foco": [
+   0.37,
+   0.25
+  ]
  },
  "time1924": {
   "cap": "Eastman na capa da revista Time",
   "credit": "Foto: capa da revista TIME / Wikimedia Commons · domínio público",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:TIMEMagazine31Mar1924.jpg",
-  "file": "File:TIMEMagazine31Mar1924.jpg"
+  "file": "File:TIMEMagazine31Mar1924.jpg",
+  "enquadrar": "inteira"
  },
  "charge1923": {
   "cap": "Charge de Edwin Marcus sobre Eastman no New York Times",
@@ -333,7 +342,12 @@
   "credit": "Foto: Aljawad / Wikimedia Commons · CC BY 3.0",
   "license": "CC BY 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Steve_sasson.jpg",
-  "file": "File:Steve sasson.jpg"
+  "file": "File:Steve sasson.jpg",
+  "foco": [
+   0.5,
+   0.32
+  ],
+  "enquadrar": "inteira"
  },
  "instamatic": {
   "cap": "Kodak Instamatic 100",

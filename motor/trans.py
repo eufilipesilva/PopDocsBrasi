@@ -159,10 +159,10 @@ def job(i):
         return (o[:,:,:3],o[:,:,3:4]/255.0) if o.shape[2]==4 else (o,np.ones((H,W,1),np.float32))
     Al=cv2.imread(f'edges/{i-1:02d}_last.png').astype(np.float32) if i>0 else None
     Bf=cv2.imread(f'edges/{i+1:02d}_first.png').astype(np.float32) if i<len(S)-1 else None
-    subs=[(a,b,ld(f'subs/{i:02d}_{m}.png')) for m,(a,b,_) in enumerate(p['subs'])]
+    subs=[] if os.environ.get('POPDOCS_LEGENDAS')=='0' else [(a,b,ld(f'subs/{i:02d}_{m}.png')) for m,(a,b,_) in enumerate(p['subs'])]
     cap=cv2.VideoCapture(f'{IN}/{i:02d}.mp4')
     pr=subprocess.Popen(['ffmpeg','-loglevel','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-',
-        '-c:v','libx264','-preset','medium','-crf','18','-pix_fmt','yuv420p',f'{OUT}/{i:02d}.mp4'],stdin=subprocess.PIPE)
+        '-c:v','libx264','-preset','slow','-crf','15','-pix_fmt','yuv420p',f'{OUT}/{i:02d}.mp4'],stdin=subprocess.PIPE)   # compressão final do vídeo (o mix só copia): mais qualidade para o YouTube recomprimir
     last=None
     for l in range(N):
         ok,f=cap.read()

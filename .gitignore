@@ -15,3 +15,9 @@ elevenlabs.txt
 videos/*/arquivo-videos/
 videos/*/audio-teste/
 videos/*/previas/cena-*.mp4
+# Shorts (motor/shorts.py): só textos e narração nova vão para o Git
+videos/*/shorts/*/saidas/
+videos/*/shorts/*/vert/
+videos/*/shorts/*/previas/
+videos/*/shorts/*/audio-teste/
+videos/*/saidas/shorts/*.mp4

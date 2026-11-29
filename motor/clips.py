@@ -111,8 +111,9 @@ def job(i):
                 allst.append([ld(f'png/{i:02d}_f{len(allst)}_{k}.png') for k in range(len(p['steps']))] if os.path.exists(q) else states)
                 bgs.append(framed(treat(cv2.imread(p2),CORES,modo=x.get('fotoModo')),x).astype(np.float32)*dark)
         segN=N/len(bgs); XF=int(0.6*FPS)
+    # cena final em crf 10, intermediário quase sem perda: o trans.py comprime de novo
     pr=subprocess.Popen(['ffmpeg','-loglevel','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS/STEP),'-i','-',
-        *(['-c:v','libx264','-preset','ultrafast','-crf','26'] if PREVIA else ['-c:v','libx264','-preset','veryfast','-crf','16']),'-pix_fmt','yuv420p',f'{OUT}/{i:02d}.mp4'],stdin=subprocess.PIPE)
+        *(['-c:v','libx264','-preset','ultrafast','-crf','26'] if PREVIA else ['-c:v','libx264','-preset','veryfast','-crf','10']),'-pix_fmt','yuv420p',f'{OUT}/{i:02d}.mp4'],stdin=subprocess.PIPE)
     zin = (i%2==0)
     for f in range(0,N,STEP):
         t=f/FPS; u=f/max(N-1,1)

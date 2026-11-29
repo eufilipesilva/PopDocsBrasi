@@ -40,5 +40,13 @@
   "url": "https://claude.ai/artifact/VpxHMjydddSVpVm21k6YGQ",
   "ok": false
  },
- "renderedAt": "2026-11-20T21:08:45"
+ "base": "../..",
+ "legendas": false,
+ "musicas": [
+  {
+   "file": "musica/constance.mp3",
+   "credit": "“Constance”, Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "cena": 1
+  }
+ ]
 }

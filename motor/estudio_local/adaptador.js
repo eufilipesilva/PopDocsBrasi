@@ -58,7 +58,9 @@
   }
   // What only the local Studio can do. The page (estudio.html) draws the interface for it.
   window.POPDOCS_LOCAL = {
-    render: async (slug, modo, cena) => { await flush(slug); return api('/api/render/' + slug, {modo: modo || 'final', cena}); },
+    render: async (slug, modo, cena, short) => { await flush(slug); return api('/api/render/' + slug, {modo: modo || 'final', cena, short}); },
+    shorts: slug => api('/api/shorts/' + slug),
+    salvarShorts: (slug, shorts) => api('/api/shorts/' + slug, {shorts}),
     status: slug => api('/api/render/' + slug),
     cancel: slug => api('/api/render/' + slug + '/cancelar', {}),
     checagem: (slug, itens) => api('/api/video/' + slug + '/checagem', {itens}),

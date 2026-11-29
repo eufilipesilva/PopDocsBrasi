@@ -308,6 +308,7 @@ const PRESETS={
 };
 const NAV=[['circuito','Circuito','<circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/><path d="M7 12h3M14 12h3"/>'],['apuracao','Apuração','<path d="M9 11l3 3 8-8"/><path d="M20 12v7a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h11"/>'],['cenas','Cenas','<path d="M3 5h18v14H3zM3 9h18M8 5v4M16 5v4"/>'],['midia','Mídia','<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 9"/>'],['musica','Música','<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>'],['estilo','Estilo','<circle cx="12" cy="12" r="9"/><circle cx="8" cy="10" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="10" r="1"/><path d="M12 21c-1.5 0-2-1-2-2s1-2 2-2h2a3 3 0 0 0 3-3"/>'],['publicar','Publicar','<path d="M12 16V4M7 9l5-5 5 5M4 20h16"/>']];
 
+if(window.POPDOCS_LOCAL) NAV.splice(NAV.length-1,0,['shorts','Shorts','<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 9l3 2-3 2z"/>']);
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmt=t=>{t=Math.max(0,Math.round(t||0));return `${Math.floor(t/60)}:${String(t%60).padStart(2,'0')}`};
@@ -721,7 +722,7 @@ async function startRender(modo,cena){
   if(!LOCAL){await save(vref(),{render:{...(st.video.render||{}),requested:true,requestedAt:new Date().toISOString()}},'Marcado. Agora escreva "renderiza" no chat.');return}
   try{const r=await LOCAL.render(st.slug,modo,cena); if(!r.iniciado) toast('Já existe uma renderização em andamento'); st.job={slug:st.slug,open:true}; stats(); poll()}catch(e){toast('Não começou: '+(e.message||'erro'))}
 }
-const MODO={final:'Vídeo final',teste:'Versão de teste',celular:'Cópia para celular',cena:'Prévia da cena'};
+const MODO={final:'Vídeo final',teste:'Versão de teste',celular:'Cópia para celular',cena:'Prévia da cena',short:'Short','short-teste':'Short de teste'};
 async function poll(){
   const j=st.job; if(!j) return; let r; try{r=await LOCAL.status(j.slug)}catch(e){return setTimeout(poll,4000)}
   if(!r.passos){st.job=null;stats();return}
@@ -740,10 +741,94 @@ async function poll(){
   if(j.open&&!(r.running&&$('#dlg').open&&$('#dlg details')?.open)) poll.draw();
   if(r.running) return setTimeout(poll,r.modo==='cena'?900:2500);
   st.job=null; setTimeout(()=>{if(!st.job)pill.style.display='none'},15000); try{await LOCAL.reload(j.slug)}catch(e){} stats();
+  if(String(r.modo).startsWith('short')&&st.sh&&st.sh.slug===j.slug){await shLoad(true); if(st.tab==='shorts'&&!editing()) view()}
 }
 
 /* ---------- shell ---------- */
-const VIEWS={circuito:viewCircuito,apuracao:viewApuracao,cenas:viewCenas,midia:viewMidia,musica:viewMusica,estilo:viewEstilo,publicar:viewPublicar};
+/* ---------- Shorts (Estúdio local): vertical videos made from this episode's scenes, saved in shorts.json ---------- */
+const SH_LIM=60;
+async function shLoad(force){
+  if(!LOCAL) return; if(st.sh&&st.sh.slug===st.slug&&!force) return;
+  const r=await LOCAL.shorts(st.slug); const keep=st.sh&&st.sh.slug===st.slug?st.sh.sel:0;
+  st.sh={slug:st.slug,list:r.shorts||[],estado:r.estado||[],sel:Math.min(keep,Math.max(0,(r.shorts||[]).length-1))};
+}
+const shCur=()=>st.sh&&st.sh.list[st.sh.sel];
+const shInfo=nome=>(st.sh.estado||[]).find(x=>x.nome===nome)||{};
+function shEst(sh){const L=live();let c=0;(sh.cenas||[]).forEach(x=>{c+=(x.n||((L[x.cena-1]||{}).n)||'').length});return {c,seg:c/15+1.2*(sh.cenas||[]).length}}
+async function shSave(now){
+  const go=async()=>{try{const r=await LOCAL.salvarShorts(st.slug,st.sh.list);st.sh.estado=r.estado||st.sh.estado;shStats();toast('Shorts salvos')}catch(e){toast('Não salvou: '+(e.message||'erro'))}};
+  if(now){clearTimeout(timers.sh);return go()} later('sh',go,900);
+}
+function shStats(){
+  const sh=shCur(), b=$('#shstat'); if(!sh||!b) return; const e=shEst(sh), x=shInfo(sh.nome), dur=x.real||e.seg, fim=dur+3.5<=SH_LIM?3.5:0;
+  b.innerHTML=`<span class="chip">${nf(e.c)} caracteres</span><span class="chip ${dur+fim>SH_LIM?'bad':'ok'}">${x.real?'':'≈ '}${dur.toFixed(0)} s de narração${fim?' + 3,5 s de cartão':' (cartão por cima do fim)'}</span>${x.pendentes?`<span class="chip warn">voz a gerar: ${nf(x.pendentes)} caracteres</span>`:x.caracteres?'<span class="chip ok">voz pronta</span>':''}`
+   +(dur>SH_LIM?`<div class="note warn" style="width:100%">Passa de ${SH_LIM} s: encurte o texto (cerca de 15 caracteres por segundo).</div>`:'');
+}
+function shRow(sh,x,i){
+  const L=live(), s=L[x.cena-1];
+  return `<div class="card" style="flex-direction:row;gap:12px;padding:12px;align-items:flex-start" data-row="${i}">
+   <div style="width:150px;flex:none">${s?thumbOf(s):'<div class="noimg">CENA INEXISTENTE</div>'}
+    <label class="note" style="display:flex;gap:6px;align-items:center;margin-top:6px">Cena <input type="number" min="1" max="${L.length}" value="${x.cena}" data-shcena="${i}" style="width:64px"></label>
+    <div class="note" style="margin-top:2px">${s?esc(TYPES[s.t]||s.t)+' · '+esc(headText(s).slice(0,50)):''}</div></div>
+   <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:6px">
+    <textarea data-shn="${i}" style="min-height:84px" placeholder="Vazio = usa a narração original da cena: ${esc(((s||{}).n||'').slice(0,140))}">${esc(x.n||'')}</textarea>
+    <div style="display:flex;gap:6px;align-items:center"><span class="note">${x.n?nf(x.n.length)+' caracteres, narração nova':'narração original da cena'}</span><span style="flex:1"></span>
+     <button class="btn sm" data-shmv="${i}:-1" ${i?'':'disabled'} aria-label="Subir">↑</button><button class="btn sm" data-shmv="${i}:1" ${i<sh.cenas.length-1?'':'disabled'} aria-label="Descer">↓</button><button class="btn sm danger" data-shdel="${i}">Tirar</button></div></div></div>`;
+}
+function viewShorts(){
+  if(!LOCAL){M.innerHTML='<div class="empty">Os Shorts são feitos no Estúdio local.</div>';return}
+  if(!st.sh||st.sh.slug!==st.slug){M.innerHTML='<div class="empty">Carregando os Shorts…</div>';shLoad().then(()=>{if(st.tab==='shorts')view()}).catch(e=>toast('Não carregou: '+e.message));return}
+  const sh=shCur(), x=sh?shInfo(sh.nome):{}, vid=k=>x.saidas&&x.saidas[k]?`/media/${encodeURIComponent(st.slug)}/${x.saidas[k].arquivo}?v=${x.saidas[k].mtime}`:'';
+  let h=`<div class="page"><h1>Shorts</h1><p class="lead">Vídeos verticais de até 60 segundos feitos com as cenas deste episódio. Dois estilos: o <b>resumo escrito</b> (formato aprovado: texto novo de uns 600 caracteres, só com fatos do roteiro checado, terminando com o convite para o dossiê completo) e o <b>gancho</b> (a abertura do episódio como está no roteiro, com a voz já gerada, fechando com uma frase que chama para o vídeo completo). Cada parte usa o desenho e a foto de uma cena; deixe o texto vazio para usar a narração original daquela cena.</p>
+   <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">${st.sh.list.map((s,i)=>`<button class="btn ${i===st.sh.sel?'primary':''}" data-shsel="${i}">${esc(s.nome)}</button>`).join('')}<button class="btn" data-shnovo>+ Novo Short (resumo escrito)</button><button class="btn" data-shgancho title="As cenas de abertura do episódio com a narração original, e uma frase final chamando para o vídeo completo.">+ Short do gancho</button></div>`;
+  if(!sh){M.innerHTML=h+'<div class="empty">Este episódio ainda não tem Shorts. Clique em “Novo Short”.</div></div>';return bindShorts()}
+  h+=`<div class="cols" style="grid-template-columns:minmax(0,1.6fr) minmax(280px,1fr)"><div style="display:flex;flex-direction:column;gap:12px">
+   <div class="card"><h3>${esc(sh.nome)}<span class="sp"></span><button class="btn sm danger" data-shapagar>Apagar este Short</button></h3>
+    <div class="fields">
+     <label>Nome (vira o nome do arquivo)<input data-shf="nome" value="${esc(sh.nome)}"></label>
+     <label>Título no topo do vídeo<input data-shf="titulo" value="${esc(sh.titulo||'')}" placeholder="Ex.: RUDOLF DIESEL"></label>
+     <label>Nota pequena no cartão final (opcional)<input data-shf="nota" value="${esc(sh.nota||'')}" placeholder="Ex.: Se você precisa de ajuda, ligue 188 (CVV) ou acesse cvv.org.br"></label></div>
+    <div id="shstat" style="display:flex;gap:6px;flex-wrap:wrap"></div></div>
+   ${sh.cenas.map((c,i)=>shRow(sh,c,i)).join('')}
+   <div><button class="btn" data-shadd>+ Adicionar parte</button></div></div>
+   <div style="display:flex;flex-direction:column;gap:12px;position:sticky;top:12px">
+    <div class="card"><h3>Renderizar</h3>
+     <button class="btn" data-shr="short-teste" ${st.job?'disabled':''}>Versão de teste (voz grátis)</button>
+     <button class="btn primary" data-shr="short" ${st.job?'disabled':''}>Renderizar o Short</button>
+     <div class="note">A versão de teste usa uma voz sintética grátis, para conferir texto e ritmo. A final usa a voz Leonardo: a narração nova que ainda não existe gasta créditos e é gerada pelo Claude na nuvem, porque este computador não guarda a chave.</div></div>
+    ${vid('video')?`<div class="card"><h3>Short pronto<span class="sp"></span><span class="chip">${x.saidas.video.mb} MB</span></h3><video controls src="${vid('video')}" style="width:100%;max-height:70vh;background:#000;border-radius:10px"></video><a class="btn sm" href="${vid('video')}" download>Baixar</a></div>`:''}
+    ${vid('teste')?`<div class="card"><h3>Versão de teste<span class="sp"></span><span class="chip">${x.saidas.teste.mb} MB</span></h3><video controls src="${vid('teste')}" style="width:100%;max-height:70vh;background:#000;border-radius:10px"></video></div>`:''}
+   </div></div></div>`;
+  M.innerHTML=h; shStats(); bindShorts();
+}
+function bindShorts(){
+  M.onclick=async e=>{const t=e.target.closest('button'); if(!t) return; const sh=shCur();
+    if(t.dataset.shsel!==undefined){st.sh.sel=+t.dataset.shsel;return view()}
+    if(t.hasAttribute('data-shnovo')){let k=st.sh.list.length+1;while(st.sh.list.some(s=>s.nome==='short'+k))k++;
+      st.sh.list.push({nome:'short'+k,estilo:'escrito',titulo:'',nota:'',cenas:[{cena:1,n:''}]}); st.sh.sel=st.sh.list.length-1; await shSave(true); return view()}
+    if(t.hasAttribute('data-shgancho')){const L=live(), fim=L.findIndex(s=>s.t==='title'); if(fim<1) return toast('Este episódio não tem cenas antes da abertura');
+      let nome='gancho',k=2; while(st.sh.list.some(s=>s.nome===nome)) nome='gancho'+(k++);
+      const txt=L.slice(0,fim).map(s=>s.n||'').join(' ').toLowerCase(), b=(st.video.brand||'');
+      st.sh.list.push({nome,estilo:'gancho',titulo:(b.includes('DOSSIÊ')?b.split('DOSSIÊ')[1].replace(/^[\s·]+/,''):st.video.title||'').toUpperCase(),nota:/suic[ií]d/.test(txt)?'Se você precisa de ajuda, ligue 188 (CVV) ou acesse cvv.org.br':'',cenas:[...L.slice(0,fim).map((s,i)=>({cena:i+1,n:''})),{cena:fim+1,n:'O dossiê completo está no canal. Me conta o que você achou.'}]});
+      st.sh.sel=st.sh.list.length-1; await shSave(true); return view()}
+    if(!sh) return;
+    if(t.hasAttribute('data-shapagar')) return ask('Apagar este Short?',`O Short <b>${esc(sh.nome)}</b> sai da lista. Os vídeos já feitos continuam em saidas/shorts/.`,'Apagar',async()=>{st.sh.list.splice(st.sh.sel,1);st.sh.sel=0;await shSave(true);view()},true);
+    if(t.hasAttribute('data-shadd')){const last=sh.cenas[sh.cenas.length-1];sh.cenas.push({cena:Math.min(live().length,(last?last.cena:0)+1),n:''});shSave();return view()}
+    if(t.dataset.shdel!==undefined){sh.cenas.splice(+t.dataset.shdel,1);shSave();return view()}
+    if(t.dataset.shmv){const [i,d]=t.dataset.shmv.split(':').map(Number);const a=sh.cenas;[a[i],a[i+d]]=[a[i+d],a[i]];shSave();return view()}
+    if(t.dataset.shr){const modo=t.dataset.shr, x=shInfo(sh.nome); await shSave(true);
+      const go=async()=>{try{const r=await LOCAL.render(st.slug,modo,1,sh.nome);if(!r.iniciado)toast('Já existe uma renderização em andamento');st.job={slug:st.slug,open:true};stats();poll();view()}catch(err){toast('Não começou: '+(err.message||'erro'))}};
+      if(modo==='short'&&x.pendentes) return ask('Falta gerar a voz nova',`Este Short tem <b>${nf(x.pendentes)} caracteres</b> de narração nova sem áudio (cerca de ${nf(x.pendentes)} créditos). Se este computador não tiver a chave da ElevenLabs, a renderização vai parar: peça ao Claude para gerar a voz na nuvem e atualize a pasta. Quer tentar mesmo assim?`,'Tentar',go);
+      return go()}
+  };
+  M.oninput=e=>{const sh=shCur(), t=e.target; if(!sh) return;
+    if(t.dataset.shn!==undefined){sh.cenas[+t.dataset.shn].n=t.value;const n=t.parentElement.querySelector('.note');if(n)n.textContent=t.value?nf(t.value.length)+' caracteres, narração nova':'narração original da cena';shStats();shSave()}
+    if(t.dataset.shf){const k=t.dataset.shf; if(k==='nome'){const v=t.value.toLowerCase().replace(/[^a-z0-9-]/g,'');if(!v||st.sh.list.some((s,i)=>i!==st.sh.sel&&s.nome===v))return;sh.nome=v}else sh[k]=t.value; shSave()}
+  };
+  M.onchange=e=>{const sh=shCur(), t=e.target; if(!sh||t.dataset.shcena===undefined) return; const v=Math.max(1,Math.min(live().length,parseInt(t.value)||1)); sh.cenas[+t.dataset.shcena].cena=v; shSave(); view()};
+}
+const VIEWS={circuito:viewCircuito,apuracao:viewApuracao,cenas:viewCenas,midia:viewMidia,musica:viewMusica,estilo:viewEstilo,shorts:viewShorts,publicar:viewPublicar};
+
 function view(){ stats();
   if(!st.video){M.innerHTML='<div class="empty">Nenhum vídeo no arquivo ainda. Peça ao Claude para criar o primeiro dossiê.</div>';return}
   VIEWS[st.tab](); }
