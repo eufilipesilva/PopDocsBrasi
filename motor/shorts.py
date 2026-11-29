@@ -127,6 +127,15 @@ def montar(E, sh):
         t = dict(orig.get((a, b), {'kind': 'zoom', 'params': {}}))
         if t['kind'] in ('decrypt', 'terminal') and t.get('params'): t = {'kind': 'zoom', 'params': {}}   # textos de capítulo não cabem num Short
         t['from'] = i; t['to'] = i + 1; tr.append(t)
+    # narração já gerada em outro Short (ex.: a CHAMADA, igual em todo episódio): copia em vez de gerar de novo
+    import glob, shutil
+    os.makedirs(os.path.join(D, 'audio'), exist_ok=True)
+    vs = cfg.get('voice_settings', {"stability": 0.5, "similarity_boost": 0.75})
+    for _, n, _ in N:
+        key = H(n, cfg.get('voice_id'), cfg.get('voice_model', 'eleven_multilingual_v2'), vs) + '.mp3'
+        if any(os.path.exists(os.path.join(d, 'audio', key)) for d in (D, E)): continue
+        achado = glob.glob(os.path.join(os.path.dirname(E), '*', 'shorts', '*', 'audio', key))
+        if achado: shutil.copy(achado[0], os.path.join(D, 'audio', key))
     for arq, obj in (('video.json', v), ('scenes.json', sc), ('transitions.json', tr),
                      ('short.json', dict(episodio=slug, kicker=sh.get('kicker') or KICKER, titulo=sh.get('titulo') or titulo_padrao(cfg), nota=sh.get('nota', '')))):
         p = os.path.join(D, arq)
