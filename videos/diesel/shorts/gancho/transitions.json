@@ -1,0 +1,37 @@
+[
+ {
+  "kind": "dissolve",
+  "dur": 0.8,
+  "params": {},
+  "from": 0,
+  "to": 1
+ },
+ {
+  "kind": "dissolve",
+  "dur": 0.8,
+  "params": {},
+  "from": 1,
+  "to": 2
+ },
+ {
+  "kind": "zoom",
+  "dur": 0.4,
+  "params": {},
+  "from": 2,
+  "to": 3
+ },
+ {
+  "kind": "dissolve",
+  "dur": 0.8,
+  "params": {},
+  "from": 3,
+  "to": 4
+ },
+ {
+  "kind": "dissolve",
+  "dur": 0.8,
+  "params": {},
+  "from": 4,
+  "to": 5
+ }
+]
