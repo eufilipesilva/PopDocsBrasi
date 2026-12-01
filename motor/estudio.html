@@ -308,7 +308,7 @@ const PRESETS={
 };
 const NAV=[['circuito','Circuito','<circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/><path d="M7 12h3M14 12h3"/>'],['apuracao','Apuração','<path d="M9 11l3 3 8-8"/><path d="M20 12v7a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h11"/>'],['cenas','Cenas','<path d="M3 5h18v14H3zM3 9h18M8 5v4M16 5v4"/>'],['midia','Mídia','<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 9"/>'],['musica','Música','<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>'],['estilo','Estilo','<circle cx="12" cy="12" r="9"/><circle cx="8" cy="10" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="10" r="1"/><path d="M12 21c-1.5 0-2-1-2-2s1-2 2-2h2a3 3 0 0 0 3-3"/>'],['publicar','Publicar','<path d="M12 16V4M7 9l5-5 5 5M4 20h16"/>']];
 
-if(window.POPDOCS_LOCAL) NAV.splice(NAV.length-1,0,['shorts','Shorts','<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 9l3 2-3 2z"/>']);
+if(window.POPDOCS_LOCAL) NAV.splice(NAV.length-1,0,['shorts','Shorts','<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 9l3 2-3 2z"/>'],['redes','Redes','<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/>']);
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmt=t=>{t=Math.max(0,Math.round(t||0));return `${Math.floor(t/60)}:${String(t%60).padStart(2,'0')}`};
@@ -827,7 +827,81 @@ function bindShorts(){
   };
   M.onchange=e=>{const sh=shCur(), t=e.target; if(!sh||t.dataset.shcena===undefined) return; const v=Math.max(1,Math.min(live().length,parseInt(t.value)||1)); sh.cenas[+t.dataset.shcena].cena=v; shSave(); view()};
 }
-const VIEWS={circuito:viewCircuito,apuracao:viewApuracao,cenas:viewCenas,midia:viewMidia,musica:viewMusica,estilo:viewEstilo,shorts:viewShorts,publicar:viewPublicar};
+/* ---------- Redes (Estúdio local): captions and posting checklist for TikTok and Instagram, saved in redes.json; channel profile in canal/redes.json ---------- */
+const RD_NOME={tiktok:'TikTok',instagram:'Instagram (Reels)'}, RD_EST={rascunho:'Rascunho',pronto:'Pronto para postar',postado:'Postado'};
+const BIO_LIM={tiktok:80,instagram:150}, USER_LIM={tiktok:24,instagram:30};
+async function rdLoad(force){
+  if(!LOCAL) return; if(st.rd&&st.rd.slug===st.slug&&!force) return;
+  const [r,c]=await Promise.all([LOCAL.redes(st.slug),st.canal?Promise.resolve(st.canal):LOCAL.canal()]);
+  const keep=st.rd&&st.rd.slug===st.slug?st.rd.sel:null; st.canal=c||{};
+  const pronto=(r.shorts||[]).findIndex(s=>s.saidas&&s.saidas.video);
+  st.rd={...r,sel:keep??Math.max(0,pronto),modo:st.rd?st.rd.modo:'posts'};
+}
+const rdTags=t=>(String(t||'').match(/(^|[^\w#])#[\wÀ-ÿ]+/g)||[]).length;
+const rdPost=nome=>{const P=st.rd.posts; if(!P[nome]) P[nome]={capa:'',tiktok:{legenda:'',estado:'rascunho',link:'',postado_em:''},instagram:{legenda:'',estado:'rascunho',link:'',postado_em:''},feito:{}}; return P[nome]};
+function rdSave(now){const go=async()=>{try{const r=await LOCAL.salvarRedes(st.slug,st.rd.posts);st.rd.posts=r.posts||st.rd.posts;toast('Publicação salva')}catch(e){toast('Não salvou: '+(e.message||'erro'))}}; if(now){clearTimeout(timers.rd);return go()} later('rd',go,800)}
+function rdCanalSave(){later('rdc',async()=>{try{await LOCAL.salvarCanal(st.canal);toast('Perfil salvo')}catch(e){toast('Não salvou: '+(e.message||'erro'))}},800)}
+function rdCount(rede){const p=rdPost(st.rd.shorts[st.rd.sel].nome)[rede], n=p.legenda.length, t=rdTags(p.legenda), L=st.rd.limite[rede], T=st.rd.max_tags[rede];
+  return `<span class="chip ${n>L?'bad':n?'ok':''}">${nf(n)} / ${nf(L)} caracteres</span><span class="chip ${t>T?'bad':t?'ok':'warn'}">${t} hashtag${t===1?'':'s'} (máx. ${T})</span>`}
+function rdRede(nome,rede){const p=rdPost(nome)[rede];
+  return `<div class="card"><h3>${RD_NOME[rede]}<span class="sp"></span><span class="chip ${p.estado==='postado'?'ok':p.estado==='pronto'?'ac':''}">${RD_EST[p.estado]}</span><button class="btn sm" data-copy="rdl-${rede}">Copiar legenda</button></h3>
+   <textarea id="rdl-${rede}" data-rdl="${rede}" style="min-height:220px;font:12.5px/1.55 var(--mono)" placeholder="Legenda com as hashtags no fim. Use “Gerar rascunho” para começar.">${esc(p.legenda)}</textarea>
+   <div id="rdc-${rede}" style="display:flex;gap:6px;flex-wrap:wrap">${rdCount(rede)}</div>
+   <div class="fields"><label>Situação<select data-rde="${rede}">${Object.entries(RD_EST).map(([k,l])=>`<option value="${k}" ${p.estado===k?'selected':''}>${l}</option>`).join('')}</select></label>
+    <label>Link do post (depois de postar)<input data-rdk="${rede}" value="${esc(p.link)}" placeholder="https://..."></label></div>
+   ${p.postado_em?`<div class="note">Marcado como postado em ${esc(p.postado_em.replace('T',' às ').slice(0,19))}.</div>`:''}</div>`}
+function viewRedes(){
+  if(!LOCAL){M.innerHTML='<div class="empty">A aba Redes fica no Estúdio local.</div>';return}
+  if(!st.rd||st.rd.slug!==st.slug){M.innerHTML='<div class="empty">Carregando…</div>';rdLoad().then(()=>{if(st.tab==='redes')view()}).catch(e=>toast('Não carregou: '+e.message));return}
+  const R=st.rd;
+  let h=`<div class="page"><h1>Redes</h1><p class="lead">Tudo para postar os Shorts deste episódio no TikTok e no Instagram: legenda com hashtags, texto da capa, lista de conferência e o link de cada post depois de publicado. O Estúdio não publica nada: você posta pelo app e marca aqui. As legendas só usam fatos que já estão no roteiro checado.</p>
+   <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn ${R.modo==='posts'?'primary':''}" data-rdmodo="posts">Posts deste episódio</button><button class="btn ${R.modo==='perfil'?'primary':''}" data-rdmodo="perfil">Perfil do canal</button></div>`;
+  if(R.modo==='perfil'){M.innerHTML=h+rdPerfil()+'</div>';return bindRedes()}
+  if(!R.shorts.length){M.innerHTML=h+'<div class="empty">Este episódio ainda não tem Shorts. Crie na aba Shorts.</div></div>';return bindRedes()}
+  h+=`<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">${R.shorts.map((s,i)=>{const p=R.posts[s.nome]||{}, ok=['tiktok','instagram'].filter(r=>p[r]&&p[r].estado==='postado').length;
+    return `<button class="btn ${i===R.sel?'primary':''}" data-rdsel="${i}">${esc(s.nome)}${s.saidas&&s.saidas.video?'':' · sem vídeo'}${ok?` · ${ok}/2 postado`:''}</button>`}).join('')}</div>`;
+  const s=R.shorts[R.sel], p=rdPost(s.nome), v=s.saidas&&s.saidas.video, url=v?`/media/${encodeURIComponent(st.slug)}/${v.arquivo}?v=${v.mtime}`:'';
+  const passos=r=>R.passos.filter(x=>x.rede===r).map(x=>`<label style="display:flex;gap:8px;align-items:flex-start;padding:3px 0"><input type="checkbox" data-rdp="${x.id}" ${p.feito&&p.feito[x.id]?'checked':''}><span>${esc(x.t)}</span></label>`).join('');
+  h+=`<div class="cols" style="grid-template-columns:minmax(0,1.5fr) minmax(280px,1fr)"><div style="display:flex;flex-direction:column;gap:12px">
+    <div class="card"><h3>Capa<span class="sp"></span><button class="btn sm" data-copy="rdcapa">Copiar</button><button class="btn sm" data-rdgerar>Gerar rascunho</button></h3>
+     <div class="fields"><label>Texto da capa (o mesmo título que aparece no vídeo)<input id="rdcapa" data-rdcapa value="${esc(p.capa||s.capa||'')}" placeholder="Ex.: SUMIU NO MAR"></label></div>
+     <div class="note">“Gerar rascunho” monta as duas legendas com as primeiras falas do Short (já checadas), o convite para o dossiê completo e o rodapé do canal. Revise antes de postar.</div></div>
+    ${rdRede(s.nome,'tiktok')}${rdRede(s.nome,'instagram')}</div>
+   <div style="display:flex;flex-direction:column;gap:12px;position:sticky;top:12px">
+    ${url?`<div class="card"><h3>Vídeo para postar<span class="sp"></span><span class="chip">${v.mb} MB${s.real?' · '+Math.round(s.real)+' s':''}</span></h3><video controls src="${url}" style="width:100%;max-height:60vh;background:#000;border-radius:10px"></video><a class="btn sm" href="${url}" download>Baixar o vídeo</a><div class="note mono">${esc(v.arquivo)}</div></div>`
+       :'<div class="card"><h3>Vídeo</h3><div class="note warn">Este Short ainda não foi renderizado (aba Shorts).</div></div>'}
+    <div class="card"><h3>Na hora de postar</h3>${passos('')}<div class="note" style="margin-top:6px"><b>TikTok</b></div>${passos('tiktok')}<div class="note" style="margin-top:6px"><b>Instagram</b></div>${passos('instagram')}</div></div></div></div>`;
+  M.innerHTML=h; bindRedes();
+}
+function rdPerfil(){const C=st.canal||{}, f=(r,k,l,ph,lim)=>{const val=((C[r]||{})[k])||''; return `<label>${l}${lim?` <span class="note" data-rdlim="${r}.${k}">${val.length}/${lim}</span>`:''}${k==='bio'?`<textarea data-rdc="${r}.${k}" style="min-height:70px" placeholder="${esc(ph)}">${esc(val)}</textarea>`:`<input data-rdc="${r}.${k}" value="${esc(val)}" placeholder="${esc(ph)}">`}</label>`};
+  const card=r=>`<div class="card"><h3>${RD_NOME[r].replace(' (Reels)','')}<span class="sp"></span><button class="btn sm" data-copy="rdbio-${r}">Copiar bio</button></h3>
+    <div class="fields">${f(r,'nome','Nome do perfil','PopDocsBrasil',30)}${f(r,'usuario','Nome de usuário (@)','popdocsbrasil',USER_LIM[r])}${f(r,'alternativas','Se o @ estiver ocupado, na ordem','popdocsbr, popdocs.brasil')}${f(r,'bio','Bio','Dossiês sobre vidas que marcaram a história…',BIO_LIM[r])}${f(r,'link','Link no perfil','https://www.youtube.com/@PopDocsBrasil')}${f(r,'conta','Tipo de conta','')}${f(r,'situacao','Situação da conta','ainda não criada')}</div>
+    <textarea id="rdbio-${r}" hidden>${esc((C[r]||{}).bio||'')}</textarea></div>`;
+  return `<div class="cols"><div class="card"><h3>Foto do perfil</h3><img src="/canal/foto-perfil.png" alt="Foto do perfil PopDocsBrasil" style="width:160px;height:160px;border-radius:50%;object-fit:cover"><a class="btn sm" href="/canal/foto-perfil.png" download>Baixar foto-perfil.png</a><div class="note">A mesma do YouTube (800x800, canal/foto-perfil.png). As duas redes recortam em círculo. O banner do YouTube não é usado nelas.</div></div>
+   <div class="card"><h3>Notas de publicação</h3><textarea data-rdc="notas" style="min-height:160px">${esc(C.notas||'')}</textarea><div class="note">Guia completo em canal/REDES-SOCIAIS.md.</div></div></div>
+   <div class="cols">${card('tiktok')}${card('instagram')}</div>`}
+function bindRedes(){
+  M.onclick=async e=>{const c=e.target.closest('[data-copy]'); if(c){const el=$('#'+c.dataset.copy); navigator.clipboard.writeText(el.value??el.textContent).then(()=>toast('Copiado'),()=>toast('Não consegui copiar'));return}
+    const t=e.target.closest('button'); if(!t) return;
+    if(t.dataset.rdmodo){st.rd.modo=t.dataset.rdmodo;return view()}
+    if(t.dataset.rdsel!==undefined){st.rd.sel=+t.dataset.rdsel;return view()}
+    if(t.hasAttribute('data-rdgerar')){const s=st.rd.shorts[st.rd.sel], p=rdPost(s.nome);
+      const go=async()=>{try{const r=await LOCAL.rascunhoRedes(st.slug,s.nome);p.tiktok.legenda=r.tiktok;p.instagram.legenda=r.instagram;if(!p.capa)p.capa=r.capa;await rdSave(true);view()}catch(err){toast('Não gerou: '+(err.message||'erro'))}};
+      return (p.tiktok.legenda||p.instagram.legenda)?ask('Trocar as legendas?','As legendas atuais deste Short serão substituídas pelo rascunho automático.','Trocar',go,true):go()}
+  };
+  M.oninput=e=>{const t=e.target;
+    if(t.dataset.rdc){const [r,k]=t.dataset.rdc.split('.'); if(k){st.canal[r]=st.canal[r]||{};st.canal[r][k]=t.value;const l=M.querySelector(`[data-rdlim="${r}.${k}"]`);if(l){const lim=k==='bio'?BIO_LIM[r]:k==='usuario'?USER_LIM[r]:30;l.textContent=t.value.length+'/'+lim;l.style.color=t.value.length>lim?'var(--bad)':''} if(k==='bio'){const b=$('#rdbio-'+r);if(b)b.value=t.value}}else st.canal[r]=t.value; return rdCanalSave()}
+    if(!st.rd.shorts.length) return; const p=rdPost(st.rd.shorts[st.rd.sel].nome);
+    if(t.dataset.rdl){p[t.dataset.rdl].legenda=t.value;$('#rdc-'+t.dataset.rdl).innerHTML=rdCount(t.dataset.rdl);return rdSave()}
+    if(t.dataset.rdk){p[t.dataset.rdk].link=t.value.trim();return rdSave()}
+    if(t.hasAttribute('data-rdcapa')){p.capa=t.value;return rdSave()}
+  };
+  M.onchange=e=>{const t=e.target; if(!st.rd.shorts.length) return; const p=rdPost(st.rd.shorts[st.rd.sel].nome);
+    if(t.dataset.rde){const x=p[t.dataset.rde];x.estado=t.value;x.postado_em=t.value==='postado'?(x.postado_em||new Date().toLocaleString('sv-SE').replace(' ','T')):'';rdSave(true);return view()}
+    if(t.dataset.rdp){p.feito=p.feito||{};if(t.checked)p.feito[t.dataset.rdp]=true;else delete p.feito[t.dataset.rdp];return rdSave()}
+  };
+}
+const VIEWS={circuito:viewCircuito,apuracao:viewApuracao,cenas:viewCenas,midia:viewMidia,musica:viewMusica,estilo:viewEstilo,shorts:viewShorts,redes:viewRedes,publicar:viewPublicar};
 
 function view(){ stats();
   if(!st.video){M.innerHTML='<div class="empty">Nenhum vídeo no arquivo ainda. Peça ao Claude para criar o primeiro dossiê.</div>';return}

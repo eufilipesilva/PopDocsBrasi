@@ -22,6 +22,7 @@ Este é o mapa do projeto. Ele diz em que ordem as coisas acontecem, que arquivo
 | 7 | Render | Vídeo 1080p, legendas `.srt`, thumbnail | `videos/<ep>/saidas/` | `motor.py` (no PC) |
 | 8 | Shorts | Verticais 1080x1920 tirados do episódio | `videos/<ep>/shorts.json`, `shorts/<nome>/`, `saidas/shorts/` | `motor.py ... shorts` |
 | 9 | Publicação | Título, descrição com capítulos, comentário fixado com as fontes, texto de cada Short | `videos/<ep>/youtube-<ep>.txt`, `youtube-<ep>-short-<nome>.txt` | Claude escreve, Filipe publica |
+| 10 | TikTok e Instagram | Legenda, capa e lista de conferência de cada Short; perfil do canal nas duas redes | `videos/<ep>/redes.json`, `canal/redes.json`, guia em `canal/REDES-SOCIAIS.md` | Estúdio local, aba Redes; Filipe posta |
 
 ### Regras que valem em todas as etapas
 

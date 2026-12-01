@@ -17,6 +17,7 @@ MOTOR = os.path.dirname(AQUI)
 sys.path.insert(0, MOTOR)
 import studio  # noqa: E402
 import shorts  # noqa: E402
+import redes  # noqa: E402
 from comum import chave_narracao  # noqa: E402
 
 ap = argparse.ArgumentParser()
@@ -177,6 +178,11 @@ class H(BaseHTTPRequestHandler):
             if m: return self.file(os.path.join(AQUI, 'transicoes', m.group(1) + '.mp4'))
             m = re.fullmatch(r'/api/shorts/([^/]+)', p)
             if m: V = vdir(m.group(1)); return self.send(200, {'shorts': shorts.lista(V), 'estado': shorts.estado(V)})
+            m = re.fullmatch(r'/api/redes/([^/]+)', p)
+            if m: return self.send(200, redes.painel(vdir(m.group(1))))
+            if p == '/api/canal/redes': return self.send(200, redes.canal())
+            m = re.fullmatch(r'/canal/(foto-perfil\.png|banner\.png)', p)
+            if m: return self.file(os.path.join(os.path.dirname(redes.CANAL), m.group(1)))
             m = re.fullmatch(r'/media/([A-Za-z0-9_\-]+)/((?:img|previas|saidas|musica|audio|saidas/shorts)/[^/]+)', p)
             if m:
                 if '\\' in m.group(2) or '..' in m.group(2): return self.send(404, {'erro': 'não encontrado'})   # never leave the video folder (Windows also takes a backslash as a separator)
@@ -234,6 +240,14 @@ class H(BaseHTTPRequestHandler):
                 L = [{'nome': x['nome'], **({'estilo': x['estilo']} if x.get('estilo') in ('escrito', 'gancho') else {}), 'titulo': str(x.get('titulo') or ''), 'nota': str(x.get('nota') or ''),
                       'cenas': [{'cena': int(c['cena']), 'n': str(c.get('n') or '')} for c in x.get('cenas', [])]} for x in L]
                 shorts.jsave(L, os.path.join(V, 'shorts.json')); return self.send(200, {'ok': True, 'estado': shorts.estado(V)})
+            m = re.fullmatch(r'/api/redes/([^/]+)/rascunho', p)
+            if m: return self.send(200, redes.rascunho(vdir(m.group(1)), shorts.nome_ok(self.body().get('short'))))
+            m = re.fullmatch(r'/api/redes/([^/]+)', p)
+            if m:   # captions and posting checklist for TikTok and Instagram (redes.json)
+                b = self.body().get('posts')
+                if not isinstance(b, dict): return self.send(400, {'erro': 'dados inválidos'})
+                return self.send(200, {'ok': True, 'posts': redes.salvar(vdir(m.group(1)), b)})
+            if p == '/api/canal/redes': redes.salvar_canal(self.body().get('canal')); return self.send(200, {'ok': True})
             m = re.fullmatch(r'/api/render/([^/]+)/cancelar', p)
             if m: return self.send(200, {'cancelado': cancel_render(m.group(1))})
             m = re.fullmatch(r'/api/render/([^/]+)', p)

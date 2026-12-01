@@ -64,6 +64,11 @@
     status: slug => api('/api/render/' + slug),
     cancel: slug => api('/api/render/' + slug + '/cancelar', {}),
     checagem: (slug, itens) => api('/api/video/' + slug + '/checagem', {itens}),
+    redes: slug => api('/api/redes/' + slug),
+    salvarRedes: (slug, posts) => api('/api/redes/' + slug, {posts}),
+    rascunhoRedes: (slug, short) => api('/api/redes/' + slug + '/rascunho', {short}),
+    canal: () => api('/api/canal/redes'),
+    salvarCanal: canal => api('/api/canal/redes', {canal}),
     youtube: (slug, texto) => api('/api/video/' + slug + '/youtube', {texto}),
     reload: async slug => { await flush(slug); await load(slug, true); emit(slug); }
   };
