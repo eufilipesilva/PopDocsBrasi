@@ -1,5 +1,40 @@
 [
  {
+  "nome": "escrito",
+  "titulo": "JOHN HARVEY KELLOGG",
+  "nota": "",
+  "cenas": [
+   {
+    "cena": 3,
+    "n": "John Harvey Kellogg, médico de terno branco, receitava enemas em série. E condenava o açúcar."
+   },
+   {
+    "cena": 22,
+    "n": "Dizem que ele criou os flocos de milho contra o desejo sexual. Isso não aparece em nenhum texto dele."
+   },
+   {
+    "cena": 28,
+    "n": "Documentado mesmo: em 1896, ele patenteou os cereais em flocos."
+   },
+   {
+    "cena": 34,
+    "n": "Segundo o jornalista Gary Taubes, o irmão, Will, pôs açúcar nos flocos. John ficou furioso."
+   },
+   {
+    "cena": 41,
+    "n": "Os dois brigaram na Justiça. Em 1920, a marca Kellogg ficou com a empresa de Will."
+   },
+   {
+    "cena": 46,
+    "n": "Em 1941, John escreveu ao irmão que queria reparar qualquer injustiça. A carta nunca foi enviada."
+   },
+   {
+    "cena": 51,
+    "n": "Como o doutor contra o açúcar perdeu o próprio nome? Está no dossiê completo, no canal. Me conta de que lado você fica."
+   }
+  ]
+ },
+ {
   "nome": "gancho",
   "estilo": "gancho",
   "titulo": "JOHN HARVEY KELLOGG",
