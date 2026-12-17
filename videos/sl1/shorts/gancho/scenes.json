@@ -1,0 +1,29 @@
+[
+ {
+  "t": "fact",
+  "kicker": "IDAHO, 3 DE JANEIRO DE 1961 · 21H01",
+  "big": "ALARME DE CALOR",
+  "sub": "O sinal chega a três postos de bombeiros",
+  "src": "Stacy, Proving the Principle (DOE, 2000), cap. 15",
+  "bg": "aerea_1958",
+  "n": "Três de janeiro de 1961, nove e um da noite, em Idaho, nos Estados Unidos. Um alarme de calor dispara em três postos de bombeiros."
+ },
+ {
+  "t": "fact",
+  "kicker": "NOVE MINUTOS DEPOIS",
+  "big": "NENHUM FOGO",
+  "sub": "Os bombeiros destrancam o portão e não veem nada fora do normal",
+  "src": "Stacy, Proving the Principle (DOE, 2000), cap. 15",
+  "bg": "aerea_1958",
+  "n": "Nove minutos depois, os bombeiros chegam ao portão trancado. Abrem com as chaves. Não há fogo. Não há ninguém do lado de fora."
+ },
+ {
+  "t": "fact",
+  "kicker": "DENTRO DO PRÉDIO",
+  "big": "TRÊS MARMITAS",
+  "sub": "Numa das salas, três marmitas sobre a mesa. Nenhum dos três homens",
+  "src": "Stacy, Proving the Principle (DOE, 2000), cap. 15",
+  "bg": "escada_1958",
+  "n": "O dossiê completo do reator SL-1 está no canal. Me conta o que você achou."
+ }
+]
