@@ -20,16 +20,13 @@
  {
   "from": 3,
   "to": 4,
-  "kind": "decrypt",
-  "params": {
-   "text": "CAPÍTULO 01",
-   "sub": "POPDOCSBRASIL · DOSSIÊ PONZI"
-  }
+  "kind": "dissolve",
+  "params": {}
  },
  {
   "from": 4,
   "to": 5,
-  "kind": "scan",
+  "kind": "dissolve",
   "params": {}
  },
  {
@@ -65,19 +62,13 @@
  {
   "from": 10,
   "to": 11,
-  "kind": "terminal",
-  "params": {
-   "lines": [
-    "> acessar /arquivos/popdocs/ponzi",
-    "> abrir capitulo_02.dossie"
-   ],
-   "ok": "CAPÍTULO 02 ENCONTRADO"
-  }
+  "kind": "dissolve",
+  "params": {}
  },
  {
   "from": 11,
   "to": 12,
-  "kind": "scan",
+  "kind": "dissolve",
   "params": {}
  },
  {
@@ -101,16 +92,13 @@
  {
   "from": 15,
   "to": 16,
-  "kind": "decrypt",
-  "params": {
-   "text": "CAPÍTULO 03",
-   "sub": "POPDOCSBRASIL · DOSSIÊ PONZI"
-  }
+  "kind": "dissolve",
+  "params": {}
  },
  {
   "from": 16,
   "to": 17,
-  "kind": "scan",
+  "kind": "dissolve",
   "params": {}
  },
  {
@@ -128,19 +116,13 @@
  {
   "from": 19,
   "to": 20,
-  "kind": "terminal",
-  "params": {
-   "lines": [
-    "> acessar /arquivos/popdocs/ponzi",
-    "> abrir capitulo_04.dossie"
-   ],
-   "ok": "CAPÍTULO 04 ENCONTRADO"
-  }
+  "kind": "dissolve",
+  "params": {}
  },
  {
   "from": 20,
   "to": 21,
-  "kind": "scan",
+  "kind": "dissolve",
   "params": {}
  },
  {
@@ -176,16 +158,13 @@
  {
   "from": 26,
   "to": 27,
-  "kind": "decrypt",
-  "params": {
-   "text": "CAPÍTULO 05",
-   "sub": "POPDOCSBRASIL · DOSSIÊ PONZI"
-  }
+  "kind": "dissolve",
+  "params": {}
  },
  {
   "from": 27,
   "to": 28,
-  "kind": "scan",
+  "kind": "dissolve",
   "params": {}
  },
  {
@@ -209,19 +188,13 @@
  {
   "from": 31,
   "to": 32,
-  "kind": "terminal",
-  "params": {
-   "lines": [
-    "> acessar /arquivos/popdocs/ponzi",
-    "> abrir capitulo_06.dossie"
-   ],
-   "ok": "CAPÍTULO 06 ENCONTRADO"
-  }
+  "kind": "dissolve",
+  "params": {}
  },
  {
   "from": 32,
   "to": 33,
-  "kind": "scan",
+  "kind": "dissolve",
   "params": {}
  },
  {
@@ -263,16 +236,13 @@
  {
   "from": 39,
   "to": 40,
-  "kind": "decrypt",
-  "params": {
-   "text": "CAPÍTULO 07",
-   "sub": "POPDOCSBRASIL · DOSSIÊ PONZI"
-  }
+  "kind": "dissolve",
+  "params": {}
  },
  {
   "from": 40,
   "to": 41,
-  "kind": "scan",
+  "kind": "dissolve",
   "params": {}
  },
  {
