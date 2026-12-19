@@ -1,0 +1,48 @@
+[
+ {
+  "t": "fact",
+  "kicker": "MAR DO NORTE · NOITE",
+  "big": "29.09.1913",
+  "sub": "Um vapor faz a travessia da Bélgica para a Inglaterra.",
+  "src": "Time, 2015 · Smithsonian",
+  "n": "Noite de vinte e nove de setembro de mil novecentos e treze. Um navio a vapor chamado Dresden atravessa o mar do Norte, da Bélgica para a Inglaterra."
+ },
+ {
+  "t": "photo",
+  "cap": "O vapor Dresden, da Great Eastern Railway, linha Harwich–Antuérpia",
+  "date": "antes de 1915",
+  "credit": "Foto: autor desconhecido / Wikimedia Commons · Domínio público",
+  "n": "Um passageiro de cinquenta e cinco anos janta com dois colegas, se despede e vai para a cabine. Pede para ser acordado às seis e quinze da manhã.",
+  "bg": "dresden"
+ },
+ {
+  "t": "quote",
+  "q": "Ao chegar o navio a Harwich, às 6 da manhã, ele tinha desaparecido.",
+  "who": "THE NEW YORK TIMES",
+  "src": "01/10/1913, via Smithsonian · tradução livre",
+  "n": "Ele nunca foi acordado. A cama estava intacta. A roupa de dormir, arrumada em cima dela.",
+  "bg": "harwich_cais"
+ },
+ {
+  "t": "name",
+  "name": "Rudolf Diesel",
+  "role": "Engenheiro alemão nascido em Paris, inventor do motor a diesel · 1858–1913",
+  "src": "Britannica",
+  "n": "O homem que sumiu se chamava Rudolf Diesel. O nome dele está na bomba de quase todo posto do Brasil. Move caminhões, ônibus, tratores e navios no mundo inteiro.",
+  "bg": "diesel_retrato"
+ },
+ {
+  "t": "photo",
+  "cap": "Submarinos alemães em Kiel",
+  "date": "17.02.1914",
+  "credit": "Foto: Bain News Service / Wikimedia Commons · Domínio público",
+  "n": "Dez meses depois, a Europa estaria em guerra. E a pergunta que os jornais fizeram em mil novecentos e treze continua sem resposta oficial: o que aconteceu naquela noite?",
+  "bg": "uboats_kiel"
+ },
+ {
+  "t": "title",
+  "dur": 6,
+  "n": "O dossiê completo está no canal. Me conta o que você achou.",
+  "bg": "diesel_retrato"
+ }
+]

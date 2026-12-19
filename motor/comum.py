@@ -1,0 +1,82 @@
+"""Pecas comuns do motor: usadas por motor.py, shorts.py, studio.py e estudio_local/servidor.py.
+
+Antes cada arquivo tinha a sua copia destas funcoes (o hash da narracao estava escrito em quatro lugares).
+Mudar H() ou voz() muda o nome dos arquivos de narracao em cache: so mexa sabendo que isso gera a voz de novo.
+"""
+import glob, hashlib, json, os, subprocess, tempfile
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ENV = dict(os.environ, PYTHONUTF8='1', NODE_PATH=os.path.join(HERE, 'node_modules') + os.pathsep + os.environ.get('NODE_PATH', ''))
+VOZ_PADRAO = {"stability": 0.5, "similarity_boost": 0.75}
+MODELO_PADRAO = 'eleven_multilingual_v2'
+VOZ_TESTE = 'pt-BR-AntonioNeural'
+
+
+def H(*objs):
+    """Hash curto e estavel de objetos JSON (nome da narracao em cache e chaves de cache das cenas)."""
+    h = hashlib.sha1()
+    for o in objs: h.update(json.dumps(o, sort_keys=True, ensure_ascii=False).encode())
+    return h.hexdigest()[:16]
+
+
+def jload(p, default=None):
+    return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else default
+
+
+def jsave(obj, p):
+    """Grava JSON em UTF-8 de forma atomica (um arquivo .tmp e depois troca), para nao deixar arquivo pela metade."""
+    tmp = p + '.tmp'
+    with open(tmp, 'w', encoding='utf-8') as f: json.dump(obj, f, ensure_ascii=False, indent=1)
+    os.replace(tmp, p)
+
+
+def run(cmd, **kw):
+    print('  $', ' '.join(map(str, cmd))[:160], flush=True)
+    subprocess.run(cmd, check=True, env=ENV, **kw)
+
+
+def work_dir(slug):
+    """Pasta dos arquivos pesados intermediarios ($POPDOCS_WORK ou a pasta temporaria do sistema)."""
+    return os.environ.get('POPDOCS_WORK', os.path.join(tempfile.gettempdir(), 'popdocs-work', slug))
+
+
+def voz(cfg):
+    """(voice_id, modelo, ajustes) da ElevenLabs definidos no video.json."""
+    return cfg.get('voice_id'), cfg.get('voice_model', MODELO_PADRAO), cfg.get('voice_settings', VOZ_PADRAO)
+
+
+def chave_narracao(texto, cfg):
+    """Nome (sem .mp3) da narracao final de um texto: muda quando o texto ou a voz mudam."""
+    return H(texto, *voz(cfg))
+
+
+def chave_teste(texto, voz_teste):
+    return H(texto, voz_teste, 'edge-tts')
+
+
+def achar_narracao(chave, pastas, episodio=None):
+    """Caminho de audio/<chave>.mp3 na primeira pasta que tiver, ou None.
+    Com `episodio`, procura tambem nos Shorts de todos os episodios (a frase final do gancho e igual em todos)."""
+    for d in pastas:
+        p = os.path.join(d, 'audio', chave + '.mp3')
+        if os.path.exists(p): return p
+    if episodio:
+        achados = glob.glob(os.path.join(os.path.dirname(os.path.abspath(episodio)), '*', 'shorts', '*', 'audio', chave + '.mp3'))
+        if achados: return achados[0]
+    return None
+
+
+def eleven_key():
+    """Chave da ElevenLabs: variavel ELEVENLABS_API_KEY ou ~/.popdocs/elevenlabs.txt. None no ambiente do Claude na nuvem,
+    onde o proxy de rede acrescenta a chave."""
+    k = os.environ.get('ELEVENLABS_API_KEY')
+    p = os.path.join(os.path.expanduser('~'), '.popdocs', 'elevenlabs.txt')
+    if not k and os.path.exists(p): k = open(p, encoding='utf-8').read().strip()
+    return k or None
+
+
+def voz_gratis(texto, voz_teste, mp3):
+    """Gera a narracao de teste (edge-tts, gratis) em mp3. Levanta ImportError se o pacote faltar."""
+    import asyncio, edge_tts
+    os.makedirs(os.path.dirname(mp3), exist_ok=True)
+    asyncio.run(edge_tts.Communicate(texto, voz_teste).save(mp3 + '.part')); os.replace(mp3 + '.part', mp3)

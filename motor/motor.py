@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
 """PopDocsBrasil video engine.
 
-usage:  python3 motor.py <video_dir> [step ...]
-steps:  tts plan shots clips trans mix srt thumb   (default: all, in that order)
+usage:  python3 motor.py <video_dir> [--teste] [step ...]
+steps:  tts plan shots clips trans mix srt thumb previas   (default: all, in that order)
+        celular   (not in the default list) makes a light 540p copy of the final video for phones
+        shorts [nome ...]  vertical Shorts from this episode, configured in shorts.json (see shorts.py)
+--teste renders a draft with a free synthetic voice (edge-tts): no ElevenLabs credits are spent.
+        The draft has its own work dir and narration cache and is saved as saidas/<slug>-TESTE.mp4.
 
 <video_dir> (kept in the project files) holds:
   video.json         title, texts, voice, music, thumbnail settings
@@ -12,45 +16,40 @@ steps:  tts plan shots clips trans mix srt thumb   (default: all, in that order)
   img/<key>.jpg      the photos (or img/<key>.mp4 / .webm: a short silent clip used like a photo)
   audio/<hash>.mp3   cached narration, named by text+voice (only generated when a text is new)
   saidas/            final video, subtitles, thumbnail
+A Short (see shorts.py) is a small video folder whose video.json has "base": "../.." (the episode folder):
+photos, photo library, music and the episode's narration cache are read from there, so nothing is copied.
+"legendas": false in video.json renders without the small burned-in subtitles.
 Heavy intermediate files go to the work dir ($POPDOCS_WORK or /tmp/popdocs-work/<slug>).
 Each step only redoes scenes whose inputs changed (hashes in the work dir).
 """
-import json, os, sys, re, hashlib, shutil, subprocess, urllib.request, tempfile
+import json, os, sys, shutil, subprocess, urllib.request, urllib.error
 import numpy as np, soundfile as sf
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from comum import H, ENV, run, work_dir, voz, chave_narracao, chave_teste, achar_narracao, eleven_key, voz_gratis, VOZ_TESTE  # noqa: E402
+from clips import find_bg, still, treat, IMG_EXT, VID_EXT  # noqa: E402
+from deftrans import CORES_PADRAO, default_transitions  # noqa: E402
+from align import build_plan  # noqa: E402
 SR = 24000; FPS = 30
+FX_VER = 2   # raise when the look of an effect in clips.py changes (ambient, extra photos, detail zoom): scenes that use it are redrawn
 STEPS = ['tts', 'plan', 'shots', 'clips', 'trans', 'mix', 'srt', 'thumb', 'previas']
-ENV = dict(os.environ, NODE_PATH=os.path.join(HERE, 'node_modules') + os.pathsep + os.environ.get('NODE_PATH', ''))
-
-def H(*objs):
-    h = hashlib.sha1()
-    for o in objs: h.update(json.dumps(o, sort_keys=True, ensure_ascii=False).encode())
-    return h.hexdigest()[:16]
-
 def fhash(path):
     if not os.path.exists(path): return None
     st = os.stat(path); return f'{st.st_size}-{int(st.st_mtime)}'
 
-def run(cmd, **kw):
-    print('  $', ' '.join(map(str, cmd))[:160], flush=True)
-    subprocess.run(cmd, check=True, env=ENV, **kw)
-
-def eleven_key():
-    k = os.environ.get('ELEVENLABS_API_KEY')
-    p = os.path.join(os.path.expanduser('~'), '.popdocs', 'elevenlabs.txt')
-    if not k and os.path.exists(p): k = open(p).read().strip()
-    return k  # None in the Claude environment, where the proxy adds the key
-
 class Video:
-    def __init__(self, vdir):
-        self.V = os.path.abspath(vdir)
+    def __init__(self, vdir, teste=False, sufixo=''):
+        self.V = os.path.abspath(vdir); self.teste = teste
         self.cfg = json.load(open(f'{self.V}/video.json'))
+        self.B = os.path.normpath(os.path.join(self.V, self.cfg['base'])) if self.cfg.get('base') else self.V   # where photos and music live
         self.slug = self.cfg['slug']
-        self.WD = os.environ.get('POPDOCS_WORK', os.path.join(tempfile.gettempdir(), 'popdocs-work', self.slug))
+        self.WD = work_dir(self.slug) + ('-teste' if teste else '') + sufixo
+        self.out = self.slug + ('-TESTE' if teste else '')
         os.makedirs(self.WD, exist_ok=True); os.makedirs(f'{self.V}/saidas', exist_ok=True); os.makedirs(f'{self.V}/audio', exist_ok=True)
         self.S = json.load(open(f'{self.V}/scenes.json'))
-        self.fotos = json.load(open(f'{self.V}/fotos.json')) if os.path.exists(f'{self.V}/fotos.json') else {}
+        fp = next((f for f in (f'{self.V}/fotos.json', f'{self.B}/fotos.json') if os.path.exists(f)), None)
+        self.fotos = json.load(open(fp)) if fp else {}
         hp = f'{self.WD}/hashes.json'
         self.hashes = json.load(open(hp)) if os.path.exists(hp) else {}
 
@@ -69,25 +68,39 @@ class Video:
                 else:
                     f = self.fotos.get(bg, {})
                     if f.get('modo') in ('pb', 'cor', 'tom'): s['fotoModo'] = f['modo']
+                    for k, v in (('foco', 'fotoFoco'), ('enquadrar', 'fotoEnq'), ('recorte', 'fotoRecorte')):   # framing: scene overrides library
+                        if s.get(k) or f.get(k): s[v] = s.get(k) or f.get(k)
                     if s['t'] != 'title': s.setdefault('cap', f.get('cap', ''))
                     s.setdefault('credit', f.get('credit', ''))
+                    if self.cfg.get('ambiente'): s['amb'] = 'luz'; s['fxv'] = FX_VER   # the light breathes over photos and background clips (the dust layer was dropped: it looked artificial)
+                    extra = []   # more photos in the same scene ('bgs'): each one framed and credited from the library
+                    for k2 in s.pop('bgs', None) or []:
+                        f2 = self.fotos.get(k2, {}); p2 = self.bgpath(k2)
+                        if not p2: print(f'  ! foto extra "{k2}" não encontrada em img/'); continue
+                        if p2.lower().endswith(('.mp4', '.webm', '.mov', '.m4v')): print(f'  ! "{k2}" é vídeo: fotos extras precisam ser imagens'); continue
+                        e = {'key': k2, 'auto': True, 'hash': fhash(p2), 'cap': f2.get('cap', ''), 'credit': f2.get('credit', ''), 'date': f2.get('date', '')}   # each photo shows its own caption and credit
+                        if f2.get('modo') in ('pb', 'cor', 'tom'): e['fotoModo'] = f2['modo']
+                        for k, v in (('foco', 'fotoFoco'), ('enquadrar', 'fotoEnq'), ('recorte', 'fotoRecorte')):
+                            if f2.get(k): e[v] = f2[k]
+                        extra.append(e)
+                    if extra: s['fundos'] = extra; s['fxv'] = FX_VER
+                    if s.get('zoom'): s['fxv'] = FX_VER
             out.append(s)
         return out
 
     def bgpath(self, key):
-        sys.path.insert(0, HERE); from clips import find_bg
-        return find_bg(f'{self.V}/img', key)
+        return find_bg(f'{self.B}/img', key)
 
     def prepare(self):
         for t in ('frame.html', 'spy.html', 'thumb.html'): shutil.copy(f'{HERE}/templates/{t}', self.w(t))
         for t in ('shots.js', 'spyshots.js', 'clips.py', 'trans.py'): shutil.copy(f'{HERE}/{t}', self.w(t))
-        ENV['POPDOCS_IMG'] = os.path.join(self.V, 'img')
+        ENV['POPDOCS_IMG'] = os.path.join(self.B, 'img')
+        ENV['POPDOCS_LEGENDAS'] = '0' if self.cfg.get('legendas') is False else '1'
         json.dump(self.resolved(), open(self.w('scenes.json'), 'w'), ensure_ascii=False)
         json.dump(self.meta(), open(self.w('meta.json'), 'w'), ensure_ascii=False)
         json.dump(self.cores(), open(self.w('cores.json'), 'w'), ensure_ascii=False)
 
     def cores(self):
-        sys.path.insert(0, HERE); from deftrans import CORES_PADRAO
         return {**CORES_PADRAO, **{k: v for k, v in (self.cfg.get('cores') or {}).items() if v}}
 
     def meta(self):
@@ -95,37 +108,64 @@ class Video:
         m = {k: c.get(k, '') for k in ('brand', 'titleKick', 'title', 'subtitle', 'endTitle', 'endNote', 'endCredits', 'photoTag')}
         m['cores'] = self.cores(); return m
 
+    def meta_of(self, t):
+        """The video-wide texts one scene type really shows. Used in the cache key, so that editing the final
+        credits only redraws the closing scene and editing the title only redraws the opening."""
+        m = self.meta(); own = {'title': ('titleKick', 'title', 'subtitle'), 'end': ('endTitle', 'endNote', 'endCredits')}
+        drop = [k for tt, ks in own.items() if tt != t for k in ks]
+        return {k: v for k, v in m.items() if k not in drop}
+
     # ---------- 1. narration ----------
     def tts(self):
-        voice = self.cfg['voice_id']; model = self.cfg.get('voice_model', 'eleven_multilingual_v2')
-        vs = self.cfg.get('voice_settings', {"stability": 0.5, "similarity_boost": 0.75})
+        """Final voice (ElevenLabs) or, with --teste, the free draft voice (edge-tts). Each text is generated once:
+        the mp3 is named by text + voice, so reordering scenes or rendering again costs nothing."""
         os.makedirs(self.w('aud'), exist_ok=True)
+        if self.teste:
+            vt = self.cfg.get('voz_teste', VOZ_TESTE); pasta = f'{self.V}/audio-teste'; os.makedirs(pasta, exist_ok=True)
+            import importlib.util
+            if not importlib.util.find_spec('edge_tts'): sys.exit('  ! falta o pacote edge-tts. Rode: pip install edge-tts')
         for i, s in enumerate(self.S):
             if not s.get('n'): continue
-            key = H(s['n'], voice, model, vs); mp3 = f'{self.V}/audio/{key}.mp3'   # cached by content: reordering scenes costs nothing
-            if not os.path.exists(mp3):
-                body = json.dumps({"text": s['n'], "model_id": model, "voice_settings": vs}).encode()
-                r = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{voice}?output_format=mp3_44100_128",
-                                           data=body, headers={"Content-Type": "application/json", **({"xi-api-key": eleven_key()} if eleven_key() else {})})
-                data = urllib.request.urlopen(r, timeout=180).read(); open(mp3 + '.part', 'wb').write(data); os.replace(mp3 + '.part', mp3)
-                print(f'  voz gerada: cena {i} ({len(s["n"])} caracteres)', flush=True)
+            if self.teste:
+                key = chave_teste(s['n'], vt); mp3 = f'{pasta}/{key}.mp3'
+                if not os.path.exists(mp3): voz_gratis(s['n'], vt, mp3); print(f'  voz de teste: cena {i}', flush=True)
+            else:
+                key = chave_narracao(s['n'], self.cfg)
+                # a Short also finds the episode's narration (base) and the one of other Shorts (the hook's closing line)
+                mp3 = achar_narracao(key, [self.V, self.B], self.B if self.B != self.V else None) or self.eleven(s['n'], f'{self.V}/audio/{key}.mp3', i)
             wav = self.w('aud', f'{i:02d}.wav')
             if self.hashes.get(f'wav{i:02d}') != key or not os.path.exists(wav):
                 run(['ffmpeg', '-loglevel', 'error', '-y', '-i', mp3, '-ac', '1', '-ar', str(SR), wav])
                 self.hashes[f'wav{i:02d}'] = key
         self.save_hashes()
 
+    def eleven(self, texto, mp3, i):
+        """Generates one narration with ElevenLabs (spends credits) and saves it as `mp3`."""
+        voice, model, vs = voz(self.cfg); k = eleven_key()
+        body = json.dumps({"text": texto, "model_id": model, "voice_settings": vs}).encode()
+        r = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{voice}?output_format=mp3_44100_128",
+                                   data=body, headers={"Content-Type": "application/json", **({"xi-api-key": k} if k else {})})
+        try: data = urllib.request.urlopen(r, timeout=180).read()
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 403):
+                sys.exit(f'  ! A ElevenLabs recusou a narração da cena {i + 1} (erro {e.code}). '
+                         + ('Confira a chave em ~/.popdocs/elevenlabs.txt (permissão de Text to Speech).' if k else
+                            'Este computador não tem a chave: faça a versão de teste (voz grátis) ou peça ao Claude para gerar a voz na nuvem e depois rode git pull.'))
+            raise
+        os.makedirs(os.path.dirname(mp3), exist_ok=True); open(mp3 + '.part', 'wb').write(data); os.replace(mp3 + '.part', mp3)
+        print(f'  voz gerada: cena {i} ({len(texto)} caracteres)', flush=True)
+        return mp3
+
     # ---------- 2. timing plan + narration track ----------
     def plan(self):
-        sys.path.insert(0, HERE); from align import build_plan
         plan, narr = build_plan(self.S, self.w('aud'), SR)
         json.dump(plan, open(self.w('plan.json'), 'w'), ensure_ascii=False)
-        os.makedirs(f'{self.V}/previas', exist_ok=True); json.dump(plan, open(f'{self.V}/previas/plan.json', 'w'), ensure_ascii=False)
+        if not self.teste or not os.path.exists(f'{self.V}/saidas/{self.slug}.mp4'):   # a draft only fills the Studio timings while there is no final video
+            os.makedirs(f'{self.V}/previas', exist_ok=True); json.dump(plan, open(f'{self.V}/previas/plan.json', 'w'), ensure_ascii=False)
         sf.write(self.w('narr.wav'), narr, SR)
         total = plan[-1]['start'] + plan[-1]['dur']
         print(f'  duração total {total:.1f}s ({int(total//60)}min{int(total%60):02d}s), {sum(len(p["subs"]) for p in plan)} legendas')
         if not os.path.exists(f'{self.V}/transitions.json'):
-            from deftrans import default_transitions
             json.dump(default_transitions(self.S, self.cfg), open(f'{self.V}/transitions.json', 'w'), ensure_ascii=False, indent=1)
             print('  transições padrão criadas')
 
@@ -134,7 +174,7 @@ class Video:
         tpl = fhash(f'{HERE}/templates/frame.html')
         keys = []
         for i, s in enumerate(R):
-            keys.append(H(s, P[i], tpl, self.meta(), fhash(self.bgpath(s['bg'])) if s.get('bg') else None))
+            keys.append(H(s, P[i], tpl, self.meta_of(s['t']), fhash(self.bgpath(s['bg'])) if s.get('bg') else None))
         return keys
 
     # ---------- 3. still frames of each scene state + subtitles ----------
@@ -153,7 +193,11 @@ class Video:
         todo = [i for i, k in enumerate(keys) if self.hashes.get(f'clip{i:02d}') != k or not os.path.exists(self.w('clips', f'{i:02d}.mp4'))]
         if todo:
             run([sys.executable, 'clips.py', *map(str, todo)], cwd=self.WD)
-            for i in todo: self.hashes[f'clip{i:02d}'] = keys[i]
+            for i in todo:
+                self.hashes[f'clip{i:02d}'] = keys[i]
+                # a re-rendered clip always invalidates its transition segment and its neighbours',
+                # even when the key is the same (e.g. the clips folder was deleted by hand)
+                for j in (i - 1, i, i + 1): self.hashes.pop(f'tr{j:02d}', None)
             self.save_hashes()
         print(f'  {len(todo)} clipes renderizados')
 
@@ -182,7 +226,7 @@ class Video:
         for i in range(n):
             k = H(self.hashes.get(f'clip{i:02d}'), self.hashes.get(f'clip{i-1:02d}'), self.hashes.get(f'clip{i+1:02d}'),
                   T[i - 1] if i > 0 else None, T[i] if i < n - 1 else None,
-                  self.hashes.get(f'ov{i-1:02d}'), self.hashes.get(f'ov{i:02d}'), fhash(f'{HERE}/trans.py'), self.cores())
+                  self.hashes.get(f'ov{i-1:02d}'), self.hashes.get(f'ov{i:02d}'), fhash(f'{HERE}/trans.py'), self.cores(), ENV['POPDOCS_LEGENDAS'])
             if self.hashes.get(f'tr{i:02d}') != k or not os.path.exists(self.w('trans', f'{i:02d}.mp4')): todo.append((i, k))
         if todo:
             run([sys.executable, 'trans.py', '--edges', *[str(i) for i, _ in todo]], cwd=self.WD)
@@ -190,14 +234,11 @@ class Video:
         self.save_hashes()
         print(f'  {len(todo)} cenas com transição refeitas')
 
-    # ---------- 6. final mix ----------
-    def mix(self):
-        P = json.load(open(self.w('plan.json'))); total = P[-1]['start'] + P[-1]['dur']
-        open(self.w('trans', 'list.txt'), 'w').write(''.join(f"file '{i:02d}.mp4'\n" for i in range(len(self.S))))
-        run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', self.w('trans', 'list.txt'), '-c', 'copy', self.w('video.mp4')])
-        mu = self.cfg['music']; src = mu['file'] if os.path.isabs(mu['file']) else f"{self.V}/{mu['file']}"
+    def music_loop(self, file, length, out):
+        """Repeat one music file (4 s crossfade between repeats) to `length` seconds."""
+        src = file if os.path.isabs(file) else f"{self.B}/{file}"
         ln = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src], capture_output=True, text=True).stdout)
-        loops = int(total // (ln - 4)) + 1
+        loops = int(length // (ln - 4)) + 1
         ins = sum([['-i', src] for _ in range(loops)], [])
         if loops == 1: fc = '[0]'
         else:
@@ -205,13 +246,34 @@ class Video:
             for k in range(1, loops):
                 nxt = f'[x{k}]'; fc += f'{cur}[{k}]acrossfade=d=4{nxt};'; cur = nxt
             fc += cur
+        fc += f'atrim=0:{length}[m]'
+        run(['ffmpeg', '-loglevel', 'error', '-y', *ins, '-filter_complex', fc, '-map', '[m]', '-ar', '48000', '-ac', '2', out])
+        return out
+
+    # ---------- 6. final mix ----------
+    def mix(self):
+        P = json.load(open(self.w('plan.json'))); total = P[-1]['start'] + P[-1]['dur']
+        open(self.w('trans', 'list.txt'), 'w').write(''.join(f"file '{i:02d}.mp4'\n" for i in range(len(self.S))))
+        run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', self.w('trans', 'list.txt'), '-c', 'copy', self.w('video.mp4')])
+        # music: one track for the whole video ('music'), or one per section ('musicas': [{cena, file, credit}], cena = first scene, 1-based)
+        segs = self.cfg.get('musicas') or [dict(self.cfg['music'], cena=1)]
+        starts = [P[s['cena'] - 1]['start'] if s.get('cena', 1) > 1 else 0 for s in segs]; ends = starts[1:] + [total]
+        parts = []
+        for k, s in enumerate(segs):   # each section is longer by the 3 s crossfade, so every change starts exactly on its scene
+            parts.append(self.music_loop(s['file'], ends[k] - starts[k] + (3 if k < len(segs) - 1 else 0), self.w(f'music_part{k}.wav')))
+        ins = sum([['-i', p] for p in parts], []); fc = '[0]'
+        if len(parts) > 1:
+            fc = ''; cur = '[0]'
+            for k in range(1, len(parts)):
+                nxt = f'[y{k}]'; fc += f'{cur}[{k}]acrossfade=d=3{nxt};'; cur = nxt
+            fc += cur
         fc += f'atrim=0:{total},afade=t=in:d=2,afade=t=out:st={total-7}:d=7[m]'
         run(['ffmpeg', '-loglevel', 'error', '-y', *ins, '-filter_complex', fc, '-map', '[m]', '-ar', '48000', '-ac', '2', self.w('music_bed.wav')])
         cites = self.cite_track(P, total)   # original sound of 'clip' scenes; music goes to zero under them
         vol = self.cfg.get('music_volume', 0.20)
-        out = f"{self.V}/saidas/{self.slug}.mp4"
+        out = f"{self.V}/saidas/{self.out}.mp4"
         run(['ffmpeg', '-loglevel', 'error', '-y', '-i', self.w('video.mp4'), '-i', self.w('narr.wav'), '-i', self.w('music_bed.wav'), *(['-i', cites] if cites else []), '-filter_complex',
-             f"[1:a]aresample=48000,loudnorm=I=-16:TP=-1.5:LRA=11,aformat=channel_layouts=stereo,apad,asplit=2[n][sc];[2:a]volume={vol}[mu];"
+             f"[1:a]aresample=48000,loudnorm=I={float(self.cfg.get('lufs', -14))}:TP=-1.5:LRA=11,aformat=channel_layouts=stereo,apad,asplit=2[n][sc];[2:a]volume={vol}[mu];"
              "[mu][sc]sidechaincompress=threshold=0.02:ratio=5:attack=40:release=700:makeup=1[duck];"
              + ("[3:a]aformat=sample_rates=48000:channel_layouts=stereo,apad[ct];[n][duck][ct]amix=inputs=3:normalize=0:duration=first,alimiter=limit=0.95[a]" if cites else
                 "[n][duck]amix=inputs=2:normalize=0:duration=shortest,alimiter=limit=0.95[a]"),
@@ -241,6 +303,14 @@ class Video:
         sf.write(self.w('cites.wav'), track[:int(total * SRM)], SRM)
         print(f'  {len(spans)} trecho(s) com som original; música zerada embaixo'); return self.w('cites.wav')
 
+    def celular(self):
+        """A light copy of the final video for phones and messaging apps (540p, small file)."""
+        src = f"{self.V}/saidas/{self.out}.mp4"; out = f"{self.V}/saidas/{self.out}-celular.mp4"
+        if not os.path.exists(src): sys.exit('  ! renderize o vídeo antes de fazer a cópia para celular')
+        run(['ffmpeg', '-loglevel', 'error', '-y', '-i', src, '-vf', 'scale=-2:540', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '30',
+             '-c:a', 'aac', '-b:a', '64k', '-ac', '1', '-movflags', '+faststart', out])
+        print(f'  cópia para celular: {out} ({os.path.getsize(out) / 1e6:.1f} MB)')
+
     def srt(self):
         P = json.load(open(self.w('plan.json')))
         def ts(t):
@@ -249,13 +319,12 @@ class Video:
         for s in P:
             for a, b, t in s['subs']:
                 k += 1; out.append(f"{k}\n{ts(s['start']+a)} --> {ts(s['start']+b)}\n{t}\n")
-        open(f"{self.V}/saidas/{self.slug}-legendas.srt", 'w').write("\n".join(out)); print('  legendas:', k)
+        open(f"{self.V}/saidas/{self.out}-legendas.srt", 'w', encoding='utf-8').write("\n".join(out)); print('  legendas:', k)
 
     def thumb(self):
         import cv2
         T = dict(self.cfg.get('thumb', {}))
         if not T.get('photo'): print('  sem foto de thumbnail em video.json'); return
-        sys.path.insert(0, HERE); from clips import treat, still
         src = self.bgpath(T['photo'])
         if not src: print(f"  ! foto da thumbnail \"{T['photo']}\" não encontrada"); return
         im = still(src, float(T.get('t', 1.0))); h, w = im.shape[:2]
@@ -269,16 +338,45 @@ class Video:
         im = cv2.imread(self.w('thumb.png')); cv2.imwrite(f"{self.V}/saidas/{self.slug}-thumbnail.jpg", im, [cv2.IMWRITE_JPEG_QUALITY, 92])
         print('  thumbnail pronta')
 
+    # ---------- quick preview of one scene ----------
+    def cena(self, i):
+        """A light preview of one scene (540p, with its narration, no transitions, subtitles or music), in seconds.
+        Never spends credits: uses the real narration if it is already in the cache, else the free draft voice,
+        else silence with the estimated length."""
+        if not 0 <= i < len(self.S): sys.exit(f'  ! cena {i + 1} não existe')
+        s = self.S[i]; os.makedirs(self.w('aud'), exist_ok=True); wav = self.w('aud', f'{i:02d}.wav'); fonte = 'sem narração'
+        S2 = [dict(x, n='', dur=1) if j != i else dict(x) for j, x in enumerate(self.S)]   # only this scene needs real timing
+        if s.get('n'):
+            vt = self.cfg.get('voz_teste', VOZ_TESTE); draft = f"{self.V}/audio-teste/{chave_teste(s['n'], vt)}.mp3"
+            mp3 = achar_narracao(chave_narracao(s['n'], self.cfg), [self.V, self.B])
+            if mp3: fonte = 'voz final'
+            else:
+                mp3 = draft; fonte = 'voz de teste'
+                if not os.path.exists(draft):
+                    try: voz_gratis(s['n'], vt, draft)
+                    except Exception as e:
+                        print(f'  ! sem voz de teste ({type(e).__name__}); prévia muda com a duração estimada'); mp3 = None; fonte = 'sem voz'
+            if mp3: run(['ffmpeg', '-loglevel', 'error', '-y', '-i', mp3, '-ac', '1', '-ar', str(SR), wav])
+            else: S2[i] = dict(s, n='', dur=round(len(s['n']) / 15 + 0.5, 1))
+        plan, narr = build_plan(S2, self.w('aud'), SR)
+        self.prepare(); json.dump(plan, open(self.w('plan.json'), 'w'), ensure_ascii=False)
+        os.makedirs(self.w('clips'), exist_ok=True)
+        ENV['POPDOCS_PREVIA'] = '1'
+        run(['node', 'shots.js', str(i)], cwd=self.WD); run([sys.executable, 'clips.py', str(i)], cwd=self.WD)
+        a = int(plan[i]['start'] * SR); sf.write(self.w('cena.wav'), narr[a:a + int(plan[i]['dur'] * SR)], SR)
+        os.makedirs(f'{self.V}/previas', exist_ok=True); out = f'{self.V}/previas/cena-{i:02d}.mp4'
+        run(['ffmpeg', '-loglevel', 'error', '-y', '-i', self.w('clips', f'{i:02d}.mp4'), '-i', self.w('cena.wav'), '-c:v', 'copy', '-c:a', 'aac', '-b:a', '96k', '-shortest', '-movflags', '+faststart', out])
+        print(f"  prévia da cena {i + 1}: {out} ({plan[i]['dur']:.1f}s, {fonte})")
+
     # ---------- 9. small previews for the Studio ----------
     def previas(self):
         import cv2
         os.makedirs(f'{self.V}/previas', exist_ok=True)
-        for i in range(len(self.S)):
+        for i in range(len(self.S) if not self.teste or not os.path.exists(f'{self.V}/saidas/{self.slug}.mp4') else 0):   # a draft never replaces the previews of the final video
             p = self.w('edges', f'{i:02d}_last.png')
             if os.path.exists(p):
                 cv2.imwrite(f'{self.V}/previas/cena-{i:02d}.jpg', cv2.resize(cv2.imread(p), (480, 270), interpolation=cv2.INTER_AREA), [cv2.IMWRITE_JPEG_QUALITY, 80])
-        sys.path.insert(0, HERE); from clips import still, IMG_EXT, VID_EXT
-        for f in os.listdir(f'{self.V}/img'):
+        for f in (os.listdir(f'{self.V}/img') if os.path.isdir(f'{self.V}/img') else []):   # a Short has no photos of its own
             key, ext = os.path.splitext(f)
             if ext.lower() not in IMG_EXT + VID_EXT: continue
             out = f'{self.V}/previas/foto-{key}.jpg'
@@ -290,6 +388,15 @@ class Video:
         print('  prévias atualizadas')
 
 if __name__ == '__main__':
-    v = Video(sys.argv[1]); steps = sys.argv[2:] or STEPS
+    if not sys.flags.utf8_mode:  # Windows opens files as cp1252 by default; the project files are UTF-8
+        sys.exit(subprocess.call([sys.executable, '-X', 'utf8'] + sys.argv))
+    args = [a for a in sys.argv[2:] if a != '--teste']; teste = '--teste' in sys.argv
+    if args[:1] == ['shorts']:   # python motor.py videos/<slug> shorts [nome ...] [--teste]  (see shorts.py)
+        import shorts; shorts.fazer(sys.argv[1], args[1:], teste); sys.exit(0)
+    if args[:1] == ['cena']:   # python motor.py videos/<slug> cena 12  (scene number as shown in the Studio)
+        print('== passos: cena\n== cena', flush=True); Video(sys.argv[1], sufixo='-cena').cena(int(args[1]) - 1); sys.exit(0)
+    v = Video(sys.argv[1], teste=teste)
+    steps = args or (['tts', 'plan', 'shots', 'clips', 'trans', 'mix', 'previas'] if teste else STEPS)
+    print(f'== passos: {" ".join(steps)}', flush=True)
     for st in steps:
         print(f'== {st}', flush=True); getattr(v, st)()

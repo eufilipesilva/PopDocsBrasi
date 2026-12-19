@@ -1,7 +1,8 @@
-"""Applies dossier-style transitions between clips_v4 scenes and overlays subtitles.
+"""Applies dossier-style transitions between the scene clips (clips/NN.mp4) and burns in the subtitles.
 Timing is preserved: each transition is centred on the scene boundary, using the
-neighbouring scene's edge frame (frozen) for the short overlap.
-usage: python3 trans.py [indices]   -> clips_v5/NN.mp4 + list.txt"""
+neighbouring scene's edge frame (frozen) for the short overlap. Run inside the work dir (motor.py copies it there).
+usage: python3 trans.py --edges [indices]   -> trans/NN.mp4
+Kinds not offered in the Studio any more (folder, radar, map, access, wiretap) are still drawn, so old videos keep rendering."""
 import json, subprocess, numpy as np, cv2, sys, os
 from multiprocessing import Pool
 FPS=30; W,H=1920,1080; IN='clips'; OUT='trans'
@@ -28,14 +29,11 @@ def pct(v,d):
     try: return float(v)/100
     except (TypeError,ValueError): return d
 TR=json.load(open('transitions.json')) if os.path.exists('transitions.json') else None
-def kind(i):
-    if TR: return TR[i]['kind']
-    return kind_rules(i)
+def kind(i): return TR[i]['kind'] if TR else 'zoom'
 def half(i):
     t=TR[i] if TR else {}
     h=int(round(float(t.get('dur',2*HALF[kind(i)]))/2*FPS))
     return min(h,(fr[i+1]-fr[i])//2,(fr[i+2]-fr[i+1])//2)
-def kind_rules(i): return 'zoom'
 ease=lambda p:p*p*(3-2*p)
 def zoom(img,z,cx=W/2,cy=H/2):
     M=np.array([[z,0,cx*(1-z)],[0,z,cy*(1-z)]],np.float32)
@@ -159,10 +157,10 @@ def job(i):
         return (o[:,:,:3],o[:,:,3:4]/255.0) if o.shape[2]==4 else (o,np.ones((H,W,1),np.float32))
     Al=cv2.imread(f'edges/{i-1:02d}_last.png').astype(np.float32) if i>0 else None
     Bf=cv2.imread(f'edges/{i+1:02d}_first.png').astype(np.float32) if i<len(S)-1 else None
-    subs=[(a,b,ld(f'subs/{i:02d}_{m}.png')) for m,(a,b,_) in enumerate(p['subs'])]
+    subs=[] if os.environ.get('POPDOCS_LEGENDAS')=='0' else [(a,b,ld(f'subs/{i:02d}_{m}.png')) for m,(a,b,_) in enumerate(p['subs'])]
     cap=cv2.VideoCapture(f'{IN}/{i:02d}.mp4')
     pr=subprocess.Popen(['ffmpeg','-loglevel','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-',
-        '-c:v','libx264','-preset','medium','-crf','18','-pix_fmt','yuv420p',f'{OUT}/{i:02d}.mp4'],stdin=subprocess.PIPE)
+        '-c:v','libx264','-preset','slow','-crf','15','-pix_fmt','yuv420p',f'{OUT}/{i:02d}.mp4'],stdin=subprocess.PIPE)   # compressão final do vídeo (o mix só copia): mais qualidade para o YouTube recomprimir
     last=None
     for l in range(N):
         ok,f=cap.read()
