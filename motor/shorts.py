@@ -5,7 +5,8 @@
     python motor.py videos/<slug> shorts escrito --teste # rascunho com voz grátis (edge-tts), sem gastar crédito
     python motor.py videos/<slug> shorts gancho          # estilo "gancho": a abertura do episódio, como está no roteiro
 
-Dois estilos:
+Três estilos:
+  dinamico como o escrito, mas com cortes rápidos, fotos em tela cheia e texto animado palavra por palavra (ver dinamico.py).
   escrito  resumo escrito novo (formato aprovado em 26/11/2026). Precisa de narração nova, gerada na nuvem.
   gancho   as cenas de abertura do episódio (tudo antes da cena de título), com a narração original palavra por
            palavra, e fecha na cena de título com uma frase falada chamando para o dossiê completo (CHAMADA).
@@ -206,4 +207,7 @@ def fazer(E, nomes=(), teste=False):
                 sys.exit('  ! Não consegui gerar a narração nova (este computador não tem a chave da ElevenLabs?). '
                          'Faça a versão de teste (voz grátis) ou peça ao Claude para gerar a voz na nuvem e depois atualize a pasta (git pull).')
             raise
-        print('== vertical', flush=True); vertical(D, teste)
+        print('== vertical', flush=True)
+        if sh.get('estilo') == 'dinamico':
+            import dinamico; dinamico.fazer(D, teste)
+        else: vertical(D, teste)
