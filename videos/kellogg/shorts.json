@@ -61,5 +61,269 @@
     "n": "O dossiê completo está no canal. Me conta o que você achou."
    }
   ]
+ },
+ {
+  "nome": "ironia",
+  "titulo": "JOHN HARVEY KELLOGG",
+  "nota": "",
+  "cenas": [
+   {
+    "cena": 51,
+    "n": ""
+   },
+   {
+    "cena": 3,
+    "n": "John Harvey Kellogg, médico de terno branco, receitava enemas em série. E condenava o açúcar."
+   },
+   {
+    "cena": 34,
+    "n": "Segundo o jornalista Gary Taubes, o irmão, Will, pôs açúcar nos flocos. John ficou furioso."
+   },
+   {
+    "cena": 41,
+    "n": "Os dois brigaram na Justiça. Em 1920, a marca Kellogg ficou com a empresa de Will."
+   },
+   {
+    "cena": 46,
+    "n": "Em 1941, John escreveu ao irmão que queria reparar qualquer injustiça. A carta nunca foi enviada."
+   },
+   {
+    "cena": 5,
+    "n": "O dossiê completo está no canal. Me conta o que você achou."
+   }
+  ]
+ },
+ {
+  "nome": "dinamico",
+  "estilo": "dinamico",
+  "titulo": "JOHN HARVEY KELLOGG",
+  "nota": "",
+  "destaques": [
+   "açúcar",
+   "sobrenome",
+   "irmão",
+   "cereal",
+   "terno",
+   "branco",
+   "enemas",
+   "will",
+   "justiça",
+   "carta",
+   "injustiça",
+   "enviada",
+   "dossiê"
+  ],
+  "gigantes": [
+   "furioso",
+   "nunca",
+   "1920"
+  ],
+  "cenas": [
+   {
+    "cena": 51,
+    "n": "",
+    "fotos": [
+     "jhk_postal",
+     "jhk_1910",
+     "wk_retrato",
+     "card",
+     "card",
+     "card"
+    ]
+   },
+   {
+    "cena": 3,
+    "n": "John Harvey Kellogg, médico de terno branco, receitava enemas em série. E condenava o açúcar.",
+    "fotos": [
+     "jhk_branco",
+     "jhk_postal",
+     "san_1910",
+     "goodhealth_1894"
+    ]
+   },
+   {
+    "cena": 34,
+    "n": "Segundo o jornalista Gary Taubes, o irmão, Will, pôs açúcar nos flocos. John ficou furioso.",
+    "fotos": [
+     "wk_retrato",
+     "card",
+     "card",
+     "jhk_1910"
+    ]
+   },
+   {
+    "cena": 41,
+    "n": "Os dois brigaram na Justiça. Em 1920, a marca Kellogg ficou com a empresa de Will.",
+    "fotos": [
+     "jhk_1914",
+     "wk_retrato",
+     "card",
+     "anuncio_1922"
+    ]
+   },
+   {
+    "cena": 46,
+    "n": "Em 1941, John escreveu ao irmão que queria reparar qualquer injustiça. A carta nunca foi enviada.",
+    "fotos": [
+     "card",
+     "card",
+     "jhk_1914b",
+     "jhk_bain",
+     "card"
+    ]
+   },
+   {
+    "cena": 5,
+    "n": "O dossiê completo está no canal. Me conta o que você achou.",
+    "fotos": [
+     "card"
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "apesar",
+  "estilo": "dinamico",
+  "titulo": "JOHN HARVEY KELLOGG",
+  "nota": "",
+  "destaques": [
+   "sobrenome",
+   "irmão",
+   "justiça",
+   "marca",
+   "terno",
+   "branco",
+   "enemas",
+   "açúcar",
+   "flocos",
+   "will",
+   "assinatura",
+   "caixa",
+   "carta",
+   "injustiça",
+   "enviada",
+   "cego",
+   "dossiê",
+   "popdocsbrasil",
+   "inscreve"
+  ],
+  "gigantes": [
+   "apesar",
+   "furioso",
+   "nunca"
+  ],
+  "cenas": [
+   {
+    "cena": 42,
+    "n": "Ele perdeu o próprio sobrenome para o irmão. E a Justiça escreveu: o nome virou marca não pelo doutor Kellogg, mas apesar dele.",
+    "fotos": [
+     "jhk_1910",
+     "wk_retrato",
+     "jhk_1914",
+     {
+      "tipo": "citacao",
+      "q": "O nome Kellogg virou marca não pelo doutor Kellogg, mas apesar dele.",
+      "who": "SENTENÇA REPRODUZIDA PELA SUPREMA CORTE DE MICHIGAN, 1920",
+      "src": "Kellogg v. Kellogg Toasted Corn Flake Co., 212 Mich. 95 · tradução livre",
+      "fundo": "jhk_1910"
+     }
+    ]
+   },
+   {
+    "cena": 3,
+    "n": "John Harvey Kellogg, médico de terno branco, receitava enemas em série. E condenava o açúcar.",
+    "fotos": [
+     "jhk_postal",
+     "jhk_branco",
+     "san_1910",
+     "goodhealth_1894"
+    ]
+   },
+   {
+    "cena": 34,
+    "n": "Segundo o jornalista Gary Taubes, o irmão, Will, pôs açúcar nos flocos. John ficou furioso.",
+    "fotos": [
+     "wk_retrato",
+     {
+      "tipo": "fato",
+      "kicker": "1902 · SEGUNDO GARY TAUBES",
+      "big": "AÇÚCAR",
+      "sub": "Will adoçou os flocos de milho. Para John, açúcar fazia mal.",
+      "src": "Gary Taubes, The Case Against Sugar",
+      "fundo": "anuncio_1908b"
+     },
+     "jhk_1910"
+    ]
+   },
+   {
+    "cena": 35,
+    "n": "Em 1906, Will abriu a própria empresa e pôs a assinatura dele em cada caixa.",
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "FEVEREIRO DE 1906",
+      "big": "1906",
+      "sub": "Will funda a Battle Creek Toasted Corn Flake Company e põe a assinatura em cada caixa",
+      "src": "Arquivos de Michigan · The Henry Ford",
+      "fundo": "anuncio_1909"
+     },
+     "anuncio_1908b",
+     "anuncio_1909"
+    ]
+   },
+   {
+    "cena": 41,
+    "n": "Os dois brigaram na Justiça. Em 1920, a marca Kellogg ficou com a empresa de Will.",
+    "fotos": [
+     "jhk_1914",
+     "wk_retrato",
+     {
+      "tipo": "fato",
+      "kicker": "SUPREMA CORTE DE MICHIGAN",
+      "big": "21.12.1920",
+      "sub": "A ação de John é rejeitada. O nome Kellogg, como marca de alimentos, fica com a empresa de Will.",
+      "src": "Kellogg v. Kellogg Toasted Corn Flake Co., 212 Mich. 95",
+      "fundo": "anuncio_1922"
+     },
+     "anuncio_1922"
+    ]
+   },
+   {
+    "cena": 46,
+    "n": "Em 1941, John escreveu ao irmão que queria reparar qualquer injustiça. A carta nunca foi enviada.",
+    "fotos": [
+     {
+      "tipo": "citacao",
+      "q": "Desejo sinceramente reparar qualquer erro ou injustiça que eu tenha cometido contra você.",
+      "who": "JOHN HARVEY KELLOGG, CARTA A WILL, 1941",
+      "src": "Bentley Historical Library · tradução livre",
+      "fundo": "jhk_bain"
+     },
+     "jhk_bain",
+     "jhk_1914b"
+    ]
+   },
+   {
+    "cena": 48,
+    "n": "Will só recebeu a carta em 1948. Já estava cego.",
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "A CARTA CHEGA A WILL",
+      "big": "1948",
+      "sub": "Ele já estava cego, por causa de um glaucoma.",
+      "src": "Bentley Historical Library",
+      "fundo": "wk_retrato"
+     }
+    ]
+   },
+   {
+    "cena": 5,
+    "n": "Curte, comenta, compartilha e se inscreve no PopDocsBrasil para ficar por dentro das novidades.",
+    "fotos": [
+     "jhk_postal"
+    ]
+   }
+  ]
  }
 ]
