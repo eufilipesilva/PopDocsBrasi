@@ -28,7 +28,7 @@ import numpy as np, soundfile as sf
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from comum import H, ENV, run, work_dir, voz, chave_narracao, chave_teste, achar_narracao, eleven_key, voz_gratis, VOZ_TESTE  # noqa: E402
+from comum import H, ENV, run, work_dir, voz, chave_narracao, chave_teste, achar_narracao, eleven_key, voz_gratis, nvenc, VOZ_TESTE  # noqa: E402
 from clips import find_bg, still, treat, IMG_EXT, VID_EXT  # noqa: E402
 from deftrans import CORES_PADRAO, default_transitions  # noqa: E402
 from align import build_plan  # noqa: E402
@@ -95,6 +95,7 @@ class Video:
     def prepare(self):
         for t in ('frame.html', 'spy.html', 'thumb.html'): shutil.copy(f'{HERE}/templates/{t}', self.w(t))
         for t in ('shots.js', 'spyshots.js', 'clips.py', 'trans.py'): shutil.copy(f'{HERE}/{t}', self.w(t))
+        ENV['POPDOCS_NVENC'] = '1' if nvenc() else '0'   # the workers (clips.py, trans.py) encode on the NVIDIA card when there is one
         ENV['POPDOCS_IMG'] = os.path.join(self.B, 'img')
         ENV['POPDOCS_LEGENDAS'] = '0' if self.cfg.get('legendas') is False else '1'
         json.dump(self.resolved(), open(self.w('scenes.json'), 'w'), ensure_ascii=False)
@@ -175,7 +176,9 @@ class Video:
         tpl = fhash(f'{HERE}/templates/frame.html')
         keys = []
         for i, s in enumerate(R):
-            keys.append(H(s, P[i], tpl, self.meta_of(s['t']), fhash(self.bgpath(s['bg'])) if s.get('bg') else None))
+            # the start time is left out: a longer or shorter scene earlier in the video no longer redraws all the later ones
+            q = {k: v for k, v in P[i].items() if k != 'start'}; q['frames'] = round((P[i]['start'] + P[i]['dur']) * FPS) - round(P[i]['start'] * FPS)
+            keys.append(H(s, q, tpl, self.meta_of(s['t']), fhash(self.bgpath(s['bg'])) if s.get('bg') else None))
         return keys
 
     # ---------- 3. still frames of each scene state + subtitles ----------
@@ -252,10 +255,14 @@ class Video:
         return out
 
     # ---------- 6. final mix ----------
-    def mix(self):
+    def som(self):
+        """Only the final sound (narration + music) in saidas/<slug>-som.m4a, without drawing any scene: enough for a "dinamico" Short."""
+        self.mix(so_som=True)
+
+    def mix(self, so_som=False):
         P = json.load(open(self.w('plan.json'))); total = P[-1]['start'] + P[-1]['dur']
-        open(self.w('trans', 'list.txt'), 'w').write(''.join(f"file '{i:02d}.mp4'\n" for i in range(len(self.S))))
-        run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', self.w('trans', 'list.txt'), '-c', 'copy', self.w('video.mp4')])
+        if not so_som: open(self.w('trans', 'list.txt'), 'w').write(''.join(f"file '{i:02d}.mp4'\n" for i in range(len(self.S))))
+        if not so_som: run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', self.w('trans', 'list.txt'), '-c', 'copy', self.w('video.mp4')])
         # music: one track for the whole video ('music'), or one per section ('musicas': [{cena, file, credit}], cena = first scene, 1-based)
         segs = self.cfg.get('musicas') or [dict(self.cfg['music'], cena=1)]
         starts = [P[s['cena'] - 1]['start'] if s.get('cena', 1) > 1 else 0 for s in segs]; ends = starts[1:] + [total]
@@ -272,14 +279,14 @@ class Video:
         run(['ffmpeg', '-loglevel', 'error', '-y', *ins, '-filter_complex', fc, '-map', '[m]', '-ar', '48000', '-ac', '2', self.w('music_bed.wav')])
         cites = self.cite_track(P, total)   # original sound of 'clip' scenes; music goes to zero under them
         vol = self.cfg.get('music_volume', 0.20)
-        out = f"{self.V}/saidas/{self.out}.mp4"
-        run(['ffmpeg', '-loglevel', 'error', '-y', '-i', self.w('video.mp4'), '-i', self.w('narr.wav'), '-i', self.w('music_bed.wav'), *(['-i', cites] if cites else []), '-filter_complex',
+        out = f"{self.V}/saidas/{self.out}" + ('-som.m4a' if so_som else '.mp4')
+        run(['ffmpeg', '-loglevel', 'error', '-y', *(['-f', 'lavfi', '-i', 'anullsrc'] if so_som else ['-i', self.w('video.mp4')]), '-i', self.w('narr.wav'), '-i', self.w('music_bed.wav'), *(['-i', cites] if cites else []), '-filter_complex',
              f"[1:a]aresample=48000,loudnorm=I={float(self.cfg.get('lufs', -14))}:TP=-1.5:LRA=11,aformat=channel_layouts=stereo,apad,asplit=2[n][sc];[2:a]volume={vol}[mu];"
              "[mu][sc]sidechaincompress=threshold=0.02:ratio=5:attack=40:release=700:makeup=1[duck];"
              + ("[3:a]aformat=sample_rates=48000:channel_layouts=stereo,apad[ct];[n][duck][ct]amix=inputs=3:normalize=0:duration=first,alimiter=limit=0.95[a]" if cites else
                 "[n][duck]amix=inputs=2:normalize=0:duration=shortest,alimiter=limit=0.95[a]"),
-             '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-t', f'{total:.2f}', '-movflags', '+faststart', out])
-        print('  vídeo final:', out)
+             *([] if so_som else ['-map', '0:v']), '-map', '[a]', *([] if so_som else ['-c:v', 'copy']), '-c:a', 'aac', '-b:a', '192k', '-t', f'{total:.2f}', '-movflags', '+faststart', out])
+        print('  som final:' if so_som else '  vídeo final:', out)
 
     def cite_track(self, P, total):
         """Scenes of type 'clip' keep the clip's own sound (field "som": false turns it off).

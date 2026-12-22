@@ -26,12 +26,12 @@
       "leg": "FOTO DE 2013"
      },
      {
-      "foto": "camara_2015",
+      "foto": "raoni_2006",
       "foco": [
-       0.12,
-       0.5
+       0.2,
+       0.4
       ],
-      "leg": "FOTO DE 2015"
+      "leg": "FOTO DE 2006"
      },
      {
       "foto": "andreazza",
@@ -154,12 +154,12 @@
       "leg": "FOTO DE 2010"
      },
      {
-      "foto": "camara_2015",
+      "foto": "protesto_belomonte",
       "foco": [
-       0.12,
-       0.5
+       0.9,
+       0.4
       ],
-      "leg": "FOTO DE 2015"
+      "leg": "FOTO DE 2012"
      },
      {
       "foto": "raoni_megaron",
@@ -238,11 +238,23 @@
     "post": 0.2,
     "fotos": [
      {
-      "foto": "kayapo_2005",
-      "leg": "FOTO DE 2005"
+      "foto": "raoni_2006",
+      "foco": [
+       0.2,
+       0.4
+      ],
+      "leg": "FOTO DE 2006"
+     },
+     {
+      "foto": "raoni_2013",
+      "leg": "FOTO DE 2013"
      },
      {
       "foto": "kayapo_2007",
+      "foco": [
+       0.65,
+       0.4
+      ],
       "leg": "FOTO DE 2007"
      }
     ]
@@ -261,6 +273,10 @@
      },
      {
       "foto": "protesto_belomonte",
+      "foco": [
+       0.9,
+       0.4
+      ],
       "leg": "FOTO DE 2012"
      }
     ]
@@ -280,12 +296,12 @@
       "leg": "FOTO DE 2010"
      },
      {
-      "foto": "camara_2015",
+      "foto": "protesto_belomonte",
       "foco": [
-       0.12,
-       0.5
+       0.9,
+       0.4
       ],
-      "leg": "FOTO DE 2015"
+      "leg": "FOTO DE 2012"
      },
      {
       "foto": "raoni_megaron",
@@ -333,12 +349,8 @@
       "src": ""
      },
      {
-      "foto": "camara_2015",
-      "foco": [
-       0.12,
-       0.5
-      ],
-      "leg": "FOTO DE 2015"
+      "foto": "raoni_2016",
+      "leg": "FOTO DE 2016"
      }
     ]
    },
@@ -369,7 +381,19 @@
     "fotos": [
      {
       "foto": "kayapo_2007",
+      "foco": [
+       0.65,
+       0.4
+      ],
       "leg": "FOTO DE 2007"
+     },
+     {
+      "foto": "raoni_2006",
+      "foco": [
+       0.2,
+       0.4
+      ],
+      "leg": "FOTO DE 2006"
      },
      {
       "tipo": "fato",
@@ -389,6 +413,10 @@
     "fotos": [
      {
       "foto": "portaria_2026",
+      "foco": [
+       0.3,
+       0.4
+      ],
       "leg": "FOTO DE 2026"
      },
      {
@@ -398,6 +426,13 @@
       "sub": "O cacique Raoni morreu em 14 de dezembro de 2026",
       "fundo": "raoni_2006",
       "src": ""
+     },
+     {
+      "foto": "raoni_2023",
+      "leg": "FOTO DE 2023"
+     },
+     {
+      "foto": "xingu_rio"
      }
     ]
    },
@@ -416,12 +451,12 @@
       "leg": "FOTO DE 2010"
      },
      {
-      "foto": "camara_2015",
+      "foto": "protesto_belomonte",
       "foco": [
-       0.12,
-       0.5
+       0.9,
+       0.4
       ],
-      "leg": "FOTO DE 2015"
+      "leg": "FOTO DE 2012"
      },
      {
       "foto": "raoni_megaron",
@@ -458,6 +493,10 @@
     "fotos": [
      {
       "foto": "raoni_2006",
+      "foco": [
+       0.2,
+       0.4
+      ],
       "leg": "FOTO DE 2006"
      },
      {
@@ -495,8 +534,8 @@
     "post": 0.2,
     "fotos": [
      {
-      "foto": "kayapo_2005",
-      "leg": "FOTO DE 2005"
+      "foto": "raoni_2016",
+      "leg": "FOTO DE 2016"
      },
      {
       "foto": "senado_2019b",
@@ -505,6 +544,10 @@
      {
       "foto": "raoni_2011",
       "leg": "FOTO DE 2011"
+     },
+     {
+      "foto": "raoni_close",
+      "leg": "FOTO DE 2023"
      }
     ]
    },
@@ -537,12 +580,12 @@
       "leg": "FOTO DE 2010"
      },
      {
-      "foto": "camara_2015",
+      "foto": "protesto_belomonte",
       "foco": [
-       0.12,
-       0.5
+       0.9,
+       0.4
       ],
-      "leg": "FOTO DE 2015"
+      "leg": "FOTO DE 2012"
      },
      {
       "foto": "raoni_megaron",
@@ -578,18 +621,24 @@
     "pre": 0.05,
     "post": 0.2,
     "fotos": [
+     "raoni_sting",
      {
       "foto": "raoni_sting",
       "foco": [
-       0.5,
+       0.02,
        0.3
       ],
       "leg": "FOTO DE 1989"
      },
      {
-      "foto": "paris_2010",
-      "leg": "FOTO DE 2010"
-     }
+      "foto": "raoni_sting",
+      "foco": [
+       0.93,
+       0.3
+      ],
+      "leg": "FOTO DE 1989"
+     },
+     "raoni_sting"
     ]
    },
    {
@@ -632,9 +681,14 @@
     "pre": 0.1,
     "post": 0.2,
     "fotos": [
+     "raoni_sting",
      {
-      "foto": "paris_2010",
-      "leg": "FOTO DE 2010"
+      "foto": "raoni_2011",
+      "leg": "FOTO DE 2011"
+     },
+     {
+      "foto": "raoni_2013",
+      "leg": "FOTO DE 2013"
      },
      {
       "tipo": "fato",
@@ -645,8 +699,7 @@
       "src": ""
      },
      {
-      "foto": "raoni_2006",
-      "leg": "FOTO DE 2006"
+      "foto": "xingu_rio"
      }
     ]
    },
@@ -665,12 +718,12 @@
       "leg": "FOTO DE 2010"
      },
      {
-      "foto": "camara_2015",
+      "foto": "protesto_belomonte",
       "foco": [
-       0.12,
-       0.5
+       0.9,
+       0.4
       ],
-      "leg": "FOTO DE 2015"
+      "leg": "FOTO DE 2012"
      },
      {
       "foto": "raoni_megaron",

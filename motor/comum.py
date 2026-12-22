@@ -47,6 +47,22 @@ def work_dir(slug):
     return os.path.join(os.path.dirname(w), slug) if slug.startswith(b + '-') else os.path.join(w, slug)
 
 
+def nvenc():
+    """True se a placa de video grava H.264 (NVIDIA NVENC). Testa uma vez por processo. POPDOCS_GPU=0 desliga."""
+    global _NV
+    if _NV is None:
+        _NV = os.environ.get('POPDOCS_GPU') != '0' and subprocess.run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-f', 'lavfi', '-i', 'color=black:s=256x256:d=0.2', '-c:v', 'h264_nvenc', '-f', 'null', '-'],
+                                                                     capture_output=True).returncode == 0
+    return _NV
+_NV = None
+
+
+def h264(crf, preset, cq):
+    """Opcoes de gravacao: placa de video quando tem (cq), senao processador (crf e preset)."""
+    if nvenc(): return ['-c:v', 'h264_nvenc', '-preset', 'p7', '-tune', 'hq', '-rc', 'vbr', '-cq', str(cq), '-b:v', '0', '-spatial-aq', '1', '-temporal-aq', '1', '-bf', '3', '-profile:v', 'high']
+    return ['-c:v', 'libx264', '-preset', preset, '-crf', str(crf)]
+
+
 def voz(cfg):
     """(voice_id, modelo, ajustes) da ElevenLabs definidos no video.json."""
     return cfg.get('voice_id'), cfg.get('voice_model', MODELO_PADRAO), cfg.get('voice_settings', VOZ_PADRAO)

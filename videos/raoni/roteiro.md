@@ -1,6 +1,6 @@
 # Roteiro: Cacique Raoni, a última terra
 
-Longo: 50 cenas, 6850 caracteres, cerca de 9 minutos. Shorts: 5, 2343 caracteres de voz nova.
+Longo: 50 cenas, 6846 caracteres, cerca de 9 minutos. Shorts: 5, 2343 caracteres de voz nova.
 
 **1.** O cacique Raoni ajudou a proteger uma área de floresta maior que o estado do Rio de Janeiro. Mas a terra onde ele nasceu, e onde o pai dele está enterrado, ficou do lado de fora do mapa.  
 **2.** Ele cobrou essa terra por mais de quarenta anos. O governo só reconheceu os limites dela em 19 de novembro de 2026. Vinte e cinco dias depois, o cacique Raoni morreu.  
@@ -32,7 +32,7 @@ Longo: 50 cenas, 6850 caracteres, cerca de 9 minutos. Shorts: 5, 2343 caracteres
 
 **23.** O cacique Raoni já era conhecido lá fora. Um documentário com o nome dele, narrado em inglês pelo ator Marlon Brando, tinha concorrido ao Oscar em 1979. Em 1987, o cantor inglês Sting foi ao Xingu e conheceu o cacique.  
 **24.** Dois anos depois, os dois saíram em viagem pelo mundo. Foram pelo menos treze países. Eles buscavam dinheiro e apoio para demarcar uma terra Kayapó chamada Menkragnoti.  
-**25.** Em Paris, o presidente François Mitterrand recebeu o cacique Raoni no palácio. Nas ruas, as mulheres vinham abraçar o cacique e o cumprimentavam pelo trabalho. Fiquei meio esquecido, brincou Sting.  
+**25.** Em Paris, o presidente François Mitterrand recebeu o cacique Raoni no palácio. Nas ruas, as pessoas vinham abraçar o cacique e parabenizá-lo pelo trabalho. Fiquei meio esquecido, brincou Sting.  
 **26.** No Brasil, a luta também era no Congresso. O cacique Raoni foi uma das vozes indígenas de destaque na Constituinte. A Constituição de 1988 reconheceu o direito desses povos às terras que tradicionalmente ocupam.  
 **27.** Em 1989, em Altamira, no Pará, ele ajudou a organizar um encontro contra uma hidrelétrica no Xingu. O projeto parou por duas décadas. Depois voltou, com outro nome: Belo Monte.  
 **28.** E em agosto de 1993 veio a assinatura final da Menkragnoti. Quatro milhões e novecentos mil hectares. A terra onde o cacique Raoni nasceu continuava de fora.  

@@ -30,7 +30,7 @@ import os, re, subprocess, sys, html, shutil
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from comum import ENV, jload, jsave, chave_narracao, achar_narracao  # noqa: E402
+from comum import ENV, h264, jload, jsave, chave_narracao, achar_narracao  # noqa: E402
 KICKER = 'POPDOCSBRASIL · DOSSIÊ'
 LIMITE = 60.0   # Shorts do YouTube: até 60 s para entrar no feed com segurança
 
@@ -181,7 +181,7 @@ def vertical(D, teste=False):
     fc += f";[0:a]apad=pad_dur={END}[au]"
     out = os.path.join(E, 'saidas', 'shorts', f'{slug}{SUF}-vertical.mp4'); os.makedirs(os.path.dirname(out), exist_ok=True)
     run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', *ins, '-filter_complex', fc, '-map', '[v]', '-map', '[au]', '-t', f'{dur + END:.2f}',
-         '-r', '30', '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out])
+         '-r', '30', *h264(20, 'medium', 20), '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out])
     total = dur + END
     print(f'  Short vertical: {out} ({total:.1f}s{", passa de 60 s: encurte o texto" if total > LIMITE + 0.05 else ""})', flush=True)
     return out
@@ -201,7 +201,11 @@ def fazer(E, nomes=(), teste=False):
         D = montar(E, sh); x = info.get(sh['nome'], {})
         if not teste and x.get('pendentes'):
             print(f'  voz a gerar: {x["pendentes"]} caracteres', flush=True)
-        try: run([sys.executable, '-X', 'utf8', os.path.join(HERE, 'motor.py'), D, *(['--teste'] if teste else []), 'tts', 'plan', 'shots', 'clips', 'trans', 'mix', 'srt'], cwd=HERE)
+        passos = ['tts', 'plan', 'shots', 'clips', 'trans', 'mix', 'srt']
+        if sh.get('estilo') == 'dinamico':   # it draws its own picture: the 16:9 scenes are only rendered if a part asks for a "card"
+            import dinamico
+            if not dinamico.usa_card(sh, jload(os.path.join(E, 'scenes.json'))): passos = ['tts', 'plan', 'som', 'srt']
+        try: run([sys.executable, '-X', 'utf8', os.path.join(HERE, 'motor.py'), D, *(['--teste'] if teste else []), *passos], cwd=HERE)
         except subprocess.CalledProcessError:
             if not teste and x.get('pendentes'):
                 sys.exit('  ! Não consegui gerar a narração nova (este computador não tem a chave da ElevenLabs?). '
@@ -209,5 +213,5 @@ def fazer(E, nomes=(), teste=False):
             raise
         print('== vertical', flush=True)
         if sh.get('estilo') == 'dinamico':
-            import dinamico; dinamico.fazer(D, teste)
+            dinamico.fazer(D, teste)
         else: vertical(D, teste)

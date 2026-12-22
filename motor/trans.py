@@ -138,6 +138,7 @@ def T(k,A,B,p,g,ov=None,P=None):
         return o
     raise ValueError(k)
 def edges(i):
+    if all(os.path.exists(e) and os.path.getmtime(e)>=os.path.getmtime(f'{IN}/{i:02d}.mp4')-120 for e in (f'edges/{i:02d}_first.png',f'edges/{i:02d}_last.png')): return i   # clips.py already wrote them
     cap=cv2.VideoCapture(f'{IN}/{i:02d}.mp4'); ok,first=cap.read(); last=first
     while True:
         ok,f=cap.read()
@@ -147,6 +148,8 @@ def edges(i):
 def ld(p):
     o=cv2.imread(p,cv2.IMREAD_UNCHANGED).astype(np.float32)
     return np.ascontiguousarray(o[:,:,:3]),np.ascontiguousarray(o[:,:,3:4]/255.0)
+def sub_(p):
+    o=cv2.imread(p,cv2.IMREAD_UNCHANGED); return np.ascontiguousarray(o[:,:,:3]),np.ascontiguousarray(o[:,:,3].astype(np.float32)/255)
 def job(i):
     p=P[i]; N=fr[i+1]-fr[i]
     hp=half(i-1) if i>0 else 0; hn=half(i) if i<len(S)-1 else 0
@@ -157,31 +160,31 @@ def job(i):
         return (o[:,:,:3],o[:,:,3:4]/255.0) if o.shape[2]==4 else (o,np.ones((H,W,1),np.float32))
     Al=cv2.imread(f'edges/{i-1:02d}_last.png').astype(np.float32) if i>0 else None
     Bf=cv2.imread(f'edges/{i+1:02d}_first.png').astype(np.float32) if i<len(S)-1 else None
-    subs=[] if os.environ.get('POPDOCS_LEGENDAS')=='0' else [(a,b,ld(f'subs/{i:02d}_{m}.png')) for m,(a,b,_) in enumerate(p['subs'])]
+    subs=[] if os.environ.get('POPDOCS_LEGENDAS')=='0' else [(a,b,sub_(f'subs/{i:02d}_{m}.png')) for m,(a,b,_) in enumerate(p['subs'])]
     cap=cv2.VideoCapture(f'{IN}/{i:02d}.mp4')
     pr=subprocess.Popen(['ffmpeg','-loglevel','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-',
-        '-c:v','libx264','-preset','slow','-crf','15','-pix_fmt','yuv420p',f'{OUT}/{i:02d}.mp4'],stdin=subprocess.PIPE)   # compressão final do vídeo (o mix só copia): mais qualidade para o YouTube recomprimir
+        *(['-c:v','h264_nvenc','-preset','p7','-tune','hq','-rc','vbr','-cq','17','-b:v','0','-spatial-aq','1','-temporal-aq','1','-bf','3','-profile:v','high'] if os.environ.get('POPDOCS_NVENC')=='1' else ['-c:v','libx264','-preset','slow','-crf','15']),'-pix_fmt','yuv420p',f'{OUT}/{i:02d}.mp4'],stdin=subprocess.PIPE)   # compressão final do vídeo (o mix só copia): mais qualidade para o YouTube recomprimir
     last=None
     for l in range(N):
         ok,f=cap.read()
         if not ok: f=last
-        last=f; fr_=f.astype(np.float32); g=fr[i]+l
-        if l<hp: fr_=T(kind(i-1),Al,fr_,(hp+l+0.5)/(2*hp),g,ovf(i-1,hp+l),params(i-1))
-        elif l>=N-hn: fr_=T(kind(i),fr_,Bf,(l-(N-hn)+0.5)/(2*hn),g,ovf(i,l-(N-hn)),params(i))
+        last=f; g=fr[i]+l; out=f   # most frames have no transition: they stay in 8 bits, which is much faster
+        if l<hp: out=np.clip(T(kind(i-1),Al,f.astype(np.float32),(hp+l+0.5)/(2*hp),g,ovf(i-1,hp+l),params(i-1)),0,255).astype(np.uint8)
+        elif l>=N-hn: out=np.clip(T(kind(i),f.astype(np.float32),Bf,(l-(N-hn)+0.5)/(2*hn),g,ovf(i,l-(N-hn)),params(i)),0,255).astype(np.uint8)
         t=l/FPS
         for a_,b_,(sr,sa) in subs:
             if a_-0.1<=t<=b_+0.1:
-                w=min(1,(t-(a_-0.1))/0.12,((b_+0.1)-t)/0.12)
-                fr_[780:]=fr_[780:]*(1-sa*w)+sr*(sa*w)
-        if i==0: fr_*=min(1,(l+1)/(0.5*FPS))
-        if i==len(S)-1: fr_*=min(1,(N-l)/(1.5*FPS))
-        pr.stdin.write(np.clip(fr_,0,255).astype(np.uint8).tobytes())
+                w=np.float32(min(1,(t-(a_-0.1))/0.12,((b_+0.1)-t)/0.12)); out[780:]=cv2.blendLinear(out[780:],sr,1-sa*w,sa*w)
+        if i==0: out=cv2.convertScaleAbs(out,alpha=min(1,(l+1)/(0.5*FPS)))
+        if i==len(S)-1: out=cv2.convertScaleAbs(out,alpha=min(1,(N-l)/(1.5*FPS)))
+        pr.stdin.write(np.ascontiguousarray(out).data)
     pr.stdin.close(); pr.wait(); return i
 if __name__=='__main__':
     only=[int(x) for x in sys.argv[1:] if x!='--edges']
-    with Pool(4) as pl:
+    cv2.setNumThreads(1)
+    with Pool(min(6,os.cpu_count() or 4),initializer=cv2.setNumThreads,initargs=(1,)) as pl:
         need=sorted({j for i in (only or range(len(S))) for j in (i-1,i,i+1) if 0<=j<len(S)}) if '--edges' in sys.argv else []
         list(pl.imap_unordered(edges,need))
-        for i in pl.imap_unordered(job,only or range(len(S))): print(i,end=' ',flush=True)
+        for i in pl.imap_unordered(job,sorted(only or range(len(S)),key=lambda i:fr[i]-fr[i+1])): print(i,end=' ',flush=True)
     open(f'{OUT}/list.txt','w').write(''.join(f"file '{i:02d}.mp4'\n" for i in range(len(S))))
     print()

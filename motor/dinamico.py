@@ -23,7 +23,7 @@ from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 from PIL import Image, ImageFilter, ImageOps
 
-from comum import jload, jsave, work_dir, ENV, H as hsh
+from comum import jload, jsave, work_dir, h264, ENV, H as hsh
 from clips import find_bg, still
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -165,14 +165,25 @@ class Imagens:
         return im.resize((W, H), Image.BILINEAR, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
 
 
+def fotos_da_parte(c, s):
+    """Imagens de uma parte: as do shorts.json ou, sem elas, o quadro da cena e a foto de fundo dela."""
+    if c.get('fotos'): return c['fotos']
+    if s.get('t') == 'photo': return [s['bg']]
+    return ['card', s['bg']] if s.get('bg') and s.get('t') != 'title' else ['card']
+
+
+def usa_card(sh, S):
+    """True se alguma parte mostra o quadro 16:9 da cena. Se não, o motor só precisa fazer o som (bem mais rápido)."""
+    return any('card' in [x for x in fotos_da_parte(c, S[c['cena'] - 1]) if isinstance(x, str)] for c in sh['cenas'])
+
+
 def plano_cortes(sh, P, S, pal, alvo):
     """Lista de cortes {t0, t1, img, t_card, z, pan}: cada parte do Short é dividida em cortes de ~alvo s,
     com a troca encostada no início da palavra mais próxima."""
     inicios = [p[0] for p in pal]; cortes = []
     for i, (c, p) in enumerate(zip(sh['cenas'], P)):
         s = S[c['cena'] - 1]; a, d = p['start'], p['dur']
-        fotos = c.get('fotos') or (['card', s['bg']] if s.get('bg') and s.get('t') not in ('photo', 'title') else ['card'])
-        if s.get('t') == 'photo' and not c.get('fotos'): fotos = [s['bg']]
+        fotos = fotos_da_parte(c, s)
         k = len(c['fotos']) if c.get('fotos') else max(1, round(d / alvo)); ts = [a + d * j / k for j in range(k)]
         ts = [ts[0]] + [min(inicios, key=lambda x: abs(x - t)) if inicios and abs(min(inicios, key=lambda x: abs(x - t)) - t) < 0.5 else t for t in ts[1:]]
         for j, t in enumerate(ts):
@@ -239,6 +250,8 @@ def fazer(D, teste=False):
     SUF = '-TESTE' if teste else ''; src = f'{D}/saidas/{slug}{SUF}.mp4'; WK = work_dir(slug) + ('-teste' if teste else '')
     # tempos desta renderização (teste ou final): a cópia em previas/ guarda os da voz final depois que ela existe
     S = jload(os.path.join(E, 'scenes.json')); P = jload(os.path.join(WK, 'plan.json')) or jload(os.path.join(D, 'previas', 'plan.json'))
+    som = f'{D}/saidas/{slug}{SUF}-som.m4a'
+    if not usa_card(sh, S) and os.path.exists(som): src = som
     WD = os.path.join(D, 'dinamico'); os.makedirs(WD, exist_ok=True)
     dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src], capture_output=True, text=True).stdout)
     FIM = float(os.environ.get('FIM', 3.5));   # cartão final depois da narração (o Filipe aceita passar um pouco de 60 s, 20/12/2026)
@@ -258,7 +271,7 @@ def fazer(D, teste=False):
                 k = (up, cor, gig)
                 if k not in idx:
                     idx[k] = os.path.join(WD, f'w{len(idx):03d}.png')
-                    lista.append(dict(w=1080, h=440 if gig else 170, out=idx[k], html=html_palavra(up, cor, 260 if gig else 112)))
+                    lista.append(dict(w=1080, h=440 if gig else 170, out=idx[k], html=html_palavra(up, cor, min(260, 1900 // max(1, len(up))) if gig else 112)))
     NOTA = (f'<div style="font-family:IBM Plex Mono,monospace;font-size:26px;line-height:1.4;margin-top:60px;opacity:.85">{html.escape(ep["nota"])}</div>') if ep.get('nota') else ''
     lista += [dict(w=1080, h=110, out=os.path.join(WD, 'tag.png'), html=BASE + '<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;'
                    f'font-weight:700;font-size:42px;letter-spacing:4px;text-shadow:0 2px 10px #000">{html.escape(ep["titulo"])}</div>'),
@@ -325,7 +338,7 @@ def fazer(D, teste=False):
     out = os.path.join(E, 'saidas', 'shorts', f'{slug}{SUF}-vertical.mp4'); os.makedirs(os.path.dirname(out), exist_ok=True)
     ff = subprocess.Popen(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                            '-i', src, '-filter_complex', f'[1:a]apad=pad_dur={FIM}[au]', '-map', '0:v', '-map', '[au]', '-t', f'{TOTAL:.2f}',
-                           '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out],
+                           *h264(18, 'medium', 22), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out],
                           stdin=subprocess.PIPE)
     for c in cortes: imgs.base(c)   # carrega tudo antes: os quadros são desenhados em paralelo
     t0s = [c['t0'] for c in cortes]
