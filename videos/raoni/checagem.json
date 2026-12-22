@@ -1,0 +1,1754 @@
+[
+ {
+  "frase": "O cacique Raoni ajudou a proteger uma área de floresta maior que o estado do Rio de Janeiro.",
+  "situacao": "Confirmado",
+  "fonte": "Decreto de 19/8/1993; Wikipédia, Rio de Janeiro (estado); Correio do Brasil (18/12/2026)",
+  "links": [
+   "https://www.meuvademecumonline.com.br/legislacao/decretosnn/7792/pagina_1/23/decreto-de19-8-1993/",
+   "https://pt.wikipedia.org/wiki/Rio_de_Janeiro_(estado)",
+   "https://correiodobrasil.com.br/a/raoni-legado-resistencia-povos-indigenas"
+  ],
+  "trecho": "D93: \"superfície de 4.914.254,8206 ha\". RJ: cerca de 43,7 mil km². CDB: \"Sting também ajudou Raoni a se encontrar com José Sarney [...] que se comprometeu com a criação e demarcação da Terra Indígena Menkragnoti\".",
+  "obs": "Conta: 4.914.254 ha = 49.142 km². A área tem floresta e trechos de cerrado. (cena 1)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Mas a terra onde ele nasceu, e onde o pai dele está enterrado, ficou do lado de fora do mapa.",
+  "situacao": "Confirmado",
+  "fonte": "Open Magazine (15/12/2026); O Liberal (14/12/2026)",
+  "links": [
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave",
+   "https://www.oliberal.com/variedades/lula-assinou-demarcacao-de-terra-indigena-onde-raoni-cresceu-semanas-antes-da-morte-do-cacique-1.1204370"
+  ],
+  "trecho": "OPEN: \"When Capoto/Jarina was regularised in the 1990s [...] Kapôt Nhĩnore was left outside its boundaries\". LIB: \"Em um deles, está sepultado Bepangati, pai do cacique Raoni.\"",
+  "obs": "\"Fora do mapa\" = fora dos limites demarcados. (cena 1)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Ele cobrou essa terra por mais de quarenta anos.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "O Liberal (14/12/2026)",
+  "links": [
+   "https://www.oliberal.com/variedades/lula-assinou-demarcacao-de-terra-indigena-onde-raoni-cresceu-semanas-antes-da-morte-do-cacique-1.1204370#:~:text=por%20mais%20de%20quatro%20d%C3%A9cadas"
+  ],
+  "trecho": "LIB: \"cuja demarcação ele reivindicou por mais de quatro décadas\".",
+  "obs": "(cena 2)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O governo só reconheceu os limites dela em 19 de novembro de 2026.",
+  "situacao": "Confirmado",
+  "fonte": "Agência Gov (19/11/2026)",
+  "links": [
+   "https://agenciagov.ebc.com.br/noticias/202611/lula-assina-portaria-declaratoria-da-terra-indigena-kapot-nhinore-territorio-do-cacique-raoni#:~:text=assinou%2C%20nesta%20quinta-feira%20%2819%2F11%29"
+  ],
+  "trecho": "GOV: \"assinou, nesta quinta-feira (19/11), em Peixoto de Azevedo (MT), a portaria declaratória da Terra Indígena Kapôt Nhĩnore\".",
+  "obs": "(cena 2)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Vinte e cinco dias depois, o cacique Raoni morreu.",
+  "situacao": "Confirmado",
+  "fonte": "Open Magazine (15/12/2026); Jovem Pan (16/12/2026)",
+  "links": [
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave#:~:text=Raoni%20lived%20another%2025%20days",
+   "https://jovempan.com.br/brasil/cacique-raoni-e-enterrado-apos-dois-dias-de-homenagens/"
+  ],
+  "trecho": "OPEN: \"Raoni lived another 25 days.\" JP: morte em 14/12/2026, às 13h52.",
+  "obs": "(cena 2)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Este é o dossiê do cacique Raoni, que levou a Amazônia para o mundo e pediu, até o fim, a terra onde nasceu.",
+  "situacao": "Interpretação",
+  "fonte": "NPR / OPB (15/12/2026); Open Magazine (15/12/2026)",
+  "links": [
+   "https://www.opb.org/article/2026/12/15/brazil-s-chief-raoni-global-voice-for-the-amazon-dies-at-94/",
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave"
+  ],
+  "trecho": "NPR: \"took the fight for the Amazon global\". OPEN: \"He needed it demarcated before he went, he said\".",
+  "obs": "Resumo do roteiro. (cena 3)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "De onde veio o cacique Raoni?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 5)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O cacique Raoni não tinha certeza do ano em que nasceu.",
+  "situacao": "Confirmado",
+  "fonte": "Revista Bula (12/2026)",
+  "links": [
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/#:~:text=Raoni%20n%C3%A3o%20tinha%20certeza%20do%20ano%20em%20que%20nasceu"
+  ],
+  "trecho": "BULA: \"Raoni não tinha certeza do ano em que nasceu.\"",
+  "obs": "(cena 6)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Os documentos dizem 1932, mas é uma estimativa.",
+  "situacao": "Confirmado",
+  "fonte": "Revista Bula (12/2026)",
+  "links": [
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/#:~:text=%C3%A9%20uma%20estimativa"
+  ],
+  "trecho": "BULA: \"A data de nascimento que consta dos documentos, 20 de agosto de 1932, é uma estimativa.\"",
+  "obs": "(cena 6)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "A biografia mais recente calcula 1937.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Agência Pública, Spensy Pimentel (12/2026)",
+  "links": [
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/#:~:text=tenha%20nascido%20em%201937"
+  ],
+  "trecho": "PUB: \"estimou-se, mais recentemente, que o líder kayapó tenha nascido em 1937\".",
+  "obs": "(cena 6)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Mas ele sabia a história do dia.",
+  "situacao": "Confirmado",
+  "fonte": "Revista Bula (12/2026); Memórias do Cacique, trecho (Companhia das Letras, 2025)",
+  "links": [
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/",
+   "https://www.companhiadasletras.com.br/blogDaCompanhia/Post/6971/as-memorias-do-cacique-raoni-leia-trecho-inedito"
+  ],
+  "trecho": "BULA: \"Sabia, porém, que foi quando chegou à aldeia o homem que viria a ser seu sogro.\"",
+  "obs": "(cena 7)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Nas memórias, o cacique Raoni conta que nasceu quando dois grupos do seu povo, que eram inimigos, combinaram de viver sem guerra.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Memórias do Cacique, trecho (Companhia das Letras, 2025); Revista Bula (12/2026)",
+  "links": [
+   "https://www.companhiadasletras.com.br/blogDaCompanhia/Post/6971/as-memorias-do-cacique-raoni-leia-trecho-inedito#:~:text=Nasci%20num%20momento%20de%20uni%C3%A3o",
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/"
+  ],
+  "trecho": "MEM: \"Nasci num momento de união entre dois grupos Mẽbêngôkre\"; \"Vamos evitar a guerra\". BULA: \"Dois grupos [...] que até então se hostilizavam, passariam a viver juntos.\"",
+  "obs": "(cena 7)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "A aldeia ficava em cima de um morro, e de longe dava para ver os caminhos das roças.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Memórias do Cacique, trecho (Companhia das Letras, 2025)",
+  "links": [
+   "https://www.companhiadasletras.com.br/blogDaCompanhia/Post/6971/as-memorias-do-cacique-raoni-leia-trecho-inedito#:~:text=Essa%20aldeia%20ficava%20em%20cima%20de%20um%20morro"
+  ],
+  "trecho": "MEM: \"Essa aldeia ficava em cima de um morro e de longe dava para ver os caminhos que levavam às roças\".",
+  "obs": "(cena 8)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O nome dela quer dizer serra dos caminhos brancos.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Memórias do Cacique, trecho (Companhia das Letras, 2025)",
+  "links": [
+   "https://www.companhiadasletras.com.br/blogDaCompanhia/Post/6971/as-memorias-do-cacique-raoni-leia-trecho-inedito#:~:text=serra%20dos%20caminhos%20brancos"
+  ],
+  "trecho": "MEM: \"Krãjmopryjakare, serra dos caminhos brancos\".",
+  "obs": "(cena 8)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Na língua dele, ele se chamava Ropni.",
+  "situacao": "Confirmado",
+  "fonte": "Revista Bula (12/2026)",
+  "links": [
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/#:~:text=chamava-se%20Ropni"
+  ],
+  "trecho": "BULA: \"Na língua de sua família, chamava-se Ropni. Em português, virou Raoni.\"",
+  "obs": "(cena 9)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O povo se chama Mebengôkre, e o Brasil conhece como Kayapó.",
+  "situacao": "Confirmado",
+  "fonte": "Revista Bula (12/2026); Agência Pública, Spensy Pimentel (12/2026)",
+  "links": [
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/",
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/"
+  ],
+  "trecho": "PUB: \"os Kayapó, que se autodenominam Mẽbêngôkre\".",
+  "obs": "(cena 9)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O disco de madeira no lábio é o botoque.",
+  "situacao": "Confirmado",
+  "fonte": "Folha de Pernambuco (14/12/2026); NeoFeed (12/2026)",
+  "links": [
+   "https://folhape.com.br/noticias/cacique-raoni-deixa-legado-de-luta-pelos-povos-indigenas/529666",
+   "https://neofeed.com.br/insiders/memoria-raoni-o-cacique-que-abriu-caminhos-entre-dois-mundos/"
+  ],
+  "trecho": "NEO: \"Nos meninos, o lábio inferior é perfurado ainda cedo e recebe o primeiro disco\". FPE: \"Aos 15 anos passou a usar o disco labial\".",
+  "obs": "As fontes divergem sobre a idade em que ele começou; por isso a narração não diz a idade. (cena 10)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Ele tem a ver com a palavra: é ligado à fala de quem lidera.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "NeoFeed (12/2026)",
+  "links": [
+   "https://neofeed.com.br/insiders/memoria-raoni-o-cacique-que-abriu-caminhos-entre-dois-mundos/#:~:text=Est%C3%A1%20ligado%20%C3%A0%20orat%C3%B3ria%20de%20um%20chefe"
+  ],
+  "trecho": "NEO: \"Está ligado à oratória de um chefe\".",
+  "obs": "(cena 10)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Em 1954, o grupo do cacique Raoni fez contato com os irmãos Villas-Bôas, sertanistas que trabalhavam para o governo.",
+  "situacao": "Confirmado",
+  "fonte": "Open Magazine (15/12/2026); Folha de Pernambuco (14/12/2026)",
+  "links": [
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave",
+   "https://folhape.com.br/noticias/cacique-raoni-deixa-legado-de-luta-pelos-povos-indigenas/529666"
+  ],
+  "trecho": "OPEN: \"In 1954, according to Instituto Raoni, the Mẽtyktire established lasting contact with the Villas-Bôas brothers\". FPE: \"que percorriam a região a serviço do governo brasileiro\".",
+  "obs": "(cena 11)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Foi com eles que o cacique Raoni aprendeu português.",
+  "situacao": "Confirmado",
+  "fonte": "Jovem Pan (16/12/2026); National Geographic Brasil (2019)",
+  "links": [
+   "https://jovempan.com.br/brasil/cacique-raoni-e-enterrado-apos-dois-dias-de-homenagens/#:~:text=com%20quem%20aprendeu%20portugu%C3%AAs",
+   "https://www.nationalgeographicbrasil.com/meio-ambiente/2019/10/quem-e-raoni-metuktire-caiapo-apontado-como-candidato-ao-nobel-da-paz"
+  ],
+  "trecho": "JP: \"por meio dos irmãos Villas Bôas, com quem aprendeu português\".",
+  "obs": "(cena 11)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O cacique Raoni contava uma cena desse começo.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Open Magazine (15/12/2026)",
+  "links": [
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave"
+  ],
+  "trecho": "OPEN: \"Ask Raoni about his first encounters [...] and he would take you back to a fire that wouldn’t start.\"",
+  "obs": "(cena 12)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Alguém pediu lenha numa língua que ele nunca tinha ouvido.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Open Magazine (15/12/2026)",
+  "links": [
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave#:~:text=The%20instruction%20came%20in%20a%20language%20he%20had%20never%20heard"
+  ],
+  "trecho": "OPEN: \"Someone wanted him to fetch firewood. The instruction came in a language he had never heard.\"",
+  "obs": "(cena 12)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Orlando Villas-Bôas pegou um pedaço de madeira e disse o nome.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Open Magazine (15/12/2026)",
+  "links": [
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave#:~:text=picked%20up%20a%20small%20piece%20of%20wood"
+  ],
+  "trecho": "OPEN: \"Orlando Villas-Bôas walked over, picked up a small piece of wood lying nearby and said its name.\"",
+  "obs": "(cena 12)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "E o cacique Raoni entendeu.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Open Magazine (15/12/2026)",
+  "links": [
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave#:~:text=Now%20Raoni%20understood"
+  ],
+  "trecho": "OPEN: \"Now Raoni understood. He fetched the wood.\"",
+  "obs": "(cena 12)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Mas o contato também trouxe doença.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Open Magazine (15/12/2026)",
+  "links": [
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave#:~:text=Raoni%20remembered%20what%20contact%20did%20to%20families"
+  ],
+  "trecho": "OPEN: \"Raoni remembered what contact did to families. People fell ill. Many died.\"",
+  "obs": "(cena 13)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O cacique Raoni lembrava que muita gente morreu.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Open Magazine (15/12/2026)",
+  "links": [
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave"
+  ],
+  "trecho": "OPEN: \"People fell ill. Many died.\"",
+  "obs": "(cena 13)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Entre os anos 50 e 60, famílias foram deixando a terra onde ele nasceu.",
+  "situacao": "Confirmado",
+  "fonte": "Open Magazine (15/12/2026); Agência Gov (19/11/2026)",
+  "links": [
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave",
+   "https://agenciagov.ebc.com.br/noticias/202611/lula-assina-portaria-declaratoria-da-terra-indigena-kapot-nhinore-territorio-do-cacique-raoni"
+  ],
+  "trecho": "OPEN: \"Through the 1950s and 1960s, families accepted an offer from the Villas-Bôas brothers to move to villages farther south\". GOV: \"Nos anos 1950, o avanço das frentes colonizadoras [...] provocou a retirada dos indígenas da região\".",
+  "obs": "(cena 13)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Umas buscavam remédio e proteção.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Open Magazine (15/12/2026)",
+  "links": [
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave#:~:text=drawn%20by%20medicine"
+  ],
+  "trecho": "OPEN: \"drawn by medicine, protection and tools, according to an investigation by [...] SUMAÚMA\".",
+  "obs": "(cena 13)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Uma sobrinha dele conta que a família fugiu depois que dois homens brancos mataram um tio.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Open Magazine (15/12/2026)",
+  "links": [
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave#:~:text=the%20killing%20of%20an%20uncle%20by%20two%20white%20men"
+  ],
+  "trecho": "OPEN: \"she traced their departure to the killing of an uncle by two white men\".",
+  "obs": "Depoimento de Kenã ao Greenpeace Brasil, citado pela Open Magazine. (cena 13)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Para trás ficaram oito cemitérios.",
+  "situacao": "Confirmado",
+  "fonte": "O Liberal (14/12/2026)",
+  "links": [
+   "https://www.oliberal.com/variedades/lula-assinou-demarcacao-de-terra-indigena-onde-raoni-cresceu-semanas-antes-da-morte-do-cacique-1.1204370#:~:text=oito%20cemit%C3%A9rios%20ind%C3%ADgenas"
+  ],
+  "trecho": "LIB: \"Ali também já foram identificados oito cemitérios indígenas.\"",
+  "obs": "(cena 14)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Num deles está o pai do cacique Raoni.",
+  "situacao": "Confirmado",
+  "fonte": "O Liberal (14/12/2026); Open Magazine (15/12/2026)",
+  "links": [
+   "https://www.oliberal.com/variedades/lula-assinou-demarcacao-de-terra-indigena-onde-raoni-cresceu-semanas-antes-da-morte-do-cacique-1.1204370",
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave"
+  ],
+  "trecho": "LIB: \"Em um deles, está sepultado Bepangati, pai do cacique Raoni.\"",
+  "obs": "NG, JP e Times Brasil chamam o pai de Umoro. A divergência aparece na tela. (cena 14)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Como se para uma estrada?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 15)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Em 1961, o governo criou o Parque do Xingu.",
+  "situacao": "Confirmado",
+  "fonte": "Revista Bula (12/2026); Agência Pública, Spensy Pimentel (12/2026)",
+  "links": [
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/#:~:text=Em%201961%2C%20o%20governo%20federal%20criou",
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/"
+  ],
+  "trecho": "BULA: \"Em 1961, o governo federal criou o Parque Nacional do Xingu.\"",
+  "obs": "(cena 16)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "No começo dos anos 70, a ditadura abriu uma estrada, a BR-080, que virou o limite norte do parque.",
+  "situacao": "Confirmado",
+  "fonte": "Revista Bula (12/2026); Agência Pública, Spensy Pimentel (12/2026); Instituto Moreira Salles, linha do tempo do Xingu",
+  "links": [
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/#:~:text=o%20limite%20norte%20do%20parque",
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/",
+   "https://ims.com.br/en/xingu-contact-qr-code-time-line-001/"
+  ],
+  "trecho": "BULA: \"Dez anos depois, um decreto do governo militar fez da rodovia BR-080 o limite norte do parque.\"",
+  "obs": "PUB fala em 1970, BULA em 1971; por isso \"começo dos anos 70\". (cena 16)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Parte da terra do grupo do cacique Raoni ficou do lado de fora.",
+  "situacao": "Confirmado",
+  "fonte": "Revista Bula (12/2026); Instituto Moreira Salles, linha do tempo do Xingu",
+  "links": [
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/#:~:text=ficou%20do%20lado%20de%20fora",
+   "https://ims.com.br/en/xingu-contact-qr-code-time-line-001/"
+  ],
+  "trecho": "BULA: \"Parte das terras dos Mẽtyktire ficou do lado de fora.\"",
+  "obs": "(cena 16)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Só que a estrada parava no rio Xingu, e para atravessar era preciso pegar uma balsa.",
+  "situacao": "Confirmado",
+  "fonte": "Revista Bula (12/2026); Open Magazine (15/12/2026)",
+  "links": [
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/#:~:text=dependia%20de%20uma%20balsa",
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave"
+  ],
+  "trecho": "BULA: \"Para atravessar o Xingu, quem vinha pela estrada dependia de uma balsa.\"",
+  "obs": "(cena 17)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Em 1984, o cacique Raoni e indígenas de vários povos tomaram a balsa.",
+  "situacao": "Confirmado",
+  "fonte": "Revista Bula (12/2026); Correio do Brasil (18/12/2026)",
+  "links": [
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/#:~:text=tomaram%20a%20balsa",
+   "https://correiodobrasil.com.br/a/raoni-legado-resistencia-povos-indigenas"
+  ],
+  "trecho": "BULA: \"indígenas de vários povos, sob a liderança de Raoni e Crumari, tomaram a balsa\".",
+  "obs": "CDB diz fevereiro; BULA e OPEN dizem março. A narração só diz o ano. (cena 17)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O trânsito parou, e funcionários da Funai ficaram retidos.",
+  "situacao": "Confirmado",
+  "fonte": "Revista Bula (12/2026); Correio do Brasil (18/12/2026)",
+  "links": [
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/#:~:text=retiveram%20funcion%C3%A1rios%20da%20Funai",
+   "https://correiodobrasil.com.br/a/raoni-legado-resistencia-povos-indigenas"
+  ],
+  "trecho": "BULA: \"interromperam o trânsito e retiveram funcionários da Funai\".",
+  "obs": "(cena 17)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O bloqueio durou cerca de quarenta dias, em plena ditadura.",
+  "situacao": "Confirmado",
+  "fonte": "Correio do Brasil (18/12/2026); Agência Pública, Spensy Pimentel (12/2026); Open Magazine (15/12/2026)",
+  "links": [
+   "https://correiodobrasil.com.br/a/raoni-legado-resistencia-povos-indigenas",
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/",
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave"
+  ],
+  "trecho": "CDB: \"O conflito durou cerca de 40 dias\". PUB: \"por 42 dias\". OPEN: \"Brazil was still under military rule.\"",
+  "obs": "(cena 18)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Ficou conhecido como a Guerra da Balsa.",
+  "situacao": "Confirmado",
+  "fonte": "Revista Bula (12/2026)",
+  "links": [
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/#:~:text=Guerra%20da%20Balsa"
+  ],
+  "trecho": "BULA: \"O episódio passou à história como a Guerra da Balsa.\"",
+  "obs": "(cena 18)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O acordo foi fechado em Brasília, no gabinete do ministro do Interior, Mário Andreazza.",
+  "situacao": "Confirmado",
+  "fonte": "Agência Pública, Spensy Pimentel (12/2026)",
+  "links": [
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/#:~:text=O%20acordo%20%C3%A9%20selado%20em%20Bras%C3%ADlia"
+  ],
+  "trecho": "PUB: \"O acordo é selado em Brasília no gabinete do ministro do Interior, Mário Andreazza.\"",
+  "obs": "(cena 19)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O cacique Raoni deu ao ministro uma borduna de presente.",
+  "situacao": "Confirmado",
+  "fonte": "Agência Pública, Spensy Pimentel (12/2026)",
+  "links": [
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/#:~:text=d%C3%A1-lhe%20de%20presente%20uma%20borduna"
+  ],
+  "trecho": "PUB: \"Ao final da reunião, Raoni dá-lhe de presente uma borduna e puxa-lhe a orelha esquerda.\"",
+  "obs": "(cena 19)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "E puxou a orelha dele.",
+  "situacao": "Confirmado",
+  "fonte": "Agência Pública, Spensy Pimentel (12/2026); NeoFeed (12/2026)",
+  "links": [
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/",
+   "https://neofeed.com.br/insiders/memoria-raoni-o-cacique-que-abriu-caminhos-entre-dois-mundos/"
+  ],
+  "trecho": "PUB: \"puxa-lhe a orelha esquerda\". NEO: \"puxou levemente a orelha do ministro na hora da fotografia oficial\".",
+  "obs": "(cena 19)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Aceito ser seu amigo, disse o cacique Raoni, mas você tem de ouvir índio.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "NeoFeed (12/2026)",
+  "links": [
+   "https://neofeed.com.br/insiders/memoria-raoni-o-cacique-que-abriu-caminhos-entre-dois-mundos/#:~:text=Aceito%20ser%20seu%20amigo"
+  ],
+  "trecho": "NEO: \"— Aceito ser seu amigo, mas você tem de ouvir índio.\"",
+  "obs": "(cena 20)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Em maio de 1984, um decreto reconheceu a área do Capoto.",
+  "situacao": "Confirmado",
+  "fonte": "Decreto 89.643, de 10/5/1984",
+  "links": [
+   "https://planalto.gov.br/ccivil_03/Atos/decretos/1984/D89643.html"
+  ],
+  "trecho": "D84: \"Declara de ocupação dos silvícolas área de terras, no município de Colider\"; decreto de 10/5/1984, \"ÁREA INDÍGENA CAPOTO\".",
+  "obs": "(cena 21)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "E os indígenas passaram a administrar a balsa.",
+  "situacao": "Confirmado",
+  "fonte": "Correio do Brasil (18/12/2026)",
+  "links": [
+   "https://correiodobrasil.com.br/a/raoni-legado-resistencia-povos-indigenas#:~:text=assumiram%20a%20administra%C3%A7%C3%A3o%20da%20balsa"
+  ],
+  "trecho": "CDB: \"os indígenas assumiram a administração da balsa, que passou a ajudar na renda das comunidades locais\".",
+  "obs": "(cena 21)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Mas a terra onde o cacique Raoni nasceu não entrou no acordo.",
+  "situacao": "Confirmado",
+  "fonte": "Correio do Brasil (18/12/2026)",
+  "links": [
+   "https://correiodobrasil.com.br/a/raoni-legado-resistencia-povos-indigenas#:~:text=A%20vit%C3%B3ria%20de%20Raoni%20ainda%20era%20incompleta"
+  ],
+  "trecho": "CDB: \"A vitória de Raoni ainda era incompleta, porque a Terra Indígena Kapôt Nhĩnore não estava inclusa na área reconhecida.\"",
+  "obs": "(cena 21)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O que um cantor de rock foi fazer no Xingu?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 22)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O cacique Raoni já era conhecido lá fora.",
+  "situacao": "Confirmado",
+  "fonte": "NPR / OPB (15/12/2026); Correio do Brasil (18/12/2026)",
+  "links": [
+   "https://www.opb.org/article/2026/12/15/brazil-s-chief-raoni-global-voice-for-the-amazon-dies-at-94/#:~:text=first%20gained%20international%20prominence",
+   "https://correiodobrasil.com.br/a/raoni-legado-resistencia-povos-indigenas"
+  ],
+  "trecho": "NPR: \"Raoni first gained international prominence through the 1978 documentary Raoni\".",
+  "obs": "(cena 23)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Um documentário com o nome dele, narrado em inglês pelo ator Marlon Brando, tinha concorrido ao Oscar em 1979.",
+  "situacao": "Confirmado",
+  "fonte": "Revista Bula (12/2026); NPR / OPB (15/12/2026)",
+  "links": [
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/#:~:text=Em%201979%2C%20o%20filme%20concorreu%20ao%20Oscar",
+   "https://www.opb.org/article/2026/12/15/brazil-s-chief-raoni-global-voice-for-the-amazon-dies-at-94/"
+  ],
+  "trecho": "BULA: \"Na versão americana, quem contava a história de Raoni era Marlon Brando. Em 1979, o filme concorreu ao Oscar de melhor documentário de longa-metragem.\"",
+  "obs": "(cena 23)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Em 1987, o cantor inglês Sting foi ao Xingu e conheceu o cacique.",
+  "situacao": "Confirmado",
+  "fonte": "NPR / OPB (15/12/2026); National Geographic Brasil (2019)",
+  "links": [
+   "https://www.opb.org/article/2026/12/15/brazil-s-chief-raoni-global-voice-for-the-amazon-dies-at-94/#:~:text=Sting%20met%20him%20during%20a%20visit",
+   "https://www.nationalgeographicbrasil.com/meio-ambiente/2019/10/quem-e-raoni-metuktire-caiapo-apontado-como-candidato-ao-nobel-da-paz"
+  ],
+  "trecho": "NPR: \"Sting met him during a visit to the Xingu Indigenous Park in 1987\".",
+  "obs": "FPE diz que o encontro foi em 1988, em São Paulo; a maioria das fontes diz 1987, no Xingu. (cena 23)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Dois anos depois, os dois saíram em viagem pelo mundo.",
+  "situacao": "Confirmado",
+  "fonte": "NPR / OPB (15/12/2026); Revista Bula (12/2026)",
+  "links": [
+   "https://www.opb.org/article/2026/12/15/brazil-s-chief-raoni-global-voice-for-the-amazon-dies-at-94/#:~:text=more%20than%20a%20dozen%20countries%20in%201989",
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/"
+  ],
+  "trecho": "NPR: \"a global campaign that took the pair to more than a dozen countries in 1989\".",
+  "obs": "(cena 24)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Foram pelo menos treze países.",
+  "situacao": "Confirmado",
+  "fonte": "Agência Pública, Spensy Pimentel (12/2026); Open Magazine (15/12/2026); National Geographic Brasil (2019)",
+  "links": [
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/",
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave",
+   "https://www.nationalgeographicbrasil.com/meio-ambiente/2019/10/quem-e-raoni-metuktire-caiapo-apontado-como-candidato-ao-nobel-da-paz"
+  ],
+  "trecho": "PUB: \"viaja por treze países\". OPEN: \"about 15 countries\". NG: \"turnê por 17 países\".",
+  "obs": "(cena 24)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Eles buscavam dinheiro e apoio para demarcar uma terra Kayapó chamada Menkragnoti.",
+  "situacao": "Confirmado",
+  "fonte": "Revista Bula (12/2026); Agência Pública, Spensy Pimentel (12/2026); Open Magazine (15/12/2026)",
+  "links": [
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/",
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/",
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave"
+  ],
+  "trecho": "BULA: \"viajavam pelo mundo para arrecadar dinheiro para a demarcação e a proteção de terras indígenas no Brasil\". PUB: \"pela demarcação de outra área para os Kayapó, a TI Mẽkrãgnõti\".",
+  "obs": "(cena 24)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Em Paris, o presidente François Mitterrand recebeu o cacique Raoni no palácio.",
+  "situacao": "Confirmado",
+  "fonte": "Revista Bula (12/2026); Open Magazine (15/12/2026)",
+  "links": [
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/#:~:text=havia%20recebido%20Raoni%20no%20Pal%C3%A1cio%20do%20Eliseu",
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave"
+  ],
+  "trecho": "BULA: \"Em abril, o presidente francês François Mitterrand havia recebido Raoni no Palácio do Eliseu.\"",
+  "obs": "(cena 25)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Nas ruas, as mulheres vinham abraçar o cacique e o cumprimentavam pelo trabalho.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Revista Bula (12/2026)",
+  "links": [
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/#:~:text=As%20mulheres%20se%20aproximavam%20do%20cacique"
+  ],
+  "trecho": "BULA: \"As mulheres se aproximavam do cacique, abraçavam-no e o cumprimentavam pelo trabalho.\"",
+  "obs": "(cena 25)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Fiquei meio esquecido, brincou Sting.",
+  "situacao": "Confirmado",
+  "fonte": "Revista Bula (12/2026)",
+  "links": [
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/#:~:text=Fiquei%20meio%20esquecido"
+  ],
+  "trecho": "BULA: \"“Fiquei meio esquecido”, brincou o cantor.\"",
+  "obs": "(cena 25)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "No Brasil, a luta também era no Congresso.",
+  "situacao": "Interpretação",
+  "fonte": "Agência Pública, Spensy Pimentel (12/2026); Revista Bula (12/2026)",
+  "links": [
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/",
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/"
+  ],
+  "trecho": "PUB: \"Raoni e outras lideranças kayapó foram vozes indígenas de destaque na luta pela inclusão dos direitos indígenas na nova Constituição.\"",
+  "obs": "(cena 26)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O cacique Raoni foi uma das vozes indígenas de destaque na Constituinte.",
+  "situacao": "Confirmado",
+  "fonte": "Agência Pública, Spensy Pimentel (12/2026)",
+  "links": [
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/#:~:text=vozes%20ind%C3%ADgenas%20de%20destaque"
+  ],
+  "trecho": "PUB: \"Raoni e outras lideranças kayapó foram vozes indígenas de destaque\".",
+  "obs": "(cena 26)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "A Constituição de 1988 reconheceu o direito desses povos às terras que tradicionalmente ocupam.",
+  "situacao": "Confirmado",
+  "fonte": "Constituição Federal, art. 231; Revista Bula (12/2026)",
+  "links": [
+   "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/"
+  ],
+  "trecho": "CF, art. 231: \"São reconhecidos aos índios [...] os direitos originários sobre as terras que tradicionalmente ocupam\".",
+  "obs": "(cena 26)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Em 1989, em Altamira, no Pará, ele ajudou a organizar um encontro contra uma hidrelétrica no Xingu.",
+  "situacao": "Confirmado",
+  "fonte": "Agência Pública, Spensy Pimentel (12/2026)",
+  "links": [
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/#:~:text=Raoni%20%C3%A9%20um%20dos%20articuladores"
+  ],
+  "trecho": "PUB: \"Raoni é um dos articuladores do I Encontro dos Povos Indígenas do Xingu, em Altamira (PA)\".",
+  "obs": "(cena 27)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O projeto parou por duas décadas.",
+  "situacao": "Confirmado",
+  "fonte": "NeoFeed (12/2026); Agência Pública, Spensy Pimentel (12/2026)",
+  "links": [
+   "https://neofeed.com.br/insiders/memoria-raoni-o-cacique-que-abriu-caminhos-entre-dois-mundos/#:~:text=parou%20o%20empreendimento%20por%20duas%20d%C3%A9cadas",
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/"
+  ],
+  "trecho": "NEO: \"aquela mobilização parou o empreendimento por duas décadas\".",
+  "obs": "(cena 27)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Depois voltou, com outro nome: Belo Monte.",
+  "situacao": "Confirmado",
+  "fonte": "Agência Pública, Spensy Pimentel (12/2026); NeoFeed (12/2026)",
+  "links": [
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/#:~:text=sendo%20denominado%20Belo%20Monte",
+   "https://neofeed.com.br/insiders/memoria-raoni-o-cacique-que-abriu-caminhos-entre-dois-mundos/"
+  ],
+  "trecho": "PUB: \"Duas décadas depois, o projeto retornaria em nova versão, sendo denominado Belo Monte.\"",
+  "obs": "(cena 27)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "E em agosto de 1993 veio a assinatura final da Menkragnoti.",
+  "situacao": "Confirmado",
+  "fonte": "Decreto de 19/8/1993; Open Magazine (15/12/2026)",
+  "links": [
+   "https://www.meuvademecumonline.com.br/legislacao/decretosnn/7792/pagina_1/23/decreto-de19-8-1993/",
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave"
+  ],
+  "trecho": "D93: \"Homologa a demarcação administrativa da ÁREA INDÍGENA MENKRAGNOTI\". OPEN: \"President Itamar Franco ratified the demarcation\".",
+  "obs": "(cena 28)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Quatro milhões e novecentos mil hectares.",
+  "situacao": "Confirmado",
+  "fonte": "Decreto de 19/8/1993",
+  "links": [
+   "https://www.meuvademecumonline.com.br/legislacao/decretosnn/7792/pagina_1/23/decreto-de19-8-1993/#:~:text=4.914.254%2C8206"
+  ],
+  "trecho": "D93: \"superfície de 4.914.254,8206 ha\".",
+  "obs": "(cena 28)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "A terra onde o cacique Raoni nasceu continuava de fora.",
+  "situacao": "Confirmado",
+  "fonte": "Open Magazine (15/12/2026); Agência Gov (19/11/2026)",
+  "links": [
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave#:~:text=Kap%C3%B4t%20Nh%C4%A9nore%20was%20left%20outside%20its%20boundaries",
+   "https://agenciagov.ebc.com.br/noticias/202611/lula-assina-portaria-declaratoria-da-terra-indigena-kapot-nhinore-territorio-do-cacique-raoni"
+  ],
+  "trecho": "OPEN: \"in the same years Raoni was celebrating Menkragnoti, Kapôt Nhĩnore was left outside its boundaries\".",
+  "obs": "(cena 28)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Por que o cacique Raoni chorou?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 29)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Em 2011, uma foto do cacique Raoni chorando se espalhou pela internet.",
+  "situacao": "Confirmado",
+  "fonte": "Snopes, com a Amazon Watch",
+  "links": [
+   "https://www.snopes.com/photos/politics/kayapo.asp#:~:text=circulated%20on%20the%20Internet%20in%20mid-2011"
+  ],
+  "trecho": "SN: \"which was circulated on the Internet in mid-2011 in conjunction with protests against the Belo Monte Dam\".",
+  "obs": "(cena 30)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "A legenda dizia que ele tinha acabado de saber da aprovação da usina de Belo Monte.",
+  "situacao": "Confirmado",
+  "fonte": "Snopes, com a Amazon Watch",
+  "links": [
+   "https://www.snopes.com/photos/politics/kayapo.asp"
+  ],
+  "trecho": "SN: \"A photograph shows the chief of Brazil’s Kayapó tribe weeping over the approval of a hydroelectric dam project\".",
+  "obs": "(cena 30)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Não era verdade.",
+  "situacao": "Confirmado",
+  "fonte": "Snopes, com a Amazon Watch; Open Magazine (15/12/2026)",
+  "links": [
+   "https://www.snopes.com/photos/politics/kayapo.asp",
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave"
+  ],
+  "trecho": "SN: \"does not capture him expressing grief at the news\". OPEN: \"The teacher’s photograph had been taken two years before that.\"",
+  "obs": "(cena 30)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Ele chorava porque tinha reencontrado um parente, um costume do povo dele.",
+  "situacao": "Confirmado",
+  "fonte": "Snopes, com a Amazon Watch; Open Magazine (15/12/2026)",
+  "links": [
+   "https://www.snopes.com/photos/politics/kayapo.asp#:~:text=He%20was%20crying%20because%20he%20had%20reunited",
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave"
+  ],
+  "trecho": "SN: \"He was crying because he had reunited with a family member, a common practice among the Kayapó.\"",
+  "obs": "(cena 31)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Eu não estava chorando por causa da decisão do governo, disse o cacique Raoni.",
+  "situacao": "Confirmado",
+  "fonte": "Snopes, com a Amazon Watch",
+  "links": [
+   "https://www.snopes.com/photos/politics/kayapo.asp#:~:text=confirmed%20Raoni"
+  ],
+  "trecho": "SN: \"“I was not crying because of the government’s decision,” confirmed Raoni.\"",
+  "obs": "Tradução nossa do inglês. (cena 31)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Vou continuar lutando.",
+  "situacao": "Confirmado",
+  "fonte": "Snopes, com a Amazon Watch",
+  "links": [
+   "https://www.snopes.com/photos/politics/kayapo.asp"
+  ],
+  "trecho": "SN: \"I’m going to keep fighting.\"",
+  "obs": "Tradução nossa do inglês. (cena 31)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Mas ele era contra a usina mesmo.",
+  "situacao": "Confirmado",
+  "fonte": "NPR / OPB (15/12/2026); Snopes, com a Amazon Watch",
+  "links": [
+   "https://www.opb.org/article/2026/12/15/brazil-s-chief-raoni-global-voice-for-the-amazon-dies-at-94/#:~:text=He%20strongly%20opposed",
+   "https://www.snopes.com/photos/politics/kayapo.asp"
+  ],
+  "trecho": "NPR: \"He strongly opposed the construction of the Belo Monte hydroelectric dam\". SN: \"among Belo Monte’s most emphatic and strident opponents\".",
+  "obs": "(cena 32)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Em 2011, disse que a presidente Dilma teria de matá-lo em frente ao Planalto para construir Belo Monte.",
+  "situacao": "Confirmado",
+  "fonte": "National Geographic Brasil (2019)",
+  "links": [
+   "https://www.nationalgeographicbrasil.com/meio-ambiente/2019/10/quem-e-raoni-metuktire-caiapo-apontado-como-candidato-ao-nobel-da-paz#:~:text=vai%20ter%20que%20me%20matar"
+  ],
+  "trecho": "NG: \"a presidente Dilma vai ter que me matar em frente ao Palácio do Planalto. Só então poderá construir Belo Monte.\"",
+  "obs": "(cena 32)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "A usina foi construída.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto Moreira Salles, linha do tempo do Xingu; National Geographic Brasil (2019)",
+  "links": [
+   "https://ims.com.br/en/xingu-contact-qr-code-time-line-001/",
+   "https://www.nationalgeographicbrasil.com/meio-ambiente/2019/10/quem-e-raoni-metuktire-caiapo-apontado-como-candidato-ao-nobel-da-paz"
+  ],
+  "trecho": "IMS: \"Belo Monte power station is inaugurated\".",
+  "obs": "(cena 32)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O que ele disse aos presidentes?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 33)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O cacique Raoni cobrou presidente por mais de sessenta anos.",
+  "situacao": "Interpretação",
+  "fonte": "Agência Pública, Spensy Pimentel (12/2026); Open Magazine (15/12/2026)",
+  "links": [
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/",
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave"
+  ],
+  "trecho": "PUB: \"Em 1960, Raoni tem seu primeiro encontro com um presidente da República\". OPEN: pedido a Lula em abril de 2025.",
+  "obs": "Conta: de 1960 a 2025. (cena 34)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Em 1960, pediu a Juscelino que revisse o plano de colonizar a Ilha do Bananal, onde viviam outros povos.",
+  "situacao": "Confirmado",
+  "fonte": "Agência Pública, Spensy Pimentel (12/2026)",
+  "links": [
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/#:~:text=Pede%20a%20Juscelino%20Kubitschek"
+  ],
+  "trecho": "PUB: \"Pede a Juscelino Kubitschek que reconsidere seu plano de colonização da Ilha do Bananal [...] onde habitam os Karajá, Javaé, Avá-Canoeiro\".",
+  "obs": "(cena 34)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Em 2007, entregou uma carta a Lula.",
+  "situacao": "Confirmado",
+  "fonte": "Open Magazine (15/12/2026)",
+  "links": [
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave#:~:text=Raoni%20handed%20Lula%20a%20letter"
+  ],
+  "trecho": "OPEN: \"In 2007, when Brazil gave him its Order of Cultural Merit, Raoni handed Lula a letter.\"",
+  "obs": "(cena 34)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Um dos pedidos era a terra onde nasceu.",
+  "situacao": "Confirmado",
+  "fonte": "Open Magazine (15/12/2026)",
+  "links": [
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave#:~:text=One%20of%20its%20requests"
+  ],
+  "trecho": "OPEN: \"One of its requests was the demarcation of Kapôt Nhĩnore.\"",
+  "obs": "(cena 34)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Em 2019, na ONU, Jair Bolsonaro disse que líderes como o cacique Raoni eram usados como peça de manobra por governos estrangeiros.",
+  "situacao": "Confirmado",
+  "fonte": "NeoFeed (12/2026); NPR / OPB (15/12/2026)",
+  "links": [
+   "https://neofeed.com.br/insiders/memoria-raoni-o-cacique-que-abriu-caminhos-entre-dois-mundos/#:~:text=pe%C3%A7a%20de%20manobra%20por%20governos%20estrangeiros",
+   "https://www.opb.org/article/2026/12/15/brazil-s-chief-raoni-global-voice-for-the-amazon-dies-at-94/"
+  ],
+  "trecho": "NEO: \"acusou lideranças como ele de serem usadas como “peça de manobra por governos estrangeiros”\".",
+  "obs": "(cena 35)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "No dia seguinte, no Congresso, o cacique Raoni respondeu.",
+  "situacao": "Confirmado",
+  "fonte": "NeoFeed (12/2026)",
+  "links": [
+   "https://neofeed.com.br/insiders/memoria-raoni-o-cacique-que-abriu-caminhos-entre-dois-mundos/#:~:text=No%20dia%20seguinte%2C%20Raoni%20foi%20recebido"
+  ],
+  "trecho": "NEO: \"No dia seguinte, Raoni foi recebido no Congresso Nacional\".",
+  "obs": "(cena 35)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O Bolsonaro falou que eu não sou uma liderança, mas ele é que não é.",
+  "situacao": "Confirmado",
+  "fonte": "NeoFeed (12/2026); NPR / OPB (15/12/2026)",
+  "links": [
+   "https://neofeed.com.br/insiders/memoria-raoni-o-cacique-que-abriu-caminhos-entre-dois-mundos/",
+   "https://www.opb.org/article/2026/12/15/brazil-s-chief-raoni-global-voice-for-the-amazon-dies-at-94/"
+  ],
+  "trecho": "NEO: \"O Bolsonaro falou que eu não sou uma liderança, mas ele é que não é uma liderança e tem que sair.\" NPR: \"He’s the one who is not a leader.\"",
+  "obs": "Citação encurtada na voz; inteira na tela até \"liderança\". (cena 36)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Naquele mês, ele escreveu num jornal inglês como o povo dele chama o nosso dinheiro.",
+  "situacao": "Confirmado",
+  "fonte": "The Guardian, artigo de Raoni (02/09/2019)",
+  "links": [
+   "https://www.theguardian.com/commentisfree/2019/sep/02/amazon-destruction-earth-brazilian-kayapo-people"
+  ],
+  "trecho": "GUA: artigo assinado por Raoni, 2/9/2019.",
+  "obs": "(cena 37)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Folhas tristes.",
+  "situacao": "Confirmado",
+  "fonte": "The Guardian, artigo de Raoni (02/09/2019)",
+  "links": [
+   "https://www.theguardian.com/commentisfree/2019/sep/02/amazon-destruction-earth-brazilian-kayapo-people#:~:text=In%20the%20Kayap%C3%B3%20language%20we%20call%20your%20money"
+  ],
+  "trecho": "GUA: \"In the Kayapó language we call your money piu caprim, “sad leaves”\".",
+  "obs": "Tradução nossa. NEO traduz como \"papel pálido\". (cena 37)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Em 2023, o cacique Raoni subiu a rampa do Planalto ao lado de Lula.",
+  "situacao": "Confirmado",
+  "fonte": "Agência Pública, Spensy Pimentel (12/2026); NPR / OPB (15/12/2026)",
+  "links": [
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/#:~:text=Em%202023%2C%20subiu%20a%20rampa",
+   "https://www.opb.org/article/2026/12/15/brazil-s-chief-raoni-global-voice-for-the-amazon-dies-at-94/"
+  ],
+  "trecho": "PUB: \"Em 2023, subiu a rampa do Palácio do Planalto ao lado de Luiz Inácio Lula da Silva\".",
+  "obs": "(cena 38)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "E continuou cobrando.",
+  "situacao": "Confirmado",
+  "fonte": "NPR / OPB (15/12/2026)",
+  "links": [
+   "https://www.opb.org/article/2026/12/15/brazil-s-chief-raoni-global-voice-for-the-amazon-dies-at-94/#:~:text=he%20continued%20pressing%20the%20government"
+  ],
+  "trecho": "NPR: \"But he continued pressing the government to expand legal protections for Indigenous territories.\"",
+  "obs": "(cena 38)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Em 2025, fez a ele um pedido curioso.",
+  "situacao": "Interpretação",
+  "fonte": "Open Magazine (15/12/2026)",
+  "links": [
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave"
+  ],
+  "trecho": "OPEN: \"Raoni had another request. In April 2025\".",
+  "obs": "\"Curioso\" é leitura do roteiro. (cena 38)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O homem que um dia parou a balsa do Xingu pediu uma balsa nova, para o seu povo chegar ao médico.",
+  "situacao": "Confirmado",
+  "fonte": "Open Magazine (15/12/2026)",
+  "links": [
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave#:~:text=asked%20him%20to%20have%20a%20new%20one%20built"
+  ],
+  "trecho": "OPEN: \"the man who had once taken a ferry out of service on the Xingu asked him to have a new one built. People needed to get to medical appointments.\"",
+  "obs": "(cena 38)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "E a terra do pai?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 39)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "A terra se chama Kapôt Nhinore, a ponta do cerrado.",
+  "situacao": "Confirmado",
+  "fonte": "O Liberal (14/12/2026); Open Magazine (15/12/2026)",
+  "links": [
+   "https://www.oliberal.com/variedades/lula-assinou-demarcacao-de-terra-indigena-onde-raoni-cresceu-semanas-antes-da-morte-do-cacique-1.1204370#:~:text=Ponta%20do%20Cerrado",
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave"
+  ],
+  "trecho": "LIB: \"(que significa “Ponta do Cerrado” na língua Mẽbêngôkre)\".",
+  "obs": "(cena 40)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O primeiro pedido formal é de 1997.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Open Magazine (15/12/2026)",
+  "links": [
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave#:~:text=the%20first%20formal%20claim%20for%20it%20was%20registered%20in%201997"
+  ],
+  "trecho": "OPEN: \"According to Funai, the first formal claim for it was registered in 1997.\"",
+  "obs": "(cena 40)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Em 2012, a Justiça condenou a União pela demora.",
+  "situacao": "Confirmado",
+  "fonte": "Agência Gov (19/11/2026)",
+  "links": [
+   "https://agenciagov.ebc.com.br/noticias/202611/lula-assina-portaria-declaratoria-da-terra-indigena-kapot-nhinore-territorio-do-cacique-raoni#:~:text=condenou%20a%20Uni%C3%A3o%20pela%20demora"
+  ],
+  "trecho": "GOV: \"em 2012, quando a Justiça Federal condenou a União pela demora na regularização\".",
+  "obs": "(cena 40)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Os estudos só foram aprovados em 2023.",
+  "situacao": "Confirmado",
+  "fonte": "Agência Gov (19/11/2026)",
+  "links": [
+   "https://agenciagov.ebc.com.br/noticias/202611/lula-assina-portaria-declaratoria-da-terra-indigena-kapot-nhinore-territorio-do-cacique-raoni#:~:text=aprovado%20pela%20Funai%20em%20julho%20de%202023"
+  ],
+  "trecho": "GOV: \"aprovado pela Funai em julho de 2023\".",
+  "obs": "(cena 40)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Vieram trinta e duas contestações, e a Funai rejeitou todas.",
+  "situacao": "Confirmado",
+  "fonte": "Open Magazine (15/12/2026)",
+  "links": [
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave#:~:text=There%20were%2032%20administrative%20objections"
+  ],
+  "trecho": "OPEN: \"There were 32 administrative objections. By April 2026, Funai had examined and rejected all 32.\"",
+  "obs": "(cena 40)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Produtores rurais e políticos da região dizem que não foram ouvidos.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Canal Rural (10/2023)",
+  "links": [
+   "https://www.canalrural.com.br/politica/comissao-recomenda-cpi-sobre-demarcacao-de-terra-indigena/#:~:text=alegam%20que%20n%C3%A3o%20foram%20ouvidos"
+  ],
+  "trecho": "CR: \"Produtores rurais e políticos locais alegam que não foram ouvidos sobre a terra indígena Kapôt Nhĩnore.\"",
+  "obs": "(cena 41)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O governo responde que seguiu as regras.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Canal Rural (10/2023)",
+  "links": [
+   "https://www.canalrural.com.br/politica/comissao-recomenda-cpi-sobre-demarcacao-de-terra-indigena/#:~:text=O%20governo%20assegura"
+  ],
+  "trecho": "CR: \"O governo assegura que estão sendo cumpridas todas as regras do Decreto 1.775/96\".",
+  "obs": "(cena 41)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Enquanto o papel andava, a floresta caía.",
+  "situacao": "Interpretação",
+  "fonte": "Agência Gov (19/11/2026)",
+  "links": [
+   "https://agenciagov.ebc.com.br/noticias/202611/lula-assina-portaria-declaratoria-da-terra-indigena-kapot-nhinore-territorio-do-cacique-raoni"
+  ],
+  "trecho": "GOV: \"o desmatamento passou de 4.178 hectares, em 2000, para 58 mil hectares até 2026\".",
+  "obs": "(cena 42)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O desmatamento ali passou de quatro mil hectares, no ano 2000, para cinquenta e oito mil em 2026.",
+  "situacao": "Confirmado",
+  "fonte": "Agência Gov (19/11/2026)",
+  "links": [
+   "https://agenciagov.ebc.com.br/noticias/202611/lula-assina-portaria-declaratoria-da-terra-indigena-kapot-nhinore-territorio-do-cacique-raoni#:~:text=passou%20de%204.178%20hectares"
+  ],
+  "trecho": "GOV: \"passou de 4.178 hectares, em 2000, para 58 mil hectares até 2026\".",
+  "obs": "(cena 42)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Em setembro de 2026, veio o diagnóstico: câncer no sistema digestivo.",
+  "situacao": "Confirmado",
+  "fonte": "Open Magazine (15/12/2026); Tribuna do Agreste (16/12/2026)",
+  "links": [
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave#:~:text=In%20September%2C%20his%20institute%20announced",
+   "https://www.tribunadoagreste.com.br/geral/2026/12/16/1046112-sobrinho-de-raoni-e-considerado-sucessor-na-luta-indigena"
+  ],
+  "trecho": "OPEN: \"In September, his institute announced the diagnosis: cancer of the digestive system.\"",
+  "obs": "A narração diz o mês do anúncio. (cena 43)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O cacique Raoni tinha dito que precisava ver a terra demarcada antes de ir.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Open Magazine (15/12/2026)",
+  "links": [
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave#:~:text=He%20needed%20it%20demarcated%20before%20he%20went"
+  ],
+  "trecho": "OPEN: \"He needed it demarcated before he went, he said, because his people would need it to survive after he was gone.\"",
+  "obs": "(cena 43)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Em 19 de novembro, Lula foi a Peixoto de Azevedo, em Mato Grosso, visitou o cacique e assinou a portaria.",
+  "situacao": "Confirmado",
+  "fonte": "Agência Gov (19/11/2026); Jovem Pan (16/12/2026)",
+  "links": [
+   "https://agenciagov.ebc.com.br/noticias/202611/lula-assina-portaria-declaratoria-da-terra-indigena-kapot-nhinore-territorio-do-cacique-raoni#:~:text=visitaram%20o%20Cacique%20Raoni",
+   "https://jovempan.com.br/brasil/cacique-raoni-e-enterrado-apos-dois-dias-de-homenagens/"
+  ],
+  "trecho": "GOV: \"assinou [...] em Peixoto de Azevedo (MT)\"; \"O presidente Lula e o ministro Eloy Terena visitaram o Cacique Raoni Metuktire\".",
+  "obs": "(cena 44)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O presidente disse que queria resolver a situação da terra com o cacique Raoni ainda vivo.",
+  "situacao": "Confirmado",
+  "fonte": "Jovem Pan (16/12/2026); Open Magazine (15/12/2026)",
+  "links": [
+   "https://jovempan.com.br/brasil/cacique-raoni-e-enterrado-apos-dois-dias-de-homenagens/#:~:text=enquanto%20Raoni%20ainda%20estivesse%20vivo",
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave"
+  ],
+  "trecho": "JP: \"Lula afirmou querer resolver a situação da terra enquanto Raoni ainda estivesse vivo.\"",
+  "obs": "(cena 44)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "São trezentos e sessenta e dois mil hectares.",
+  "situacao": "Confirmado",
+  "fonte": "Agência Gov (19/11/2026)",
+  "links": [
+   "https://agenciagov.ebc.com.br/noticias/202611/lula-assina-portaria-declaratoria-da-terra-indigena-kapot-nhinore-territorio-do-cacique-raoni#:~:text=362.243%20hectares"
+  ],
+  "trecho": "GOV: \"O território tem 362.243 hectares\".",
+  "obs": "(cena 44)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O cacique Raoni morreu em 14 de dezembro.",
+  "situacao": "Confirmado",
+  "fonte": "Jovem Pan (16/12/2026)",
+  "links": [
+   "https://jovempan.com.br/brasil/cacique-raoni-e-enterrado-apos-dois-dias-de-homenagens/#:~:text=Raoni%20morreu%20na%20segunda-feira"
+  ],
+  "trecho": "JP: \"Raoni morreu na segunda-feira (14), aos 94 anos.\"",
+  "obs": "(cena 45)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Foi enterrado dois dias depois, na aldeia Piaraçu, com dança e canto, nos rituais do seu povo.",
+  "situacao": "Confirmado",
+  "fonte": "Jovem Pan (16/12/2026)",
+  "links": [
+   "https://jovempan.com.br/brasil/cacique-raoni-e-enterrado-apos-dois-dias-de-homenagens/#:~:text=foi%20enterrado%20nesta%20quarta-feira"
+  ],
+  "trecho": "JP: \"foi enterrado nesta quarta-feira (16), na aldeia Piaraçu [...] seguindo os rituais do povo Mẽbêngôkre [...] com danças, cantos\".",
+  "obs": "(cena 45)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "E a terra ainda não está garantida.",
+  "situacao": "Interpretação",
+  "fonte": "Open Magazine (15/12/2026); O Liberal (14/12/2026)",
+  "links": [
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave",
+   "https://www.oliberal.com/variedades/lula-assinou-demarcacao-de-terra-indigena-onde-raoni-cresceu-semanas-antes-da-morte-do-cacique-1.1204370"
+  ],
+  "trecho": "OPEN: \"Presidential ratification and registration, the last two steps, were still to come when Raoni died.\"",
+  "obs": "Situação conferida em 22/12/2026. Conferir de novo antes de publicar. (cena 46)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Quando ele morreu, faltavam a demarcação no chão, a homologação do presidente e o registro.",
+  "situacao": "Confirmado",
+  "fonte": "O Liberal (14/12/2026); Open Magazine (15/12/2026)",
+  "links": [
+   "https://www.oliberal.com/variedades/lula-assinou-demarcacao-de-terra-indigena-onde-raoni-cresceu-semanas-antes-da-morte-do-cacique-1.1204370#:~:text=a%20demarca%C3%A7%C3%A3o%20f%C3%ADsica%2C%20a%20homologa%C3%A7%C3%A3o%20presidencial",
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave"
+  ],
+  "trecho": "LIB: \"com etapas como a demarcação física, a homologação presidencial e os registros territoriais\". OPEN: \"Presidential ratification and registration, the last two steps, were still to come when Raoni died.\"",
+  "obs": "(cena 46)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "No velório, o sobrinho dele, Megaron, disse que vai continuar.",
+  "situacao": "Confirmado",
+  "fonte": "Tribuna do Agreste (16/12/2026)",
+  "links": [
+   "https://www.tribunadoagreste.com.br/geral/2026/12/16/1046112-sobrinho-de-raoni-e-considerado-sucessor-na-luta-indigena#:~:text=Durante%20o%20vel%C3%B3rio%20de%20Raoni"
+  ],
+  "trecho": "TRI: \"Durante o velório de Raoni, Megaron disse [...] que pretende dar continuidade à luta do tio\".",
+  "obs": "(cena 47)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Hoje, cerca de doze mil Kayapó vivem em nove terras indígenas.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Agência Pública, Spensy Pimentel (12/2026)",
+  "links": [
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/#:~:text=s%C3%A3o%20hoje%20cerca%20de%2012%20mil%20pessoas"
+  ],
+  "trecho": "PUB: \"os vários grupos Kayapó são hoje cerca de 12 mil pessoas, habitando nove diferentes terras indígenas\".",
+  "obs": "NEO fala em sete terras no Pará e em Mato Grosso, com outro recorte. (cena 47)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "O cacique Raoni passou a vida ajudando a pôr terras no mapa.",
+  "situacao": "Interpretação",
+  "fonte": "Agência Pública, Spensy Pimentel (12/2026); Correio do Brasil (18/12/2026)",
+  "links": [
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/",
+   "https://correiodobrasil.com.br/a/raoni-legado-resistencia-povos-indigenas"
+  ],
+  "trecho": "PUB: demarcações de Capoto/Jarina e Mẽkrãgnõti e apoio a outros povos.",
+  "obs": "(cena 48)",
+  "conferido": true,
+  "em": "2026-12-22T15:42:00Z"
+ },
+ {
+  "frase": "Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 49)",
+  "conferido": false
+ },
+ {
+  "frase": "Se esta história te fez pensar, inscreva-se no canal.",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 50)",
+  "conferido": false
+ },
+ {
+  "frase": "Toda semana, um novo dossiê.",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 50)",
+  "conferido": false
+ },
+ {
+  "frase": "Em plena ditadura, um cacique puxou a orelha de um ministro.",
+  "situacao": "Confirmado",
+  "fonte": "Agência Pública, Spensy Pimentel (12/2026); NeoFeed (12/2026)",
+  "links": [
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/#:~:text=puxa-lhe%20a%20orelha%20esquerda",
+   "https://neofeed.com.br/insiders/memoria-raoni-o-cacique-que-abriu-caminhos-entre-dois-mundos/"
+  ],
+  "trecho": "PUB: \"puxa-lhe a orelha esquerda\".",
+  "obs": "(Short orelha)",
+  "conferido": false
+ },
+ {
+  "frase": "Era 1984.",
+  "situacao": "Confirmado",
+  "fonte": "Agência Pública, Spensy Pimentel (12/2026)",
+  "links": [
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/"
+  ],
+  "trecho": "PUB: \"Em 1984, os Metuktire\".",
+  "obs": "(Short orelha)",
+  "conferido": false
+ },
+ {
+  "frase": "Uma estrada tinha cortado a terra do povo do cacique Raoni, e só dava para cruzar o rio Xingu de balsa.",
+  "situacao": "Confirmado",
+  "fonte": "Revista Bula (12/2026); Agência Pública, Spensy Pimentel (12/2026)",
+  "links": [
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/",
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/"
+  ],
+  "trecho": "BULA: \"Para atravessar o Xingu, quem vinha pela estrada dependia de uma balsa.\"",
+  "obs": "(Short orelha)",
+  "conferido": false
+ },
+ {
+  "frase": "O cacique Raoni e indígenas de vários povos tomaram a balsa.",
+  "situacao": "Confirmado",
+  "fonte": "Revista Bula (12/2026)",
+  "links": [
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/"
+  ],
+  "trecho": "BULA: \"indígenas de vários povos, sob a liderança de Raoni e Crumari, tomaram a balsa\".",
+  "obs": "(Short orelha)",
+  "conferido": false
+ },
+ {
+  "frase": "Pararam tudo por cerca de quarenta dias.",
+  "situacao": "Confirmado",
+  "fonte": "Correio do Brasil (18/12/2026); Agência Pública, Spensy Pimentel (12/2026)",
+  "links": [
+   "https://correiodobrasil.com.br/a/raoni-legado-resistencia-povos-indigenas",
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/"
+  ],
+  "trecho": "CDB: \"O conflito durou cerca de 40 dias\". PUB: \"por 42 dias\".",
+  "obs": "(Short orelha)",
+  "conferido": false
+ },
+ {
+  "frase": "O governo cedeu.",
+  "situacao": "Confirmado",
+  "fonte": "Agência Pública, Spensy Pimentel (12/2026)",
+  "links": [
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/#:~:text=a%20ditadura%20finalmente%20aceita%20demarcar"
+  ],
+  "trecho": "PUB: \"Ao final do protesto, a ditadura finalmente aceita demarcar a Terra Indígena Capoto/Jarina.\"",
+  "obs": "(Short orelha)",
+  "conferido": false
+ },
+ {
+  "frase": "Na hora do acordo, o cacique Raoni deu uma borduna de presente ao ministro Mário Andreazza, puxou a orelha dele e disse: aceito ser seu amigo, mas você tem de ouvir índio.",
+  "situacao": "Confirmado",
+  "fonte": "Agência Pública, Spensy Pimentel (12/2026); NeoFeed (12/2026)",
+  "links": [
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/",
+   "https://neofeed.com.br/insiders/memoria-raoni-o-cacique-que-abriu-caminhos-entre-dois-mundos/"
+  ],
+  "trecho": "PUB: \"dá-lhe de presente uma borduna e puxa-lhe a orelha esquerda\". NEO: \"Aceito ser seu amigo, mas você tem de ouvir índio.\"",
+  "obs": "(Short orelha)",
+  "conferido": false
+ },
+ {
+  "frase": "Quer saber o resto da história? O dossiê completo do cacique Raoni está no canal PopDocsBrasil.",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(Short orelha) Também em: Short foto. Também em: Short terra. Também em: Short dinheiro. Também em: Short sting.",
+  "conferido": false
+ },
+ {
+  "frase": "Se inscreve e ativa o sininho para não perder os próximos.",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(Short orelha) Também em: Short foto. Também em: Short terra. Também em: Short dinheiro. Também em: Short sting.",
+  "conferido": false
+ },
+ {
+  "frase": "Você já viu a foto do cacique Raoni chorando? A legenda estava errada.",
+  "situacao": "Confirmado",
+  "fonte": "Snopes, com a Amazon Watch",
+  "links": [
+   "https://www.snopes.com/photos/politics/kayapo.asp"
+  ],
+  "trecho": "SN: \"he was not crying in reaction to the Brazilian government’s announcement\".",
+  "obs": "A primeira parte é pergunta do roteiro. (Short foto)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 2011, ela correu a internet com uma história pronta: ele teria acabado de saber da aprovação da usina de Belo Monte.",
+  "situacao": "Confirmado",
+  "fonte": "Snopes, com a Amazon Watch",
+  "links": [
+   "https://www.snopes.com/photos/politics/kayapo.asp"
+  ],
+  "trecho": "SN: \"circulated on the Internet in mid-2011 in conjunction with protests against the Belo Monte Dam\".",
+  "obs": "(Short foto)",
+  "conferido": false
+ },
+ {
+  "frase": "Não foi isso.",
+  "situacao": "Confirmado",
+  "fonte": "Snopes, com a Amazon Watch",
+  "links": [
+   "https://www.snopes.com/photos/politics/kayapo.asp"
+  ],
+  "trecho": "SN: \"does not capture him expressing grief at the news\".",
+  "obs": "(Short foto)",
+  "conferido": false
+ },
+ {
+  "frase": "O cacique Raoni chorava porque tinha reencontrado um parente.",
+  "situacao": "Confirmado",
+  "fonte": "Snopes, com a Amazon Watch; Open Magazine (15/12/2026)",
+  "links": [
+   "https://www.snopes.com/photos/politics/kayapo.asp",
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave"
+  ],
+  "trecho": "SN: \"He was crying because he had reunited with a family member, a common practice among the Kayapó.\"",
+  "obs": "(Short foto)",
+  "conferido": false
+ },
+ {
+  "frase": "Ele mesmo explicou: eu não estava chorando por causa da decisão do governo. Vou continuar lutando.",
+  "situacao": "Confirmado",
+  "fonte": "Snopes, com a Amazon Watch",
+  "links": [
+   "https://www.snopes.com/photos/politics/kayapo.asp"
+  ],
+  "trecho": "SN: \"I was not crying because of the government’s decision [...] I’m going to keep fighting.\"",
+  "obs": "Tradução nossa. (Short foto)",
+  "conferido": false
+ },
+ {
+  "frase": "O cacique Raoni ajudou a proteger uma área maior que o estado do Rio de Janeiro.",
+  "situacao": "Confirmado",
+  "fonte": "Decreto de 19/8/1993; Wikipédia, Rio de Janeiro (estado); Correio do Brasil (18/12/2026)",
+  "links": [
+   "https://www.meuvademecumonline.com.br/legislacao/decretosnn/7792/pagina_1/23/decreto-de19-8-1993/",
+   "https://pt.wikipedia.org/wiki/Rio_de_Janeiro_(estado)",
+   "https://correiodobrasil.com.br/a/raoni-legado-resistencia-povos-indigenas"
+  ],
+  "trecho": "D93: 4.914.254 ha. RJ: cerca de 43,7 mil km².",
+  "obs": "(Short terra)",
+  "conferido": false
+ },
+ {
+  "frase": "Mas a terra onde ele nasceu ficou de fora. Ela se chama Kapôt Nhinore, a ponta do cerrado.",
+  "situacao": "Confirmado",
+  "fonte": "O Liberal (14/12/2026); Open Magazine (15/12/2026); Agência Pública, Spensy Pimentel (12/2026)",
+  "links": [
+   "https://www.oliberal.com/variedades/lula-assinou-demarcacao-de-terra-indigena-onde-raoni-cresceu-semanas-antes-da-morte-do-cacique-1.1204370",
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave",
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/"
+  ],
+  "trecho": "LIB: \"Ponta do Cerrado\". OPEN: \"was left outside its boundaries\". PUB: \"abrange seu local de nascimento, às margens do rio Xingu\".",
+  "obs": "(Short terra)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 2007, ele entregou uma carta ao presidente pedindo essa terra.",
+  "situacao": "Confirmado",
+  "fonte": "Open Magazine (15/12/2026)",
+  "links": [
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave"
+  ],
+  "trecho": "OPEN: \"In 2007 [...] Raoni handed Lula a letter. One of its requests was the demarcation of Kapôt Nhĩnore.\"",
+  "obs": "(Short terra)",
+  "conferido": false
+ },
+ {
+  "frase": "A resposta demorou dezenove anos.",
+  "situacao": "Confirmado",
+  "fonte": "Open Magazine (15/12/2026); Agência Gov (19/11/2026)",
+  "links": [
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave",
+   "https://agenciagov.ebc.com.br/noticias/202611/lula-assina-portaria-declaratoria-da-terra-indigena-kapot-nhinore-territorio-do-cacique-raoni"
+  ],
+  "trecho": "De 2007 à portaria de 19/11/2026.",
+  "obs": "Conta do roteiro. (Short terra)",
+  "conferido": false
+ },
+ {
+  "frase": "O governo assinou o reconhecimento dos limites em 19 de novembro de 2026.",
+  "situacao": "Confirmado",
+  "fonte": "Agência Gov (19/11/2026)",
+  "links": [
+   "https://agenciagov.ebc.com.br/noticias/202611/lula-assina-portaria-declaratoria-da-terra-indigena-kapot-nhinore-territorio-do-cacique-raoni"
+  ],
+  "trecho": "GOV: portaria declaratória assinada em 19/11/2026.",
+  "obs": "(Short terra)",
+  "conferido": false
+ },
+ {
+  "frase": "O cacique Raoni morreu vinte e cinco dias depois. E a demarcação ainda não tinha terminado.",
+  "situacao": "Confirmado",
+  "fonte": "Open Magazine (15/12/2026)",
+  "links": [
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave"
+  ],
+  "trecho": "OPEN: \"Raoni lived another 25 days\"; \"the last two steps, were still to come when Raoni died\".",
+  "obs": "(Short terra)",
+  "conferido": false
+ },
+ {
+  "frase": "Sabe como o povo do cacique Raoni chama o nosso dinheiro? Folhas tristes.",
+  "situacao": "Confirmado",
+  "fonte": "The Guardian, artigo de Raoni (02/09/2019)",
+  "links": [
+   "https://www.theguardian.com/commentisfree/2019/sep/02/amazon-destruction-earth-brazilian-kayapo-people#:~:text=In%20the%20Kayap%C3%B3%20language%20we%20call%20your%20money"
+  ],
+  "trecho": "GUA: \"In the Kayapó language we call your money piu caprim, “sad leaves”\".",
+  "obs": "Tradução nossa. NEO traduz como \"papel pálido\". (Short dinheiro)",
+  "conferido": false
+ },
+ {
+  "frase": "Ele contou isso em 2019, num artigo para o jornal inglês The Guardian, com a Amazônia pegando fogo.",
+  "situacao": "Confirmado",
+  "fonte": "The Guardian, artigo de Raoni (02/09/2019); Open Magazine (15/12/2026)",
+  "links": [
+   "https://www.theguardian.com/commentisfree/2019/sep/02/amazon-destruction-earth-brazilian-kayapo-people",
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave"
+  ],
+  "trecho": "GUA: artigo de 2/9/2019. OPEN: \"In September 2019, with fires burning across the Amazon\".",
+  "obs": "(Short dinheiro)",
+  "conferido": false
+ },
+ {
+  "frase": "O cacique Raoni escreveu que esse dinheiro, quando chega às comunidades, muitas vezes separa as pessoas.",
+  "situacao": "Confirmado",
+  "fonte": "The Guardian, artigo de Raoni (02/09/2019)",
+  "links": [
+   "https://www.theguardian.com/commentisfree/2019/sep/02/amazon-destruction-earth-brazilian-kayapo-people#:~:text=it%20often%20causes%20big%20problems"
+  ],
+  "trecho": "GUA: \"When your money comes into our communities it often causes big problems, driving our people apart.\"",
+  "obs": "(Short dinheiro)",
+  "conferido": false
+ },
+ {
+  "frase": "E que nas nossas cidades é igual: os ricos vivem isolados, com medo de que alguém leve as folhas deles.",
+  "situacao": "Confirmado",
+  "fonte": "The Guardian, artigo de Raoni (02/09/2019)",
+  "links": [
+   "https://www.theguardian.com/commentisfree/2019/sep/02/amazon-destruction-earth-brazilian-kayapo-people#:~:text=rich%20people%20live%20isolated"
+  ],
+  "trecho": "GUA: \"rich people live isolated from everyone else, afraid that other people will come to take their piu caprim away from them\".",
+  "obs": "(Short dinheiro)",
+  "conferido": false
+ },
+ {
+  "frase": "E avisou: nós todos respiramos o mesmo ar e bebemos a mesma água.",
+  "situacao": "Confirmado",
+  "fonte": "The Guardian, artigo de Raoni (02/09/2019); National Geographic Brasil (2019)",
+  "links": [
+   "https://www.theguardian.com/commentisfree/2019/sep/02/amazon-destruction-earth-brazilian-kayapo-people",
+   "https://www.nationalgeographicbrasil.com/meio-ambiente/2019/10/quem-e-raoni-metuktire-caiapo-apontado-como-candidato-ao-nobel-da-paz"
+  ],
+  "trecho": "NG: \"Nós todos respiramos o mesmo ar, nós todos bebemos a mesma água.\"",
+  "obs": "(Short dinheiro)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 1989, um astro do rock ficou meio esquecido nas ruas de Paris. As pessoas vinham para abraçar o cacique que andava com ele, parabenizando o trabalho dele.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Revista Bula (12/2026)",
+  "links": [
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/#:~:text=As%20mulheres%20se%20aproximavam%20do%20cacique"
+  ],
+  "trecho": "BULA: \"nas ruas de Paris [...] As mulheres se aproximavam do cacique, abraçavam-no e o cumprimentavam pelo trabalho. “Fiquei meio esquecido”, brincou o cantor.\"",
+  "obs": "Contado pelo próprio Sting a jornalistas em 2/6/1989. (Short sting)",
+  "conferido": false
+ },
+ {
+  "frase": "Fiquei meio esquecido, brincou o cantor Sting.",
+  "situacao": "Confirmado",
+  "fonte": "Revista Bula (12/2026)",
+  "links": [
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/"
+  ],
+  "trecho": "BULA: \"“Fiquei meio esquecido”, brincou o cantor.\"",
+  "obs": "(Short sting)",
+  "conferido": false
+ },
+ {
+  "frase": "Quem andava com ele era o cacique Raoni. Um filme sobre ele, com narração de Marlon Brando, já tinha concorrido ao Oscar.",
+  "situacao": "Confirmado",
+  "fonte": "Revista Bula (12/2026)",
+  "links": [
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/"
+  ],
+  "trecho": "BULA: \"Em 1979, o filme concorreu ao Oscar\".",
+  "obs": "(Short sting)",
+  "conferido": false
+ },
+ {
+  "frase": "Os dois viajaram por pelo menos treze países para arrecadar dinheiro e demarcar terra indígena no Brasil.",
+  "situacao": "Confirmado",
+  "fonte": "Agência Pública, Spensy Pimentel (12/2026); Revista Bula (12/2026); Open Magazine (15/12/2026)",
+  "links": [
+   "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/",
+   "https://www.revistabula.com/181644-raoni-perfil-xingu/",
+   "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave"
+  ],
+  "trecho": "PUB: \"treze países\". BULA: \"para arrecadar dinheiro para a demarcação\".",
+  "obs": "(Short sting)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 1993, saiu: quatro milhões e novecentos mil hectares.",
+  "situacao": "Confirmado",
+  "fonte": "Decreto de 19/8/1993",
+  "links": [
+   "https://www.meuvademecumonline.com.br/legislacao/decretosnn/7792/pagina_1/23/decreto-de19-8-1993/"
+  ],
+  "trecho": "D93: \"4.914.254,8206 ha\".",
+  "obs": "(Short sting)",
+  "conferido": false
+ }
+]

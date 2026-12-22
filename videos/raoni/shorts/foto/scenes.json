@@ -1,0 +1,47 @@
+[
+ {
+  "t": "photo",
+  "bg": "camara_2015",
+  "cap": "Cacique Raoni Metuktire na Câmara dos Deputados",
+  "date": "2015",
+  "n": "Você já viu a foto do cacique Raoni chorando? A legenda estava errada.",
+  "pre": 0.05,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "camara_2015",
+  "cap": "Cacique Raoni Metuktire na Câmara dos Deputados",
+  "date": "2015",
+  "n": "Em 2011, ela correu a internet com uma história pronta: ele teria acabado de saber da aprovação da usina de Belo Monte.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "camara_2015",
+  "cap": "Cacique Raoni Metuktire na Câmara dos Deputados",
+  "date": "2015",
+  "n": "Não foi isso. O cacique Raoni chorava porque tinha reencontrado um parente.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "camara_2015",
+  "cap": "Cacique Raoni Metuktire na Câmara dos Deputados",
+  "date": "2015",
+  "n": "Ele mesmo explicou: eu não estava chorando por causa da decisão do governo. Vou continuar lutando.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "camara_2015",
+  "cap": "Cacique Raoni Metuktire na Câmara dos Deputados",
+  "date": "2015",
+  "n": "Quer saber o resto da história? O dossiê completo do cacique Raoni está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+  "pre": 0.1,
+  "post": 0.2
+ }
+]

@@ -3,7 +3,7 @@
 Antes cada arquivo tinha a sua copia destas funcoes (o hash da narracao estava escrito em quatro lugares).
 Mudar H() ou voz() muda o nome dos arquivos de narracao em cache: so mexa sabendo que isso gera a voz de novo.
 """
-import glob, hashlib, json, os, subprocess, tempfile
+import glob, hashlib, json, os, subprocess, tempfile, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ENV = dict(os.environ, PYTHONUTF8='1', NODE_PATH=os.path.join(HERE, 'node_modules') + os.pathsep + os.environ.get('NODE_PATH', ''))
@@ -36,8 +36,15 @@ def run(cmd, **kw):
 
 
 def work_dir(slug):
-    """Pasta dos arquivos pesados intermediarios ($POPDOCS_WORK ou a pasta temporaria do sistema)."""
-    return os.environ.get('POPDOCS_WORK', os.path.join(tempfile.gettempdir(), 'popdocs-work', slug))
+    """Pasta dos arquivos pesados intermediarios ($POPDOCS_WORK ou a pasta temporaria do sistema).
+    Com POPDOCS_WORK=F:/popdocs-work/<ep> (como no LEIA-ME), o episodio usa essa pasta e cada Short dele a pasta
+    vizinha F:/popdocs-work/<ep>-<nome>: antes os Shorts usavam a mesma pasta do episodio e estragavam o cache dele.
+    Com POPDOCS_WORK=F:/popdocs-work (sem o episodio), cada video ganha a sua subpasta."""
+    w = os.environ.get('POPDOCS_WORK')
+    if not w: return os.path.join(tempfile.gettempdir(), 'popdocs-work', slug)
+    w = os.path.normpath(w); b = os.path.basename(w)
+    if b == slug: return w
+    return os.path.join(os.path.dirname(w), slug) if slug.startswith(b + '-') else os.path.join(w, slug)
 
 
 def voz(cfg):
@@ -79,4 +86,9 @@ def voz_gratis(texto, voz_teste, mp3):
     """Gera a narracao de teste (edge-tts, gratis) em mp3. Levanta ImportError se o pacote faltar."""
     import asyncio, edge_tts
     os.makedirs(os.path.dirname(mp3), exist_ok=True)
-    asyncio.run(edge_tts.Communicate(texto, voz_teste).save(mp3 + '.part')); os.replace(mp3 + '.part', mp3)
+    for t in range(4):   # o servico gratis as vezes nao devolve som: espera um pouco e tenta de novo
+        try: asyncio.run(edge_tts.Communicate(texto, voz_teste).save(mp3 + '.part')); break
+        except Exception:
+            if t == 3: raise
+            time.sleep(3 * (t + 1))
+    os.replace(mp3 + '.part', mp3)

@@ -1,0 +1,47 @@
+[
+ {
+  "t": "photo",
+  "bg": "camara_2015",
+  "cap": "Cacique Raoni Metuktire na Câmara dos Deputados",
+  "date": "2015",
+  "n": "O cacique Raoni ajudou a proteger uma área maior que o estado do Rio de Janeiro.",
+  "pre": 0.05,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "camara_2015",
+  "cap": "Cacique Raoni Metuktire na Câmara dos Deputados",
+  "date": "2015",
+  "n": "Mas a terra onde ele nasceu ficou de fora. Ela se chama Kapôt Nhinore, a ponta do cerrado.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "camara_2015",
+  "cap": "Cacique Raoni Metuktire na Câmara dos Deputados",
+  "date": "2015",
+  "n": "Em 2007, ele entregou uma carta ao presidente pedindo essa terra. A resposta demorou dezenove anos.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "camara_2015",
+  "cap": "Cacique Raoni Metuktire na Câmara dos Deputados",
+  "date": "2015",
+  "n": "O governo assinou o reconhecimento dos limites em 19 de novembro de 2026. O cacique Raoni morreu vinte e cinco dias depois. E a demarcação ainda não tinha terminado.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "camara_2015",
+  "cap": "Cacique Raoni Metuktire na Câmara dos Deputados",
+  "date": "2015",
+  "n": "Quer saber o resto da história? O dossiê completo do cacique Raoni está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+  "pre": 0.1,
+  "post": 0.2
+ }
+]

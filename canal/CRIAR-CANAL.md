@@ -28,7 +28,7 @@ Dica: ative a verificação em duas etapas na conta nova logo no primeiro dia e 
 7. **Configurações → Canal → Configurações avançadas:** público = "Não, este canal não é para crianças".
 8. **Verifique o canal por telefone** em `youtube.com/verify`. Isso libera vídeos com mais de 15 minutos, thumbnails personalizadas e o comentário fixado com as fontes. Faça isso antes de subir o Diesel.
 9. **Configurações → Padrões de envio:** idioma do vídeo Português (Brasil), categoria **Educação**, e cole no campo de descrição padrão o rodapé da seção 5.
-10. Ao subir cada vídeo, marque **"Conteúdo alterado ou sintético" → Sim** se o YouTube perguntar (a narração é voz sintética da ElevenLabs).
+10. Ao subir cada vídeo, no campo de uso de IA ("Conteúdo alterado ou sintético"), marque **Não** (corrigido em 20/12/2026). A pergunta do YouTube cobre pessoa real dizendo ou fazendo o que não fez, filmagem real alterada, cena realista gerada e música gerada ([ajuda do YouTube](https://support.google.com/youtube/answer/14328491)). A voz da ElevenLabs não imita pessoa real e as imagens são de acervo. O aviso "Narração: voz sintética (ElevenLabs)" continua no rodapé da descrição. No TikTok e no Instagram a regra é outra: ver `REDES-SOCIAIS.md`.
 
 ## 3. Descrição do canal (cole em Personalização → Informações básicas)
 

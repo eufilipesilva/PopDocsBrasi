@@ -18,5 +18,334 @@
     "n": "O dossiê completo do reator SL-1 está no canal. Me conta o que você achou."
    }
   ]
+ },
+ {
+  "nome": "marmitas",
+  "estilo": "dinamico",
+  "titulo": "REATOR SL-1",
+  "nota": "",
+  "destaques": [
+   "marmitas",
+   "pergunta",
+   "radiação",
+   "milissegundos",
+   "metros",
+   "teto",
+   "quatro",
+   "seis",
+   "nunca"
+  ],
+  "gigantes": [
+   "recuam"
+  ],
+  "cenas": [
+   {
+    "cena": 3,
+    "n": "Ficaram três marmitas sobre uma mesa. E uma pergunta que, mais de sessenta anos depois, ninguém conseguiu responder.",
+    "pre": 0.05,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "fato",
+      "kicker": "REATOR SL-1 · 1961",
+      "big": "3 MARMITAS",
+      "sub": "sobre uma mesa",
+      "fundo": "reator_1958"
+     },
+     {
+      "foto": "interior_81",
+      "recorte": [
+       0.1,
+       0.12,
+       0.9,
+       0.87
+      ]
+     },
+     {
+      "foto": "interior_81"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "3 DE JANEIRO DE 1961",
+      "big": "21h01",
+      "sub": "Idaho, Estados Unidos",
+      "fundo": "aerea_1958"
+     },
+     {
+      "foto": "aerea_1958",
+      "recorte": [
+       0.12,
+       0.12,
+       0.87,
+       0.87
+      ],
+      "foco": [
+       0.72,
+       0.5
+      ]
+     },
+     {
+      "foto": "aerea_1958",
+      "recorte": [
+       0.3,
+       0.3,
+       0.75,
+       0.7
+      ],
+      "foco": [
+       0.65,
+       0.5
+      ]
+     },
+     {
+      "foto": "construcao_1957",
+      "recorte": [
+       0.12,
+       0.12,
+       0.87,
+       0.87
+      ],
+      "foco": [
+       0.75,
+       0.5
+      ]
+     }
+    ]
+   },
+   {
+    "cena": 3,
+    "n": "Quando chegam perto da escada que leva ao reator, o medidor de radiação dispara. Eles recuam.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "escada_1958",
+      "recorte": [
+       0.14,
+       0.13,
+       0.87,
+       0.92
+      ]
+     },
+     {
+      "foto": "escada_1958",
+      "recorte": [
+       0.3,
+       0.2,
+       0.68,
+       0.68
+      ]
+     },
+     {
+      "foto": "reator_1957",
+      "recorte": [
+       0.12,
+       0.12,
+       0.87,
+       0.87
+      ],
+      "foco": [
+       0.4,
+       0.5
+      ]
+     }
+    ]
+   },
+   {
+    "cena": 17,
+    "n": "O reator ficou pronto-crítico. Em quatro milissegundos, liberou tanto calor que a água em volta do combustível virou vapor.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "reator_1958",
+      "recorte": [
+       0.12,
+       0.12,
+       0.87,
+       0.87
+      ],
+      "foco": [
+       0.6,
+       0.5
+      ]
+     },
+     {
+      "tipo": "data",
+      "kicker": "EM",
+      "big": "4",
+      "sub": "milissegundos",
+      "fundo": "corte"
+     },
+     {
+      "foto": "corte",
+      "recorte": [
+       0,
+       0,
+       0.54,
+       0.9
+      ]
+     }
+    ]
+   },
+   {
+    "cena": 18,
+    "n": "O vaso inteiro do reator pulou nove pés, quase três metros, bateu no teto e caiu de volta no lugar.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "corte",
+      "recorte": [
+       0.12,
+       0.25,
+       0.5,
+       0.85
+      ]
+     },
+     {
+      "tipo": "fato",
+      "kicker": "QUASE",
+      "big": "3 METROS",
+      "sub": "foi o pulo do vaso do reator, até bater no teto",
+      "fundo": "interior_81"
+     }
+    ]
+   },
+   {
+    "cena": 44,
+    "n": "Richard Legg, John Byrnes e Richard McKinley tinham vinte e seis, vinte e dois e vinte e sete anos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "fato",
+      "kicker": "OS TRÊS ERAM MILITARES",
+      "big": "3 MORTOS",
+      "sub": "Foi o primeiro acidente fatal num reator de potência dos Estados Unidos",
+      "fundo": "contaminacao"
+     },
+     {
+      "foto": "contaminacao",
+      "recorte": [
+       0,
+       0.02,
+       1,
+       0.93
+      ],
+      "foco": [
+       0.55,
+       0.5
+      ]
+     },
+     {
+      "foto": "crane_1961",
+      "recorte": [
+       0.12,
+       0.12,
+       0.87,
+       0.87
+      ],
+      "foco": [
+       0.6,
+       0.5
+      ]
+     }
+    ]
+   },
+   {
+    "cena": 31,
+    "n": "As barras controlam a reação nuclear. O procedimento proibia levantar a barra mais de quatro polegadas. A barra subiu mais de vinte e seis.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "esquema",
+      "recorte": [
+       0.3,
+       0,
+       0.75,
+       0.95
+      ],
+      "negativo": true
+     },
+     {
+      "foto": "esquema",
+      "recorte": [
+       0.3,
+       0.1,
+       0.7,
+       0.6
+      ],
+      "negativo": true
+     },
+     {
+      "tipo": "fato",
+      "kicker": "O LIMITE ERA 4 POLEGADAS",
+      "big": "MAIS DE 26",
+      "sub": "polegadas: foi quanto a barra central subiu",
+      "fundo": "esquema"
+     }
+    ]
+   },
+   {
+    "cena": 32,
+    "n": "",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "interior_81"
+     },
+     {
+      "tipo": "citacao",
+      "q": "Não podemos dizer, com nenhuma certeza, o que iniciou a explosão do SL-1, e é possível que nunca saibamos.",
+      "who": "CONSELHO DE INVESTIGAÇÃO, 1961",
+      "fundo": "interior_81"
+     },
+     {
+      "foto": "interior_81",
+      "recorte": [
+       0.1,
+       0.12,
+       0.9,
+       0.87
+      ]
+     },
+     {
+      "foto": "cemiterio",
+      "foco": [
+       0.6,
+       0.5
+      ]
+     }
+    ]
+   },
+   {
+    "cena": 5,
+    "n": "O dossiê completo do reator SL-1 está no canal.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "cemiterio",
+      "recorte": [
+       0.42,
+       0.3,
+       0.82,
+       0.9
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]

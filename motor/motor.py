@@ -4,6 +4,7 @@
 usage:  python3 motor.py <video_dir> [--teste] [step ...]
 steps:  tts plan shots clips trans mix srt thumb previas   (default: all, in that order)
         celular   (not in the default list) makes a light 540p copy of the final video for phones
+        verificar  checks photos, credits, fact-check and missing narration before a render (renders nothing)
         shorts [nome ...]  vertical Shorts from this episode, configured in shorts.json (see shorts.py)
 --teste renders a draft with a free synthetic voice (edge-tts): no ElevenLabs credits are spent.
         The draft has its own work dir and narration cache and is saved as saidas/<slug>-TESTE.mp4.
@@ -393,6 +394,8 @@ if __name__ == '__main__':
     args = [a for a in sys.argv[2:] if a != '--teste']; teste = '--teste' in sys.argv
     if args[:1] == ['shorts']:   # python motor.py videos/<slug> shorts [nome ...] [--teste]  (see shorts.py)
         import shorts; shorts.fazer(sys.argv[1], args[1:], teste); sys.exit(0)
+    if args[:1] == ['verificar']:   # python motor.py videos/<slug> verificar  (no render, no credits; see verificar.py)
+        import verificar; sys.exit(0 if verificar.verificar(sys.argv[1]) else 1)
     if args[:1] == ['cena']:   # python motor.py videos/<slug> cena 12  (scene number as shown in the Studio)
         print('== passos: cena\n== cena', flush=True); Video(sys.argv[1], sufixo='-cena').cena(int(args[1]) - 1); sys.exit(0)
     v = Video(sys.argv[1], teste=teste)

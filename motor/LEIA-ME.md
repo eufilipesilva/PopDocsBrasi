@@ -16,6 +16,8 @@ O fluxo completo do canal, da pesquisa à publicação, está no [`LEIA-ME.md`](
 | `motor.py` | Comando principal: narração, tempos, desenho das cenas, clipes, transições, mixagem, legendas, thumbnail, prévias, cópia para celular, prévia de uma cena |
 | `comum.py` | Peças usadas por todos: hash da narração em cache, leitura e gravação de JSON, chave da ElevenLabs, voz grátis de teste, busca de narração já gerada (no episódio e nos Shorts) |
 | `shorts.py` | Shorts verticais a partir de um episódio (chamado por `motor.py ... shorts`) |
+| `dinamico.py` | Estilo de Short "dinamico": cortes rápidos, fotos em tela cheia, artes verticais e texto palavra por palavra sincronizado com a fala (faster-whisper) |
+| `verificar.py` | `motor.py ... verificar`: confere fotos, créditos, checagem, voz que falta e duração dos Shorts, sem renderizar nem gastar crédito |
 | `align.py` | Plano de tempos: duração das cenas, revelação por frase, cortes das legendas |
 | `clips.py` | Um clipe por cena (zoom lento nas fotos, vídeos de fundo, luz viva). Roda dentro da pasta de trabalho |
 | `trans.py` | Transições entre cenas e legendas gravadas na imagem. Roda dentro da pasta de trabalho |
@@ -121,6 +123,7 @@ python motor/motor.py videos/<slug> shorts escrito --teste  # um Short, com voz 
 ```
 
 - Os Shorts de cada episódio ficam em `videos/<slug>/shorts.json`: `[{nome, titulo, nota, cenas: [{cena, n}]}]`. `cena` é o número da cena do episódio como no Estúdio (o Short usa o desenho e a foto dela); `n` é a narração nova daquela parte (vazio = narração original da cena, sem custo). No Estúdio local, a aba **Shorts** edita esse arquivo e tem os botões de renderizar.
+- Estilo **dinamico** (`"estilo": "dinamico"` no shorts.json; no Estúdio, campo Estilo): campos extras `fotos` por parte (ids do fotos.json, "card" ou artes `{tipo: fato|data|citacao, ...}`), `destaques`, `gigantes` e `corte`. Em `fotos`, `{"foto": id, "recorte": [x0,y0,x1,y1], "foco": [x,y], "negativo": true}` preenche a tela com uma foto deitada (só `foto` é obrigatório). Cada parte aceita `pre` e `post`, a pausa em segundos antes e depois da fala. Esses campos são escritos no shorts.json à mão ou pelo Claude; o Estúdio os preserva ao salvar (antes de 22/12/2026 ele os apagava). As fotos podem ser jpg, png, webp ou vídeo (usa um quadro).
 - Estilo **gancho** (`shorts gancho`, ou "+ Short do gancho" no Estúdio): as cenas antes da cena de título, com a narração original palavra por palavra, fechando na cena de título com a frase falada "O dossiê completo está no canal. Me conta o que você achou." (`CHAMADA` em shorts.py) e o cartão final. Só a chamada precisa de voz nova, e é a mesma em todo episódio. CVV na nota quando a abertura fala de suicídio.
 - Estilo **escrito**, formato aprovado pelo Filipe (26/11/2026): resumo escrito novo, cerca de 600 caracteres, só fatos do roteiro checado, final que chama para o dossiê completo e pede comentário. Morte por suicídio fica fora; se a hipótese aparecer, CVV na nota do cartão final.
 - Estilo **dinamico** (19/12/2026, `motor/dinamico.py`): mesmos campos do escrito, com `"estilo": "dinamico"`. Cortes de ~1,8 s (`corte`), fotos em tela cheia com zoom e "soco" de entrada, clarão na troca de parte, texto palavra por palavra no instante em que é dito (a palavra falada cresce um pouco), `destaques` em amarelo e `gigantes` (palavra sozinha, enorme, com tremor e clarão). Em cada cena, `fotos` lista as imagens na ordem (ids do fotos.json ou `"card"` para o quadro da cena). O tempo das palavras vem do faster-whisper (no PC, grátis, `pip install faster-whisper`) casado com o texto; sem ele, é estimado. Exemplo: Short `dinamico` do Kellogg.
@@ -139,7 +142,7 @@ python motor/motor.py videos/<slug> shorts escrito --teste  # um Short, com voz 
 - Roteiro: checar tudo. Toda afirmação tem fonte, alegação é marcada como alegação e a visão é internacional.
 - Imagens: só domínio público, licenças livres (CC0, CC BY, CC BY-SA) ou fotos do Filipe, sempre com crédito na tela e na descrição.
 - Música: fonte pública ou licença livre, com crédito no encerramento e na descrição.
-- Voz: ElevenLabs, voz Leonardo (`4XmhZ74tBbUVCXIYNMMo`), modelo `eleven_multilingual_v2`.
+- Voz dos vídeos novos: ElevenLabs, a do Diesel (`UNBIyLbtFB9k7FKW8wJv`; até 22/12/2026 era a Leonardo, `4XmhZ74tBbUVCXIYNMMo`), definida em `voice_id` no video.json. Trocar a voz de um episódio já gravado gasta a narração inteira de novo. Modelo `eleven_multilingual_v2`.
 - Estilo visual: preto e branco, Oswald + IBM Plex Mono, ar de dossiê.
 
 

@@ -1,0 +1,47 @@
+[
+ {
+  "t": "photo",
+  "bg": "camara_2015",
+  "cap": "Cacique Raoni Metuktire na Câmara dos Deputados",
+  "date": "2015",
+  "n": "Em plena ditadura, um cacique puxou a orelha de um ministro.",
+  "pre": 0.05,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "camara_2015",
+  "cap": "Cacique Raoni Metuktire na Câmara dos Deputados",
+  "date": "2015",
+  "n": "Era 1984. Uma estrada tinha cortado a terra do povo do cacique Raoni, e só dava para cruzar o rio Xingu de balsa.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "camara_2015",
+  "cap": "Cacique Raoni Metuktire na Câmara dos Deputados",
+  "date": "2015",
+  "n": "O cacique Raoni e indígenas de vários povos tomaram a balsa. Pararam tudo por cerca de quarenta dias.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "camara_2015",
+  "cap": "Cacique Raoni Metuktire na Câmara dos Deputados",
+  "date": "2015",
+  "n": "O governo cedeu. Na hora do acordo, o cacique Raoni deu uma borduna de presente ao ministro Mário Andreazza, puxou a orelha dele e disse: aceito ser seu amigo, mas você tem de ouvir índio.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "camara_2015",
+  "cap": "Cacique Raoni Metuktire na Câmara dos Deputados",
+  "date": "2015",
+  "n": "Quer saber o resto da história? O dossiê completo do cacique Raoni está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+  "pre": 0.1,
+  "post": 0.2
+ }
+]

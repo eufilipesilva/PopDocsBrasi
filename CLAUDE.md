@@ -1,6 +1,6 @@
 # PopDocsBrasil
 
-Canal de documentários no YouTube, estilo dossiê, sem rosto. Um vídeo por semana. Narração com a voz Leonardo da ElevenLabs.
+Canal de documentários no YouTube, estilo dossiê, sem rosto. Um vídeo por semana. Narração da ElevenLabs com a voz do vídeo do Diesel (`UNBIyLbtFB9k7FKW8wJv`) em todo vídeo e Short novo, por decisão do Filipe em 22/12/2026. Os episódios Eastman, Kellogg, Ponzi, Habsburgo, SL-1 e Jensen foram gravados com a voz Leonardo (`4XmhZ74tBbUVCXIYNMMo`).
 
 - O fluxo completo (pesquisa → roteiro → checagem → voz → render → Short → publicação) e o mapa das pastas estão em `LEIA-ME.md`.
 - O motor e o Estúdio estão em `motor/`. O manual completo está em `motor/LEIA-ME.md`, e a instalação em `motor/INSTALAR.md`.
@@ -12,6 +12,7 @@ Canal de documentários no YouTube, estilo dossiê, sem rosto. Um vídeo por sem
 - Roteiro: checar tudo. Cada fato precisa de fonte confiável, e alegações sem prova aparecem como alegações.
 - Roteiro: só escrever o que a fonte diz. Nada de detalhe inventado ou inferido (cômodo, gesto, diálogo, causa) sem fonte; se for inferência, marcar como tal. Entregar com planilha de checagem frase a frase (fonte e link por frase).
 - A planilha de checagem vem antes de gerar a voz e tem, por frase: o link da fonte (abrindo no trecho, quando der), o trecho original que sustenta a frase, a situação (Confirmado, Atribuído à fonte, Hipótese, Interpretação, Texto autoral, Precisa corrigir) e uma caixa "Conferido" para o Filipe. Modelo: Eastman, https://claude.ai/artifact/VpxHMjydddSVpVm21k6YGQ
+- A checagem é sempre entregue num documento online que o Filipe possa alterar (Claude Sheet, com "Conferido" e "Sua correção"), nunca só como arquivo. Antes da voz, ler a planilha e passar as correções dele para o roteiro. Modelo: Raoni, https://claude.ai/artifact/BkX6HQKT9t9oBQjgLZAQYq
 - Em relatórios e resumos para o Filipe, toda afirmação leva o link da fonte, conferido antes de enviar.
 - Imagens e vídeos só de domínio público, licença livre ou do próprio canal, sempre com crédito e licença em `fotos.json`.
 - A chave da ElevenLabs fica só em `~/.popdocs/elevenlabs.txt`. Nunca pedir, mostrar ou copiar a chave.

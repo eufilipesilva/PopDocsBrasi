@@ -105,8 +105,8 @@ def montar(E, sh):
     mus = (cfg.get('musicas') or [dict(cfg['music'], cena=1)] if cfg.get('musicas') or cfg.get('music') else [])
     if mus: v['musicas'] = [dict(mus[0], cena=1)]   # um Short usa só a primeira música
     sc = []
-    for k, n, _ in N:
-        s = dict(S[k - 1]); s['n'] = n; sc.append(s)
+    for (k, n, _), c in zip(N, sh['cenas']):
+        s = dict(S[k - 1]); s['n'] = n; s.update({x: float(c[x]) for x in ('pre', 'post') if c.get(x) is not None}); sc.append(s)   # pre/post: pausa antes e depois da fala, em segundos
     tr = []
     for i in range(len(cenas) - 1):
         a, b = cenas[i] - 1, cenas[i + 1] - 1

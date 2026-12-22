@@ -17,7 +17,7 @@ Este é o mapa do projeto. Ele diz em que ordem as coisas acontecem, que arquivo
 | 2 | Roteiro | Cenas com texto de tela e narração (`n`), fotos e vídeos escolhidos | `videos/<ep>/scenes.json`, `roteiro-com-videos.md`, `narracao-por-capitulo.txt` | Claude |
 | 3 | Imagens | Fotos e vídeos livres, com crédito e licença | `videos/<ep>/img/`, `fotos.json`, `fotos-candidatas.json` | `motor/baixar_imagens.py` |
 | 4 | Checagem | Uma linha por frase da narração: fonte, link no trecho, trecho original, situação, caixa "Conferido" | `videos/<ep>/checagem.json` (o Estúdio mostra na seção Apuração) | Claude escreve, Filipe confere |
-| 5 | Voz | Narração da ElevenLabs, voz Leonardo, uma vez por texto | `videos/<ep>/audio/<hash>.mp3` | `motor.py ... tts` (na nuvem) |
+| 5 | Voz | Narração da ElevenLabs, voz do Diesel (`UNBIyLbtFB9k7FKW8wJv`), uma vez por texto | `videos/<ep>/audio/<hash>.mp3` | `motor.py ... tts` (na nuvem) |
 | 6 | Montagem e ajustes | Ordem, fotos, enquadramento, transições, cores, música, thumbnail | `scenes.json`, `transitions.json`, `video.json` (cópia anterior em `historico/`) | Estúdio local |
 | 7 | Render | Vídeo 1080p, legendas `.srt`, thumbnail | `videos/<ep>/saidas/` | `motor.py` (no PC) |
 | 8 | Shorts | Verticais 1080x1920 tirados do episódio | `videos/<ep>/shorts.json`, `shorts/<nome>/`, `saidas/shorts/` | `motor.py ... shorts` |
@@ -44,6 +44,7 @@ Ou dois cliques em `motor\iniciar-estudio.bat`. Os botões do Estúdio rodam os 
 
 | Para | Comando |
 |---|---|
+| Conferir antes de renderizar ou publicar (fotos sem crédito, frase fora da checagem, voz que falta, Short longo); não gasta nada | `python motor\motor.py videos\<ep> verificar` |
 | Vídeo final (voz já gerada) | `python motor\motor.py videos\<ep>` |
 | Versão de teste com voz grátis, sem gastar crédito | `python motor\motor.py videos\<ep> --teste` |
 | Prévia rápida de uma cena (número como no Estúdio) | `python motor\motor.py videos\<ep> cena 12` |
@@ -52,7 +53,7 @@ Ou dois cliques em `motor\iniciar-estudio.bat`. Os botões do Estúdio rodam os 
 | Um Short só (ex.: o do gancho) | `python motor\motor.py videos\<ep> shorts gancho` |
 | Baixar as fotos candidatas | `python motor\baixar_imagens.py <ep>` |
 
-Se o disco C estiver cheio, mande os arquivos pesados para o F: antes de renderizar: `$env:POPDOCS_WORK = "F:\popdocs-work\<ep>"`.
+Se o disco C estiver cheio, mande os arquivos pesados para o F: antes de renderizar: `$env:POPDOCS_WORK = "F:\popdocs-work\<ep>"`. Os Shorts desse episódio usam a pasta vizinha (`F:\popdocs-work\<ep>-<nome>`), sem mexer no cache do episódio.
 
 Só as cenas que mudaram são refeitas. Se faltar narração nova e o PC não tiver a chave, o motor para com uma mensagem dizendo para fazer a versão de teste ou pedir a voz na nuvem.
 

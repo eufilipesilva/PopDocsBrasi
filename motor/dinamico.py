@@ -5,7 +5,10 @@ trabalho e os quadros das cenas com texto) e as fotos do episódio. Não gera vo
 
 No shorts.json, um Short dinâmico é igual a um escrito, com "estilo": "dinamico" e estes campos opcionais:
   cenas[].fotos   imagens desta parte, na ordem em que entram: ids do fotos.json do episódio, ou "card" para o
-                  quadro da própria cena (o desenho com texto). Sem fotos: ["card", foto de fundo da cena].
+                  quadro da própria cena (o desenho com texto), ou {"foto": id, "recorte": [x0,y0,x1,y1], "foco": [x,y]}:
+                  a foto preenche a tela toda mesmo deitada; recorte tira bordas e foco (0 a 1) escolhe o ponto central.
+                  "leg": "FOTO DE 2013" mostra uma legenda pequena sob a etiqueta (use quando a foto não é da época narrada).
+                  "negativo": true inverte um desenho de fundo branco, para a legenda aparecer. Sem fotos: ["card", foto de fundo da cena].
   destaques       palavras que ficam em amarelo (anos com 4 dígitos já ficam)
   gigantes        palavras que entram sozinhas, enormes, com tremor e clarão, na hora em que são ditas
   corte           duração alvo de cada corte, em segundos (padrão 1.8)
@@ -14,11 +17,14 @@ O tempo de cada palavra vem do reconhecimento de fala (faster-whisper, roda no P
 conhecido da narração. Sem faster-whisper, o tempo é estimado pelo tamanho das palavras dentro de cada legenda.
 Saída: videos/<slug>/saidas/shorts/<slug>-<nome>[-TESTE]-vertical.mp4
 """
-import difflib, html, json, os, re, subprocess, unicodedata
+import bisect, difflib, html, json, os, re, subprocess, unicodedata
+from collections import deque
+from concurrent.futures import ThreadPoolExecutor
 import numpy as np
-from PIL import Image, ImageFilter
+from PIL import Image, ImageFilter, ImageOps
 
 from comum import jload, jsave, work_dir, ENV, H as hsh
+from clips import find_bg, still
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 W, H, FPS = 1080, 1920, 30
@@ -35,7 +41,7 @@ def tsec(s): h, m, r = s.split(':'); sec, ms = r.split(','); return int(h) * 360
 
 
 # ---------- tempo de cada palavra ----------
-def palavras(D, slug, SUF, wav):
+def palavras(D, slug, SUF, wav, P):
     """[(início, fim, palavra do texto)] para toda a narração do Short. Fica em cache em dinamico/palavras.json."""
     srt = f'{D}/saidas/{slug}{SUF}-legendas.srt'
     cues = []
@@ -43,7 +49,7 @@ def palavras(D, slug, SUF, wav):
         ln = blk.split('\n'); a, b = ln[1].split(' --> '); cues.append((tsec(a), tsec(b), ' '.join(ln[2:]).split()))
     texto = [w for _, _, ws in cues for w in ws]
     cache = os.path.join(D, 'dinamico', 'palavras.json'); c = jload(cache)
-    chave = [os.path.getmtime(srt), ' '.join(texto)]
+    chave = [os.path.getmtime(srt), ' '.join(texto), 2]   # 2 = versão do alinhamento
     if c and c.get('chave') == chave: return [tuple(x) for x in c['palavras']]
     # estimativa pelo tamanho (também serve de reserva para palavras que o reconhecimento não achar)
     est = []
@@ -54,17 +60,34 @@ def palavras(D, slug, SUF, wav):
     try:
         from faster_whisper import WhisperModel
         m = WhisperModel('small', device='cpu', compute_type='int8')
-        segs, _ = m.transcribe(wav, language='pt', word_timestamps=True, initial_prompt=' '.join(texto)[:800])
-        rec = [(x.start, x.end, norm(x.word)) for s in segs for x in s.words]
-        sm = difflib.SequenceMatcher(a=[norm(w) for w in texto], b=[r[2] for r in rec], autojunk=False)
-        for bl in sm.get_matching_blocks():
-            for k in range(bl.size): est[bl.a + k][0], est[bl.a + k][1] = rec[bl.b + k][0], rec[bl.b + k][1]
-        # palavras sem par: ficam entre as vizinhas que acharam par
+        som = np.frombuffer(subprocess.run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-i', wav, '-f', 'f32le', '-ac', '1', '-ar', '16000', '-'],
+                                           capture_output=True, check=True).stdout, np.float32)
+        casadas = 0; k0 = 0
+        for p in P:   # uma parte do Short por vez: num trecho longo o reconhecimento às vezes pula frases inteiras
+            n = sum(len(x[2].split()) for x in p['subs']); W1 = est[k0:k0 + n]; k0 += n
+            if not W1: continue
+            a0 = p['start']; b0 = a0 + p['dur']
+            segs, _ = m.transcribe(som[int(a0 * 16000):int(b0 * 16000)], language='pt', word_timestamps=True, initial_prompt=' '.join(w[2] for w in W1)[:800])
+            rec = [(a0 + x.start, a0 + x.end, norm(x.word)) for s in segs for x in s.words]
+            sm = difflib.SequenceMatcher(a=[norm(w[2]) for w in W1], b=[r[2] for r in rec], autojunk=False); ok = set()
+            for bl in sm.get_matching_blocks():
+                if bl.size == 1 and abs(rec[bl.b][0] - W1[bl.a][0]) > 1.5: continue   # palavra solta longe do lugar esperado ("em", "de"): par falso
+                for k in range(bl.size): W1[bl.a + k][0], W1[bl.a + k][1] = rec[bl.b + k][0], rec[bl.b + k][1]; ok.add(bl.a + k)
+            casadas += len(ok); i = 0
+            while i < len(W1):   # palavras sem par (números, nomes): repartem o tempo entre as vizinhas que acharam par
+                if i in ok: i += 1; continue
+                j = i
+                while j < len(W1) and j not in ok: j += 1
+                if ok:
+                    t = W1[i - 1][1] if i else W1[0][0]; fim = W1[j][0] if j < len(W1) else max(W1[-1][1], t + 0.12 * (j - i))
+                    t = min(t, fim); tam = sum(len(w[2]) + 2 for w in W1[i:j])
+                    for w in W1[i:j]: d = (fim - t) * (len(w[2]) + 2) / tam; w[0], w[1] = t, t + d; t += d
+                i = j
         for i, w in enumerate(est):
             ant = est[i - 1][1] if i else 0
             if w[0] < ant: w[0] = ant
             if w[1] <= w[0]: w[1] = w[0] + 0.12
-        print(f'  tempos das palavras: reconhecimento de fala ({sum(b.size for b in sm.get_matching_blocks())}/{len(texto)} casadas)', flush=True)
+        print(f'  tempos das palavras: reconhecimento de fala ({casadas}/{len(texto)} casadas)', flush=True)
     except ImportError:
         print('  tempos das palavras: estimados (instale faster-whisper para sincronizar com a fala)', flush=True)
     os.makedirs(os.path.dirname(cache), exist_ok=True); jsave({'chave': chave, 'palavras': est}, cache)
@@ -85,6 +108,18 @@ def grupos(pal, gigantes):
 
 
 # ---------- imagens ----------
+def e_arte(i): return isinstance(i, dict) and not i.get('foto')
+
+
+def foto(E, key):
+    """Foto do episódio como imagem RGB: qualquer extensão de img/ (jpg, png, webp) ou um quadro de um vídeo (mp4, webm)."""
+    p = find_bg(os.path.join(E, 'img'), key)
+    if not p: raise FileNotFoundError(f'foto "{key}" não está em img/ do episódio')
+    im = still(p)
+    if im is None: raise ValueError(f'não consegui ler "{os.path.basename(p)}"')
+    return Image.fromarray(im[:, :, ::-1].copy())
+
+
 class Imagens:
     def __init__(self, E, D, src, WD):
         self.E, self.D, self.src, self.WD, self.cache = E, D, src, WD, {}
@@ -98,19 +133,23 @@ class Imagens:
         return out
 
     def base(self, c):
-        arte = isinstance(c['img'], dict)
-        k = hsh(c['img']) if arte else (c['img'], c.get('t_card'))
+        arte = e_arte(c['img']); tela = isinstance(c['img'], dict) and not arte   # tela: foto que preenche a tela, com recorte e foco
+        k = hsh(c['img']) if arte or tela else (c['img'], c.get('t_card'))
         if k in self.cache: return self.cache[k]
         card = c['img'] == 'card'
         BW, BH = int(W * 1.25), int(H * 1.25)
         if arte:   # arte vertical própria (1080x1920): no zoom 1 aparece inteira
             self.cache[k] = Image.open(self.arte(c['img'])).convert('RGB'); return self.cache[k]
-        im = Image.open(self.card(c['t_card']) if card else os.path.join(self.E, 'img', c['img'] + '.jpg')).convert('RGB')
+        im = Image.open(self.card(c['t_card'])).convert('RGB') if card else foto(self.E, c['img']['foto'] if tela else c['img'])
+        if tela and c['img'].get('recorte'):
+            x0, y0, x1, y1 = c['img']['recorte']; im = im.crop((int(im.width * x0), int(im.height * y0), int(im.width * x1), int(im.height * y1)))
+        if tela and c['img'].get('negativo'): im = ImageOps.invert(im)   # desenho técnico em fundo branco vira traço branco no preto
         cobre = lambda x: x.resize((max(BW, round(x.width * max(BW / x.width, BH / x.height))), max(BH, round(x.height * max(BW / x.width, BH / x.height)))), Image.LANCZOS)
         # foto em pé e grande o bastante: tela cheia. Deitada, pequena ou quadro de texto: inteira sobre fundo desfocado
-        cheia = not card and im.height >= im.width * 1.15 and im.height >= 1200
+        cheia = tela or not card and im.height >= im.width * 1.15 and im.height >= 1200
         if cheia:
-            cv = cobre(im); x = (cv.width - BW) // 2; y = int((cv.height - BH) * 0.3); out = cv.crop((x, y, x + BW, y + BH))
+            cv = cobre(im); fx, fy = (c['img'].get('foco') if tela else None) or (0.5, 0.3)
+            x = int((cv.width - BW) * fx); y = int((cv.height - BH) * fy); out = cv.crop((x, y, x + BW, y + BH))
         else:
             bg = cobre(im); bg = bg.crop(((bg.width - BW) // 2, (bg.height - BH) // 2, (bg.width - BW) // 2 + BW, (bg.height - BH) // 2 + BH))
             bg = Image.eval(bg.filter(ImageFilter.GaussianBlur(40)), lambda v: int(v * 0.5))
@@ -138,7 +177,7 @@ def plano_cortes(sh, P, S, pal, alvo):
         ts = [ts[0]] + [min(inicios, key=lambda x: abs(x - t)) if inicios and abs(min(inicios, key=lambda x: abs(x - t)) - t) < 0.5 else t for t in ts[1:]]
         for j, t in enumerate(ts):
             img = fotos[j % len(fotos)]
-            arte = isinstance(img, dict)
+            arte = e_arte(img)
             z = (1.0, 1.06) if arte else [(1.0, 1.14), (1.16, 1.0), (1.0, 1.22), (1.1, 1.0)][(len(cortes)) % 4]
             cortes.append(dict(t0=t, img=img, t_card=a + min(d - 0.1, max(1.5, d * 0.75)), z=z, pan=0 if arte or img == 'card' else [0, 0.5, 0, -0.5][len(cortes) % 4],
                                flash=(j == 0 and i > 0)))
@@ -166,7 +205,7 @@ def html_arte(a, E):
     import base64, io
     bg = ''
     if a.get('fundo'):
-        im = Image.open(os.path.join(E, 'img', a['fundo'] + '.jpg')).convert('RGB'); im.thumbnail((1400, 1400))
+        im = foto(E, a['fundo']); im.thumbnail((1400, 1400))
         b = io.BytesIO(); im.save(b, 'JPEG', quality=85)
         bg = (f'<img src="data:image/jpeg;base64,{base64.b64encode(b.getvalue()).decode()}" style="position:absolute;inset:-60px;width:calc(100% + 120px);'
               'height:calc(100% + 120px);object-fit:cover;filter:blur(22px) brightness(.32) saturate(.7)">')
@@ -195,17 +234,18 @@ def recorta(p):
 
 def fazer(D, teste=False):
     cfg = jload(f'{D}/video.json'); ep = jload(f'{D}/short.json'); slug = cfg['slug']; E = os.path.normpath(os.path.join(D, cfg.get('base', '.')))
-    base_cfg = jload(os.path.join(E, 'video.json'), cfg); nome = slug.split('-', 1)[1] if '-' in slug else slug
+    base_cfg = jload(os.path.join(E, 'video.json'), cfg); nome = os.path.basename(os.path.normpath(D))   # pasta shorts/<nome>/
     sh = next(s for s in jload(os.path.join(E, 'shorts.json'), []) if s['nome'] == nome)
-    S = jload(os.path.join(E, 'scenes.json')); P = jload(os.path.join(D, 'previas', 'plan.json'))
-    SUF = '-TESTE' if teste else ''; src = f'{D}/saidas/{slug}{SUF}.mp4'
+    SUF = '-TESTE' if teste else ''; src = f'{D}/saidas/{slug}{SUF}.mp4'; WK = work_dir(slug) + ('-teste' if teste else '')
+    # tempos desta renderização (teste ou final): a cópia em previas/ guarda os da voz final depois que ela existe
+    S = jload(os.path.join(E, 'scenes.json')); P = jload(os.path.join(WK, 'plan.json')) or jload(os.path.join(D, 'previas', 'plan.json'))
     WD = os.path.join(D, 'dinamico'); os.makedirs(WD, exist_ok=True)
     dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src], capture_output=True, text=True).stdout)
     FIM = float(os.environ.get('FIM', 3.5));   # cartão final depois da narração (o Filipe aceita passar um pouco de 60 s, 20/12/2026)
     TOTAL = dur + FIM; NF = int(round(TOTAL * FPS))
     T_FIM = dur if FIM else dur - 4   # passou de 60 s: o cartão final entra sobre os últimos 4 s
 
-    pal = palavras(D, slug, SUF, os.path.join(work_dir(slug) + ('-teste' if teste else ''), 'narr.wav'))
+    pal = palavras(D, slug, SUF, os.path.join(WK, 'narr.wav'), P)
     destaques = {norm(w) for w in sh.get('destaques', [])}; gigantes = {norm(w) for w in sh.get('gigantes', [])}
     G = grupos(pal, gigantes)
 
@@ -235,15 +275,24 @@ def fazer(D, teste=False):
     vistos = set()
     for c in sh['cenas']:
         for a in c.get('fotos', []):
-            if isinstance(a, dict) and hsh(a) not in vistos:
+            if e_arte(a) and hsh(a) not in vistos:
                 vistos.add(hsh(a)); lista.append(dict(w=W, h=H, out=os.path.join(WD, 'arte_' + hsh(a) + '.png'), html=html_arte(a, E)))
+    LEG = {}
+    for c in sh['cenas']:
+        for a in c.get('fotos') or []:
+            if isinstance(a, dict) and a.get('leg') and a['leg'] not in LEG:
+                LEG[a['leg']] = os.path.join(WD, f'leg{len(LEG)}.png')
+                lista.append(dict(w=1080, h=60, out=LEG[a['leg']], html=BASE + '<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:\'IBM Plex Mono\',monospace;'
+                                  f'font-size:26px;letter-spacing:3px;text-shadow:0 2px 8px #000,0 0 3px #000">{html.escape(a["leg"])}</div>'))
     for f in os.listdir(WD):
         if re.fullmatch(r'w\d+\.png', f): os.remove(os.path.join(WD, f))
     render_textos(lista)
     PNG = {k: recorta(p) for k, p in idx.items()}
     for k, im in PNG.items():
         if k[2] and im.width > 1000: PNG[k] = im.resize((1000, round(im.height * 1000 / im.width)), Image.LANCZOS)
-    TAG = Image.open(os.path.join(WD, 'tag.png')).convert('RGBA'); FIMPNG = Image.open(os.path.join(WD, 'fim.png')).convert('RGBA')
+    TAG = Image.open(os.path.join(WD, 'tag.png')).convert('RGBA')
+    TOPO = Image.new('RGBA', (W, 340)); TOPO.putalpha(Image.fromarray(np.repeat((np.linspace(1, 0, 340) ** 1.5 * 170).astype(np.uint8)[:, None], W, 1)))   # sombra no topo: a etiqueta aparece em foto clara
+    FIMPNG = Image.open(os.path.join(WD, 'fim.png')).convert('RGBA')
 
     # posição de cada palavra no seu bloco (até 2 linhas, centralizado)
     blocos = []
@@ -267,6 +316,7 @@ def fazer(D, teste=False):
                 itens.append((p, wb, wa, x, int(y0 + li * LH + LH / 2 - wb.height / 2))); x += wb.width + 16
         blocos.append(dict(a=g[0][0], b=fim_g, gig=False, itens=itens))
 
+    LEG = {k: Image.open(v).convert('RGBA') for k, v in LEG.items()}
     cortes = plano_cortes(sh, P, S, pal, float(sh.get('corte', 1.8)))
     for i, c in enumerate(cortes): c['t1'] = cortes[i + 1]['t0'] if i + 1 < len(cortes) else TOTAL
     imgs = Imagens(E, D, src, WD)
@@ -277,15 +327,16 @@ def fazer(D, teste=False):
                            '-i', src, '-filter_complex', f'[1:a]apad=pad_dur={FIM}[au]', '-map', '0:v', '-map', '[au]', '-t', f'{TOTAL:.2f}',
                            '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out],
                           stdin=subprocess.PIPE)
-    ci = 0
-    for f in range(NF):
-        t = f / FPS
-        while ci + 1 < len(cortes) and t >= cortes[ci + 1]['t0']: ci += 1
-        c = cortes[ci]
+    for c in cortes: imgs.base(c)   # carrega tudo antes: os quadros são desenhados em paralelo
+    t0s = [c['t0'] for c in cortes]
+
+    def desenha(f):
+        t = f / FPS; c = cortes[max(0, bisect.bisect_right(t0s, t) - 1)]
         tg = max((x for x in tempos_gig if x <= t), default=-9); tr = max(0.0, 1 - (t - tg) / 0.35)   # tremor depois de cada gigante
         tremor = (np.sin(t * 90) * 22 * tr, np.cos(t * 77) * 16 * tr)
         fr = imgs.quadro(c, t, tremor).convert('RGBA')
-        fr.alpha_composite(TAG, (0, 150))
+        fr.alpha_composite(TOPO, (0, 0)); fr.alpha_composite(TAG, (0, 150))
+        if isinstance(c['img'], dict) and c['img'].get('leg') and t < T_FIM: fr.alpha_composite(LEG[c['img']['leg']], (0, 250))
         if t < T_FIM:   # legenda some quando o cartão final entra
             for b in blocos:
                 if not (b['a'] <= t < b['b']): continue
@@ -309,8 +360,15 @@ def fazer(D, teste=False):
         if t >= T_FIM:
             al = min(1, (t - T_FIM) / 0.3); m = FIMPNG.copy(); m.putalpha(m.getchannel('A').point(lambda v: int(v * al)))
             fim = Image.fromarray(arr).convert('RGBA'); fim.alpha_composite(m); arr = np.asarray(fim.convert('RGB'))
-        ff.stdin.write(arr.tobytes())
-        if f % 300 == 0: print(f'  quadro {f}/{NF}', flush=True)
+        return arr.tobytes()
+
+    with ThreadPoolExecutor(min(6, os.cpu_count() or 2)) as ex:   # a fila curta segura a memória; a gravação segue a ordem
+        fila = deque()
+        for f in range(NF):
+            fila.append(ex.submit(desenha, f))
+            if len(fila) >= 24: ff.stdin.write(fila.popleft().result())
+            if f % 300 == 0: print(f'  quadro {f}/{NF}', flush=True)
+        while fila: ff.stdin.write(fila.popleft().result())
     ff.stdin.close(); ff.wait()
     if ff.returncode: raise RuntimeError('ffmpeg falhou ao gravar o Short dinâmico')
     print(f'  Short dinâmico: {out} ({TOTAL:.1f}s, {len(cortes)} cortes, {len(pal)} palavras)', flush=True)
