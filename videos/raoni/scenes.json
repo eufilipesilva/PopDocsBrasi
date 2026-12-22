@@ -62,6 +62,7 @@
  },
  {
   "t": "status",
+  "kicker": "OS NOMES",
   "rows": [
    [
     "Nome na língua dele",
@@ -83,6 +84,10 @@
  {
   "t": "photo",
   "bg": "raoni_2011",
+  "foco": [
+   0.5,
+   0.42
+  ],
   "cap": "Cacique Raoni com o botoque",
   "date": "2011",
   "n": "O disco de madeira no lábio é o botoque. Ele tem a ver com a palavra: é ligado à fala de quem lidera."
@@ -90,6 +95,10 @@
  {
   "t": "photo",
   "bg": "villasboas_1948",
+  "foco": [
+   0.5,
+   0.02
+  ],
   "cap": "Cláudio e Orlando Villas-Bôas",
   "date": "1948",
   "n": "Em 1954, o grupo do cacique Raoni fez contato com os irmãos Villas-Bôas, sertanistas que trabalhavam para o governo. Foi com eles que o cacique Raoni aprendeu português."
@@ -101,6 +110,10 @@
   "sub": "Orlando Villas-Bôas pegou um pedaço de madeira e disse o nome",
   "src": "Raoni ao UOL Ecoa, via Open Magazine",
   "bg": "villasboas_1948",
+  "foco": [
+   0.5,
+   0.02
+  ],
   "n": "O cacique Raoni contava uma cena desse começo. Alguém pediu lenha numa língua que ele nunca tinha ouvido. Orlando Villas-Bôas pegou um pedaço de madeira e disse o nome. E o cacique Raoni entendeu."
  },
  {
@@ -166,6 +179,10 @@
  {
   "t": "photo",
   "bg": "andreazza",
+  "foco": [
+   0.5,
+   0.18
+  ],
   "cap": "Mário Andreazza, ministro do Interior em 1984",
   "date": "foto de 1969",
   "n": "O acordo foi fechado em Brasília, no gabinete do ministro do Interior, Mário Andreazza. O cacique Raoni deu ao ministro uma borduna de presente. E puxou a orelha dele."
@@ -213,6 +230,10 @@
  {
   "t": "photo",
   "bg": "paris_2010",
+  "foco": [
+   0.5,
+   1
+  ],
   "cap": "Cacique Raoni em Paris",
   "date": "2010",
   "n": "Em Paris, o presidente François Mitterrand recebeu o cacique Raoni no palácio. Nas ruas, as pessoas vinham abraçar o cacique e parabenizá-lo pelo trabalho. Fiquei meio esquecido, brincou Sting."
@@ -344,6 +365,7 @@
  },
  {
   "t": "status",
+  "kicker": "29 ANOS DE PROCESSO",
   "rows": [
    [
     "1997",
@@ -368,6 +390,7 @@
  },
  {
   "t": "cols",
+  "kicker": "OS DOIS LADOS",
   "cols": [
    [
     "Quem contesta",
@@ -416,6 +439,7 @@
  },
  {
   "t": "status",
+  "kicker": "O QUE AINDA FALTA · DEZEMBRO DE 2026",
   "rows": [
    [
     "Portaria com os limites",
@@ -449,6 +473,10 @@
  {
   "t": "photo",
   "bg": "paris_2010",
+  "foco": [
+   0.5,
+   1
+  ],
   "cap": "Cacique Raoni Metuktire",
   "date": "2010",
   "n": "O cacique Raoni passou a vida ajudando a pôr terras no mapa."

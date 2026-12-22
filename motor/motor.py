@@ -255,8 +255,14 @@ class Video:
         return out
 
     # ---------- 6. final mix ----------
+    def ganho_voz(self):
+        """One fixed gain (dB) that brings the whole narration to the target loudness. The old one-pass loudnorm changed the gain
+        along the way: it started too loud, hit the ceiling and made the first seconds of every video sound harsh."""
+        t = subprocess.run(['ffmpeg', '-nostdin', '-hide_banner', '-i', self.w('narr.wav'), '-af', 'loudnorm=print_format=json', '-f', 'null', '-'], capture_output=True, text=True, encoding='utf-8', errors='replace').stderr
+        return round(float(self.cfg.get('lufs', -14)) - float(json.loads(t[t.rindex('{'):t.rindex('}') + 1])['input_i']), 2)
+
     def som(self):
-        """Only the final sound (narration + music) in saidas/<slug>-som.m4a, without drawing any scene: enough for a "dinamico" Short."""
+        """Only the final sound (narration + music) in saidas/<slug>-som.wav, without drawing any scene: enough for a "dinamico" Short."""
         self.mix(so_som=True)
 
     def mix(self, so_som=False):
@@ -279,13 +285,13 @@ class Video:
         run(['ffmpeg', '-loglevel', 'error', '-y', *ins, '-filter_complex', fc, '-map', '[m]', '-ar', '48000', '-ac', '2', self.w('music_bed.wav')])
         cites = self.cite_track(P, total)   # original sound of 'clip' scenes; music goes to zero under them
         vol = self.cfg.get('music_volume', 0.20)
-        out = f"{self.V}/saidas/{self.out}" + ('-som.m4a' if so_som else '.mp4')
+        out = f"{self.V}/saidas/{self.out}" + ('-som.wav' if so_som else '.mp4')
         run(['ffmpeg', '-loglevel', 'error', '-y', *(['-f', 'lavfi', '-i', 'anullsrc'] if so_som else ['-i', self.w('video.mp4')]), '-i', self.w('narr.wav'), '-i', self.w('music_bed.wav'), *(['-i', cites] if cites else []), '-filter_complex',
-             f"[1:a]aresample=48000,loudnorm=I={float(self.cfg.get('lufs', -14))}:TP=-1.5:LRA=11,aformat=channel_layouts=stereo,apad,asplit=2[n][sc];[2:a]volume={vol}[mu];"
+             f"[1:a]aresample=48000,volume={self.ganho_voz()}dB,alimiter=limit=0.89:attack=5:release=250:asc=1:level=false,aformat=channel_layouts=stereo,apad,asplit=2[n][sc];[2:a]volume={vol}[mu];"
              "[mu][sc]sidechaincompress=threshold=0.02:ratio=5:attack=40:release=700:makeup=1[duck];"
-             + ("[3:a]aformat=sample_rates=48000:channel_layouts=stereo,apad[ct];[n][duck][ct]amix=inputs=3:normalize=0:duration=first,alimiter=limit=0.95[a]" if cites else
-                "[n][duck]amix=inputs=2:normalize=0:duration=shortest,alimiter=limit=0.95[a]"),
-             *([] if so_som else ['-map', '0:v']), '-map', '[a]', *([] if so_som else ['-c:v', 'copy']), '-c:a', 'aac', '-b:a', '192k', '-t', f'{total:.2f}', '-movflags', '+faststart', out])
+             + ("[3:a]aformat=sample_rates=48000:channel_layouts=stereo,apad[ct];[n][duck][ct]amix=inputs=3:normalize=0:duration=first,alimiter=limit=0.89:attack=5:release=250:asc=1:level=false[a]" if cites else
+                "[n][duck]amix=inputs=2:normalize=0:duration=shortest,alimiter=limit=0.89:attack=5:release=250:asc=1:level=false[a]"),
+             *([] if so_som else ['-map', '0:v']), '-map', '[a]', *(['-c:a', 'pcm_s16le', '-t', f'{total:.2f}'] if so_som else ['-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-t', f'{total:.2f}', '-movflags', '+faststart']), out])
         print('  som final:' if so_som else '  vídeo final:', out)
 
     def cite_track(self, P, total):

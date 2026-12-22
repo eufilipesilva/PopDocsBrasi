@@ -250,7 +250,7 @@ def fazer(D, teste=False):
     SUF = '-TESTE' if teste else ''; src = f'{D}/saidas/{slug}{SUF}.mp4'; WK = work_dir(slug) + ('-teste' if teste else '')
     # tempos desta renderização (teste ou final): a cópia em previas/ guarda os da voz final depois que ela existe
     S = jload(os.path.join(E, 'scenes.json')); P = jload(os.path.join(WK, 'plan.json')) or jload(os.path.join(D, 'previas', 'plan.json'))
-    som = f'{D}/saidas/{slug}{SUF}-som.m4a'
+    som = f'{D}/saidas/{slug}{SUF}-som.wav'
     if not usa_card(sh, S) and os.path.exists(som): src = som
     WD = os.path.join(D, 'dinamico'); os.makedirs(WD, exist_ok=True)
     dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src], capture_output=True, text=True).stdout)
@@ -338,7 +338,7 @@ def fazer(D, teste=False):
     out = os.path.join(E, 'saidas', 'shorts', f'{slug}{SUF}-vertical.mp4'); os.makedirs(os.path.dirname(out), exist_ok=True)
     ff = subprocess.Popen(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                            '-i', src, '-filter_complex', f'[1:a]apad=pad_dur={FIM}[au]', '-map', '0:v', '-map', '[au]', '-t', f'{TOTAL:.2f}',
-                           *h264(18, 'medium', 22), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out],
+                           *h264(18, 'medium', 22), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', out],
                           stdin=subprocess.PIPE)
     for c in cortes: imgs.base(c)   # carrega tudo antes: os quadros são desenhados em paralelo
     t0s = [c['t0'] for c in cortes]
