@@ -407,6 +407,8 @@ if __name__ == '__main__':
     args = [a for a in sys.argv[2:] if a != '--teste']; teste = '--teste' in sys.argv
     if args[:1] == ['shorts']:   # python motor.py videos/<slug> shorts [nome ...] [--teste]  (see shorts.py)
         import shorts; shorts.fazer(sys.argv[1], args[1:], teste); sys.exit(0)
+    if args[:1] == ['capas']:   # python motor.py videos/<slug> capas [nome ...]  (vertical covers of the Shorts, see capas.py)
+        import capas; capas.fazer(sys.argv[1], args[1:]); sys.exit(0)
     if args[:1] == ['verificar']:   # python motor.py videos/<slug> verificar  (no render, no credits; see verificar.py)
         import verificar; sys.exit(0 if verificar.verificar(sys.argv[1]) else 1)
     if args[:1] == ['cena']:   # python motor.py videos/<slug> cena 12  (scene number as shown in the Studio)

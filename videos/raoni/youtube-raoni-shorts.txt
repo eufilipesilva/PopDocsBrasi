@@ -78,5 +78,6 @@ Narração: voz sintética (ElevenLabs). Música: Gnossienne nº 1, Erik Satie, 
 
 === NA HORA DE POSTAR ===
 
+- Capa: no YouTube Studio pelo computador, abra o Short em Conteúdo > Shorts e, em "Miniatura", envie saidas/shorts/raoni-<nome>-capa.jpg (a conta precisa estar verificada).
 - Em "Vídeo relacionado", escolha o vídeo completo do cacique Raoni (quando ele estiver no ar).
 - Em "Uso de IA", marque "Não" (ver canal/CRIAR-CANAL.md).

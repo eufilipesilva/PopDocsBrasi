@@ -2,6 +2,16 @@
  {
   "nome": "orelha",
   "estilo": "dinamico",
+  "capa": {
+   "foto": "raoni_2013",
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "titulo": "ELE PUXOU|A ORELHA",
+   "faixa": "de um ministro",
+   "tam": 196
+  },
   "titulo": "CACIQUE RAONI",
   "nota": "",
   "destaques": [
@@ -176,6 +186,16 @@
  {
   "nome": "foto",
   "estilo": "dinamico",
+  "capa": {
+   "foto": "raoni_close",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "titulo": "POR QUE ELE|CHOROU?",
+   "faixa": "a legenda estava errada",
+   "tam": 158
+  },
   "titulo": "CACIQUE RAONI",
   "nota": "",
   "destaques": [
@@ -318,6 +338,16 @@
  {
   "nome": "terra",
   "estilo": "dinamico",
+  "capa": {
+   "foto": "raoni_2023",
+   "foco": [
+    0.5,
+    0.75
+   ],
+   "titulo": "A TERRA QUE|FICOU DE FORA",
+   "faixa": "o último pedido",
+   "tam": 140
+  },
   "titulo": "CACIQUE RAONI",
   "nota": "",
   "destaques": [
@@ -473,6 +503,17 @@
  {
   "nome": "dinheiro",
   "estilo": "dinamico",
+  "capa": {
+   "foto": "senado_2019",
+   "foco": [
+    0.5,
+    0.2
+   ],
+   "zoom": 1.25,
+   "titulo": "FOLHAS|TRISTES",
+   "faixa": "o nosso dinheiro",
+   "tam": 214
+  },
   "titulo": "CACIQUE RAONI",
   "nota": "",
   "destaques": [
@@ -602,6 +643,13 @@
  {
   "nome": "sting",
   "estilo": "dinamico",
+  "capa": {
+   "foto": "raoni_sting",
+   "inteira": true,
+   "titulo": "STING FICOU|ESQUECIDO",
+   "faixa": "Paris, 1989",
+   "tam": 170
+  },
   "titulo": "CACIQUE RAONI",
   "nota": "",
   "destaques": [

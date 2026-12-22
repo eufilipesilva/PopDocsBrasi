@@ -51,6 +51,7 @@ Ou dois cliques em `motor\iniciar-estudio.bat`. Os botões do Estúdio rodam os 
 | Cópia leve 540p para o celular | `python motor\motor.py videos\<ep> celular` |
 | Todos os Shorts do episódio | `python motor\motor.py videos\<ep> shorts` |
 | Um Short só (ex.: o do gancho) | `python motor\motor.py videos\<ep> shorts gancho` |
+| Capas verticais dos Shorts (campo "capa" no shorts.json) | `python motor\motor.py videos\<ep> capas` |
 | Baixar as fotos candidatas | `python motor\baixar_imagens.py <ep>` |
 
 Se o disco C estiver cheio, mande os arquivos pesados para o F: antes de renderizar: `$env:POPDOCS_WORK = "F:\popdocs-work\<ep>"`. Os Shorts desse episódio usam a pasta vizinha (`F:\popdocs-work\<ep>-<nome>`), sem mexer no cache do episódio.
