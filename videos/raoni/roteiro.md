@@ -1,6 +1,6 @@
 # Roteiro: Cacique Raoni, a última terra
 
-Longo: 50 cenas, 6846 caracteres, cerca de 9 minutos. Shorts: 5, 2343 caracteres de voz nova.
+Longo: 50 cenas, 6907 caracteres, cerca de 9 minutos. Shorts: 5, 2444 caracteres de voz nova.
 
 **1.** O cacique Raoni ajudou a proteger uma área de floresta maior que o estado do Rio de Janeiro. Mas a terra onde ele nasceu, e onde o pai dele está enterrado, ficou do lado de fora do mapa.  
 **2.** Ele cobrou essa terra por mais de quarenta anos. O governo só reconheceu os limites dela em 19 de novembro de 2026. Vinte e cinco dias depois, o cacique Raoni morreu.  
@@ -40,7 +40,7 @@ Longo: 50 cenas, 6846 caracteres, cerca de 9 minutos. Shorts: 5, 2343 caracteres
 ## 04. Por que o cacique Raoni chorou?
 
 **30.** Em 2011, uma foto do cacique Raoni chorando se espalhou pela internet. A legenda dizia que ele tinha acabado de saber da aprovação da usina de Belo Monte. Não era verdade.  
-**31.** Ele chorava porque tinha reencontrado um parente, um costume do povo dele. Eu não estava chorando por causa da decisão do governo, disse o cacique Raoni. Vou continuar lutando.  
+**31.** A foto é de 2009. Era um ritual de lamentações entre membros do povo Kayapó, que vieram de todo o país e não se viam havia muito tempo. Eu não estava chorando por causa da decisão do governo, disse o cacique Raoni. Vou continuar lutando.  
 **32.** Mas ele era contra a usina mesmo. Em 2011, disse que a presidente Dilma teria de matá-lo em frente ao Planalto para construir Belo Monte. A usina foi construída.  
 
 ## 05. O que ele disse aos presidentes?
@@ -83,7 +83,7 @@ Títulos: A foto do cacique Raoni chorando não é o que te contaram / Por que o
 
 Você já viu a foto do cacique Raoni chorando? A legenda estava errada.  
 Em 2011, ela correu a internet com uma história pronta: ele teria acabado de saber da aprovação da usina de Belo Monte.  
-Não foi isso. O cacique Raoni chorava porque tinha reencontrado um parente.  
+Não foi isso. A foto é de 2009. O cacique Raoni participava de um ritual de lamentações entre membros do povo Kayapó, que vieram de todo o país e não se viam havia muito tempo.  
 Ele mesmo explicou: eu não estava chorando por causa da decisão do governo. Vou continuar lutando.  
 Quer saber o resto da história? O dossiê completo do cacique Raoni está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.  
 

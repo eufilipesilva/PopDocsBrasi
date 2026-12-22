@@ -199,9 +199,8 @@
   "titulo": "CACIQUE RAONI",
   "nota": "",
   "destaques": [
-   "mentira",
-   "verdade",
-   "parente",
+   "ritual",
+   "lamentações",
    "chorando",
    "lutando"
   ],
@@ -253,7 +252,7 @@
    },
    {
     "cena": 1,
-    "n": "Não foi isso. O cacique Raoni chorava porque tinha reencontrado um parente.",
+    "n": "Não foi isso. A foto é de 2009. O cacique Raoni participava de um ritual de lamentações entre membros do povo Kayapó, que vieram de todo o país e não se viam havia muito tempo.",
     "pre": 0.1,
     "post": 0.2,
     "fotos": [
@@ -264,6 +263,22 @@
        0.4
       ],
       "leg": "FOTO DE 2006"
+     },
+     {
+      "tipo": "fato",
+      "kicker": "2009",
+      "big": "RITUAL",
+      "sub": "de lamentações entre membros do povo Kayapó",
+      "fundo": "kayapo_2005",
+      "src": ""
+     },
+     {
+      "foto": "kayapo_2005",
+      "foco": [
+       0.6,
+       0.4
+      ],
+      "leg": "FOTO DE 2005"
      },
      {
       "foto": "raoni_2013",

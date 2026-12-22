@@ -871,17 +871,31 @@
   "em": "2026-12-22T15:42:00Z"
  },
  {
-  "frase": "Ele chorava porque tinha reencontrado um parente, um costume do povo dele.",
+  "frase": "A foto é de 2009.",
   "situacao": "Confirmado",
-  "fonte": "Snopes, com a Amazon Watch; Open Magazine (15/12/2026)",
+  "fonte": "France 24, com a fotógrafa ao Le Monde (2018); Hoax-Net, com a fotógrafa ao Le Monde",
   "links": [
-   "https://www.snopes.com/photos/politics/kayapo.asp#:~:text=He%20was%20crying%20because%20he%20had%20reunited",
+   "https://observers.france24.com/fr/20180921-intox-ces-images-kayapos-detournees-depuis-annees#:~:text=La%20photo%20originale%20a%20%C3%A9t%C3%A9%20prise%20en%202009",
+   "https://hoax-net.be/non-chef-indien-raoni-ne-pleure-pas-a-cause-de-la-construction-du-barrage-de-belo-monte/"
+  ],
+  "trecho": "F24: \"La photo originale a été prise en 2009 par Magna Oliveira da Silva, une professeure d’histoire.\"",
+  "obs": "(cena 31) Também em: Short foto.",
+  "conferido": true,
+  "em": "2026-12-22T18:03:00Z"
+ },
+ {
+  "frase": "Era um ritual de lamentações entre membros do povo Kayapó, que vieram de todo o país e não se viam havia muito tempo.",
+  "situacao": "Confirmado",
+  "fonte": "France 24, com a fotógrafa ao Le Monde (2018); Hoax-Net, com a fotógrafa ao Le Monde; Open Magazine (15/12/2026)",
+  "links": [
+   "https://observers.france24.com/fr/20180921-intox-ces-images-kayapos-detournees-depuis-annees#:~:text=rituel%20de%20lamentations%20entre%20les%20membres%20kayapos",
+   "https://hoax-net.be/non-chef-indien-raoni-ne-pleure-pas-a-cause-de-la-construction-du-barrage-de-belo-monte/",
    "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave"
   ],
-  "trecho": "SN: \"He was crying because he had reunited with a family member, a common practice among the Kayapó.\"",
-  "obs": "(cena 31)",
+  "trecho": "F24: \"Raoni ne pleure pas en raison du barrage de Belo Monte. Il s’agit d’un rituel de lamentations entre les membres kayapos, qui venaient de tout le pays et ne s’étaient pas vus depuis longtemps.\"",
+  "obs": "Correção do Filipe (22/12/2026), confirmada na fala da fotógrafa. A Amazon Watch (via Snopes) contava de outro jeito: ele teria reencontrado um parente. (cena 31)",
   "conferido": true,
-  "em": "2026-12-22T15:42:00Z"
+  "em": "2026-12-22T18:03:00Z"
  },
  {
   "frase": "Eu não estava chorando por causa da decisão do governo, disse o cacique Raoni.",
@@ -1544,16 +1558,18 @@
   "conferido": false
  },
  {
-  "frase": "O cacique Raoni chorava porque tinha reencontrado um parente.",
+  "frase": "O cacique Raoni participava de um ritual de lamentações entre membros do povo Kayapó, que vieram de todo o país e não se viam havia muito tempo.",
   "situacao": "Confirmado",
-  "fonte": "Snopes, com a Amazon Watch; Open Magazine (15/12/2026)",
+  "fonte": "France 24, com a fotógrafa ao Le Monde (2018); Hoax-Net, com a fotógrafa ao Le Monde; Open Magazine (15/12/2026)",
   "links": [
-   "https://www.snopes.com/photos/politics/kayapo.asp",
+   "https://observers.france24.com/fr/20180921-intox-ces-images-kayapos-detournees-depuis-annees#:~:text=rituel%20de%20lamentations%20entre%20les%20membres%20kayapos",
+   "https://hoax-net.be/non-chef-indien-raoni-ne-pleure-pas-a-cause-de-la-construction-du-barrage-de-belo-monte/",
    "https://openthemagazine.com/world/chief-raoni-metuktire-guardian-of-the-amazon-died-still-fighting-for-his-fathers-grave"
   ],
-  "trecho": "SN: \"He was crying because he had reunited with a family member, a common practice among the Kayapó.\"",
-  "obs": "(Short foto)",
-  "conferido": false
+  "trecho": "F24: \"Raoni ne pleure pas en raison du barrage de Belo Monte. Il s’agit d’un rituel de lamentations entre les membres kayapos, qui venaient de tout le pays et ne s’étaient pas vus depuis longtemps.\"",
+  "obs": "Correção do Filipe (22/12/2026), confirmada na fala da fotógrafa. A Amazon Watch (via Snopes) contava de outro jeito: ele teria reencontrado um parente. (Short foto)",
+  "conferido": true,
+  "em": "2026-12-22T18:03:00Z"
  },
  {
   "frase": "Ele mesmo explicou: eu não estava chorando por causa da decisão do governo. Vou continuar lutando.",
