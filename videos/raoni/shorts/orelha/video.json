@@ -21,13 +21,13 @@
  },
  "music_volume": 0.2,
  "thumb": {
-  "band": "A terra do pai ficou de fora",
+  "photo": "raoni_2013",
   "face_x": 0.5,
+  "title": "A ÚLTIMA TERRA",
+  "band": "do cacique Raoni",
+  "size": 150,
   "kick": "DOSSIÊ · CACIQUE RAONI",
-  "photo": "raoni_close",
-  "size": 140,
-  "stamp": "1932? – 2026",
-  "title": "A ÚLTIMA TERRA"
+  "stamp": ""
  },
  "cores": {
   "fundo": "#15110C",

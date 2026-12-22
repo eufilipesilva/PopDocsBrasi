@@ -11,6 +11,8 @@ No shorts.json, um Short dinâmico é igual a um escrito, com "estilo": "dinamic
                   "negativo": true inverte um desenho de fundo branco, para a legenda aparecer. Sem fotos: ["card", foto de fundo da cena].
   destaques       palavras que ficam em amarelo (anos com 4 dígitos já ficam)
   gigantes        palavras que entram sozinhas, enormes, com tremor e clarão, na hora em que são ditas
+  capa            capa vertical (ver capas.py). Ela também é a primeira imagem do vídeo, por "seg" segundos (padrão 0.5; 0 desliga):
+                  é o que aparece logo de cara no feed e o quadro que se escolhe como capa no celular. A voz não muda de tempo.
   corte           duração alvo de cada corte, em segundos (padrão 1.8)
 
 O tempo de cada palavra vem do reconhecimento de fala (faster-whisper, roda no PC, grátis) casado com o texto
@@ -336,6 +338,11 @@ def fazer(D, teste=False):
     tempos_gig = [b['a'] for b in blocos if b['gig']]
 
     out = os.path.join(E, 'saidas', 'shorts', f'{slug}{SUF}-vertical.mp4'); os.makedirs(os.path.dirname(out), exist_ok=True)
+    CAPA, SEG = None, 0.0
+    if sh.get('capa'):
+        import capas
+        SEG = float(sh['capa'].get('seg', 0.5)); feita = capas.fazer(E, [nome])
+        if SEG > 0 and feita: CAPA = Image.open(feita[0]).convert('RGB').resize((W, H), Image.LANCZOS)
     ff = subprocess.Popen(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                            '-i', src, '-filter_complex', f'[1:a]apad=pad_dur={FIM}[au]', '-map', '0:v', '-map', '[au]', '-t', f'{TOTAL:.2f}',
                            *h264(18, 'medium', 22), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', out],
@@ -345,6 +352,7 @@ def fazer(D, teste=False):
 
     def desenha(f):
         t = f / FPS; c = cortes[max(0, bisect.bisect_right(t0s, t) - 1)]
+        if CAPA is not None and t < SEG: return CAPA.tobytes()   # the cover is the very first thing people see
         tg = max((x for x in tempos_gig if x <= t), default=-9); tr = max(0.0, 1 - (t - tg) / 0.35)   # tremor depois de cada gigante
         tremor = (np.sin(t * 90) * 22 * tr, np.cos(t * 77) * 16 * tr)
         fr = imgs.quadro(c, t, tremor).convert('RGBA')

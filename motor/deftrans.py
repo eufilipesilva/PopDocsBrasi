@@ -19,16 +19,13 @@ PALETAS = {  # ready-made color sets offered in the Studio
  'Ouro e preto': {'fundo': '#0D0B08', 'texto': '#F4EFE6', 'destaque': '#E2B13C', 'papel': '#EFE8DA', 'fotos': 'pb'},
  'Cores originais': {'fundo': '#0B0B0B', 'texto': '#F2F2F2', 'destaque': '#F2F2F2', 'papel': '#EDEDED', 'fotos': 'cor'}}
 def default_transitions(S, cfg):
-    ch = [i for i, s in enumerate(S) if s['t'] == 'chapter']   # the archive number is internal only: never shown in the video
-    slug = cfg.get('slug', 'dossie'); T = []
+    # around chapters: the same short dip to dark as everywhere else (a dissolve would show two titles on top of each other). The old defaults (a fake terminal, "decrypting" and a scanner line) were removed: Filipe
+    # asked for that twice (Ponzi, 19/12/2026, and Cacique Raoni, 22/12/2026). They can still be chosen by hand in the Studio.
+    T = []
     for i in range(len(S) - 1):
         a, b = S[i]['t'], S[i + 1]['t']; k, P = 'zoom', {}
         if b == 'end': k = 'dissolve'
-        elif b == 'chapter':
-            n = S[i + 1].get('num', '')
-            if ch.index(i + 1) % 2 == 0: k, P = 'decrypt', {'text': f'CAPÍTULO {n}', 'sub': cfg.get('brand', 'POPDOCSBRASIL · DOSSIÊ')}
-            else: k, P = 'terminal', {'lines': [f'> acessar /arquivos/popdocs/{slug}', f'> abrir capitulo_{n}.dossie'], 'ok': f'CAPÍTULO {n} ENCONTRADO'}
-        elif a == 'chapter': k = 'scan'
+        elif 'chapter' in (a, b): k = 'zoom'
         elif b == 'photo': k = 'flash'
         elif b == 'headline': k = 'paper'
         T.append({'from': i, 'to': i + 1, 'kind': k, 'params': P})

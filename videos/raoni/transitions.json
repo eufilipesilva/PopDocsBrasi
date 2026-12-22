@@ -20,16 +20,13 @@
  {
   "from": 3,
   "to": 4,
-  "kind": "decrypt",
-  "params": {
-   "text": "CAPÍTULO 01",
-   "sub": "POPDOCSBRASIL · DOSSIÊ CACIQUE RAONI"
-  }
+  "kind": "zoom",
+  "params": {}
  },
  {
   "from": 4,
   "to": 5,
-  "kind": "scan",
+  "kind": "zoom",
   "params": {}
  },
  {
@@ -83,19 +80,13 @@
  {
   "from": 13,
   "to": 14,
-  "kind": "terminal",
-  "params": {
-   "lines": [
-    "> acessar /arquivos/popdocs/raoni",
-    "> abrir capitulo_02.dossie"
-   ],
-   "ok": "CAPÍTULO 02 ENCONTRADO"
-  }
+  "kind": "zoom",
+  "params": {}
  },
  {
   "from": 14,
   "to": 15,
-  "kind": "scan",
+  "kind": "zoom",
   "params": {}
  },
  {
@@ -131,16 +122,13 @@
  {
   "from": 20,
   "to": 21,
-  "kind": "decrypt",
-  "params": {
-   "text": "CAPÍTULO 03",
-   "sub": "POPDOCSBRASIL · DOSSIÊ CACIQUE RAONI"
-  }
+  "kind": "zoom",
+  "params": {}
  },
  {
   "from": 21,
   "to": 22,
-  "kind": "scan",
+  "kind": "zoom",
   "params": {}
  },
  {
@@ -176,19 +164,13 @@
  {
   "from": 27,
   "to": 28,
-  "kind": "terminal",
-  "params": {
-   "lines": [
-    "> acessar /arquivos/popdocs/raoni",
-    "> abrir capitulo_04.dossie"
-   ],
-   "ok": "CAPÍTULO 04 ENCONTRADO"
-  }
+  "kind": "zoom",
+  "params": {}
  },
  {
   "from": 28,
   "to": 29,
-  "kind": "scan",
+  "kind": "zoom",
   "params": {}
  },
  {
@@ -206,16 +188,13 @@
  {
   "from": 31,
   "to": 32,
-  "kind": "decrypt",
-  "params": {
-   "text": "CAPÍTULO 05",
-   "sub": "POPDOCSBRASIL · DOSSIÊ CACIQUE RAONI"
-  }
+  "kind": "zoom",
+  "params": {}
  },
  {
   "from": 32,
   "to": 33,
-  "kind": "scan",
+  "kind": "zoom",
   "params": {}
  },
  {
@@ -245,19 +224,13 @@
  {
   "from": 37,
   "to": 38,
-  "kind": "terminal",
-  "params": {
-   "lines": [
-    "> acessar /arquivos/popdocs/raoni",
-    "> abrir capitulo_06.dossie"
-   ],
-   "ok": "CAPÍTULO 06 ENCONTRADO"
-  }
+  "kind": "zoom",
+  "params": {}
  },
  {
   "from": 38,
   "to": 39,
-  "kind": "scan",
+  "kind": "zoom",
   "params": {}
  },
  {
