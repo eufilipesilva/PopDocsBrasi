@@ -1,9 +1,9 @@
-"""Short no estilo "dinamico": cortes rápidos, fotos em tela cheia e texto animado palavra por palavra.
+"""O desenho dos Shorts: cortes rápidos, fotos em tela cheia e texto animado palavra por palavra.
 
-Usa o vídeo 16:9 que o motor já renderizou para o Short (o áudio mixado, a trilha de narração narr.wav da pasta de
-trabalho e os quadros das cenas com texto) e as fotos do episódio. Não gera voz nova.
+Usa o som que o motor já fez para o Short e as fotos do episódio. Os quadros 16:9 das cenas só entram quando uma parte
+pede "card". Não gera voz nova.
 
-No shorts.json, um Short dinâmico é igual a um escrito, com "estilo": "dinamico" e estes campos opcionais:
+Campos visuais de cada Short no shorts.json, todos opcionais:
   cenas[].fotos   imagens desta parte, na ordem em que entram: ids do fotos.json do episódio, ou "card" para o
                   quadro da própria cena (o desenho com texto), ou {"foto": id, "recorte": [x0,y0,x1,y1], "foco": [x,y]}:
                   a foto preenche a tela toda mesmo deitada; recorte tira bordas e foco (0 a 1) escolhe o ponto central.
@@ -19,13 +19,13 @@ O tempo de cada palavra vem do reconhecimento de fala (faster-whisper, roda no P
 conhecido da narração. Sem faster-whisper, o tempo é estimado pelo tamanho das palavras dentro de cada legenda.
 Saída: videos/<slug>/saidas/shorts/<slug>-<nome>[-TESTE]-vertical.mp4
 """
-import bisect, difflib, html, json, os, re, subprocess, unicodedata
+import bisect, difflib, hashlib, html, json, os, re, subprocess, unicodedata
 from collections import deque
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 from PIL import Image, ImageFilter, ImageOps
 
-from comum import jload, jsave, work_dir, h264, ENV, H as hsh
+from comum import jload, jsave, limpo, work_dir, h264, ENV, H as hsh
 from clips import find_bg, still
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -37,6 +37,7 @@ Y_TEXTO = 1250          # centro vertical do bloco de legenda
 LARG_MAX = 960
 
 
+def arq_hash(p): return hashlib.sha1(open(p, 'rb').read()).hexdigest()[:16] if p and os.path.exists(p) else None
 def norm(w): return unicodedata.normalize('NFC', re.sub(r'[^\w]', '', w.lower()))
 def ease(x): x = min(1.0, max(0.0, x)); return 1 - (1 - x) ** 3
 def tsec(s): h, m, r = s.split(':'); sec, ms = r.split(','); return int(h) * 3600 + int(m) * 60 + int(sec) + int(ms) / 1000
@@ -51,7 +52,7 @@ def palavras(D, slug, SUF, wav, P):
         ln = blk.split('\n'); a, b = ln[1].split(' --> '); cues.append((tsec(a), tsec(b), ' '.join(ln[2:]).split()))
     texto = [w for _, _, ws in cues for w in ws]
     cache = os.path.join(D, 'dinamico', 'palavras.json'); c = jload(cache)
-    chave = [os.path.getmtime(srt), ' '.join(texto), 2]   # 2 = versão do alinhamento
+    chave = [arq_hash(srt), arq_hash(wav), 3]   # pelo conteúdo: só ouve de novo quando a narração muda. 3 = versão do alinhamento
     if c and c.get('chave') == chave: return [tuple(x) for x in c['palavras']]
     # estimativa pelo tamanho (também serve de reserva para palavras que o reconhecimento não achar)
     est = []
@@ -255,6 +256,11 @@ def fazer(D, teste=False):
     som = f'{D}/saidas/{slug}{SUF}-som.wav'
     if not usa_card(sh, S) and os.path.exists(som): src = som
     WD = os.path.join(D, 'dinamico'); os.makedirs(WD, exist_ok=True)
+    out = os.path.join(E, 'saidas', 'shorts', f'{slug}{SUF}-vertical.mp4'); os.makedirs(os.path.dirname(out), exist_ok=True)
+    usadas = sorted({x for c in sh['cenas'] for a in fotos_da_parte(c, S[c['cena'] - 1]) for x in [a if isinstance(a, str) else a.get('foto') or a.get('fundo')] if x and x != 'card'} | {(sh.get('capa') or {}).get('foto') or ''} - {''})
+    chave = hsh(sh, ep, base_cfg.get('title'), base_cfg.get('subtitle'), base_cfg.get('cores'), P, arq_hash(src), arq_hash(f'{D}/saidas/{slug}{SUF}-legendas.srt'), os.environ.get('FIM'),
+                [arq_hash(find_bg(os.path.join(E, 'img'), k)) for k in usadas], [arq_hash(os.path.join(HERE, f)) for f in ('dinamico.py', 'capas.py', 'png.js')])
+    if os.path.exists(out) and jload(os.path.join(WD, f'feito{SUF}.json')) == chave: print('  nada mudou:', out); return
     dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src], capture_output=True, text=True).stdout)
     FIM = float(os.environ.get('FIM', 3.5));   # cartão final depois da narração (o Filipe aceita passar um pouco de 60 s, 20/12/2026)
     TOTAL = dur + FIM; NF = int(round(TOTAL * FPS))
@@ -337,7 +343,6 @@ def fazer(D, teste=False):
     imgs = Imagens(E, D, src, WD)
     tempos_gig = [b['a'] for b in blocos if b['gig']]
 
-    out = os.path.join(E, 'saidas', 'shorts', f'{slug}{SUF}-vertical.mp4'); os.makedirs(os.path.dirname(out), exist_ok=True)
     CAPA, SEG = None, 0.0
     if sh.get('capa'):
         import capas
@@ -345,7 +350,7 @@ def fazer(D, teste=False):
         if SEG > 0 and feita: CAPA = Image.open(feita[0]).convert('RGB').resize((W, H), Image.LANCZOS)
     ff = subprocess.Popen(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                            '-i', src, '-filter_complex', f'[1:a]apad=pad_dur={FIM}[au]', '-map', '0:v', '-map', '[au]', '-t', f'{TOTAL:.2f}',
-                           *h264(18, 'medium', 22), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', out],
+                           *h264(18, 'medium', 22), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', limpo(out)],
                           stdin=subprocess.PIPE)
     for c in cortes: imgs.base(c)   # carrega tudo antes: os quadros são desenhados em paralelo
     t0s = [c['t0'] for c in cortes]
@@ -392,5 +397,6 @@ def fazer(D, teste=False):
         while fila: ff.stdin.write(fila.popleft().result())
     ff.stdin.close(); ff.wait()
     if ff.returncode: raise RuntimeError('ffmpeg falhou ao gravar o Short dinâmico')
-    print(f'  Short dinâmico: {out} ({TOTAL:.1f}s, {len(cortes)} cortes, {len(pal)} palavras)', flush=True)
+    jsave(chave, os.path.join(WD, f'feito{SUF}.json'))
+    print(f'  Short pronto: {out} ({TOTAL:.1f}s, {len(cortes)} cortes, {len(pal)} palavras)', flush=True)
     return out

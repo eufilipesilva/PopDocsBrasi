@@ -35,6 +35,13 @@ def run(cmd, **kw):
     subprocess.run(cmd, check=True, env=ENV, **kw)
 
 
+def limpo(p):
+    """Apaga a versão antiga de uma saída antes de gravar a nova. A pasta PUBLICAR usa hard links: gravar por cima mudaria também o arquivo
+    que o Filipe pode estar enviando ao YouTube. Assim a pasta só muda quando a entrega roda de novo."""
+    if os.path.exists(p): os.remove(p)
+    return p
+
+
 def work_dir(slug):
     """Pasta dos arquivos pesados intermediarios ($POPDOCS_WORK ou a pasta temporaria do sistema).
     Com POPDOCS_WORK=F:/popdocs-work/<ep> (como no LEIA-ME), o episodio usa essa pasta e cada Short dele a pasta

@@ -1,11 +1,8 @@
-YOUTUBE · DOSSIÊ CACIQUE RAONI (rascunho de 22/12/2026)
-Conferir se a terra já foi homologada antes de publicar.
+YOUTUBE · Cacique Raoni (gerado por motor.py ... entrega; mude no roteiro.py)
 
-=== TÍTULO OFICIAL (escolhido pelo Filipe em 22/12/2026) ===
+=== TÍTULO ===
 
 A Última Terra: Cacique Raoni, o homem que levou a Amazônia ao mundo
-
-Capas: saidas/raoni-capa-1-orelha.jpg, raoni-capa-2-ultima-terra.jpg (combina com o título), raoni-capa-3-foto.jpg
 
 === DESCRIÇÃO ===
 
@@ -24,36 +21,38 @@ Capítulos:
 
 Fontes completas no comentário fixado.
 Narração: voz sintética (ElevenLabs). Imagens de arquivo em domínio público ou licença livre, com créditos abaixo.
-Música: Erik Satie, Gnossienne nº 1 e Gymnopédie nº 1, domínio público.
+Música: “Gnossienne nº 1”, Erik Satie (1890), gravação La Pianista · Wikimedia Commons · domínio público; “Gymnopédie nº 1”, Erik Satie (1888), gravação Robin Alciatore (Musopen) · Wikimedia Commons · domínio público.
 
-FOTOS (via Wikimedia Commons; links no comentário fixado):
-• Palácio do Planalto · CC BY 2.0: Cacique Raoni Metuktire em Brasília; Cacique Raoni Metuktire, 2023
+FOTOS via Wikimedia Commons (links no comentário fixado):
+• Senado Federal · CC BY 2.0: Cacique Raoni na Câmara dos Deputados, 2015
+• Lula Oficial · CC BY-SA 4.0: Assinatura da portaria em Peixoto de Azevedo; Cerimônia em Peixoto de Azevedo
 • Valter Campanato/ABr · CC BY 3.0 br: Cacique Raoni Metuktire, 2013
 • José Cruz/ABr · CC BY 3.0 br: Cacique Raoni na Conferência Nacional Indígena, 2006
-• Agência Brasil Fotografias · CC BY 2.0: Cacique Raoni no Rio de Janeiro, 2016
-• Richard Pichet · CC BY-SA 3.0: Cacique Raoni na França, 2011
-• Nicolas Richoffer · CC BY-SA 4.0: Cacique Raoni em Paris, 2010
-• Centro de la Mujer Peruana Flora Tristán · CC BY-SA 4.0: Cacique Raoni na COP30, em Belém
-• Valter Campanato,  Agência Brasil (ABr) · CC BY 3.0 br: Lideranças Kayapó, 2005
-• Marcello Casal JR/ABr · CC BY 3.0 br: Lideranças indígenas em Brasília, 2007
-• Arquivo Nacional, Fundo Correio da Manhã (autor desconhecido) · Domínio público: Cláudio e Orlando Villas-Bôas, 1948
-• greensefa · CC BY-SA 2.0: Cacique Raoni no Parlamento Europeu, 2012
-• Túllio F · CC BY-SA 4.0: Usina de Belo Monte, no rio Xingu; O rio Xingu em Altamira, Pará
-• Senado Federal · CC BY 2.0: Cacique Raoni na Câmara dos Deputados, 2015
-• Agência Senado · CC BY 2.0: Cacique Raoni, 2019; Posse presidencial, 1º de janeiro de 2023
-• Lula Oficial · CC BY-SA 4.0: Assinatura da portaria em Peixoto de Azevedo; Cerimônia em Peixoto de Azevedo
-• Gert-Peter BRUCH · CC BY-SA 4.0: Cacique Raoni e o sobrinho Megaron Txucarramãe, 2014
+• Túllio F · CC BY-SA 4.0: O rio Xingu em Altamira, Pará; Usina de Belo Monte, no rio Xingu
+• Palácio do Planalto · CC BY 2.0: Cacique Raoni Metuktire, 2023; Cacique Raoni Metuktire em Brasília
 • Pedro Biondi/ABr · CC BY 3.0 br: Aldeia Ipatse, no Parque Indígena do Xingu
-• Gert-Peter Bruch · CC BY-SA 3.0: Cacique Raoni e Sting em Paris, abril de 1989
+• Valter Campanato,  Agência Brasil (ABr) · CC BY 3.0 br: Lideranças Kayapó, 2005
+• Richard Pichet · CC BY-SA 3.0: Cacique Raoni na França, 2011
+• Arquivo Nacional, Fundo Correio da Manhã (autor desconhecido) · Domínio público: Cláudio e Orlando Villas-Bôas, 1948
+• Marcello Casal JR/ABr · CC BY 3.0 br: Lideranças indígenas em Brasília, 2007
 • Arquivo Nacional, Fundo Agência Nacional · Domínio público: Mário Andreazza, 1969
+• Gert-Peter Bruch · CC BY-SA 3.0: Cacique Raoni e Sting em Paris, abril de 1989
+• Nicolas Richoffer · CC BY-SA 4.0: Cacique Raoni em Paris, 2010
+• greensefa · CC BY-SA 2.0: Cacique Raoni no Parlamento Europeu, 2012
+• Agência Brasil Fotografias · CC BY 2.0: Cacique Raoni no Rio de Janeiro, 2016
+• Agência Senado · CC BY 2.0: Posse presidencial, 1º de janeiro de 2023; Cacique Raoni, 2019
+• Centro de la Mujer Peruana Flora Tristán · CC BY-SA 4.0: Cacique Raoni na COP30, em Belém
+• Gert-Peter BRUCH · CC BY-SA 4.0: Cacique Raoni e o sobrinho Megaron Txucarramãe, 2014
 
 #PopDocsBrasil #CaciqueRaoni #Documentário
 
 === TAGS ===
 
-cacique Raoni, Raoni, Raoni Metuktire, Kayapó, povos indígenas, Amazônia, Xingu, A Última Terra, documentário Raoni, história do cacique Raoni, morte do cacique Raoni, documentário indígena, Mebengôkre, terra indígena, Kapôt Nhinore, Menkragnoti, Guerra da Balsa, irmãos Villas-Bôas, Raoni e Sting, Belo Monte, biografia, documentário em português, PopDocsBrasil, dossiê
+cacique Raoni, Raoni, Raoni Metuktire, Kayapó, povos indígenas, Amazônia, Xingu, PopDocsBrasil, dossiê, A Última Terra, documentário Raoni, história do cacique Raoni, morte do cacique Raoni, documentário indígena, Mebengôkre, terra indígena, Kapôt Nhinore, Menkragnoti, Guerra da Balsa, irmãos Villas-Bôas, Raoni e Sting, Belo Monte, biografia, documentário em português
 
-=== COMENTÁRIO FIXADO: FONTES ===
+=== COMENTÁRIO FIXADO ===
+
+FONTES DESTE DOSSIÊ
 
 - Decreto de 19/8/1993: https://www.meuvademecumonline.com.br/legislacao/decretosnn/7792/pagina_1/23/decreto-de19-8-1993/
 - Wikipédia, Rio de Janeiro (estado): https://pt.wikipedia.org/wiki/Rio_de_Janeiro_(estado)
@@ -72,36 +71,37 @@ cacique Raoni, Raoni, Raoni Metuktire, Kayapó, povos indígenas, Amazônia, Xin
 - Instituto Moreira Salles, linha do tempo do Xingu: https://ims.com.br/en/xingu-contact-qr-code-time-line-001/
 - Decreto 89.643, de 10/5/1984: https://planalto.gov.br/ccivil_03/Atos/decretos/1984/D89643.html
 - Constituição Federal, art. 231: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
-- France 24, com a fotógrafa Magna Oliveira da Silva ao Le Monde: https://observers.france24.com/fr/20180921-intox-ces-images-kayapos-detournees-depuis-annees
 - Snopes, com a Amazon Watch: https://www.snopes.com/photos/politics/kayapo.asp
+- France 24, com a fotógrafa ao Le Monde (2018): https://observers.france24.com/fr/20180921-intox-ces-images-kayapos-detournees-depuis-annees
+- Hoax-Net, com a fotógrafa ao Le Monde: https://hoax-net.be/non-chef-indien-raoni-ne-pleure-pas-a-cause-de-la-construction-du-barrage-de-belo-monte/
 - The Guardian, artigo de Raoni (02/09/2019): https://www.theguardian.com/commentisfree/2019/sep/02/amazon-destruction-earth-brazilian-kayapo-people
 - Canal Rural (10/2023): https://www.canalrural.com.br/politica/comissao-recomenda-cpi-sobre-demarcacao-de-terra-indigena/
 - Tribuna do Agreste (16/12/2026): https://www.tribunadoagreste.com.br/geral/2026/12/16/1046112-sobrinho-de-raoni-e-considerado-sucessor-na-luta-indigena
 
 Fotos:
-- Cacique Raoni Metuktire em Brasília: https://commons.wikimedia.org/wiki/File:05.06.2023_-_Cerim%C3%B4nia_por_ocasi%C3%A3o_do_Dia_Mundial_do_Meio_Ambiente_(52954283048).jpg
-- Cacique Raoni Metuktire, 2023: https://commons.wikimedia.org/wiki/File:Raoni_Metuktire_close-up_(cropped).jpg
+- Cacique Raoni na Câmara dos Deputados, 2015: https://commons.wikimedia.org/wiki/File:Raoni_Metuktire_in_April_2015.jpg
+- Assinatura da portaria em Peixoto de Azevedo: https://commons.wikimedia.org/wiki/File:19.11.2026_-_Cerim%C3%B4nia_que_declara_a_posse_permanente_da_Terra_Ind%C3%ADgena_Kap%C3%B4t_Nhinore_-_55663045329.jpg
 - Cacique Raoni Metuktire, 2013: https://commons.wikimedia.org/wiki/File:Cacique_Raoni_(2013).jpg
 - Cacique Raoni na Conferência Nacional Indígena, 2006: https://commons.wikimedia.org/wiki/File:Raoni_Metuktire_na_abertura_da_Conf%C3%AArencia_Nacional_Ind%C3%ADgena,_Bras%C3%ADlia,_Brasil_-_20060412.jpg
-- Cacique Raoni no Rio de Janeiro, 2016: https://commons.wikimedia.org/wiki/File:Primeiro_Congresso_Mundial_de_Direito_Ambiental,_no_RJ_(26116150493).jpg
-- Cacique Raoni na França, 2011: https://commons.wikimedia.org/wiki/File:Chef_Raoni_%C3%A0_Cheverny.JPG
-- Cacique Raoni em Paris, 2010: https://commons.wikimedia.org/wiki/File:Raoni_Metuktire_2010.jpg
-- Cacique Raoni na COP30, em Belém: https://commons.wikimedia.org/wiki/File:Defensor_ambiental_Raoni_Metuktire_durante_COP30,_Brasil,_2025.jpg
+- O rio Xingu em Altamira, Pará: https://commons.wikimedia.org/wiki/File:Rio_Xingu_-_Altamira-PA_01.jpg
+- Cacique Raoni Metuktire, 2023: https://commons.wikimedia.org/wiki/File:Raoni_Metuktire_close-up_(cropped).jpg
+- Aldeia Ipatse, no Parque Indígena do Xingu: https://commons.wikimedia.org/wiki/File:Parque_Ind%C3%ADgena_do_Xingu.jpg
 - Lideranças Kayapó, 2005: https://commons.wikimedia.org/wiki/File:Kaiapos.jpeg
-- Lideranças indígenas em Brasília, 2007: https://commons.wikimedia.org/wiki/File:Indios19042007.jpg
+- Cacique Raoni na França, 2011: https://commons.wikimedia.org/wiki/File:Chef_Raoni_%C3%A0_Cheverny.JPG
 - Cláudio e Orlando Villas-Bôas, 1948: https://commons.wikimedia.org/wiki/File:Cl%C3%A1udio_e_Orlando_Villas-Boas,_1948.tif
-- Cacique Raoni no Parlamento Europeu, 2012: https://commons.wikimedia.org/wiki/File:Cacique_Raoni_opposing_the_amazon_dam.jpg
-- Usina de Belo Monte, no rio Xingu: https://commons.wikimedia.org/wiki/File:UHE_Belo_Monte_04.jpg
-- Usina de Belo Monte, no rio Xingu: https://commons.wikimedia.org/wiki/File:UHE_Belo_Monte_14.jpg
-- Cacique Raoni na Câmara dos Deputados, 2015: https://commons.wikimedia.org/wiki/File:Raoni_Metuktire_in_April_2015.jpg
+- Lideranças indígenas em Brasília, 2007: https://commons.wikimedia.org/wiki/File:Indios19042007.jpg
+- Mário Andreazza, 1969: https://commons.wikimedia.org/wiki/File:Mario_David_Andreazza.tif
+- Cacique Raoni e Sting em Paris, abril de 1989: https://commons.wikimedia.org/wiki/File:Raoni_and_singer_Sting.jpg
+- Cacique Raoni em Paris, 2010: https://commons.wikimedia.org/wiki/File:Raoni_Metuktire_2010.jpg
 - Cacique Raoni na Câmara dos Deputados, 2015: https://commons.wikimedia.org/wiki/File:%C3%8Dndios_(16980713770).jpg
+- Cacique Raoni no Parlamento Europeu, 2012: https://commons.wikimedia.org/wiki/File:Cacique_Raoni_opposing_the_amazon_dam.jpg
+- Cacique Raoni no Rio de Janeiro, 2016: https://commons.wikimedia.org/wiki/File:Primeiro_Congresso_Mundial_de_Direito_Ambiental,_no_RJ_(26116150493).jpg
+- Usina de Belo Monte, no rio Xingu: https://commons.wikimedia.org/wiki/File:UHE_Belo_Monte_04.jpg
+- Posse presidencial, 1º de janeiro de 2023: https://commons.wikimedia.org/wiki/File:Posse_Presidencial_2023_(52601500723).jpg
 - Cacique Raoni, 2019: https://commons.wikimedia.org/wiki/File:Fotos_produzidas_pelo_Senado_(46564660275).jpg
 - Cacique Raoni, 2019: https://commons.wikimedia.org/wiki/File:Fotos_produzidas_pelo_Senado_(46564660355).jpg
-- Posse presidencial, 1º de janeiro de 2023: https://commons.wikimedia.org/wiki/File:Posse_Presidencial_2023_(52601500723).jpg
-- Assinatura da portaria em Peixoto de Azevedo: https://commons.wikimedia.org/wiki/File:19.11.2026_-_Cerim%C3%B4nia_que_declara_a_posse_permanente_da_Terra_Ind%C3%ADgena_Kap%C3%B4t_Nhinore_-_55663045329.jpg
 - Cerimônia em Peixoto de Azevedo: https://commons.wikimedia.org/wiki/File:19.11.2026_-_Cerim%C3%B4nia_que_declara_a_posse_permanente_da_Terra_Ind%C3%ADgena_Kap%C3%B4t_Nhinore_-_55661878607.jpg
+- Cacique Raoni na COP30, em Belém: https://commons.wikimedia.org/wiki/File:Defensor_ambiental_Raoni_Metuktire_durante_COP30,_Brasil,_2025.jpg
+- Cacique Raoni Metuktire em Brasília: https://commons.wikimedia.org/wiki/File:05.06.2023_-_Cerim%C3%B4nia_por_ocasi%C3%A3o_do_Dia_Mundial_do_Meio_Ambiente_(52954283048).jpg
 - Cacique Raoni e o sobrinho Megaron Txucarramãe, 2014: https://commons.wikimedia.org/wiki/File:Le_cacique_Raoni_Metuktire_et_son_neveu_Megaron_Txucarram%C3%A3e_pendant_le_S.O.S._Amaz%C3%B4nia_Tour.jpg
-- Aldeia Ipatse, no Parque Indígena do Xingu: https://commons.wikimedia.org/wiki/File:Parque_Ind%C3%ADgena_do_Xingu.jpg
-- O rio Xingu em Altamira, Pará: https://commons.wikimedia.org/wiki/File:Rio_Xingu_-_Altamira-PA_01.jpg
-- Cacique Raoni e Sting em Paris, abril de 1989: https://commons.wikimedia.org/wiki/File:Raoni_and_singer_Sting.jpg
-- Mário Andreazza, 1969: https://commons.wikimedia.org/wiki/File:Mario_David_Andreazza.tif
+- Usina de Belo Monte, no rio Xingu: https://commons.wikimedia.org/wiki/File:UHE_Belo_Monte_14.jpg

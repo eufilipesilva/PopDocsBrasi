@@ -85,6 +85,7 @@ input:focus,textarea:focus,select:focus{border-color:var(--ac);outline:0;box-sha
 textarea{resize:vertical;min-height:70px;line-height:1.5}
 .fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
 .fields .wide{grid-column:1/-1}
+.shth{width:150px;flex:none}.shth img{display:block;width:100%;height:auto;border-radius:6px}
 .chip{display:inline-flex;align-items:center;gap:4px;font:600 10.5px var(--mono);letter-spacing:.3px;text-transform:uppercase;border-radius:999px;padding:1px 8px;background:var(--sunk);color:var(--muted);white-space:nowrap}
 .chip.warn{background:var(--warn-soft);color:var(--warn)}.chip.ok{background:var(--ok-soft);color:var(--ok)}.chip.bad{background:var(--bad-soft);color:var(--bad)}.chip.ac{background:var(--ac-soft);color:var(--ac)}
 .seg{display:inline-flex;background:var(--sunk);border:1px solid var(--line);border-radius:9px;padding:2px;gap:2px;flex-wrap:wrap}
@@ -169,7 +170,6 @@ textarea.narr{min-height:120px;font-size:15px;line-height:1.55}
 .kind[aria-pressed=true]{border-color:var(--ac);box-shadow:0 0 0 2px var(--ac-soft)}
 .kind video,.kind .noimg{width:100%;aspect-ratio:16/9;background:#000;display:block;object-fit:cover}
 .kind .nm{padding:6px 8px;font-size:12px}
-.kgrp{font:600 11px var(--mono);letter-spacing:.6px;text-transform:uppercase;color:var(--faint);margin:8px 0 6px}
 .range{display:flex;align-items:center;gap:10px}
 .range input{flex:1;accent-color:var(--ac)}
 .range output{font:500 12px var(--mono);min-width:48px;text-align:right;font-variant-numeric:tabular-nums;color:var(--ink)}
@@ -268,23 +268,8 @@ const GANCHO=[['forte','Abre com a cena mais forte, não com contexto'],['promes
 const LENTA=9; // seconds one image may stay on screen before the scene is flagged
 const MODOS=[['','Igual ao vídeo'],['pb','Preto e branco'],['cor','Colorida'],['tom','Duas cores']];
 const KINDS={
- zoom:{l:'Avanço com escurecimento',d:.4,g:'clássica'},dissolve:{l:'Dissolver',d:1,g:'clássica'},cut:{l:'Corte seco',d:0,g:'clássica'},
- scan:{l:'Linha de scanner',d:.7,g:'clássica'},paper:{l:'Folha de papel',d:.6,g:'clássica'},flash:{l:'Flash de câmera',d:.4,g:'clássica'},
- whip:{l:'Chicote com desfoque',d:.5,g:'clássica'},glitch:{l:'Glitch digital',d:.5,g:'computador'},
- redact:{l:'Tarja preta',d:.8,g:'espionagem',p:{label:'Texto na tarja',sub:'Texto menor'}},
- stamp:{l:'Carimbo',d:1,g:'espionagem',p:{text:'Palavra do carimbo',sub:'Linha abaixo'}},
- terminal:{l:'Terminal de busca',d:1.7,g:'computador',p:{lines:'Comandos (um por linha)',ok:'Mensagem final'}},
- decrypt:{l:'Descriptografando',d:.8,g:'computador',p:{text:'Texto central',sub:'Linha abaixo'}},
- cctv:{l:'Câmera de vigilância',d:1.2,g:'espionagem',p:{cam:'Câmera',date:'Data',label:'Etiqueta do alvo'}},
- shred:{l:'Fragmentadora de papel',d:.9,g:'espionagem',p:{n:'Número de tiras (padrão 24)'}},
- pixel:{l:'Pixelado',d:.6,g:'espionagem'},
- fingerprint:{l:'Impressão digital',d:1.3,g:'espionagem',p:{title:'Título',label:'Resultado',name:'Nome abaixo do resultado'}},
- search:{l:'Busca no banco de dados',d:1.6,g:'computador',p:{db:'Nome do banco',query:'O que é buscado',result:'Registro encontrado',ok:'Mensagem final'}},
- enhance:{l:'Ampliar e melhorar imagem',d:1,g:'computador',p:{x:'Ponto horizontal (0 a 100)',y:'Ponto vertical (0 a 100)',label:'Texto da caixa',sub:'Texto da barra'}},
- static:{l:'Sinal perdido (chuvisco)',d:.6,g:'computador',p:{label:'Texto central',sub:'Linha abaixo'}},
- vhs:{l:'Fita VHS rebobinando',d:.8,g:'computador',p:{a:'Texto ao rebobinar',b:'Texto ao voltar',label:'Contador'}}
+ zoom:{l:'Avanço com escurecimento',d:.4},dissolve:{l:'Dissolver',d:1},cut:{l:'Corte seco',d:0},paper:{l:'Folha de papel',d:.6},flash:{l:'Flash de câmera',d:.4}
 };
-const GROUPS=[['clássica','Clássicas (documentário)'],['espionagem','Espionagem'],['computador','Computador e arquivos']];
 const CORES0={fundo:'#0B0B0B',texto:'#F2F2F2',destaque:'#F2F2F2',papel:'#EDEDED',fotos:'pb'};
 const PALETAS={'Dossiê (padrão)':CORES0,
  'Alerta vermelho':{fundo:'#0B0B0B',texto:'#F2F2F2',destaque:'#E0443B',papel:'#EDEDED',fotos:'pb'},
@@ -302,9 +287,7 @@ const PRESETS={
  doc:{l:'Documentário',d:'Dissolver entre fotos e capítulos, avanço suave entre textos. Foi o modelo do Diesel.',
   f:(a,b)=>b==='end'?['dissolve',1.5]:b==='chapter'?['dissolve',1]:a==='chapter'?['dissolve',.8]:(b==='photo'||a==='photo'||b==='clip'||a==='clip')?['dissolve',.8]:b==='headline'?['paper',.6]:['zoom',.4]},
  cortes:{l:'Sóbrio',d:'Corte seco entre textos e dissolver só em fotos, capítulos e no fim.',
-  f:(a,b)=>b==='end'?['dissolve',1.5]:(b==='chapter'||a==='chapter'||b==='photo'||a==='photo')?['dissolve',.8]:['cut',0]},
- dossie:{l:'Dossiê tecnológico',d:'Scanner, flash e folha de papel. Foi o modelo do vídeo da NVIDIA; os efeitos de capítulo continuam à mão.',
-  f:(a,b)=>b==='end'?['dissolve',1]:b==='chapter'?['decrypt',.8]:a==='chapter'?['scan',.7]:b==='photo'?['flash',.4]:b==='headline'?['paper',.6]:['zoom',.4]}
+  f:(a,b)=>b==='end'?['dissolve',1.5]:(b==='chapter'||a==='chapter'||b==='photo'||a==='photo')?['dissolve',.8]:['cut',0]}
 };
 const NAV=[['circuito','Circuito','<circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/><path d="M7 12h3M14 12h3"/>'],['apuracao','Apuração','<path d="M9 11l3 3 8-8"/><path d="M20 12v7a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h11"/>'],['cenas','Cenas','<path d="M3 5h18v14H3zM3 9h18M8 5v4M16 5v4"/>'],['midia','Mídia','<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 9"/>'],['musica','Música','<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>'],['estilo','Estilo','<circle cx="12" cy="12" r="9"/><circle cx="8" cy="10" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="10" r="1"/><path d="M12 21c-1.5 0-2-1-2-2s1-2 2-2h2a3 3 0 0 0 3-3"/>'],['publicar','Publicar','<path d="M12 16V4M7 9l5-5 5 5M4 20h16"/>']];
 
@@ -420,9 +403,8 @@ function editor(){
   h+='</div>';
   if(k<L.length-1){
     const dur=t.dur??K.d;
-    h+=`<div class="card"><h3>Transição para a cena ${String(k+2).padStart(2,'0')}<span class="sp"></span><span class="chip">${esc(K.l)}</span></h3><div id="kinds">${GROUPS.map(([g,gl])=>`<div class="kgrp">${esc(gl)}</div><div class="kinds">${Object.entries(KINDS).filter(([,k3])=>k3.g===g).map(([id,k3])=>`<button class="kind" data-kind="${id}" aria-pressed="${id===t.kind}">${prev[id]?`<video src="${esc(prev[id])}#t=0.6" muted loop playsinline preload="metadata"></video>`:''}<div class="nm">${esc(k3.l)}</div></button>`).join('')}</div>`).join('')}</div>`;
+    h+=`<div class="card"><h3>Transição para a cena ${String(k+2).padStart(2,'0')}<span class="sp"></span><span class="chip">${esc(K.l)}</span></h3><div id="kinds"><div class="kinds">${Object.entries(KINDS).map(([id,k3])=>`<button class="kind" data-kind="${id}" aria-pressed="${id===t.kind}">${prev[id]?`<video src="${esc(prev[id])}#t=0.6" muted loop playsinline preload="metadata"></video>`:''}<div class="nm">${esc(k3.l)}</div></button>`).join('')}</div></div>`;
     if(t.kind!=='cut') h+=`<label class="f">Duração<div class="range"><input type="range" id="tdur" min="0.2" max="3" step="0.1" value="${dur}"><output id="tdurOut">${Number(dur).toFixed(1)}s</output></div></label>`;
-    if(K.p) h+=`<div class="fields" id="tparams">${Object.entries(K.p).map(([pk,pl])=>{const v=(t.params||{})[pk];return pk==='lines'?`<label class="f wide">${esc(pl)}<textarea data-p="lines">${esc((v||[]).join('\n'))}</textarea></label>`:`<label class="f">${esc(pl)}<input type="text" data-p="${pk}" value="${esc(v??'')}" placeholder="padrão"></label>`}).join('')}</div>`;
     h+=`<div class="note">Passe o mouse sobre uma transição para ver a prévia. Para trocar todas de uma vez, use os modelos em Estilo.</div></div>`;
   }
   return h;
@@ -462,8 +444,6 @@ function bindEditor(){
   $$('#kinds .kind').forEach(k=>{const v=k.querySelector('video'); if(!v) return; v.addEventListener('error',()=>v.remove());
     k.addEventListener('pointerenter',()=>v.play().catch(()=>{})); k.addEventListener('pointerleave',()=>{v.pause();v.currentTime=.6})});
   const td=$('#tdur'); td&&td.addEventListener('input',()=>{$('#tdurOut').textContent=Number(td.value).toFixed(1)+'s'; later('t'+s.id,()=>{s.trans={...(s.trans||{kind:'zoom'}),dur:Number(td.value)};save(ref,{trans:s.trans})})});
-  const tp=$('#tparams'); tp&&tp.addEventListener('input',()=>later('p'+s.id,()=>{const p={};tp.querySelectorAll('[data-p]').forEach(i=>{const v=i.value.trim(); if(!v) return; p[i.dataset.p]=i.dataset.p==='lines'?v.split('\n').map(x=>x.trim()).filter(Boolean):v});
-    s.trans={...(s.trans||{kind:'zoom'}),params:p}; save(ref,{trans:s.trans})}));
 }
 async function edClick(e){
   const s=cur(); if(!s) return; const ref=sceneRef(s);
@@ -767,7 +747,7 @@ function shStats(){
 function shRow(sh,x,i){
   const L=live(), s=L[x.cena-1];
   return `<div class="card" style="flex-direction:row;gap:12px;padding:12px;align-items:flex-start" data-row="${i}">
-   <div style="width:150px;flex:none">${s?thumbOf(s):'<div class="noimg">CENA INEXISTENTE</div>'}
+   <div class="shth">${s?thumbOf(s):'<div class="noimg">CENA INEXISTENTE</div>'}
     <label class="note" style="display:flex;gap:6px;align-items:center;margin-top:6px">Cena <input type="number" min="1" max="${L.length}" value="${x.cena}" data-shcena="${i}" style="width:64px"></label>
     <div class="note" style="margin-top:2px">${s?esc(TYPES[s.t]||s.t)+' · '+esc(headText(s).slice(0,50)):''}</div></div>
    <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:6px">
@@ -779,16 +759,15 @@ function viewShorts(){
   if(!LOCAL){M.innerHTML='<div class="empty">Os Shorts são feitos no Estúdio local.</div>';return}
   if(!st.sh||st.sh.slug!==st.slug){M.innerHTML='<div class="empty">Carregando os Shorts…</div>';shLoad().then(()=>{if(st.tab==='shorts')view()}).catch(e=>toast('Não carregou: '+e.message));return}
   const sh=shCur(), x=sh?shInfo(sh.nome):{}, vid=k=>x.saidas&&x.saidas[k]?`/media/${encodeURIComponent(st.slug)}/${x.saidas[k].arquivo}?v=${x.saidas[k].mtime}`:'';
-  let h=`<div class="page"><h1>Shorts</h1><p class="lead">Vídeos verticais de cerca de 60 segundos feitos com as cenas e as fotos deste episódio. Três estilos: o <b>dinâmico</b> (cortes rápidos, fotos em tela cheia e texto que entra palavra por palavra; as fotos de cada parte, as artes verticais e as palavras em destaque ficam no shorts.json), o <b>resumo escrito</b> (formato aprovado: texto novo de uns 600 caracteres, só com fatos do roteiro checado, terminando com o convite para o dossiê completo) e o <b>gancho</b> (a abertura do episódio como está no roteiro, com a voz já gerada, fechando com uma frase que chama para o vídeo completo). Cada parte usa o desenho e a foto de uma cena; deixe o texto vazio para usar a narração original daquela cena.</p>
-   <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">${st.sh.list.map((s,i)=>`<button class="btn ${i===st.sh.sel?'primary':''}" data-shsel="${i}">${esc(s.nome)}</button>`).join('')}<button class="btn" data-shnovo>+ Novo Short (resumo escrito)</button><button class="btn" data-shgancho title="As cenas de abertura do episódio com a narração original, e uma frase final chamando para o vídeo completo.">+ Short do gancho</button></div>`;
+  let h=`<div class="page"><h1>Shorts</h1><p class="lead">Vídeos verticais de cerca de 60 segundos feitos com as cenas e as fotos deste episódio. Cortes rápidos, fotos em tela cheia e texto que entra palavra por palavra. As fotos de cada parte, a capa e as palavras em destaque ficam no shorts.json (nos dossiês novos, no roteiro.py). Cada parte usa o desenho e a foto de uma cena; deixe o texto vazio para usar a narração original daquela cena.</p>
+   <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">${st.sh.list.map((s,i)=>`<button class="btn ${i===st.sh.sel?'primary':''}" data-shsel="${i}">${esc(s.nome)}</button>`).join('')}<button class="btn" data-shnovo>+ Novo Short</button><button class="btn" data-shgancho title="As cenas de abertura do episódio com a narração original, e uma frase final chamando para o vídeo completo.">+ Short do gancho</button></div>`;
   if(!sh){M.innerHTML=h+'<div class="empty">Este episódio ainda não tem Shorts. Clique em “Novo Short”.</div></div>';return bindShorts()}
   h+=`<div class="cols" style="grid-template-columns:minmax(0,1.6fr) minmax(280px,1fr)"><div style="display:flex;flex-direction:column;gap:12px">
    <div class="card"><h3>${esc(sh.nome)}<span class="sp"></span><button class="btn sm danger" data-shapagar>Apagar este Short</button></h3>
     <div class="fields">
-     <label>Nome (vira o nome do arquivo)<input data-shf="nome" value="${esc(sh.nome)}"></label>
-     <label>Estilo<select data-shf="estilo">${[['escrito','Resumo escrito'],['dinamico','Dinâmico (cortes rápidos, texto palavra por palavra)'],['gancho','Gancho (abertura do episódio)']].map(([v,l])=>`<option value="${v}" ${(sh.estilo||'escrito')===v?'selected':''}>${l}</option>`).join('')}</select></label>
-     <label>Título no topo do vídeo<input data-shf="titulo" value="${esc(sh.titulo||'')}" placeholder="Ex.: RUDOLF DIESEL"></label>
-     <label>Nota pequena no cartão final (opcional)<input data-shf="nota" value="${esc(sh.nota||'')}" placeholder="Ex.: Se você precisa de ajuda, ligue 188 (CVV) ou acesse cvv.org.br"></label></div>
+     <label class="f">Nome (vira o nome do arquivo)<input type="text" data-shf="nome" value="${esc(sh.nome)}"></label>
+     <label class="f">Título no topo do vídeo<input type="text" data-shf="titulo" value="${esc(sh.titulo||'')}" placeholder="Ex.: RUDOLF DIESEL"></label>
+     <label class="f">Nota pequena no cartão final (opcional)<input type="text" data-shf="nota" value="${esc(sh.nota||'')}" placeholder="Ex.: Se você precisa de ajuda, ligue 188 (CVV) ou acesse cvv.org.br"></label></div>
     <div id="shstat" style="display:flex;gap:6px;flex-wrap:wrap"></div></div>
    ${sh.cenas.map((c,i)=>shRow(sh,c,i)).join('')}
    <div><button class="btn" data-shadd>+ Adicionar parte</button></div></div>
@@ -796,7 +775,7 @@ function viewShorts(){
     <div class="card"><h3>Renderizar</h3>
      <button class="btn" data-shr="short-teste" ${st.job?'disabled':''}>Versão de teste (voz grátis)</button>
      <button class="btn primary" data-shr="short" ${st.job?'disabled':''}>Renderizar o Short</button>
-     <div class="note">A versão de teste usa uma voz sintética grátis, para conferir texto e ritmo. A final usa a voz Leonardo: a narração nova que ainda não existe gasta créditos e é gerada pelo Claude na nuvem, porque este computador não guarda a chave.</div></div>
+     <div class="note">A versão de teste usa uma voz sintética grátis, para conferir texto e ritmo. A final usa a voz do canal: a narração nova que ainda não existe gasta créditos e é gerada pelo Claude na nuvem, porque este computador não guarda a chave.</div></div>
     ${vid('video')?`<div class="card"><h3>Short pronto<span class="sp"></span><span class="chip">${x.saidas.video.mb} MB</span></h3><video controls src="${vid('video')}" style="width:100%;max-height:70vh;background:#000;border-radius:10px"></video><a class="btn sm" href="${vid('video')}" download>Baixar</a></div>`:''}
     ${vid('teste')?`<div class="card"><h3>Versão de teste<span class="sp"></span><span class="chip">${x.saidas.teste.mb} MB</span></h3><video controls src="${vid('teste')}" style="width:100%;max-height:70vh;background:#000;border-radius:10px"></video></div>`:''}
    </div></div></div>`;
@@ -806,11 +785,11 @@ function bindShorts(){
   M.onclick=async e=>{const t=e.target.closest('button'); if(!t) return; const sh=shCur();
     if(t.dataset.shsel!==undefined){st.sh.sel=+t.dataset.shsel;return view()}
     if(t.hasAttribute('data-shnovo')){let k=st.sh.list.length+1;while(st.sh.list.some(s=>s.nome==='short'+k))k++;
-      st.sh.list.push({nome:'short'+k,estilo:'escrito',titulo:'',nota:'',cenas:[{cena:1,n:''}]}); st.sh.sel=st.sh.list.length-1; await shSave(true); return view()}
+      st.sh.list.push({nome:'short'+k,titulo:'',nota:'',cenas:[{cena:1,n:''}]}); st.sh.sel=st.sh.list.length-1; await shSave(true); return view()}
     if(t.hasAttribute('data-shgancho')){const L=live(), fim=L.findIndex(s=>s.t==='title'); if(fim<1) return toast('Este episódio não tem cenas antes da abertura');
       let nome='gancho',k=2; while(st.sh.list.some(s=>s.nome===nome)) nome='gancho'+(k++);
       const txt=L.slice(0,fim).map(s=>s.n||'').join(' ').toLowerCase(), b=(st.video.brand||'');
-      st.sh.list.push({nome,estilo:'gancho',titulo:(b.includes('DOSSIÊ')?b.split('DOSSIÊ')[1].replace(/^[\s·]+/,''):st.video.title||'').toUpperCase(),nota:/suic[ií]d/.test(txt)?'Se você precisa de ajuda, ligue 188 (CVV) ou acesse cvv.org.br':'',cenas:[...L.slice(0,fim).map((s,i)=>({cena:i+1,n:''})),{cena:fim+1,n:'O dossiê completo está no canal. Me conta o que você achou.'}]});
+      st.sh.list.push({nome,titulo:(b.includes('DOSSIÊ')?b.split('DOSSIÊ')[1].replace(/^[\s·]+/,''):st.video.title||'').toUpperCase(),nota:/suic[ií]d/.test(txt)?'Se você precisa de ajuda, ligue 188 (CVV) ou acesse cvv.org.br':'',cenas:[...L.slice(0,fim).map((s,i)=>({cena:i+1,n:''})),{cena:fim+1,n:'O dossiê completo está no canal. Me conta o que você achou.'}]});
       st.sh.sel=st.sh.list.length-1; await shSave(true); return view()}
     if(!sh) return;
     if(t.hasAttribute('data-shapagar')) return ask('Apagar este Short?',`O Short <b>${esc(sh.nome)}</b> sai da lista. Os vídeos já feitos continuam em saidas/shorts/.`,'Apagar',async()=>{st.sh.list.splice(st.sh.sel,1);st.sh.sel=0;await shSave(true);view()},true);

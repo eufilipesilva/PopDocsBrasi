@@ -1,7 +1,6 @@
 [
  {
   "nome": "orelha",
-  "estilo": "dinamico",
   "capa": {
    "foto": "raoni_2013",
    "foco": [
@@ -185,7 +184,6 @@
  },
  {
   "nome": "foto",
-  "estilo": "dinamico",
   "capa": {
    "foto": "raoni_close",
    "foco": [
@@ -352,7 +350,6 @@
  },
  {
   "nome": "terra",
-  "estilo": "dinamico",
   "capa": {
    "foto": "raoni_2023",
    "foco": [
@@ -517,7 +514,6 @@
  },
  {
   "nome": "dinheiro",
-  "estilo": "dinamico",
   "capa": {
    "foto": "senado_2019",
    "foco": [
@@ -657,7 +653,6 @@
  },
  {
   "nome": "sting",
-  "estilo": "dinamico",
   "capa": {
    "foto": "raoni_sting",
    "inteira": true,

@@ -5,7 +5,8 @@ Canal de documentários no YouTube, estilo dossiê, sem rosto. Um vídeo por sem
 - O fluxo completo (pesquisa → roteiro → checagem → voz → render → Short → publicação) e o mapa das pastas estão em `LEIA-ME.md`.
 - O motor e o Estúdio estão em `motor/`. O manual completo está em `motor/LEIA-ME.md`, e a instalação em `motor/INSTALAR.md`.
 - Cada vídeo tem uma pasta em `videos/<slug>/` (cenas, fotos, transições, cores, narração em cache, saídas).
-- Renderizar: `python motor/motor.py videos/<slug>`. Estúdio local: `python motor/estudio_local/servidor.py`.
+- Dossiê novo: `motor.py videos/<slug> novo "Nome" "TÍTULO"`, escrever só `videos/<slug>/roteiro.py`, `... roteiro`, `... verificar`, voz, `... tudo` (longo, Shorts, capas, textos, pasta PUBLICAR e página). O que é gerado nunca se edita à mão. Modelo pronto: `videos/raoni/roteiro.py`.
+- Renderizar só o longo: `python motor/motor.py videos/<slug>`. Estúdio local: `python motor/estudio_local/servidor.py`.
 
 ## Regras
 
@@ -18,6 +19,10 @@ Canal de documentários no YouTube, estilo dossiê, sem rosto. Um vídeo por sem
 - A chave da ElevenLabs fica só em `~/.popdocs/elevenlabs.txt`. Nunca pedir, mostrar ou copiar a chave.
 - Narração gasta créditos: só mudar o texto `n` de uma cena quando for preciso.
 - Orçamento do canal: R$200 por mês.
+- Nenhum efeito nos capítulos do vídeo longo. Todo Short abre com a capa. Toda foto de época diferente da narrada leva o ano na tela.
+- Entrega sempre completa: vídeo, capa, título, descrição, tags e comentário com as fontes, para o longo e para cada Short.
+- Nunca começar um vídeo ou Short com som de "s": a voz sai com chiado.
+- Nome que não pode aparecer sozinho (ex.: "cacique Raoni") vai em `SEMPRE` no roteiro.py; fato que pode mudar até a publicação vai em `RECONFERIR`.
 - O número do arquivo (ex.: "Arquivo Nº 004") é só de uso interno: nunca aparece no vídeo, na thumbnail, no título ou na descrição.
 
 ## Sincronização

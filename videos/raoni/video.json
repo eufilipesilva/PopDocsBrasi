@@ -61,5 +61,29 @@
    "credit": "“Gymnopédie nº 1”, Erik Satie (1888), gravação Robin Alciatore (Musopen) · Wikimedia Commons · domínio público",
    "cena": 39
   }
+ ],
+ "thumbs": [
+  {
+   "nome": "orelha",
+   "photo": "camara_2015",
+   "face_x": 0.29,
+   "title": "ELE PUXOU A ORELHA",
+   "band": "de um ministro",
+   "size": 128,
+   "pos": "30% 30%",
+   "kick": "DOSSIÊ · CACIQUE RAONI",
+   "stamp": ""
+  },
+  {
+   "nome": "foto",
+   "photo": "raoni_close",
+   "face_x": 0.5,
+   "title": "POR QUE ELE CHOROU?",
+   "band": "a legenda estava errada",
+   "size": 128,
+   "pos": "center 25%",
+   "kick": "DOSSIÊ · CACIQUE RAONI",
+   "stamp": ""
+  }
  ]
 }

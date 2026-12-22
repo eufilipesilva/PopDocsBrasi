@@ -14,14 +14,14 @@ Este é o mapa do projeto. Ele diz em que ordem as coisas acontecem, que arquivo
 | # | Etapa | O que sai | Onde fica | Ferramenta |
 |---|---|---|---|---|
 | 1 | Pesquisa | Dossiê com todas as fontes, fatos separados de alegações | `videos/<ep>/pesquisa.md` | Claude (pesquisa na web) |
-| 2 | Roteiro | Cenas com texto de tela e narração (`n`), fotos e vídeos escolhidos | `videos/<ep>/scenes.json`, `roteiro-com-videos.md`, `narracao-por-capitulo.txt` | Claude |
+| 2 | Roteiro | Um arquivo só, com cada frase, a fonte dela, os Shorts, as capas e os textos do YouTube. Dele saem cenas, checagem e planilha | `videos/<ep>/roteiro.py` | `motor.py ... novo` e `motor.py ... roteiro` |
 | 3 | Imagens | Fotos e vídeos livres, com crédito e licença | `videos/<ep>/img/`, `fotos.json`, `fotos-candidatas.json` | `motor/baixar_imagens.py` |
 | 4 | Checagem | Uma linha por frase da narração: fonte, link no trecho, trecho original, situação, caixa "Conferido" | `videos/<ep>/checagem.json` (o Estúdio mostra na seção Apuração) | Claude escreve, Filipe confere |
 | 5 | Voz | Narração da ElevenLabs, voz do Diesel (`UNBIyLbtFB9k7FKW8wJv`), uma vez por texto | `videos/<ep>/audio/<hash>.mp3` | `motor.py ... tts` (na nuvem) |
 | 6 | Montagem e ajustes | Ordem, fotos, enquadramento, transições, cores, música, thumbnail | `scenes.json`, `transitions.json`, `video.json` (cópia anterior em `historico/`) | Estúdio local |
 | 7 | Render | Vídeo 1080p, legendas `.srt`, thumbnail | `videos/<ep>/saidas/` | `motor.py` (no PC) |
 | 8 | Shorts | Verticais 1080x1920 tirados do episódio | `videos/<ep>/shorts.json`, `shorts/<nome>/`, `saidas/shorts/` | `motor.py ... shorts` |
-| 9 | Publicação | Título, descrição com capítulos, comentário fixado com as fontes, texto de cada Short | `videos/<ep>/youtube-<ep>.txt`, `youtube-<ep>-short-<nome>.txt` | Claude escreve, Filipe publica |
+| 9 | Publicação | Pasta com vídeos, capas e textos prontos para colar, página de revisão no celular e textos do YouTube (capítulos, créditos e fontes entram sozinhos) | `Claude Pasta\PUBLICAR - <Nome>\`, `videos/<ep>/youtube-<ep>.txt` e `-shorts.txt` | `motor.py ... entrega`; Filipe publica |
 | 10 | TikTok e Instagram | Legenda, capa e lista de conferência de cada Short; perfil do canal nas duas redes | `videos/<ep>/redes.json`, `canal/redes.json`, guia em `canal/REDES-SOCIAIS.md` | Estúdio local, aba Redes; Filipe posta |
 
 ### Regras que valem em todas as etapas
@@ -45,7 +45,11 @@ Ou dois cliques em `motor\iniciar-estudio.bat`. Os botões do Estúdio rodam os 
 | Para | Comando |
 |---|---|
 | Conferir antes de renderizar ou publicar (fotos sem crédito, frase fora da checagem, voz que falta, Short longo); não gasta nada | `python motor\motor.py videos\<ep> verificar` |
-| Vídeo final (voz já gerada) | `python motor\motor.py videos\<ep>` |
+| **Tudo de uma vez, com a voz já gerada: confere, vídeo longo, Shorts, capas e pasta de publicação** | `python motor\motor.py videos\<ep> tudo` |
+| Começar um dossiê novo | `python motor\motor.py videos\<ep> novo "Nome" "TÍTULO"` |
+| Depois de mudar o `roteiro.py` | `python motor\motor.py videos\<ep> roteiro` |
+| Só refazer textos, pasta de publicação e página | `python motor\motor.py videos\<ep> entrega` |
+| Só o vídeo longo | `python motor\motor.py videos\<ep>` |
 | Versão de teste com voz grátis, sem gastar crédito | `python motor\motor.py videos\<ep> --teste` |
 | Prévia rápida de uma cena (número como no Estúdio) | `python motor\motor.py videos\<ep> cena 12` |
 | Cópia leve 540p para o celular | `python motor\motor.py videos\<ep> celular` |
@@ -67,7 +71,7 @@ popdocsbrasi/                 (este repositório)
   motor/                      o programa: motor, Shorts, Estúdio local, modelos das cenas
     LEIA-ME.md                manual técnico (tipos de cena, transições, cores, Shorts, banco do Estúdio)
     INSTALAR.md               instalação no Windows e no Mac
-  videos/<ep>/                um episódio por pasta (diesel, eastman, kellogg, jensanity)
+  videos/<ep>/                um episódio por pasta 
     video.json scenes.json transitions.json fotos.json checagem.json shorts.json
     pesquisa.md roteiro-com-videos.md narracao-por-capitulo.txt youtube-<ep>.txt
     img/ musica/ audio/       fotos, trilha e narração final (vão para o Git)
@@ -86,7 +90,7 @@ Estas pastas são rascunhos e testes do PC. Não vão para o GitHub e nenhuma fe
 | Pasta | O que tem |
 |---|---|
 | `_blender-teste\` | Teste de cenas especiais no Blender (abertura, linha do tempo) com material do Eastman. O script `cenas_eastman.py` usa este caminho fixo. |
-| `_checagem\` | Scripts das planilhas de checagem. `_checagem\kellogg\montar.py` gera o `checagem.json` do episódio e a planilha com links que abrem no trecho |
+| `_checagem\` | Scripts de checagem dos episódios antigos (os novos usam o `roteiro.py`). `_checagem\kellogg\montar.py` gera o `checagem.json` do episódio e a planilha com links que abrem no trecho |
 | `_rascunhos\` | Rascunhos e testes já usados: cópias do banco do Estúdio da nuvem e das miniaturas (`_estudio-dump`, `_estudio-thumbs`), quadros do Eastman (`_eastman`), páginas de entrega no celular (`_paginas`), prévias de paletas e trilhas (`_paletas`, `_trilhas`, `_trilhas2`) e capturas de conferência do Diesel (`*.jpg`) |
 
 As outras pastas (`guerra-fps`, `sobradinho-gta`, `videos_hiper`, `video_mixamo`) são de outros projetos.

@@ -237,12 +237,10 @@ class H(BaseHTTPRequestHandler):
                 if not isinstance(L, list): return self.send(400, {'erro': 'lista inválida'})
                 nomes = [shorts.nome_ok(x.get('nome')) for x in L]
                 if len(set(nomes)) != len(nomes): return self.send(400, {'erro': 'dois Shorts com o mesmo nome'})
-                # the page edits nome, estilo, titulo, nota and each part's cena and n; the other fields (dinamico: fotos, destaques,
+                # the page edits nome, titulo, nota and each part's cena and n; the other fields (fotos, destaques,
                 # gigantes, corte, kicker) are written in shorts.json by hand or by Claude and must survive a save from the page
-                L = [{**x, 'nome': x['nome'], **({'estilo': x['estilo']} if x.get('estilo') in ('escrito', 'gancho', 'dinamico') else {}), 'titulo': str(x.get('titulo') or ''), 'nota': str(x.get('nota') or ''),
+                L = [{**x, 'nome': x['nome'], 'titulo': str(x.get('titulo') or ''), 'nota': str(x.get('nota') or ''),
                       'cenas': [{**c, 'cena': int(c['cena']), 'n': str(c.get('n') or '')} for c in x.get('cenas', [])]} for x in L]
-                for x in L:
-                    if x.get('estilo') not in ('escrito', 'gancho', 'dinamico'): x.pop('estilo', None)
                 shorts.jsave(L, os.path.join(V, 'shorts.json')); return self.send(200, {'ok': True, 'estado': shorts.estado(V)})
             m = re.fullmatch(r'/api/redes/([^/]+)/rascunho', p)
             if m: return self.send(200, redes.rascunho(vdir(m.group(1)), shorts.nome_ok(self.body().get('short'))))

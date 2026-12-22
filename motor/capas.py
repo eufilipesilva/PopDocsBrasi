@@ -10,7 +10,7 @@ A foto ocupa a parte de cima e o texto fica embaixo dela, para nunca cobrir o ro
 nem do rodapé, porque a grade do perfil corta essas pontas.
 """
 import base64, html, io, os, subprocess
-from comum import ENV, jload, jsave, work_dir
+from comum import ENV, jload, jsave, limpo, work_dir
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONT = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=IBM+Plex+Mono:wght@500&display=swap">'
 
@@ -44,5 +44,5 @@ def fazer(E, nomes=()):
     jsave(lista, os.path.join(WD, 'lista.json')); subprocess.run(['node', os.path.join(HERE, 'png.js'), os.path.join(WD, 'lista.json')], check=True, env=ENV, cwd=HERE, stdin=subprocess.DEVNULL)
     os.makedirs(os.path.join(E, 'saidas', 'shorts'), exist_ok=True); saida = []
     for n, p in feitas:
-        d = os.path.join(E, 'saidas', 'shorts', f'{slug}-{n}-capa.jpg'); Image.open(p).convert('RGB').save(d, quality=93); saida.append(d); print('  capa:', d)
+        d = os.path.join(E, 'saidas', 'shorts', f'{slug}-{n}-capa.jpg'); Image.open(p).convert('RGB').save(limpo(d), quality=93); saida.append(d); print('  capa:', d)
     return saida

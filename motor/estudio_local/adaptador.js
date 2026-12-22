@@ -1,7 +1,7 @@
 /* Estúdio PopDocs local: gives the page the same `claude.use('db')` / `claude.use('assets')` it has inside Claude,
    backed by the local server (servidor.py) and the video folders on disk. */
 (function(){
-  const KINDS = ['zoom','dissolve','cut','scan','paper','flash','whip','glitch','redact','stamp','terminal','decrypt','cctv','shred','pixel','static','enhance','vhs','fingerprint','search'];
+  const KINDS = ['zoom','dissolve','cut','paper','flash'];
   const S = {};            // slug -> {video, scenes:{id:doc}, fotos:{key:doc}}
   const L = {};            // path -> [listeners]
   const pending = {};      // temp upload id -> {data, type}

@@ -11,6 +11,9 @@ Olha o episódio e os Shorts dele e lista o que falta, do mais grave para o meno
   - Shorts com narração faltando ou com duração estimada acima de 60 s
   - o número interno do arquivo ("Arquivo Nº ...") no texto do YouTube, no título ou na thumbnail
   - música sem arquivo ou sem crédito
+  - nome que nunca pode aparecer sozinho (SEMPRE no roteiro.py, ex.: "cacique Raoni")
+  - abertura do vídeo ou de um Short começando com som de "s", que sai com chiado na voz da ElevenLabs
+  - textos acima do limite do YouTube e o que precisa ser reconferido no dia de publicar (RECONFERIR no roteiro.py)
 Sai com código 1 se houver algum problema grave (marcado com !).
 """
 import os, re, sys, unicodedata
@@ -20,6 +23,8 @@ sys.path.insert(0, HERE)
 from comum import jload, chave_narracao, achar_narracao  # noqa: E402
 from clips import find_bg  # noqa: E402
 from align import sents  # noqa: E402
+import dossie, entrega  # noqa: E402
+TEXTO = ('n', 'big', 'sub', 'kicker', 'cap', 'head', 'q', 'name', 'role')   # campos da cena que aparecem na tela ou são falados
 
 
 def _nm(s): return re.sub(r'\W+', ' ', unicodedata.normalize('NFC', (s or '').lower())).strip()
@@ -84,6 +89,24 @@ def verificar(E):
         f = m.get('file', '')
         if not os.path.exists(f if os.path.isabs(f) else os.path.join(E, f)): graves.append(f'música "{f}" não encontrada')
         elif not m.get('credit'): avisos.append(f'música "{f}" sem crédito no video.json')
+
+    # 7. lições do cacique Raoni
+    ini = [('o vídeo', S[0].get('n', '') if S else '')] + [(f'o Short {sh["nome"]}', (sh['cenas'][0].get('n') or '') if sh.get('cenas') else '') for sh in SH]
+    for onde, n in ini:
+        if re.match(r'\W*(s|c[eéêií])', n, re.I): avisos.append(f'{onde} começa com som de "s" ("{n[:25]}…"): costuma sair com chiado; comece por outra palavra')
+    M = dossie.ler(E)
+    if M:
+        textos = [(f'cena {i + 1}', str(v)) for i, s in enumerate(S) for k, v in s.items() if k in TEXTO] + [(f'Short {sh["nome"]}', c.get('n') or '') for sh in SH for c in sh['cenas']]
+        try:
+            X = entrega.textos(E, M); avisos += entrega.conferir(X)
+            textos += [('descrição do vídeo', M.YT['descricao'])] + [(f'texto do Short {s["nome"]}', ' '.join([*s['titulos'], s['descricao'].split('\n')[0]])) for s in X['shorts']]
+        except (KeyError, IndexError, FileNotFoundError) as e: avisos.append(f'textos do YouTube ainda incompletos ({e})')
+        for nome, certo in M.SEMPRE.items():
+            antes = certo[:certo.lower().index(nome.lower())].lower()
+            for onde, t in textos:
+                for m in re.finditer(rf'\b{re.escape(nome)}\b(?! [A-ZÀ-Ý])', t):   # the full name (Raoni Metuktire) is fine
+                    if not t[:m.start()].lower().endswith(antes): graves.append(f'{onde}: "{nome}" sem "{antes.strip()}" ("…{t[max(0, m.start() - 25):m.end() + 10]}…")')
+        for x in M.RECONFERIR: avisos.append(f'reconferir no dia de publicar: {x}')
 
     nome = cfg.get('title') or os.path.basename(E)
     print(f'== verificar: {nome} ({len(S)} cenas, {len(usadas)} fotos usadas, {len(SH)} Shorts)')

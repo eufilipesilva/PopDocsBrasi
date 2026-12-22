@@ -1,4 +1,4 @@
-# Roteiro: Cacique Raoni, a última terra
+# Roteiro: A Última Terra: Cacique Raoni, o homem que levou a Amazônia ao mundo
 
 Longo: 50 cenas, 6907 caracteres, cerca de 9 minutos. Shorts: 5, 2444 caracteres de voz nova.
 

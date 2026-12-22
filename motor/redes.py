@@ -104,7 +104,7 @@ def painel(E):
     """Tudo o que a aba Redes do Estúdio precisa para um episódio."""
     cfg = jload(os.path.join(E, 'video.json'), {})
     est = {x.get('nome'): x for x in shorts.estado(E)}
-    lst = [{'nome': s['nome'], 'estilo': s.get('estilo', 'escrito'), 'titulo': s.get('titulo', ''),
+    lst = [{'nome': s['nome'], 'titulo': s.get('titulo', ''),
             'capa': (jload(os.path.join(E, 'shorts', s['nome'], 'video.json'), {}) or {}).get('title', ''),
             'saidas': (est.get(s['nome']) or {}).get('saidas', {}), 'real': (est.get(s['nome']) or {}).get('real')} for s in shorts.lista(E)]
     return {'slug': cfg.get('slug', os.path.basename(E)), 'shorts': lst, 'posts': ler(E)['posts'],
