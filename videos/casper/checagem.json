@@ -947,7 +947,7 @@
   "conferido": false
  },
  {
-  "frase": "E o nome? É o santo do dia 31 de dezembro.",
+  "frase": "E o nome? É o santo do dia 31 de dezembro: o santo São Silvestre.",
   "situacao": "Confirmado",
   "fonte": "Gazeta Esportiva, corridas inspiradas pela São Silvestre (2026)",
   "links": [
@@ -1023,13 +1023,13 @@
   "conferido": false
  },
  {
-  "frase": "No ano seguinte, venceu a primeira São Silvestre, liderando do começo ao fim. Depois disse que chegou descansado.",
+  "frase": "No ano seguinte, venceu a primeira São Silvestre, liderando do começo ao fim.",
   "situacao": "Confirmado",
   "fonte": "Alma Preta, a história de Alfredo Gomes",
   "links": [
    "https://almapreta.com.br/?p=31881#:~:text=Gomes%20liderou%20o%20pelot%C3%A3o%20desde%20o%20in%C3%ADcio"
   ],
-  "trecho": "ALMA: \"Gomes liderou o pelotão desde o início e cruzou a linha de chegada em primeiro lugar\"; \"“chegou descansado”\".",
+  "trecho": "ALMA: \"Gomes liderou o pelotão desde o início e cruzou a linha de chegada em primeiro lugar\".",
   "obs": "(Short alfredo)",
   "conferido": false
  },

@@ -67,7 +67,7 @@
    },
    {
     "cena": 1,
-    "n": "A primeira foi em 31 de dezembro de 1925, perto da meia-noite. E o nome? É o santo do dia 31 de dezembro.",
+    "n": "A primeira foi em 31 de dezembro de 1925, perto da meia-noite. E o nome? É o santo do dia 31 de dezembro: o santo São Silvestre.",
     "pre": 0.1,
     "post": 0.2,
     "fotos": [
@@ -215,7 +215,7 @@
    },
    {
     "cena": 1,
-    "n": "No ano seguinte, venceu a primeira São Silvestre, liderando do começo ao fim. Depois disse que chegou descansado.",
+    "n": "No ano seguinte, venceu a primeira São Silvestre, liderando do começo ao fim.",
     "pre": 0.1,
     "post": 0.2,
     "fotos": [
@@ -223,7 +223,7 @@
       "tipo": "data",
       "kicker": "CAMPEÃO",
       "big": "31/12/1925",
-      "sub": "“Chegou descansado”",
+      "sub": "Liderou do começo ao fim",
       "fundo": "paulista_1920",
       "src": ""
      },
@@ -268,7 +268,7 @@
    ],
    "titulo": "LARGAVA NUM ANO|CHEGAVA NO OUTRO",
    "faixa": "a São Silvestre era à noite",
-   "tam": 130
+   "tam": 108
   },
   "titulo": "SÃO SILVESTRE",
   "nota": "",

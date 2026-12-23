@@ -1,6 +1,6 @@
 # Roteiro: A Corrida da Meia-Noite: Cásper Líbero, o jornalista que criou a São Silvestre
 
-Longo: 43 cenas, 5941 caracteres, cerca de 7 minutos. Shorts: 6, 2533 caracteres de voz nova.
+Longo: 43 cenas, 5941 caracteres, cerca de 7 minutos. Shorts: 6, 2520 caracteres de voz nova.
 
 **1.** Todo dia 31 de dezembro, milhares de pessoas correm quinze quilômetros pelas ruas de São Paulo. A chegada é na frente de um prédio com o nome do homem que inventou tudo isso.  
 **2.** Era um jornalista que viu uma corrida à noite, em Paris, com os atletas levando tochas acesas. Queimaram o jornal dele. Ele foi preso, foi para o exílio, e a corrida que criou passou dos cem anos.  
@@ -66,7 +66,7 @@ Títulos: A São Silvestre nasceu de uma corrida com tochas / Por que ela se cha
 
 A corrida mais famosa do Brasil nasceu de uma noite em Paris.  
 Em meados dos anos 20, o jornalista Cásper Líbero viu, em Paris, atletas correndo à noite com tochas acesas. Ele quis fazer igual em São Paulo.  
-A primeira foi em 31 de dezembro de 1925, perto da meia-noite. E o nome? É o santo do dia 31 de dezembro.  
+A primeira foi em 31 de dezembro de 1925, perto da meia-noite. E o nome? É o santo do dia 31 de dezembro: o santo São Silvestre.  
 Este ano são 55 mil vagas, e a chegada é na frente do prédio da fundação que leva o nome dele.  
 Quer saber o resto da história? O dossiê completo de Cásper Líbero e da São Silvestre está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.  
 
@@ -77,7 +77,7 @@ Títulos: O primeiro campeão da São Silvestre era neto de escravizados / Ele c
 O primeiro campeão da São Silvestre era neto de pessoas escravizadas.  
 Alfredo Gomes trabalhava de dia na Companhia Telefônica e treinava à noite. No começo, chegou a correr de chuteira de futebol.  
 Em 1924, foi o primeiro atleta negro do Brasil em uma Olimpíada. E carregou a bandeira do país na abertura.  
-No ano seguinte, venceu a primeira São Silvestre, liderando do começo ao fim. Depois disse que chegou descansado.  
+No ano seguinte, venceu a primeira São Silvestre, liderando do começo ao fim.  
 Quer saber o resto da história? O dossiê completo de Cásper Líbero e da São Silvestre está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.  
 
 ## virada
