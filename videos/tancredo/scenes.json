@@ -1,0 +1,439 @@
+[
+ {
+  "t": "photo",
+  "bg": "fogos_2004",
+  "cap": "Réveillon na praia de Copacabana",
+  "date": "2004",
+  "n": "Todo dia 31 de dezembro, milhões de pessoas vestem branco, jogam flores no mar e pulam sete ondas em Copacabana. Pouca gente conhece o homem que ajudou essa festa a crescer."
+ },
+ {
+  "t": "photo",
+  "bg": "copacabana_1957",
+  "cap": "Praia de Copacabana",
+  "date": "março de 1957",
+  "n": "Ele era sambista, compositor de um sucesso de Carnaval e sacerdote da umbanda. E contava que um samba pagou os primeiros passos da luta pela religião dele."
+ },
+ {
+  "t": "name",
+  "name": "TATA TANCREDO",
+  "role": "Tancredo da Silva Pinto · compositor e líder da umbanda omolocô",
+  "src": "Farlen Nogueira, UERJ",
+  "bg": "tata",
+  "n": "Este é o dossiê de Tata Tancredo, que chamou os terreiros para passar a virada em Copacabana."
+ },
+ {
+  "t": "title",
+  "dur": 6,
+  "bg": "fogos_2013",
+  "n": ""
+ },
+ {
+  "t": "chapter",
+  "num": "01",
+  "name": "De onde veio Tata Tancredo?",
+  "bg": "cantagalo_cidade",
+  "n": "De onde veio Tata Tancredo?"
+ },
+ {
+  "t": "photo",
+  "bg": "cantagalo_estacao",
+  "cap": "Estação de Cantagalo, interior do Rio de Janeiro",
+  "date": "agosto de 1971",
+  "n": "Tancredo da Silva Pinto nasceu em Cantagalo, no interior do Rio, em dez de agosto. Algumas fontes dizem 1904, outras dizem 1905."
+ },
+ {
+  "t": "fact",
+  "kicker": "O QUE QUER DIZER",
+  "big": "TATA = PAI",
+  "sub": "No quimbundo e no quicongo, línguas da África. É título de grande sacerdote.",
+  "src": "Luiz Antonio Simas, via Jornal GGN",
+  "bg": "tata",
+  "n": "Tata não é apelido. Quer dizer pai, em línguas da África, e é título de grande sacerdote."
+ },
+ {
+  "t": "photo",
+  "bg": "cantagalo_cidade",
+  "cap": "Cantagalo, Rio de Janeiro",
+  "date": "2014",
+  "n": "O pai dele tocava violão e criava animais. O avô fundou blocos de Carnaval na cidade, o Avança e o Treme-Terra."
+ },
+ {
+  "t": "fact",
+  "kicker": "O BLOCO DO AVÔ",
+  "big": "CORDÃO MÍSTICO",
+  "sub": "Carnaval, festa de caboclo e ritual africano, tudo junto",
+  "src": "Luiz Antonio Simas, via Jornal GGN",
+  "bg": "carnaval_1959b",
+  "n": "Fundou também o Cordão Místico, que misturava Carnaval, festa de caboclo e ritual africano. Nele, a tia de Tancredo, Olga da Mata, saía vestida de Rainha Ginga. Samba e religião, na casa dele, andavam juntos."
+ },
+ {
+  "t": "timeline",
+  "kicker": "O COMEÇO",
+  "ev": [
+   [
+    "1918",
+    "Iniciado na religião, aos 13 anos"
+   ],
+   [
+    "adolescência",
+    "Muda-se para a cidade do Rio"
+   ],
+   [
+    "1925",
+    "Recebe o título de pai de santo"
+   ]
+  ],
+  "cur": 0,
+  "bg": "iemanja_atabaques",
+  "n": "Aos treze anos, em 1918, ele foi iniciado na umbanda omolocô. Ainda adolescente, foi viver na cidade do Rio de Janeiro."
+ },
+ {
+  "t": "chapter",
+  "num": "02",
+  "name": "O que ele fazia no Estácio?",
+  "bg": "carnaval_1959",
+  "n": "O que ele fazia no Estácio?"
+ },
+ {
+  "t": "photo",
+  "bg": "carnaval_1959",
+  "cap": "Desfile da Portela, no Rio de Janeiro",
+  "date": "1959",
+  "n": "No Rio, Tancredo morou no morro de São Carlos, no bairro do Estácio. Foi nesse bairro que nasceu a Deixa Falar, pioneira das escolas de samba. O historiador Luiz Antonio Simas conta que Tancredo participou dos fuzuês da criação dela."
+ },
+ {
+  "t": "status",
+  "kicker": "AS PROFISSÕES",
+  "rows": [
+   [
+    "Emprego",
+    "estafeta dos Correios"
+   ],
+   [
+    "Na carteira de trabalho",
+    "músico"
+   ],
+   [
+    "No terreiro",
+    "pai de santo"
+   ]
+  ],
+  "src": "Maria Clementina Pereira Cunha e Farlen Nogueira, UERJ",
+  "bg": "rua_copacabana_1957",
+  "n": "Ele trabalhava como estafeta dos Correios, um tipo de mensageiro. Mas, na carteira de trabalho dele, a profissão anotada era outra: músico."
+ },
+ {
+  "t": "fact",
+  "kicker": "1936",
+  "big": "JOGO PROIBIDO",
+  "sub": "Gravado por Moreira da Silva",
+  "src": "Nei Lopes, via revista Religare",
+  "bg": "carnaval_1959c",
+  "n": "Em 1936, Moreira da Silva gravou uma música dele, Jogo Proibido. É tida como o primeiro samba de breque, aquele em que a música para e o cantor fala."
+ },
+ {
+  "t": "photo",
+  "bg": "carnaval_1959b",
+  "foco": [
+   0.5,
+   0.3
+  ],
+  "cap": "Desfile da Portela, no Rio de Janeiro",
+  "date": "1959",
+  "n": "Em 1947, ele foi um dos fundadores da Federação Brasileira das Escolas de Samba."
+ },
+ {
+  "t": "fact",
+  "kicker": "O MAIOR SUCESSO",
+  "big": "GENERAL DA BANDA",
+  "sub": "Tancredo Silva, Sátiro de Melo e José Alcides · Carnaval de 1949 (há fontes que dizem 1950)",
+  "src": "Nei Lopes, via Religare · Brasil de Fato",
+  "bg": "carnaval_1959",
+  "n": "E veio a obra mais conhecida: General da Banda, feita com Sátiro de Melo e José Alcides. Na voz de Blecaute, virou sucesso de Carnaval. O cantor levou o apelido de General da Banda para o resto da vida. E, para Simas, o samba era também um louvor ao orixá Ogum."
+ },
+ {
+  "t": "chapter",
+  "num": "03",
+  "name": "O que esse samba tem a ver com a umbanda?",
+  "bg": "iemanja_tambores",
+  "n": "O que esse samba tem a ver com a umbanda?"
+ },
+ {
+  "t": "fact",
+  "kicker": "CÓDIGO PENAL DE 1890",
+  "big": "ARTIGO 157",
+  "sub": "Punia “o espiritismo, a magia e seus sortilégios”",
+  "src": "Bahia e Nogueira, revista Religare, 2021",
+  "bg": "rua_copacabana_1957",
+  "n": "No fim do século dezenove, a polícia já perseguia as religiões de origem africana, com base no Código Penal. Tancredo contava que, nos anos 40, os terreiros do Rio usavam bandolim, cavaquinho e órgão, porque não era permitido tocar tambor."
+ },
+ {
+  "t": "quote",
+  "q": "Você deve fundar uma sociedade para proteger os umbandistas, a exemplo da que você fundou para os sambistas.",
+  "who": "Fala de Xangô, no relato de Tancredo",
+  "src": "O Culto Omoloko, 1983, via Farlen Nogueira",
+  "bg": "iemanja_canto",
+  "n": "Um dia, no terreiro da tia Olga, em Duque de Caxias, ele disse ter recebido uma missão. Quem falou, segundo ele, foi Xangô, o orixá da justiça: você deve fundar uma sociedade para proteger os umbandistas."
+ },
+ {
+  "t": "quote",
+  "q": "Tive uma inspiração e compus o samba General da Banda, que me deu algum dinheiro para dar os primeiros passos.",
+  "who": "Tancredo da Silva Pinto",
+  "src": "O Culto Omoloko, 1983, via Farlen Nogueira (trecho)",
+  "bg": "tata",
+  "n": "Ele começou sem dinheiro e sem coisa alguma, nas palavras dele. Aí compôs General da Banda, e o samba deu o dinheiro dos primeiros passos."
+ },
+ {
+  "t": "fact",
+  "kicker": "JUNHO DE 1950",
+  "big": "A CONFEDERAÇÃO",
+  "sub": "Confederação Espírita Umbandista, noticiada no Diário da Noite de 22/06/1950",
+  "src": "Farlen Nogueira, UERJ",
+  "bg": "iemanja_cestos",
+  "n": "Em 1950, um jornal noticiou a fundação da Confederação Espírita Umbandista."
+ },
+ {
+  "t": "cols",
+  "kicker": "DUAS UMBANDAS",
+  "cols": [
+   [
+    "A chamada umbanda branca",
+    "próxima do kardecismo e do catolicismo"
+   ],
+   [
+    "O omolocô de Tancredo",
+    "africanizado, mais próximo do candomblé, com tambor"
+   ]
+  ],
+  "src": "Farlen Nogueira, UERJ",
+  "bg": "iemanja_branco",
+  "n": "Mas a própria umbanda estava dividida. Um lado, a chamada umbanda branca, ficava mais perto do kardecismo e do catolicismo. Tancredo defendia a raiz africana, com tambor e mais perto do candomblé."
+ },
+ {
+  "t": "quote",
+  "q": "A Umbanda é africana, é um patrimônio da raça negra.",
+  "who": "Tancredo da Silva Pinto e Byron Torres de Freitas, 1957",
+  "src": "via Templo Caboclo Pantera Negra",
+  "bg": "iemanja_tambores",
+  "n": "A umbanda é africana, ele escreveu, é um patrimônio da raça negra."
+ },
+ {
+  "t": "fact",
+  "kicker": "NO JORNAL O DIA",
+  "big": "25 ANOS",
+  "sub": "De coluna semanal, desde 1953",
+  "src": "Bahia e Nogueira, revista Religare, 2021",
+  "bg": "rua_copacabana_1957",
+  "n": "Uma historiadora conta que ele era semianalfabeto. Mesmo assim, assinou vários livros e uma coluna semanal no jornal O Dia, por vinte e cinco anos."
+ },
+ {
+  "t": "chapter",
+  "num": "04",
+  "name": "Quem levou a umbanda para a virada?",
+  "bg": "copacabana_1957",
+  "n": "Quem levou a umbanda para a virada?"
+ },
+ {
+  "t": "photo",
+  "bg": "iemanja_mar",
+  "cap": "Flores para Iemanjá, no Rio de Janeiro",
+  "date": "2017",
+  "n": "Flor para Iemanjá no mar do Rio é coisa mais antiga que Tancredo. Pesquisadores da UERJ acharam sinais desse costume desde o fim do século dezenove. E, nos anos 40, os jornais já falavam de gente na praia de Copacabana na virada do ano."
+ },
+ {
+  "t": "quote",
+  "q": "O grande estimulador da ocupação das praias do Rio de Janeiro pelos umbandistas, na noite do dia 31 de dezembro.",
+  "who": "Luiz Antonio Simas, historiador",
+  "src": "Umbandas: uma história do Brasil, 2021, via Brasil de Fato",
+  "bg": "copacabana_postal",
+  "n": "O que Tancredo fez foi chamar os terreiros para ocupar a praia, todos na mesma noite. A ideia, segundo Simas, era fazer festa em público para mostrar a umbanda e proteger quem era dela."
+ },
+ {
+  "t": "fact",
+  "kicker": "QUANDO COMEÇOU?",
+  "big": "1949, 1950, 1959",
+  "sub": "As fontes não combinam. O anúncio de jornal localizado pela pesquisa da UERJ é de 1959.",
+  "src": "LACON/UERJ · Brasil de Fato · Farlen Nogueira, UERJ",
+  "bg": "copacabana_1957",
+  "n": "Há quem conte que a primeira foi na virada de 1949 para 1950, com o nome de Flores de Iemanjá. O anúncio que a pesquisa da UERJ encontrou no jornal é de 1959."
+ },
+ {
+  "t": "status",
+  "kicker": "O ANÚNCIO · A LUTA DEMOCRÁTICA, 28/11/1959",
+  "rows": [
+   [
+    "Quando",
+    "31 de dezembro, às 22 horas"
+   ],
+   [
+    "Saída",
+    "Lido, pela Avenida Atlântica"
+   ],
+   [
+    "Chegada",
+    "Posto 6"
+   ],
+   [
+    "No mar",
+    "um barco para as oferendas"
+   ]
+  ],
+  "src": "Farlen Nogueira, UERJ, p. 95",
+  "bg": "copacabana_postal",
+  "n": "Era uma convocação: 31 de dezembro, saída do Lido às dez da noite, pela Avenida Atlântica, até o Posto Seis. Lá, um barco estaria à espera, para levar as oferendas a Oxalá e a Iemanjá. E o convite valia para todos os terreiros da cidade, filiados ou não."
+ },
+ {
+  "t": "cols",
+  "kicker": "NEM TODO MUNDO GOSTOU",
+  "cols": [
+   [
+    "O Globo, 1952",
+    "editorial dizia que as velas podiam causar incêndio na praia"
+   ],
+   [
+    "Dom Jaime Câmara, 1957",
+    "o culto é “uma demonstração de atraso intelectual e moral”"
+   ]
+  ],
+  "src": "Brasil de Fato · Jornal do Brasil de 5/1/1957, via Religare",
+  "bg": "oferenda_areia",
+  "n": "Nem todo mundo gostou. Em 1952, um editorial do jornal O Globo chegou a dizer que as velas podiam causar incêndio na praia. Em 1957, o arcebispo do Rio, Dom Jaime Câmara, chamou o culto a Iemanjá de atraso intelectual e moral."
+ },
+ {
+  "t": "quote",
+  "q": "Flores foram jogadas, fitas, papéis. Eram as empregadas dos apartamentos ricos, as patroas vieram depois.",
+  "who": "João Angelo Labanca, ator, em 1967",
+  "src": "via Bahia e Nogueira, revista Religare, 2021 (trecho)",
+  "bg": "iemanja_rosas",
+  "n": "Mas a festa enchia a rua. Um ator que descreveu uma dessas noites, João Labanca, contou que das janelas vinham gritos e saudações, e que jogavam flores. Eram as empregadas dos apartamentos ricos. As patroas vieram depois."
+ },
+ {
+  "t": "chapter",
+  "num": "05",
+  "name": "Até onde ele levou a umbanda?",
+  "bg": "maracana_1950",
+  "n": "Até onde ele levou a umbanda?"
+ },
+ {
+  "t": "fact",
+  "kicker": "13 DE MAIO DE 1965",
+  "big": "VOCÊ SABE O QUE É MACUMBA?",
+  "sub": "Festa no Maracanã, a partir de uma ideia de Tancredo",
+  "src": "Diário de Notícias e Jornal do Brasil, 1965, via Farlen Nogueira",
+  "bg": "maracana_1950",
+  "n": "Em 13 de maio de 1965, ele levou a umbanda para o Maracanã. O nome da festa era uma pergunta: você sabe o que é macumba? Cerca de duas mil pessoas, de vários terreiros, entraram no desfile final."
+ },
+ {
+  "t": "quote",
+  "q": "O culto não precisa de Papa. O que precisamos é de liberdade de culto.",
+  "who": "Tancredo da Silva Pinto",
+  "src": "O Culto Omoloko, 1983, via Farlen Nogueira",
+  "bg": "tata",
+  "n": "Os seguidores contam que um repórter da revista Life brincou: nunca vi um papa que come pipoca e farofa amarela e que fuma charuto. E ele ganhou o apelido de Papa da Umbanda Omolocô. Ele recusava: o culto não precisa de papa, o que precisamos é de liberdade."
+ },
+ {
+  "t": "fact",
+  "kicker": "O PLANO DE 1972",
+  "big": "UMA FESTA PARA TURISTAS",
+  "sub": "Documento enviado à Secretaria de Turismo da Guanabara",
+  "src": "Joana Bahia, 2018, via Religare",
+  "bg": "copacabana_postal",
+  "n": "Em 1972, ele mandou ao governo um plano para organizar a passagem do ano na praia. Um dos motivos: a festa serviria de grande atração para os turistas. O maior réveillon do Brasil ainda nem tinha fogos."
+ },
+ {
+  "t": "photo",
+  "bg": "ponte",
+  "cap": "Ponte Rio-Niterói",
+  "date": "2009",
+  "n": "Em 30 de abril de 1975, ele fez um ritual no vão central da ponte Rio-Niterói, pela união dos estados do Rio e da Guanabara. Foi com escolta de batedores da polícia."
+ },
+ {
+  "t": "chapter",
+  "num": "06",
+  "name": "O que aconteceu com a festa?",
+  "bg": "meridien_2006",
+  "n": "O que aconteceu com a festa?"
+ },
+ {
+  "t": "timeline",
+  "kicker": "A VIRADA MUDA",
+  "ev": [
+   [
+    "1976 a 1987",
+    "Começam os fogos (as fontes divergem)"
+   ],
+   [
+    "1993",
+    "Shows na areia"
+   ],
+   [
+    "2001",
+    "Fogos em balsas"
+   ]
+  ],
+  "cur": 0,
+  "bg": "meridien_2006",
+  "n": "Os fogos vieram depois, e as fontes não combinam: 1976, 1978 ou 1987. Em 1993, a prefeitura levou shows para a areia."
+ },
+ {
+  "t": "photo",
+  "bg": "fogos_2013",
+  "cap": "Réveillon de Copacabana",
+  "date": "virada de 2012 para 2013",
+  "n": "E os terreiros foram se afastando do dia 31."
+ },
+ {
+  "t": "fact",
+  "kicker": "TODO ANO, DESDE 2002",
+  "big": "29 DE DEZEMBRO",
+  "sub": "Festa de Iemanjá do Mercadão de Madureira",
+  "src": "Brasil de Fato, 2023",
+  "bg": "iemanja_barco",
+  "n": "Desde 2002, a data é outra: 29 de dezembro. Um cortejo sai do Mercadão de Madureira e leva barquinhos com oferendas até o mar de Copacabana."
+ },
+ {
+  "t": "photo",
+  "bg": "iemanja_flor",
+  "cap": "Dia de Iemanjá, no Rio de Janeiro",
+  "date": "2017",
+  "n": "Tata Tancredo morreu em primeiro de setembro de 1979. Um seguidor escreveu que o livro de registro de Tancredo tinha o nome de mais de três mil filhos de santo. Na despedida, cantaram o hino da umbanda."
+ },
+ {
+  "t": "status",
+  "kicker": "O NOME VOLTA · 2026",
+  "rows": [
+   [
+    "Janeiro",
+    "prefeito promete uma estátua"
+   ],
+   [
+    "Fevereiro",
+    "enredo da Estácio de Sá na Sapucaí"
+   ],
+   [
+    "Onde vai ficar",
+    "Largo do Estácio, perto do morro de São Carlos"
+   ]
+  ],
+  "src": "Tempo Real RJ · Correio da Manhã · Diário do Rio, 2026",
+  "bg": "carnaval_1959c",
+  "n": "Em janeiro de 2026, o prefeito do Rio prometeu uma estátua para ele. O projeto é para o Largo do Estácio, perto do morro onde ele morou. No mês seguinte, a escola Estácio de Sá contou a vida dele no Carnaval."
+ },
+ {
+  "t": "photo",
+  "bg": "fogos_2025",
+  "cap": "Réveillon de Copacabana",
+  "date": "virada de 2024 para 2025",
+  "n": "Tata Tancredo não inventou a flor no mar. Ele chamou os terreiros para fazer isso juntos, diante da cidade inteira. Quando você vestir branco na virada, lembre desse nome."
+ },
+ {
+  "t": "end",
+  "n": "Este dossiê foi feito só com fontes públicas, listadas no comentário fixado."
+ },
+ {
+  "t": "end",
+  "credits": true,
+  "bg": "fogos_2004",
+  "n": "Se esta história te fez pensar, inscreva-se no canal. Toda semana, um novo dossiê."
+ }
+]
