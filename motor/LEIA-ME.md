@@ -100,6 +100,7 @@ python motor/motor.py videos/<slug> novo "Nome" "TÍTULO"   # pasta de um dossi�
 python motor/motor.py videos/<slug> roteiro         # roteiro.py -> cenas, Shorts, checagem
 python motor/motor.py videos/<slug> tudo            # confere, longo, Shorts, capas e entrega
 python motor/motor.py videos/<slug> entrega         # só textos, pasta PUBLICAR e página
+python motor/motor.py videos/<slug> limpar          # depois de publicado: apaga os pedaços de render em POPDOCS_WORK, sem tocar em videos/<slug>
 python motor/studio.py export videos/<slug> <pasta> [assets.json]   # gera lotes para o Estúdio da nuvem (ArtifactData batch)
 python motor/studio.py import videos/<slug> <dump>                  # lê o Estúdio da nuvem (ArtifactData list com out_dir)
 ```

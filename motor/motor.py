@@ -400,6 +400,21 @@ class Video:
             cv2.imwrite(out, cv2.resize(im, (480, int(480 * h / w)), interpolation=cv2.INTER_AREA), [cv2.IMWRITE_JPEG_QUALITY, 80])
         print('  prévias atualizadas')
 
+def limpar(V):
+    """Deletes the heavy intermediate files of a finished video (long, Shorts, covers and tests) from the work dir.
+    Only folders the engine made (they hold hashes.json, lista.json or meta.json), and only when saidas/<slug>.mp4 exists.
+    Never touches videos/<slug>: the final files, narration and photos stay, and a new render rebuilds the rest without credits."""
+    slug = os.path.basename(os.path.abspath(V)); W = work_dir(slug); raiz = os.path.dirname(W)
+    if not os.path.exists(f'{V}/saidas/{slug}.mp4'): sys.exit(f'  ! {slug} ainda não tem o vídeo final em saidas; nada foi apagado')
+    outros = [d for d in os.listdir(os.path.dirname(os.path.abspath(V))) if d.startswith(slug + '-')]   # another video whose slug starts the same way
+    total = 0
+    for d in sorted(os.listdir(raiz) if os.path.isdir(raiz) else []):
+        p = os.path.join(raiz, d)
+        if not (d == slug or d.startswith(slug + '-')) or any(d == o or d.startswith(o + '-') for o in outros) or not os.path.isdir(p) or os.path.islink(p): continue
+        if not any(os.path.exists(os.path.join(p, f)) for f in ('hashes.json', 'lista.json', 'meta.json')): print('  mantida (não é do motor):', d); continue
+        n = sum(os.path.getsize(os.path.join(a, f)) for a, _, fs in os.walk(p) for f in fs); shutil.rmtree(p); total += n; print(f'  apagada: {d} ({n / 1e6:.0f} MB)')
+    print(f'  {total / 1e9:.1f} GB liberados em {raiz}')
+
 if __name__ == '__main__':
     if not sys.flags.utf8_mode:  # Windows opens files as cp1252 by default; the project files are UTF-8
         sys.exit(subprocess.call([sys.executable, '-X', 'utf8'] + sys.argv))
@@ -410,6 +425,8 @@ if __name__ == '__main__':
         import dossie; dossie.roteiro(sys.argv[1]); sys.exit(0)
     if args[:1] == ['entrega']:   # python motor.py videos/<slug> entrega  (YouTube texts, publishing folder, review page; see entrega.py)
         import entrega; entrega.entrega(sys.argv[1]); sys.exit(0)
+    if args[:1] == ['limpar']:   # python motor.py videos/<slug> limpar  (after publishing: frees the work dir, keeps the final files)
+        limpar(sys.argv[1]); sys.exit(0)
     if args[:1] == ['tudo']:   # python motor.py videos/<slug> tudo  (checks, long video, Shorts with covers, delivery: one command once the voice exists)
         import verificar, shorts, entrega
         if not verificar.verificar(sys.argv[1]): sys.exit('  ! resolva o que está marcado com ! antes de renderizar')
