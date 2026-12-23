@@ -2,7 +2,7 @@
 from dossie import *
 
 NOME = 'Cásper Líbero'
-LINK = ''                          # link do vídeo longo, quando estiver no ar: entra sozinho na descrição dos Shorts
+LINK = 'https://youtu.be/1kfCyleyCWw'
 SEMPRE = {}
 RECONFERIR = ['a 101ª São Silvestre segue marcada para 31/12/2026, com 55 mil vagas, 15 km e chegada na frente da Fundação Cásper Líbero?']
 _G = 'https://www.gazetaesportiva.com/'
