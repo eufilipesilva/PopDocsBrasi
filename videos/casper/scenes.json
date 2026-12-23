@@ -1,0 +1,408 @@
+[
+ {
+  "t": "photo",
+  "bg": "ss_largada",
+  "cap": "87ª Corrida de São Silvestre, em São Paulo",
+  "date": "31 de dezembro de 2011",
+  "n": "Todo dia 31 de dezembro, milhares de pessoas correm quinze quilômetros pelas ruas de São Paulo. A chegada é na frente de um prédio com o nome do homem que inventou tudo isso."
+ },
+ {
+  "t": "photo",
+  "bg": "paulista_1920",
+  "cap": "Belvedere Trianon, na Avenida Paulista",
+  "date": "anos 1920",
+  "n": "Era um jornalista que viu uma corrida à noite, em Paris, com os atletas levando tochas acesas. Queimaram o jornal dele. Ele foi preso, foi para o exílio, e a corrida que criou passou dos cem anos."
+ },
+ {
+  "t": "name",
+  "name": "CÁSPER LÍBERO",
+  "role": "Jornalista, dono de A Gazeta e criador da São Silvestre · 1889-1943",
+  "src": "CPDOC, Fundação Getulio Vargas",
+  "bg": "casper",
+  "n": "Este é o dossiê de Cásper Líbero, o homem que pôs São Paulo para correr na virada do ano."
+ },
+ {
+  "t": "title",
+  "dur": 6,
+  "bg": "paulista_noite",
+  "n": ""
+ },
+ {
+  "t": "chapter",
+  "num": "01",
+  "name": "Quem foi Cásper Líbero?",
+  "bg": "casper",
+  "n": "Quem foi Cásper Líbero?"
+ },
+ {
+  "t": "photo",
+  "bg": "casper",
+  "cap": "Cásper Líbero, nascido em Bragança Paulista",
+  "date": "",
+  "n": "Cásper nasceu em Bragança Paulista, no interior de São Paulo, em dois de março de 1889. O pai, Honório Líbero, foi um dos fundadores do Partido Republicano Paulista."
+ },
+ {
+  "t": "timeline",
+  "kicker": "ANTES DO JORNAL",
+  "ev": [
+   [
+    "1909",
+    "Formado em Direito"
+   ],
+   [
+    "depois",
+    "Agência de notícias, sucursal do Estadão e um jornal no Rio"
+   ],
+   [
+    "1918",
+    "Assume A Gazeta"
+   ]
+  ],
+  "cur": 0,
+  "bg": "paulista_1928",
+  "n": "Ele se formou em Direito em 1909, mas escolheu o jornalismo. Ajudou a fundar um jornal no Rio, a Última Hora, que fechou por ser contra o governo."
+ },
+ {
+  "t": "fact",
+  "kicker": "1918",
+  "big": "A GAZETA",
+  "sub": "Cásper assume o jornal, com ajuda do irmão e de dois amigos políticos",
+  "src": "Artigo acadêmico, com base em Stycer (2008)",
+  "bg": "paulista_1920",
+  "n": "Em 1918, ele comprou um jornal quase falido, A Gazeta. O sucesso surpreendeu muita gente. Um jornalista da casa escreveu que, na época da compra, dava para chamar Cásper de playboy. Um dos amigos que ajudaram na compra era Júlio Prestes. Guarde esse nome."
+ },
+ {
+  "t": "status",
+  "kicker": "O QUE MUDOU NO JORNAL",
+  "rows": [
+   [
+    "Máquinas",
+    "rotativas da Alemanha"
+   ],
+   [
+    "Notícias",
+    "teletipo no lugar do telégrafo"
+   ],
+   [
+    "Esporte",
+    "um suplemento só para isso, em 1928"
+   ]
+  ],
+  "src": "Wikipédia · artigo acadêmico, com base em Stycer (2008)",
+  "bg": "paulista_1928",
+  "n": "Cásper trouxe máquinas da Alemanha e transformou A Gazeta em um dos maiores jornais da época. E apostou no que quase ninguém tratava como notícia importante: o esporte."
+ },
+ {
+  "t": "fact",
+  "kicker": "1924",
+  "big": "A TRAVESSIA DO TIETÊ",
+  "sub": "Cinco quilômetros e meio a nado, até a Ponte Grande",
+  "src": "Gazeta Esportiva",
+  "bg": "paulista_1928",
+  "n": "Antes da corrida, ele já tinha criado outra prova: uma travessia a nado pelo rio Tietê. A prova durou até 1944, quando a poluição já afetava o rio."
+ },
+ {
+  "t": "chapter",
+  "num": "02",
+  "name": "De onde veio a ideia da corrida?",
+  "bg": "jo_publico",
+  "n": "De onde veio a ideia da corrida?"
+ },
+ {
+  "t": "photo",
+  "bg": "jo_estadio",
+  "cap": "Abertura da Olimpíada de Paris",
+  "date": "5 de julho de 1924",
+  "n": "Em 1924, ano da Olimpíada de Paris, Cásper estava na França. Lá, ele assistiu a uma corrida noturna em que os atletas levavam tochas acesas."
+ },
+ {
+  "t": "fact",
+  "kicker": "A PRIMEIRA",
+  "big": "31/12/1925",
+  "sub": "À meia-noite, pela rua, em São Paulo",
+  "src": "Gazeta Esportiva · Alma Preta",
+  "bg": "paulista_1920",
+  "n": "No ano seguinte, ele fez a versão paulistana: uma corrida à meia-noite do dia 31 de dezembro."
+ },
+ {
+  "t": "fact",
+  "kicker": "POR QUE SÃO SILVESTRE?",
+  "big": "O SANTO DO DIA",
+  "sub": "Papa Silvestre I morreu em 31 de dezembro de 335",
+  "src": "Gazeta Esportiva, 2026",
+  "bg": "ss_paulista",
+  "n": "O nome veio do calendário: 31 de dezembro é o dia de São Silvestre, um papa que morreu nessa data, no ano 335."
+ },
+ {
+  "t": "status",
+  "kicker": "A PRIMEIRA CORRIDA",
+  "rows": [
+   [
+    "Inscritos",
+    "60"
+   ],
+   [
+    "Na largada",
+    "48"
+   ],
+   [
+    "Classificados",
+    "37"
+   ],
+   [
+    "Distância",
+    "6,2 km"
+   ]
+  ],
+  "src": "Wikipédia · Gazeta Esportiva",
+  "bg": "paulista_1928",
+  "n": "Eram sessenta inscritos. Apareceram quarenta e oito. E a regra era dura: só valia quem chegasse até três minutos depois do vencedor. O percurso saía da Avenida Paulista e ia até a Ponte Grande."
+ },
+ {
+  "t": "fact",
+  "kicker": "NOS PRIMEIROS ANOS",
+  "big": "SÓ BRASILEIROS",
+  "sub": "Depois, também estrangeiros que moravam no Brasil",
+  "src": "Wikipédia, Corrida de São Silvestre",
+  "bg": "paulista_1920",
+  "n": "No começo, só brasileiros podiam correr. Depois, liberaram os estrangeiros que moravam aqui. Um deles, o italiano Heitor Blasi, venceu duas vezes, em 1927 e 1929."
+ },
+ {
+  "t": "chapter",
+  "num": "03",
+  "name": "Quem venceu a primeira São Silvestre?",
+  "bg": "jo_bandeiras",
+  "n": "Quem venceu a primeira São Silvestre?"
+ },
+ {
+  "t": "fact",
+  "kicker": "O PRIMEIRO CAMPEÃO",
+  "big": "ALFREDO GOMES",
+  "sub": "Nascido em Areias, no interior de São Paulo, em 1899",
+  "src": "Alma Preta",
+  "bg": "paulista_1920",
+  "n": "O vencedor foi Alfredo Gomes, neto de pessoas escravizadas. De dia, ele trabalhava na Companhia Telefônica. À noite, treinava no Clube Esperia. No começo, chegou a correr de chuteira de futebol."
+ },
+ {
+  "t": "photo",
+  "bg": "jo_bandeiras",
+  "cap": "Os porta-bandeiras na abertura da Olimpíada de Paris",
+  "date": "1924",
+  "n": "Um ano antes da corrida, em Paris, ele tinha entrado para a história. Foi o primeiro atleta negro do Brasil em uma Olimpíada, e carregou a bandeira do país na abertura."
+ },
+ {
+  "t": "fact",
+  "kicker": "COMO CHEGARAM LÁ",
+  "big": "COM DOAÇÕES",
+  "sub": "Uma campanha pública pagou a viagem de navio até a Europa",
+  "src": "Alma Preta · Aventuras na História",
+  "bg": "jo_desfile",
+  "n": "O governo não pagou a viagem. O dinheiro veio de uma campanha de arrecadação, puxada pelo jornal O Estado de S. Paulo."
+ },
+ {
+  "t": "quote",
+  "q": "Um triunfo merecido e que coroou os esforços do simpático atleta, recordista nacional.",
+  "who": "Jornal A Gazeta, sobre a vitória de Alfredo Gomes",
+  "src": "via Alma Preta",
+  "bg": "paulista_1928",
+  "n": "Na São Silvestre, ele liderou desde o início. Depois disse que venceu sem muito trabalho e que chegou descansado."
+ },
+ {
+  "t": "fact",
+  "kicker": "ELE NÃO PAROU",
+  "big": "AOS 55 ANOS",
+  "sub": "Correu a 30ª São Silvestre, no quarto centenário de São Paulo",
+  "src": "Alma Preta · Wikipédia",
+  "bg": "ss_multidao",
+  "n": "Alfredo nunca mais venceu, mas continuou voltando. A despedida foi na trigésima edição, em 1954, quando ele já tinha mais de cinquenta anos."
+ },
+ {
+  "t": "quote",
+  "q": "Partiu sorrindo, fazendo o que mais gostava na vida, que era correr.",
+  "who": "Walter Gomes, neto de Alfredo",
+  "src": "Gazeta Esportiva, 2017",
+  "bg": "ss_dupla",
+  "n": "Alfredo correu até o fim. Em uma manhã de 1963, fez três quilômetros no clube e sentou embaixo das árvores. Nas palavras do neto, partiu sorrindo, fazendo o que mais gostava na vida, que era correr."
+ },
+ {
+  "t": "chapter",
+  "num": "04",
+  "name": "Por que incendiaram o jornal dele?",
+  "bg": "rev32b",
+  "n": "Por que incendiaram o jornal dele?"
+ },
+ {
+  "t": "fact",
+  "kicker": "ELEIÇÃO DE 1930",
+  "big": "JÚLIO PRESTES",
+  "sub": "O candidato apoiado por A Gazeta",
+  "src": "Artigo acadêmico, com base em Stycer (2008)",
+  "bg": "rev32b",
+  "n": "Lembra de Júlio Prestes, o amigo que ajudou a comprar o jornal? Em 1930, ele foi candidato a presidente, e Cásper apoiou. Só que quem tomou o poder naquele ano, com uma revolução, foi Getúlio Vargas."
+ },
+ {
+  "t": "fact",
+  "kicker": "24 DE OUTUBRO DE 1930",
+  "big": "O INCÊNDIO",
+  "sub": "Partidários de Getúlio invadem e queimam a sede de A Gazeta",
+  "src": "TV Gazeta",
+  "bg": "rev32b",
+  "n": "Em 24 de outubro de 1930, partidários de Getúlio invadiram e incendiaram a sede de A Gazeta. Cásper foi para a Europa. Voltou ao comando do jornal em 1931."
+ },
+ {
+  "t": "photo",
+  "bg": "rev32",
+  "cap": "Revolução Constitucionalista, em São Paulo",
+  "date": "1932",
+  "n": "No ano seguinte, São Paulo se levantou contra Getúlio, na Revolução Constitucionalista. Cásper apoiou. Com a derrota, ele foi preso e mandado de novo para o exílio. Passou por Lisboa e por Paris."
+ },
+ {
+  "t": "fact",
+  "kicker": "1933",
+  "big": "9 DE JULHO",
+  "sub": "Prova ciclística em homenagem à revolução de 32",
+  "src": "Gazeta Esportiva",
+  "bg": "rev32c",
+  "n": "Em 1933 nasceu outra prova criada por ele: a corrida de bicicleta Nove de Julho, em homenagem à revolução."
+ },
+ {
+  "t": "chapter",
+  "num": "05",
+  "name": "O que ele fez depois de voltar?",
+  "bg": "casper",
+  "n": "O que ele fez depois de voltar?"
+ },
+ {
+  "t": "cols",
+  "kicker": "A VIRADA DE CÁSPER",
+  "cols": [
+   [
+    "1930 e 1932",
+    "contra Getúlio Vargas"
+   ],
+   [
+    "Depois do exílio",
+    "passa a apoiar o governo"
+   ]
+  ],
+  "src": "Artigo acadêmico, com base em Hime (1998) e Stycer (2008)",
+  "bg": "paulista_1920",
+  "n": "Aí veio a parte menos conhecida: de volta ao Brasil, Cásper passou a apoiar o governo de Getúlio. Uma pesquisadora diz que ele seguia fiel às ideias nacionalistas. Mas ficar perto do governo também evitava censura e trazia dinheiro para os jornais."
+ },
+ {
+  "t": "fact",
+  "kicker": "1939",
+  "big": "O PALÁCIO DA IMPRENSA",
+  "sub": "A sede nova, feita em parte com a indenização pelo ataque de 1930",
+  "src": "Artigo acadêmico, com base em Stycer (2008) · Wikipédia",
+  "bg": "paulista_1928",
+  "n": "Ele recebeu uma indenização pelo ataque de 1930 e usou parte dela para construir uma sede nova, em 1939. Era o Palácio da Imprensa. A rua hoje se chama Avenida Cásper Líbero."
+ },
+ {
+  "t": "photo",
+  "bg": "obelisco",
+  "cap": "Obelisco de São Paulo, no Ibirapuera",
+  "date": "2014",
+  "n": "Em março de 1943, ele criou a Rádio Gazeta. Cinco meses depois, um acidente de avião no Rio de Janeiro tirou a vida dele, aos 54 anos. Ele está sepultado no Obelisco de São Paulo, o monumento da revolução de 32."
+ },
+ {
+  "t": "fact",
+  "kicker": "O TESTAMENTO",
+  "big": "TUDO PARA UMA FUNDAÇÃO",
+  "sub": "Criada em 10 de agosto de 1944, com o nome dele",
+  "src": "Gazeta Esportiva · Wikipédia",
+  "bg": "gazeta_predio",
+  "n": "Cásper não teve filhos. No testamento, deixou todos os bens para criar uma fundação. Dela vieram a primeira escola de jornalismo do país e a TV Gazeta. E é ela que organiza a São Silvestre até hoje."
+ },
+ {
+  "t": "chapter",
+  "num": "06",
+  "name": "Como a corrida ganhou o mundo?",
+  "bg": "zatopek",
+  "n": "Como a corrida ganhou o mundo?"
+ },
+ {
+  "t": "photo",
+  "bg": "zatopek",
+  "cap": "Emil Zátopek na Olimpíada de Helsinque",
+  "date": "1952",
+  "n": "A partir de 1945, começaram a vir corredores de outros países. Em 1953, quem ganhou foi o tcheco Emil Zátopek, campeão olímpico, a Locomotiva Humana."
+ },
+ {
+  "t": "fact",
+  "kicker": "1964",
+  "big": "DA ILHA DO BANANAL",
+  "sub": "Cinco atletas indígenas formam uma equipe para a 40ª edição",
+  "src": "Wikipédia, Corrida de São Silvestre",
+  "bg": "ss_pelotao",
+  "n": "Em 1964, cinco atletas indígenas da Ilha do Bananal formaram uma equipe para correr. Quatro anos depois, até o cantor Jorge Ben tentou uma vaga na prova principal. Não conseguiu."
+ },
+ {
+  "t": "fact",
+  "kicker": "CINQUENTA ANOS DEPOIS",
+  "big": "1975",
+  "sub": "A primeira São Silvestre com prova feminina",
+  "src": "Gazeta Esportiva",
+  "bg": "ss_mulheres",
+  "n": "E as mulheres? A prova feminina só veio em 1975, cinquenta anos depois da primeira edição. A portuguesa Rosa Mota ganhou seis vezes seguidas, de 1981 a 1986."
+ },
+ {
+  "t": "quote",
+  "q": "Parou o país. Foi como uma Copa do Mundo.",
+  "who": "José João da Silva, campeão em 1980",
+  "src": "Caminhos da Reportagem, EBC, via Folha de Pernambuco",
+  "bg": "ss_multidao",
+  "n": "Os brasileiros passaram 34 anos sem vencer. Quem quebrou o jejum, em 1980, foi o pernambucano José João da Silva. Entre as mulheres, a primeira brasileira campeã foi Carmem de Oliveira, em 1995."
+ },
+ {
+  "t": "timeline",
+  "kicker": "DA NOITE PARA O DIA",
+  "ev": [
+   [
+    "até 1988",
+    "à noite, chegada perto da meia-noite"
+   ],
+   [
+    "1989",
+    "passa para a tarde"
+   ],
+   [
+    "1991",
+    "15 quilômetros"
+   ],
+   [
+    "2011",
+    "passa para a manhã"
+   ]
+  ],
+  "cur": 0,
+  "bg": "ss_noite",
+  "n": "Até 1988, a corrida era à noite, e os primeiros chegavam por volta da meia-noite. Depois ela mudou para a tarde e, desde 2011, para a manhã."
+ },
+ {
+  "t": "fact",
+  "kicker": "DE 1925 A 2026",
+  "big": "48 → 55 MIL",
+  "sub": "Corredores na primeira edição e vagas na 101ª",
+  "src": "Wikipédia · Gazeta Esportiva, 2026",
+  "bg": "ss_largada",
+  "n": "Em mais de cem anos, ela só não aconteceu em 2020, na pandemia. De 48 corredores, passou para 55 mil vagas."
+ },
+ {
+  "t": "photo",
+  "bg": "ss_paulista",
+  "cap": "Corrida de São Silvestre, em São Paulo",
+  "date": "31 de dezembro de 2009",
+  "n": "As tochas ficaram em Paris. A ideia ficou em São Paulo. Quando a São Silvestre passar na sua televisão, lembre do nome de quem começou tudo: Cásper Líbero."
+ },
+ {
+  "t": "end",
+  "n": "Este dossiê foi feito só com fontes públicas, listadas no comentário fixado."
+ },
+ {
+  "t": "end",
+  "credits": true,
+  "bg": "ss_largada",
+  "n": "Se esta história te fez pensar, inscreva-se no canal. Toda semana, um novo dossiê."
+ }
+]
