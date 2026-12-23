@@ -806,14 +806,15 @@
   "conferido": false
  },
  {
-  "frase": "Depois ela mudou para a tarde e, desde 2011, para a manhã.",
+  "frase": "Em 1989 ela mudou para a tarde e, em 2012, para a manhã.",
   "situacao": "Confirmado",
-  "fonte": "Wikipédia, Corrida de São Silvestre",
+  "fonte": "A Tarde, São Silvestre de 2012; Agência Brasil, História Hoje (2014)",
   "links": [
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre#:~:text=a%20S%C3%A3o%20Silvestre%20passou%20a%20ser%20disputada%20de%20manh%C3%A3"
+   "https://atarde.com.br/esportes/corrida-de-sao-silvestre-reune-25-mil-pessoas-487098#:~:text=as%20largadas%20ocorrem%20neste%20hor%C3%A1rio%20da%20manh%C3%A3",
+   "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2014-12/corrida-de-sao-silvestre-completa-89-anos-de-existencia"
   ],
-  "trecho": "WSS: \"passando às 15 horas para mulheres e às 17 horas para homens\"; \"Em 2011, pela primeira vez desde sua criação, a São Silvestre passou a ser disputada de manhã\".",
-  "obs": "(cena 39)",
+  "trecho": "ATA: \"Pela primeira vez, as largadas ocorrem neste horário da manhã depois de 64 edições em que foram feitas à noite e 23, à tarde.\" ABR: \"Em 1989 o horário foi alterado, passando às três horas da tarde para mulheres e às cinco horas da tarde para homens\".",
+  "obs": "A Wikipédia diz 2011, mas está errada: o jornal A Tarde, no dia da prova de 2012, noticiou a mudança. (cena 39)",
   "conferido": false
  },
  {
@@ -901,12 +902,13 @@
  {
   "frase": "Em 1924, o jornalista Cásper Líbero viu, na França, atletas correndo à noite com tochas acesas.",
   "situacao": "Confirmado",
-  "fonte": "Gazeta Esportiva, realizações de Cásper Líbero; Folha de Pernambuco, com a EBC (2025)",
+  "fonte": "Gazeta Esportiva, realizações de Cásper Líbero; Folha de Pernambuco, com a EBC (2025); Agência Brasil, História Hoje (2014)",
   "links": [
    "https://www.gazetaesportiva.com/especiais/realizacoes/#:~:text=Em%201924%2C%20o%20jornalista%2C%20na%20Fran%C3%A7a",
-   "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/"
+   "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/",
+   "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2014-12/corrida-de-sao-silvestre-completa-89-anos-de-existencia"
   ],
-  "trecho": "REA: \"Em 1924, o jornalista, na França, assistiu a \"March Flambeaux\", uma corrida noturna, na qual os atletas carregavam tochas\".",
+  "trecho": "REA: \"Em 1924, o jornalista, na França, assistiu a \"March Flambeaux\", uma corrida noturna, na qual os atletas carregavam tochas\". ABR: \"voltou maravilhado com uma corrida realizada à noite, em que os corredores carregavam tochas ao longo do percurso\".",
   "obs": "(Short tochas)",
   "conferido": false
  },
@@ -924,12 +926,13 @@
  {
   "frase": "A primeira foi na virada de 1925, à meia-noite, com 48 corredores.",
   "situacao": "Confirmado",
-  "fonte": "Gazeta Esportiva, realizações de Cásper Líbero; Wikipédia, Corrida de São Silvestre",
+  "fonte": "Gazeta Esportiva, realizações de Cásper Líbero; Wikipédia, Corrida de São Silvestre; Agência Brasil, História Hoje (2014)",
   "links": [
    "https://www.gazetaesportiva.com/especiais/realizacoes/#:~:text=no%20%C3%BAltimo%20dia%20de%20dezembro%20de%201925%2C%20%C3%A0s%2024%20horas",
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre"
+   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre",
+   "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2014-12/corrida-de-sao-silvestre-completa-89-anos-de-existencia"
   ],
-  "trecho": "REA: \"no último dia de dezembro de 1925, às 24 horas\". WSS: \"de 60 inscritos, 48 compareceram para disputar a prova\".",
+  "trecho": "REA: \"no último dia de dezembro de 1925, às 24 horas\". ABR: \"de 60 inscritos 48 compareceram para disputar a prova\". WSS: \"de 60 inscritos, 48 compareceram para disputar a prova\".",
   "obs": "(Short tochas)",
   "conferido": false
  },
@@ -961,7 +964,7 @@
   "fonte": "Texto do canal",
   "links": [],
   "trecho": "",
-  "obs": "(Short tochas) Também em: Short alfredo. Também em: Short incendio. Também em: Short mulheres. Também em: Short jejum.",
+  "obs": "(Short tochas) Também em: Short alfredo. Também em: Short virada. Também em: Short jorgeben. Também em: Short mulheres. Também em: Short jejum.",
   "conferido": false
  },
  {
@@ -970,7 +973,7 @@
   "fonte": "Texto do canal",
   "links": [],
   "trecho": "",
-  "obs": "(Short tochas) Também em: Short alfredo. Também em: Short incendio. Também em: Short mulheres. Também em: Short jejum.",
+  "obs": "(Short tochas) Também em: Short alfredo. Também em: Short virada. Também em: Short jorgeben. Também em: Short mulheres. Também em: Short jejum.",
   "conferido": false
  },
  {
@@ -1020,59 +1023,108 @@
   "conferido": false
  },
  {
-  "frase": "O jornal do criador da São Silvestre foi incendiado.",
+  "frase": "Dava para largar em um ano e chegar no outro. Assim era a São Silvestre.",
   "situacao": "Confirmado",
-  "fonte": "TV Gazeta, 53 anos",
+  "fonte": "Wikipédia, Corrida de São Silvestre; Super Rádio Tupi, 7 curiosidades da São Silvestre (2025)",
   "links": [
-   "https://tvgazeta.com.br/uncategorized/aniversario-da-tv-gazeta-53-anos#:~:text=invadiram%20e%20incendiaram%20o%20pr%C3%A9dio"
+   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre#:~:text=j%C3%A1%20nos%20primeiros%20minutos%20do%20novo%20ano",
+   "https://www.tupi.fm/?p=2247050"
   ],
-  "trecho": "TVG: \"a sede se tornou alvo de getulistas que invadiram e incendiaram o prédio\".",
-  "obs": "(Short incendio)",
+  "trecho": "TUP: \"aconteceu exatamente às 23h40, com o vencedor cruzando a linha de chegada já nos primeiros minutos do novo ano\". WSS: \"geralmente iniciando-se às 23h30\".",
+  "obs": "(Short virada)",
   "conferido": false
  },
  {
-  "frase": "Cásper Líbero era dono de A Gazeta, em São Paulo. Em 1930, apoiou Júlio Prestes para presidente. Mas quem tomou o poder foi Getúlio Vargas.",
+  "frase": "A corrida era à noite, no dia 31 de dezembro. A largada era perto das onze e meia, e os primeiros chegavam por volta da meia-noite.",
   "situacao": "Confirmado",
-  "fonte": "Artigo acadêmico sobre A Gazeta Esportiva (Amelica)",
+  "fonte": "Wikipédia, Corrida de São Silvestre; Agência Brasil, História Hoje (2014)",
   "links": [
-   "https://portal.amelica.org/ameli/journal/507/5075483016/#:~:text=na%20elei%C3%A7%C3%A3o%20de%201930%20C%C3%A1sper%20apoiou%20Julio%20Prestes"
+   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre#:~:text=geralmente%20iniciando-se%20%C3%A0s%2023h30",
+   "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2014-12/corrida-de-sao-silvestre-completa-89-anos-de-existencia"
   ],
-  "trecho": "AME: \"na eleição de 1930 Cásper apoiou Julio Prestes, candidato do partido à presidência\"; \"Revolução de 1930, que marca a ascensão de Getúlio Vargas ao poder\".",
-  "obs": "(Short incendio)",
+  "trecho": "WSS: \"geralmente iniciando-se às 23h30, de forma que os primeiros classificados cruzavam a linha de chegada por volta da meia-noite\". ABR: \"Até 1988, a corrida era realizada à noite.\"",
+  "obs": "O horário exato varia: a Tupi diz 23h40 na primeira edição e a Wikipédia em inglês, 23h. Por isso, \"perto das\". (Short virada)",
   "conferido": false
  },
  {
-  "frase": "No dia 24 de outubro, partidários de Getúlio invadiram e queimaram o prédio.",
+  "frase": "Foi assim até 1988. Em 1989, passou para a tarde.",
   "situacao": "Confirmado",
-  "fonte": "TV Gazeta, 53 anos",
+  "fonte": "Agência Brasil, História Hoje (2014); Wikipédia, Corrida de São Silvestre",
   "links": [
-   "https://tvgazeta.com.br/uncategorized/aniversario-da-tv-gazeta-53-anos#:~:text=At%C3%A9%2024%20de%20outubro%20de%201930"
+   "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2014-12/corrida-de-sao-silvestre-completa-89-anos-de-existencia#:~:text=Em%201989%20o%20hor%C3%A1rio%20foi%20alterado",
+   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre"
   ],
-  "trecho": "TVG: \"Até 24 de outubro de 1930, quando a sede se tornou alvo de getulistas que invadiram e incendiaram o prédio.\"",
-  "obs": "(Short incendio)",
+  "trecho": "ABR: \"Até 1988, a corrida era realizada à noite. Em 1989 o horário foi alterado, passando às três horas da tarde para mulheres e às cinco horas da tarde para homens\".",
+  "obs": "(Short virada)",
   "conferido": false
  },
  {
-  "frase": "Ele foi para a Europa, voltou, e em 1932 apoiou a revolução dos paulistas. Acabou preso e exilado de novo.",
+  "frase": "E a corrida de manhã é bem recente: só começou em 2012.",
   "situacao": "Confirmado",
-  "fonte": "Artigo acadêmico sobre A Gazeta Esportiva (Amelica); CPDOC, Fundação Getulio Vargas",
+  "fonte": "A Tarde, São Silvestre de 2012",
   "links": [
-   "https://portal.amelica.org/ameli/journal/507/5075483016/#:~:text=o%20jornalista%20%C3%A9%20preso%20e%20deportado",
-   "https://cpdoc.fgv.br/sites/default/files/verbetes/primeira-republica/L%C3%8DBERO,%20C%C3%A1sper.pdf"
+   "https://atarde.com.br/esportes/corrida-de-sao-silvestre-reune-25-mil-pessoas-487098#:~:text=as%20largadas%20ocorrem%20neste%20hor%C3%A1rio%20da%20manh%C3%A3"
   ],
-  "trecho": "AME: \"Cásper reassume o comando do jornal em 1931 e apoia a Revolução Constitucionalista de 1932. Com a derrota do movimento, o jornalista é preso e deportado\".",
-  "obs": "(Short incendio)",
+  "trecho": "ATA: \"Pela primeira vez, as largadas ocorrem neste horário da manhã depois de 64 edições em que foram feitas à noite e 23, à tarde.\"",
+  "obs": "A Wikipédia diz 2011, mas A Tarde noticiou a mudança no dia da prova de 2012. (Short virada)",
   "conferido": false
  },
  {
-  "frase": "E aí a surpresa: quando voltou, passou a apoiar Getúlio. Recebeu uma indenização e usou parte dela para erguer a sede nova.",
-  "situacao": "Confirmado",
-  "fonte": "Artigo acadêmico sobre A Gazeta Esportiva (Amelica)",
+  "frase": "Hoje, quando o ano vira, a corrida já acabou faz tempo.",
+  "situacao": "Interpretação",
+  "fonte": "A Tarde, São Silvestre de 2012",
   "links": [
-   "https://portal.amelica.org/ameli/journal/507/5075483016/#:~:text=C%C3%A1sper%20L%C3%ADbero%20passa%20a%20apoiar%20o%20governo%20Vargas"
+   "https://atarde.com.br/esportes/corrida-de-sao-silvestre-reune-25-mil-pessoas-487098#:~:text=%C3%A0s%209%20horas%20desta%20segunda-feira"
   ],
-  "trecho": "AME: \"Cásper Líbero passa a apoiar o governo Vargas\"; \"recebeu então uma indenização do governo pelo empastelamento do jornal em 1930, do qual parte do dinheiro foi usado para a construção da nova sede\".",
-  "obs": "\"Surpresa\" é leitura do roteiro. (Short incendio)",
+  "trecho": "ATA: \"largou, pontualmente, às 9 horas desta segunda-feira (31)\".",
+  "obs": "Conclusão do roteiro, a partir do horário da largada. (Short virada)",
+  "conferido": false
+ },
+ {
+  "frase": "Jorge Ben tentou correr a São Silvestre. E ficou de fora.",
+  "situacao": "Confirmado",
+  "fonte": "Gazeta Esportiva, Jorge Ben na seletiva de 1968; Wikipédia, Corrida de São Silvestre",
+  "links": [
+   "https://www.gazetaesportiva.com/mais-esportes/atletismo/jorge-ben-jor-disputou-seletiva-da-sao-silvestre-em-1968/#:~:text=o%20cantor%20Jorge%20Ben%20Jor%20disputou%20a%20seletiva",
+   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre"
+  ],
+  "trecho": "JBE: \"Em 1968, o cantor Jorge Ben Jor disputou a seletiva, mas não conseguiu classificação ao evento de 31 de dezembro.\"",
+  "obs": "Na época, o nome artístico era Jorge Ben. (Short jorgeben)",
+  "conferido": false
+ },
+ {
+  "frase": "Naquele tempo, não bastava se inscrever. Quem não era convidado precisava passar por uma seletiva.",
+  "situacao": "Confirmado",
+  "fonte": "Gazeta Esportiva, Jorge Ben na seletiva de 1968",
+  "links": [
+   "https://www.gazetaesportiva.com/mais-esportes/atletismo/jorge-ben-jor-disputou-seletiva-da-sao-silvestre-em-1968/#:~:text=era%20restrita%20a%20corredores%20de%20elite"
+  ],
+  "trecho": "JBE: \"era restrita a corredores de elite, convidados pela organização ou definidos em preliminares\".",
+  "obs": "(Short jorgeben)",
+  "conferido": false
+ },
+ {
+  "frase": "Em dezembro de 1968, foram 700 atletas para 250 vagas. O cantor estava lá, e não conseguiu.",
+  "situacao": "Confirmado",
+  "fonte": "Gazeta Esportiva, Jorge Ben na seletiva de 1968; Wikipédia, Corrida de São Silvestre",
+  "links": [
+   "https://www.gazetaesportiva.com/mais-esportes/atletismo/jorge-ben-jor-disputou-seletiva-da-sao-silvestre-em-1968/#:~:text=realizada%20em%2015%20de%20dezembro%20com%20700%20atletas",
+   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre"
+  ],
+  "trecho": "JBE: \"250 se classificaram por meio da 15ª Preliminar Paulista, realizada em 15 de dezembro com 700 atletas. Um deles era Jorge Ben Jor, que não conseguiu vaga\". WSS: \"Jorge Ben estava entre os 700 atletas inscritos, mas havia apenas 250 vagas\".",
+  "obs": "(Short jorgeben)",
+  "conferido": false
+ },
+ {
+  "frase": "O percurso tinha oito quilômetros e setecentos metros. E, no dia 31, quem venceu foi o belga Gaston Roelants, pela quarta vez.",
+  "situacao": "Confirmado",
+  "fonte": "Gazeta Esportiva, Jorge Ben na seletiva de 1968; Wikipédia, Corrida de São Silvestre",
+  "links": [
+   "https://www.gazetaesportiva.com/mais-esportes/atletismo/jorge-ben-jor-disputou-seletiva-da-sao-silvestre-em-1968/#:~:text=o%20belga%20Gaston%20Roelants%20brilhou",
+   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre"
+  ],
+  "trecho": "JBE: \"então com percurso de 8.700m\"; \"o belga Gaston Roelants brilhou ao cruzar este percurso em 24min32s e conquistar seu quarto e último título\".",
+  "obs": "(Short jorgeben)",
   "conferido": false
  },
  {
@@ -1113,24 +1165,26 @@
  {
   "frase": "Em 1995, ela venceu. Em 2025, as mulheres já eram 47 por cento dos inscritos.",
   "situacao": "Confirmado",
-  "fonte": "Gazeta Esportiva, Hall da Fama da São Silvestre; Gazeta Esportiva, Carmem de Oliveira (29/12/2025)",
+  "fonte": "Gazeta Esportiva, Hall da Fama da São Silvestre; Gazeta Esportiva, Carmem de Oliveira (29/12/2025); Super Rádio Tupi, 7 curiosidades da São Silvestre (2025)",
   "links": [
    "https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-hall-da-fama/#:~:text=o%20percentual%20de%20inscritas%20%C3%A9%20de%2047%25",
-   "https://www.gazetaesportiva.com/?p=3744622"
+   "https://www.gazetaesportiva.com/?p=3744622",
+   "https://www.tupi.fm/?p=2247050"
   ],
-  "trecho": "HAL: \"foi a primeira brasileira a vencer a prova após a sua internacionalização, em 1995\". CAR: \"o percentual de inscritas é de 47% de 55 mil corredores\".",
+  "trecho": "TUP: \"elas representam 47% do total de inscritos\". HAL: \"foi a primeira brasileira a vencer a prova após a sua internacionalização, em 1995\". CAR: \"o percentual de inscritas é de 47% de 55 mil corredores\".",
   "obs": "(Short mulheres)",
   "conferido": false
  },
  {
   "frase": "Por 34 anos, nenhum brasileiro venceu a São Silvestre.",
   "situacao": "Confirmado",
-  "fonte": "Folha de Pernambuco, com a EBC (2025); Wikipédia, Corrida de São Silvestre",
+  "fonte": "Folha de Pernambuco, com a EBC (2025); Wikipédia, Corrida de São Silvestre; Agência Brasil, História Hoje (2014)",
   "links": [
    "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/#:~:text=um%20per%C3%ADodo%20de%2034%20anos%20sem%20vit%C3%B3rias%20de%20atletas%20brasileiros",
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre"
+   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre",
+   "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2014-12/corrida-de-sao-silvestre-completa-89-anos-de-existencia"
   ],
-  "trecho": "FPE: \"um período de 34 anos sem vitórias de atletas brasileiros, o que só foi superado em 1980\".",
+  "trecho": "ABR: \"um período de 34 anos no qual nenhum brasileiro venceria a prova\". FPE: \"um período de 34 anos sem vitórias de atletas brasileiros, o que só foi superado em 1980\".",
   "obs": "(Short jejum)",
   "conferido": false
  },
@@ -1149,11 +1203,12 @@
  {
   "frase": "Até que, em 1980, apareceu José João da Silva, um pernambucano que trabalhou na roça quando criança.",
   "situacao": "Confirmado",
-  "fonte": "Folha de Pernambuco, com a EBC (2025)",
+  "fonte": "Folha de Pernambuco, com a EBC (2025); Wikipédia, Corrida de São Silvestre",
   "links": [
-   "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/#:~:text=ainda%20crian%C3%A7a%2C%20nas%20ro%C3%A7as%20de%20Pernambuco"
+   "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/#:~:text=ainda%20crian%C3%A7a%2C%20nas%20ro%C3%A7as%20de%20Pernambuco",
+   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre"
   ],
-  "trecho": "FPE: \"que começou a trabalhar muito cedo, ainda criança, nas roças de Pernambuco\"; \"com a vitória do pernambucano José João da Silva\".",
+  "trecho": "FPE: \"que começou a trabalhar muito cedo, ainda criança, nas roças de Pernambuco\"; \"com a vitória do pernambucano José João da Silva\". WSS: \"o garçom pernambucano José João da Silva venceu a edição de 1980\".",
   "obs": "(Short jejum)",
   "conferido": false
  },

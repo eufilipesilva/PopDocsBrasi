@@ -1,6 +1,6 @@
 # Roteiro: A Corrida da Meia-Noite: Cásper Líbero, o jornalista que criou a São Silvestre
 
-Longo: 43 cenas, 5880 caracteres, cerca de 7 minutos. Shorts: 5, 2258 caracteres de voz nova.
+Longo: 43 cenas, 5878 caracteres, cerca de 7 minutos. Shorts: 6, 2496 caracteres de voz nova.
 
 **1.** Todo dia 31 de dezembro, milhares de pessoas correm quinze quilômetros pelas ruas de São Paulo. A chegada é na frente de um prédio com o nome do homem que inventou tudo isso.  
 **2.** Era um jornalista que viu uma corrida à noite, em Paris, com os atletas levando tochas acesas. Queimaram o jornal dele. Ele foi preso, foi para o exílio, e a corrida que criou passou dos cem anos.  
@@ -52,7 +52,7 @@ Longo: 43 cenas, 5880 caracteres, cerca de 7 minutos. Shorts: 5, 2258 caracteres
 **36.** Em 1964, cinco atletas indígenas da Ilha do Bananal formaram uma equipe para correr. Quatro anos depois, até o cantor Jorge Ben tentou uma vaga na prova principal. Não conseguiu.  
 **37.** E as mulheres? A prova feminina só veio em 1975, cinquenta anos depois da primeira edição. A portuguesa Rosa Mota ganhou seis vezes seguidas, de 1981 a 1986.  
 **38.** Os brasileiros passaram 34 anos sem vencer. Quem quebrou o jejum, em 1980, foi o pernambucano José João da Silva. Entre as mulheres, a primeira brasileira campeã foi Carmem de Oliveira, em 1995.  
-**39.** Até 1988, a corrida era à noite, e os primeiros chegavam por volta da meia-noite. Depois ela mudou para a tarde e, desde 2011, para a manhã.  
+**39.** Até 1988, a corrida era à noite, e os primeiros chegavam por volta da meia-noite. Em 1989 ela mudou para a tarde e, em 2012, para a manhã.  
 **40.** Em mais de cem anos, ela só não aconteceu em 2020, na pandemia. De 48 corredores, passou para 55 mil vagas.  
 **41.** As tochas ficaram em Paris. A ideia ficou em São Paulo. Quando a São Silvestre passar na sua televisão, lembre do nome de quem começou tudo: Cásper Líbero.  
 **42.** Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.  
@@ -80,14 +80,24 @@ Em 1924, foi o primeiro atleta negro do Brasil em uma Olimpíada. E carregou a b
 No ano seguinte, venceu a primeira São Silvestre, liderando do começo ao fim. Depois disse que chegou descansado.  
 Quer saber o resto da história? O dossiê completo de Cásper Líbero e da São Silvestre está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.  
 
-## incendio
+## virada
 
-Títulos: Queimaram o jornal do criador da São Silvestre / Preso, exilado e dono da corrida mais famosa do Brasil
+Títulos: Eles largavam em um ano e chegavam no outro / Por que a São Silvestre deixou de ser à noite?
 
-O jornal do criador da São Silvestre foi incendiado.  
-Cásper Líbero era dono de A Gazeta, em São Paulo. Em 1930, apoiou Júlio Prestes para presidente. Mas quem tomou o poder foi Getúlio Vargas. No dia 24 de outubro, partidários de Getúlio invadiram e queimaram o prédio.  
-Ele foi para a Europa, voltou, e em 1932 apoiou a revolução dos paulistas. Acabou preso e exilado de novo.  
-E aí a surpresa: quando voltou, passou a apoiar Getúlio. Recebeu uma indenização e usou parte dela para erguer a sede nova.  
+Dava para largar em um ano e chegar no outro. Assim era a São Silvestre.  
+A corrida era à noite, no dia 31 de dezembro. A largada era perto das onze e meia, e os primeiros chegavam por volta da meia-noite.  
+Foi assim até 1988. Em 1989, passou para a tarde.  
+E a corrida de manhã é bem recente: só começou em 2012. Hoje, quando o ano vira, a corrida já acabou faz tempo.  
+Quer saber o resto da história? O dossiê completo de Cásper Líbero e da São Silvestre está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.  
+
+## jorgeben
+
+Títulos: Jorge Ben tentou correr a São Silvestre / 700 atletas, 250 vagas e Jorge Ben no meio
+
+Jorge Ben tentou correr a São Silvestre. E ficou de fora.  
+Naquele tempo, não bastava se inscrever. Quem não era convidado precisava passar por uma seletiva.  
+Em dezembro de 1968, foram 700 atletas para 250 vagas. O cantor estava lá, e não conseguiu.  
+O percurso tinha oito quilômetros e setecentos metros. E, no dia 31, quem venceu foi o belga Gaston Roelants, pela quarta vez.  
 Quer saber o resto da história? O dossiê completo de Cásper Líbero e da São Silvestre está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.  
 
 ## mulheres

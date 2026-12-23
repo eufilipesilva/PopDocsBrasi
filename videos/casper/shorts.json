@@ -11,7 +11,7 @@
    "faixa": "como nasceu a São Silvestre",
    "tam": 165
   },
-  "titulo": "CÁSPER LÍBERO",
+  "titulo": "SÃO SILVESTRE",
   "nota": "",
   "destaques": [
    "paris",
@@ -142,7 +142,7 @@
    "faixa": "Alfredo Gomes, 1925",
    "tam": 170
   },
-  "titulo": "CÁSPER LÍBERO",
+  "titulo": "SÃO SILVESTRE",
   "nota": "",
   "destaques": [
    "alfredo",
@@ -259,36 +259,109 @@
   ]
  },
  {
-  "nome": "incendio",
+  "nome": "virada",
   "capa": {
-   "foto": "casper",
+   "foto": "paulista_noite",
    "foco": [
     0.5,
-    0.35
+    0.5
    ],
-   "titulo": "QUEIMARAM|O JORNAL DELE",
-   "faixa": "24 de outubro de 1930",
-   "tam": 135
+   "titulo": "LARGAVA NUM ANO|CHEGAVA NO OUTRO",
+   "faixa": "a São Silvestre era à noite",
+   "tam": 130
   },
-  "titulo": "CÁSPER LÍBERO",
+  "titulo": "SÃO SILVESTRE",
   "nota": "",
   "destaques": [
-   "incendiado",
-   "getúlio",
-   "preso",
-   "exílio"
+   "ano",
+   "meia-noite",
+   "1988",
+   "2012",
+   "manhã"
   ],
   "gigantes": [
-   "incendiado"
+   "outro"
   ],
   "cenas": [
    {
     "cena": 1,
-    "n": "O jornal do criador da São Silvestre foi incendiado.",
+    "n": "Dava para largar em um ano e chegar no outro. Assim era a São Silvestre.",
     "pre": 0.05,
     "post": 0.2,
     "fotos": [
      {
+      "foto": "paulista_noite",
+      "leg": "FOTO DE 2016"
+     },
+     {
+      "foto": "ss_largada",
+      "leg": "FOTO DE 2011"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "A corrida era à noite, no dia 31 de dezembro. A largada era perto das onze e meia, e os primeiros chegavam por volta da meia-noite.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "LARGADA À NOITE",
+      "big": "31 DE DEZEMBRO",
+      "sub": "Perto das 23h30",
+      "fundo": "paulista_1928",
+      "src": ""
+     },
+     {
+      "foto": "ss_noite",
+      "leg": "FOTO DE 2010"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Foi assim até 1988. Em 1989, passou para a tarde.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "PASSA PARA A TARDE",
+      "big": "1989",
+      "sub": "A última à noite foi em 1988",
+      "fundo": "ss_paulista",
+      "src": ""
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "E a corrida de manhã é bem recente: só começou em 2012. Hoje, quando o ano vira, a corrida já acabou faz tempo.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "PASSA PARA A MANHÃ",
+      "big": "2012",
+      "sub": "Largada às 9 horas",
+      "fundo": "ss_multidao",
+      "src": ""
+     },
+     {
+      "foto": "ss_mar",
+      "leg": "FOTO DE 2010"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quer saber o resto da história? O dossiê completo de Cásper Líbero e da São Silvestre está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
       "foto": "casper",
       "foco": [
        0.5,
@@ -296,74 +369,118 @@
       ]
      },
      {
-      "foto": "rev32b",
-      "leg": "FOTO DE 1932"
+      "foto": "ss_largada",
+      "leg": "FOTO DE 2011"
+     },
+     {
+      "foto": "ss_paulista",
+      "leg": "FOTO DE 2009"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "jorgeben",
+  "capa": {
+   "foto": "ss_mar",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "titulo": "JORGE BEN|FICOU DE FORA",
+   "faixa": "a seletiva da São Silvestre de 1968",
+   "tam": 140
+  },
+  "titulo": "SÃO SILVESTRE",
+  "nota": "",
+  "destaques": [
+   "jorge",
+   "ben",
+   "700",
+   "250",
+   "seletiva"
+  ],
+  "gigantes": [
+   "fora"
+  ],
+  "cenas": [
+   {
+    "cena": 1,
+    "n": "Jorge Ben tentou correr a São Silvestre. E ficou de fora.",
+    "pre": 0.05,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "ss_mar",
+      "leg": "FOTO DE 2010"
+     },
+     {
+      "foto": "ss_pelotao",
+      "leg": "FOTO DE 2010"
      }
     ]
    },
    {
     "cena": 1,
-    "n": "Cásper Líbero era dono de A Gazeta, em São Paulo. Em 1930, apoiou Júlio Prestes para presidente. Mas quem tomou o poder foi Getúlio Vargas. No dia 24 de outubro, partidários de Getúlio invadiram e queimaram o prédio.",
+    "n": "Naquele tempo, não bastava se inscrever. Quem não era convidado precisava passar por uma seletiva.",
     "pre": 0.1,
     "post": 0.2,
     "fotos": [
      {
-      "foto": "paulista_1928",
-      "leg": "FOTO DE 1928"
+      "foto": "ss_elite",
+      "leg": "FOTO DE 2014"
      },
      {
-      "foto": "paulista_1928",
-      "leg": "FOTO DE 1928"
-     },
+      "foto": "ss_dupla",
+      "leg": "FOTO DE 2010"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Em dezembro de 1968, foram 700 atletas para 250 vagas. O cantor estava lá, e não conseguiu.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
      {
       "tipo": "data",
-      "kicker": "A GAZETA EM CHAMAS",
-      "big": "24/10/1930",
-      "sub": "Partidários de Getúlio invadem o jornal",
-      "fundo": "rev32b",
+      "kicker": "A SELETIVA",
+      "big": "1968",
+      "sub": "700 atletas, 250 vagas",
+      "fundo": "ss_pelotao",
+      "src": ""
+     },
+     {
+      "tipo": "fato",
+      "kicker": "NÃO SE CLASSIFICOU",
+      "big": "JORGE BEN",
+      "sub": "Ele estava entre os 700",
+      "fundo": "ss_mar",
       "src": ""
      }
     ]
    },
    {
     "cena": 1,
-    "n": "Ele foi para a Europa, voltou, e em 1932 apoiou a revolução dos paulistas. Acabou preso e exilado de novo.",
+    "n": "O percurso tinha oito quilômetros e setecentos metros. E, no dia 31, quem venceu foi o belga Gaston Roelants, pela quarta vez.",
     "pre": 0.1,
     "post": 0.2,
     "fotos": [
      {
-      "foto": "rev32",
-      "leg": "FOTO DE 1932"
-     },
-     {
-      "tipo": "data",
-      "kicker": "PRESO E EXILADO",
-      "big": "1932",
-      "sub": "Lisboa e Paris",
-      "fundo": "rev32c",
+      "tipo": "fato",
+      "kicker": "O PERCURSO DE 1968",
+      "big": "8,7 KM",
+      "sub": "Hoje são 15 quilômetros",
+      "fundo": "ss_paulista",
       "src": ""
-     }
-    ]
-   },
-   {
-    "cena": 1,
-    "n": "E aí a surpresa: quando voltou, passou a apoiar Getúlio. Recebeu uma indenização e usou parte dela para erguer a sede nova.",
-    "pre": 0.1,
-    "post": 0.2,
-    "fotos": [
-     {
-      "foto": "casper",
-      "foco": [
-       0.5,
-       0.35
-      ]
      },
      {
-      "tipo": "data",
-      "kicker": "A SEDE NOVA",
-      "big": "1939",
-      "sub": "O Palácio da Imprensa",
-      "fundo": "paulista_1920",
+      "tipo": "fato",
+      "kicker": "GASTON ROELANTS",
+      "big": "4 TÍTULOS",
+      "sub": "Campeão em 1964, 1965, 1967 e 1968",
+      "fundo": "ss_largada",
       "src": ""
      }
     ]
@@ -405,7 +522,7 @@
    "faixa": "as mulheres na São Silvestre",
    "tam": 185
   },
-  "titulo": "CÁSPER LÍBERO",
+  "titulo": "SÃO SILVESTRE",
   "nota": "",
   "destaques": [
    "mulheres",
@@ -539,7 +656,7 @@
    "faixa": "até aparecer José João",
    "tam": 165
   },
-  "titulo": "CÁSPER LÍBERO",
+  "titulo": "SÃO SILVESTRE",
   "nota": "",
   "destaques": [
    "34",
