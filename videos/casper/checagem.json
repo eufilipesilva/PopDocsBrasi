@@ -78,13 +78,14 @@
   "conferido": false
  },
  {
-  "frase": "O pai, Honório Líbero, foi um dos fundadores do Partido Republicano Paulista.",
+  "frase": "O pai, Honório Líbero, era médico e político.",
   "situacao": "Confirmado",
-  "fonte": "Artigo acadêmico sobre A Gazeta Esportiva (Amelica)",
+  "fonte": "Monografia sobre A Gazeta, ECA-USP; Artigo acadêmico sobre A Gazeta Esportiva (Amelica)",
   "links": [
-   "https://portal.amelica.org/ameli/journal/507/5075483016/#:~:text=Hon%C3%B3rio%20L%C3%ADbero%2C%20como%20um%20de%20seus%20fundadores"
+   "https://www2.eca.usp.br/pjbr/arquivos/monografia1_i.htm",
+   "https://portal.amelica.org/ameli/journal/507/5075483016/"
   ],
-  "trecho": "AME: \"Partido Republicano Paulista (PRP), que teve o pai de Cásper, Honório Líbero, como um de seus fundadores\".",
+  "trecho": "ECA: \"Seu pai, Honório Líbero, médico e político, foi um dos primeiros intendentes daquela cidade\". AME: \"Partido Republicano Paulista (PRP), que teve o pai de Cásper, Honório Líbero, como um de seus fundadores\".",
   "obs": "(cena 6)",
   "conferido": false
  },
@@ -169,70 +170,51 @@
   "conferido": false
  },
  {
-  "frase": "Antes da corrida, ele já tinha criado outra prova: uma travessia a nado pelo rio Tietê.",
-  "situacao": "Confirmado",
-  "fonte": "Gazeta Esportiva, realizações de Cásper Líbero",
-  "links": [
-   "https://www.gazetaesportiva.com/especiais/realizacoes/#:~:text=A%20Travessia%20a%20Nado%2C%20criada%20por%20C%C3%A1sper%20L%C3%ADbero"
-  ],
-  "trecho": "REA: \"A Travessia a Nado, criada por Cásper Líbero, aconteceu pela primeira vez em 1924, no rio Tietê. A prova tinha cinco quilômetros e meio\".",
-  "obs": "(cena 10)",
-  "conferido": false
- },
- {
-  "frase": "A prova durou até 1944, quando a poluição já afetava o rio.",
-  "situacao": "Confirmado",
-  "fonte": "Gazeta Esportiva, realizações de Cásper Líbero",
-  "links": [
-   "https://www.gazetaesportiva.com/especiais/realizacoes/#:~:text=A%20competi%C3%A7%C3%A3o%20foi%20realizada%20at%C3%A9%201944"
-  ],
-  "trecho": "REA: \"A competição foi realizada até 1944, quando a poluição já começava a afetar\".",
-  "obs": "(cena 10)",
-  "conferido": false
- },
- {
   "frase": "De onde veio a ideia da corrida?",
   "situacao": "Texto autoral",
   "fonte": "Texto do canal",
   "links": [],
   "trecho": "",
-  "obs": "(cena 11)",
+  "obs": "(cena 10)",
   "conferido": false
  },
  {
-  "frase": "Em 1924, ano da Olimpíada de Paris, Cásper estava na França.",
+  "frase": "Em meados dos anos 20, Cásper estava em Paris.",
   "situacao": "Confirmado",
-  "fonte": "Gazeta Esportiva, realizações de Cásper Líbero; Folha de Pernambuco, com a EBC (2025)",
+  "fonte": "Artigo da revista Projeto História, PUC-SP (2024); Gazeta Esportiva, realizações de Cásper Líbero; Folha de Pernambuco, com a EBC (2025)",
   "links": [
-   "https://www.gazetaesportiva.com/especiais/realizacoes/#:~:text=Em%201924%2C%20o%20jornalista%2C%20na%20Fran%C3%A7a",
+   "https://revistas.pucsp.br/index.php/revph/article/download/62100/45622/222101",
+   "https://www.gazetaesportiva.com/especiais/realizacoes/",
    "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/"
   ],
-  "trecho": "REA: \"Em 1924, o jornalista, na França, assistiu a\". FPE: \"Ele estava passeando por Paris em 1924\".",
-  "obs": "As fontes não dizem se ele viu a Olimpíada. (cena 12)",
+  "trecho": "PUC: \"surgiu em 1925, quando Cásper Líbero passou uma temporada em Paris\". REA: \"Em 1924, o jornalista, na França, assistiu a\". FPE: \"Ele estava passeando por Paris em 1924\".",
+  "obs": "O ano diverge: 1924 na Gazeta Esportiva, 1925 nos biógrafos citados pelo artigo da PUC-SP. Por isso, \"meados dos anos 20\". (cena 11)",
   "conferido": false
  },
  {
-  "frase": "Lá, ele assistiu a uma corrida noturna em que os atletas levavam tochas acesas.",
+  "frase": "Lá, ele viu uma corrida noturna em que os atletas levavam tochas acesas.",
   "situacao": "Confirmado",
-  "fonte": "Gazeta Esportiva, realizações de Cásper Líbero; Folha de Pernambuco, com a EBC (2025)",
+  "fonte": "Artigo da revista Projeto História, PUC-SP (2024); Gazeta Esportiva, realizações de Cásper Líbero; Folha de Pernambuco, com a EBC (2025)",
   "links": [
-   "https://www.gazetaesportiva.com/especiais/realizacoes/#:~:text=uma%20corrida%20noturna%2C%20na%20qual%20os%20atletas%20carregavam%20tochas",
+   "https://revistas.pucsp.br/index.php/revph/article/download/62100/45622/222101",
+   "https://www.gazetaesportiva.com/especiais/realizacoes/",
    "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/"
   ],
-  "trecho": "REA: \"uma corrida noturna, na qual os atletas carregavam tochas\". FPE: \"assistiu uma prova em que os corredores empunhavam tochas\".",
-  "obs": "(cena 12)",
+  "trecho": "PUC: \"ao ver uma multidão de corredores passando com uma tocha na mão, imaginou uma prova nos mesmos moldes\". REA: \"uma corrida noturna, na qual os atletas carregavam tochas\". FPE: \"assistiu uma prova em que os corredores empunhavam tochas\".",
+  "obs": "Há outra versão: um veterano do jornal achava mais provável que fosse a maratona olímpica de 1924, terminada à luz de tochas (livro de Luis Vinker). (cena 11)",
   "conferido": false
  },
  {
-  "frase": "No ano seguinte, ele fez a versão paulistana: uma corrida à meia-noite do dia 31 de dezembro.",
+  "frase": "Em 31 de dezembro de 1925, ele fez a versão paulistana: uma corrida na virada do ano.",
   "situacao": "Confirmado",
-  "fonte": "Gazeta Esportiva, realizações de Cásper Líbero; Alma Preta, a história de Alfredo Gomes",
+  "fonte": "Gazeta Esportiva, realizações de Cásper Líbero; Gazeta Esportiva, 100 edições de história; Alma Preta, a história de Alfredo Gomes",
   "links": [
    "https://www.gazetaesportiva.com/especiais/realizacoes/#:~:text=no%20%C3%BAltimo%20dia%20de%20dezembro%20de%201925%2C%20%C3%A0s%2024%20horas",
+   "https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-100-edicoes-historia/",
    "https://almapreta.com.br/?p=31881"
   ],
-  "trecho": "REA: \"Cásper promoveu, em São Paulo, no último dia de dezembro de 1925, às 24 horas, a competição esportiva\". ALMA: \"Na meia-noite de 1º de janeiro de 1926, cerca de 60 corredores participaram da prova\".",
-  "obs": "(cena 13)",
+  "trecho": "REA: \"no último dia de dezembro de 1925, às 24 horas\". GEH: \"A primeira edição da São Silvestre aconteceu em 31 de dezembro de 1925, com largada às 23h40\".",
+  "obs": "O horário diverge: meia-noite em algumas fontes, 23h40 em outras. (cena 12)",
   "conferido": false
  },
  {
@@ -243,29 +225,31 @@
    "https://www.gazetaesportiva.com/?p=3869275#:~:text=papa%20da%20Igreja%20Cat%C3%B3lica%20que%20morreu%20em%2031%20de%20dezembro%20de%20335"
   ],
   "trecho": "INS: \"A prova foi batizada em homenagem a São Silvestre I, papa da Igreja Católica que morreu em 31 de dezembro de 335.\"",
-  "obs": "(cena 14)",
+  "obs": "(cena 13)",
   "conferido": false
  },
  {
-  "frase": "Eram sessenta inscritos. Apareceram quarenta e oito.",
+  "frase": "O número de corredores varia conforme a fonte: de 46 a 146 inscritos.",
   "situacao": "Confirmado",
-  "fonte": "Wikipédia, Corrida de São Silvestre",
+  "fonte": "Artigo da revista Projeto História, PUC-SP (2024); Gazeta Esportiva, 100 edições de história; Agência Brasil, História Hoje (2014)",
   "links": [
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre#:~:text=de%2060%20inscritos%2C%2048%20compareceram"
+   "https://revistas.pucsp.br/index.php/revph/article/download/62100/45622/222101",
+   "https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-100-edicoes-historia/",
+   "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2014-12/corrida-de-sao-silvestre-completa-89-anos-de-existencia"
   ],
-  "trecho": "WSS: \"de 60 inscritos, 48 compareceram para disputar a prova e apenas 37 foram oficialmente classificados\".",
-  "obs": "A Alma Preta fala em \"cerca de 60 corredores\". (cena 15)",
+  "trecho": "PUC: \"A primeira edição contou com 46 inscrições, dos quais 35 figuraram nos resultados gerais da prova\". GEH: \"Foram 146 atletas inscritos, dos quais 60 cruzaram a linha de chegada\". ABR: \"de 60 inscritos 48 compareceram para disputar a prova\".",
+  "obs": "O número da PUC-SP vem do próprio jornal A Gazeta, de janeiro de 1926. (cena 14)",
   "conferido": false
  },
  {
-  "frase": "E a regra era dura: só valia quem chegasse até três minutos depois do vencedor.",
+  "frase": "E só entrava na classificação quem chegasse poucos minutos depois do vencedor.",
   "situacao": "Confirmado",
   "fonte": "Wikipédia, Corrida de São Silvestre",
   "links": [
    "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre#:~:text=no%20m%C3%A1ximo%203%20minutos%20ap%C3%B3s%20a%20chegada%20do%20vencedor"
   ],
   "trecho": "WSS: \"as regras exigiam que todos os corredores cruzassem a linha de chegada no máximo 3 minutos após a chegada do vencedor\".",
-  "obs": "\"Dura\" é leitura do roteiro. (cena 15)",
+  "obs": "Outra fonte fala em cinco minutos; por isso, \"poucos minutos\". (cena 14)",
   "conferido": false
  },
  {
@@ -276,7 +260,7 @@
    "https://almapreta.com.br/?p=31881#:~:text=da%20Avenida%20Paulista%20at%C3%A9%20a%20Pra%C3%A7a%20dos%20Esportes"
   ],
   "trecho": "ALMA: \"que percorreu 6,2 km da Avenida Paulista até a Praça dos Esportes, na Ponte Grande\".",
-  "obs": "(cena 15)",
+  "obs": "(cena 14)",
   "conferido": false
  },
  {
@@ -287,7 +271,7 @@
    "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre#:~:text=Inicialmente%20aceitando%20apenas%20a%20participa%C3%A7%C3%A3o%20de%20brasileiros%20natos"
   ],
   "trecho": "WSS: \"Inicialmente aceitando apenas a participação de brasileiros natos, nos anos seguintes a inscrição foi permitida a estrangeiros morando no Brasil\".",
-  "obs": "(cena 16)",
+  "obs": "(cena 15)",
   "conferido": false
  },
  {
@@ -299,7 +283,7 @@
    "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/"
   ],
   "trecho": "WSS: \"o que permitiu ao italiano Heitor Blasi, radicado em São Paulo\"; \"venceu duas vezes\".",
-  "obs": "(cena 16)",
+  "obs": "(cena 15)",
   "conferido": false
  },
  {
@@ -308,7 +292,7 @@
   "fonte": "Texto do canal",
   "links": [],
   "trecho": "",
-  "obs": "(cena 17)",
+  "obs": "(cena 16)",
   "conferido": false
  },
  {
@@ -320,7 +304,7 @@
    "https://aventurasnahistoria.com.br/noticias/reportagem/homem-elastico-alfredo-gomes-o-primeiro-negro-brasileiro-nas-olimpiadas.phtml"
   ],
   "trecho": "ALMA: \"Neto de escravizados, o atleta representava esse passado sombrio.\" AVE: \"o neto de escravizados se tornou o primeiro negro a representar o Brasil nos Jogos\".",
-  "obs": "(cena 18)",
+  "obs": "(cena 17)",
   "conferido": false
  },
  {
@@ -331,7 +315,7 @@
    "https://almapreta.com.br/?p=31881#:~:text=treinava%20%C3%A0%20noite%20no%20Esperia"
   ],
   "trecho": "ALMA: \"Alfredo Gomes, um inspetor da Companhia Telefônica, treinava à noite no Esperia, após seu expediente.\"",
-  "obs": "(cena 18)",
+  "obs": "(cena 17)",
   "conferido": false
  },
  {
@@ -342,7 +326,7 @@
    "https://almapreta.com.br/?p=31881#:~:text=chegou%20a%20correr%20com%20chuteiras%20de%20futebol"
   ],
   "trecho": "ALMA: \"Segundo registros da imprensa, Gomes chegou a correr com chuteiras de futebol rudimentares.\"",
-  "obs": "(cena 18) Também em: Short alfredo.",
+  "obs": "(cena 17) Também em: Short alfredo.",
   "conferido": false
  },
  {
@@ -354,7 +338,7 @@
    "https://www.gazetaesportiva.com/especiais/o-primeiro-campeao-da-sao-silvestre/"
   ],
   "trecho": "OLY: \"became the first black Brazilian athlete to compete at the Olympics\".",
-  "obs": "(cena 19)",
+  "obs": "(cena 18)",
   "conferido": false
  },
  {
@@ -366,7 +350,7 @@
    "https://almapreta.com.br/?p=31881"
   ],
   "trecho": "OLY: \"Gomes also had the honour of being the flag bearer for Brazil at the Opening Ceremony in Paris.\" ALMA: \"o primeiro atleta negro do país a participar dos Jogos Olímpicos\".",
-  "obs": "(cena 19)",
+  "obs": "(cena 18)",
   "conferido": false
  },
  {
@@ -378,7 +362,7 @@
    "https://almapreta.com.br/?p=31881"
   ],
   "trecho": "AVE: \"o então presidente Arthur Bernardes decidiu não custear a viagem e estadia dos atletas\". ALMA: \"O financiamento da viagem dependia de uma campanha pública de arrecadação, liderada pelo jornal O Estado de S. Paulo.\"",
-  "obs": "(cena 20)",
+  "obs": "(cena 19)",
   "conferido": false
  },
  {
@@ -389,7 +373,7 @@
    "https://almapreta.com.br/?p=31881#:~:text=Gomes%20liderou%20o%20pelot%C3%A3o%20desde%20o%20in%C3%ADcio"
   ],
   "trecho": "ALMA: \"Gomes liderou o pelotão desde o início e cruzou a linha de chegada em primeiro lugar\".",
-  "obs": "O tempo varia: 23m10 na Gazeta Esportiva, 23m19 na Alma Preta e 33m21 na Wikipédia. Por isso, a narração não diz o tempo. (cena 21)",
+  "obs": "O tempo varia: 23m10 na Gazeta Esportiva, 23m19 na Alma Preta e 33m21 na Wikipédia. Por isso, a narração não diz o tempo. (cena 20)",
   "conferido": false
  },
  {
@@ -400,7 +384,7 @@
    "https://almapreta.com.br/?p=31881#:~:text=Gomes%20disse%20que%20venceu"
   ],
   "trecho": "ALMA: \"Gomes disse que venceu “sem muito trabalho” e que “chegou descansado”\".",
-  "obs": "(cena 21)",
+  "obs": "(cena 20)",
   "conferido": false
  },
  {
@@ -411,7 +395,7 @@
    "https://almapreta.com.br/?p=31881#:~:text=Embora%20n%C3%A3o%20tenha%20conquistado%20novamente%20o%20t%C3%ADtulo"
   ],
   "trecho": "ALMA: \"Embora não tenha conquistado novamente o título, ele terminou em segundo lugar três vezes.\"",
-  "obs": "(cena 22)",
+  "obs": "(cena 21)",
   "conferido": false
  },
  {
@@ -423,7 +407,7 @@
    "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre"
   ],
   "trecho": "ALMA: \"Sua despedida foi em uma ocasião marcante: na 30ª edição da prova, quando também era comemorado o quarto centenário da cidade de São Paulo.\"",
-  "obs": "A Alma Preta diz 54 anos; a Wikipédia, 55. Ele nasceu em 16/1/1899, então em 31/12/1954 tinha 55. (cena 22)",
+  "obs": "A Alma Preta diz 54 anos; a Wikipédia, 55. Ele nasceu em 16/1/1899, então em 31/12/1954 tinha 55. (cena 21)",
   "conferido": false
  },
  {
@@ -434,7 +418,7 @@
    "https://www.gazetaesportiva.com/especiais/o-primeiro-campeao-da-sao-silvestre/#:~:text=ele%20fez%20tr%C3%AAs%20quil%C3%B4metros%20e%20sentou-se%20debaixo%20das%20%C3%A1rvores"
   ],
   "trecho": "ALF: \"Foi no clube, inclusive, que Gomes acabou falecendo, em 17 de março de 1963.\"; \"ele fez três quilômetros e sentou-se debaixo das árvores que existem até hoje\".",
-  "obs": "A Alma Preta diz 1964; a Gazeta Esportiva e o Olympedia dizem março de 1963. (cena 23)",
+  "obs": "A Alma Preta diz 1964; a Gazeta Esportiva e o Olympedia dizem março de 1963. (cena 22)",
   "conferido": false
  },
  {
@@ -445,7 +429,7 @@
    "https://www.gazetaesportiva.com/especiais/o-primeiro-campeao-da-sao-silvestre/#:~:text=partiu%20sorrindo"
   ],
   "trecho": "ALF: \"Conversando, partiu sorrindo, fazendo o que mais gostava na vida, que era correr\".",
-  "obs": "(cena 23)",
+  "obs": "(cena 22)",
   "conferido": false
  },
  {
@@ -454,7 +438,7 @@
   "fonte": "Texto do canal",
   "links": [],
   "trecho": "",
-  "obs": "(cena 24)",
+  "obs": "(cena 23)",
   "conferido": false
  },
  {
@@ -465,7 +449,7 @@
    "https://portal.amelica.org/ameli/journal/507/5075483016/#:~:text=seus%20amigos%20J%C3%BAlio%20Prestes"
   ],
   "trecho": "AME: \"seus amigos Júlio Prestes, futuro governador do estado de São Paulo\".",
-  "obs": "(cena 25)",
+  "obs": "(cena 24)",
   "conferido": false
  },
  {
@@ -476,7 +460,7 @@
    "https://portal.amelica.org/ameli/journal/507/5075483016/#:~:text=na%20elei%C3%A7%C3%A3o%20de%201930%20C%C3%A1sper%20apoiou%20Julio%20Prestes"
   ],
   "trecho": "AME: \"na eleição de 1930 Cásper apoiou Julio Prestes, candidato do partido à presidência, inclusive recebendo dinheiro de publicidade eleitoral\".",
-  "obs": "(cena 25)",
+  "obs": "(cena 24)",
   "conferido": false
  },
  {
@@ -487,7 +471,7 @@
    "https://portal.amelica.org/ameli/journal/507/5075483016/#:~:text=que%20marca%20a%20ascens%C3%A3o%20de%20Get%C3%BAlio%20Vargas%20ao%20poder"
   ],
   "trecho": "AME: \"Cásper é oposição a Revolução de 1930, que marca a ascensão de Getúlio Vargas ao poder\".",
-  "obs": "(cena 25)",
+  "obs": "(cena 24)",
   "conferido": false
  },
  {
@@ -499,7 +483,7 @@
    "https://portal.amelica.org/ameli/journal/507/5075483016/"
   ],
   "trecho": "TVG: \"Até 24 de outubro de 1930, quando a sede se tornou alvo de getulistas que invadiram e incendiaram o prédio.\" AME: \"seu jornal A Gazeta é empastelado, tendo seus equipamentos destruídos\".",
-  "obs": "(cena 26)",
+  "obs": "(cena 25)",
   "conferido": false
  },
  {
@@ -510,7 +494,7 @@
    "https://portal.amelica.org/ameli/journal/507/5075483016/#:~:text=C%C3%A1sper%20reassume%20o%20comando%20do%20jornal%20em%201931"
   ],
   "trecho": "AME: \"fazendo com que seu dono se exilasse voluntariamente na Europa. Cásper reassume o comando do jornal em 1931\".",
-  "obs": "(cena 26)",
+  "obs": "(cena 25)",
   "conferido": false
  },
  {
@@ -521,7 +505,7 @@
    "https://cpdoc.fgv.br/sites/default/files/verbetes/primeira-republica/L%C3%8DBERO,%20C%C3%A1sper.pdf"
   ],
   "trecho": "CPDOC: \"Apoiou a Revolução Constitucionalista de julho de 1932\".",
-  "obs": "(cena 27)",
+  "obs": "(cena 26)",
   "conferido": false
  },
  {
@@ -533,6 +517,30 @@
    "https://portal.amelica.org/ameli/journal/507/5075483016/"
   ],
   "trecho": "CPDOC: \"foi preso. Exilado na Europa, participou em Lisboa da recepção aos revolucionários de 1932\". AME: \"o jornalista é preso e deportado, passando por Lisboa e Paris até ser anistiado\".",
+  "obs": "(cena 26)",
+  "conferido": false
+ },
+ {
+  "frase": "O esporte continuava. Em 1932, o jornal dele trouxe de volta uma prova que tinha parado: a travessia de São Paulo a nado, pelo rio Tietê.",
+  "situacao": "Confirmado",
+  "fonte": "Artigo da revista História: Questões e Debates, UFPR (Travessia a Nado); Artigo da revista Projeto História, PUC-SP (2024)",
+  "links": [
+   "https://revistas.ufpr.br/historia/article/download/72127/41452/299444",
+   "https://revistas.pucsp.br/index.php/revph/article/download/62100/45622/222101"
+  ],
+  "trecho": "UFP: \"Em 1932 a prova foi restabelecida, então sob o patrocínio do jornal A Gazeta\". PUC: \"Essa prova, que tinha a intenção de cruzar o rio Tietê em seu percurso urbano, foi criada em 1924 e realizada até 1928\".",
+  "obs": "A Gazeta Esportiva diz que Cásper criou a travessia em 1924. Os dois artigos acadêmicos dizem que foi outro jornal. (cena 27)",
+  "conferido": false
+ },
+ {
+  "frase": "Ela durou até 1944, quando a poluição já afetava o rio.",
+  "situacao": "Confirmado",
+  "fonte": "Gazeta Esportiva, realizações de Cásper Líbero; Artigo da revista História: Questões e Debates, UFPR (Travessia a Nado)",
+  "links": [
+   "https://www.gazetaesportiva.com/especiais/realizacoes/#:~:text=A%20competi%C3%A7%C3%A3o%20foi%20realizada%20at%C3%A9%201944",
+   "https://revistas.ufpr.br/historia/article/download/72127/41452/299444"
+  ],
+  "trecho": "REA: \"A competição foi realizada até 1944, quando a poluição já começava a afetar\". UFP: \"a perdurou até 1944, quando o evento deixou de existir\".",
   "obs": "(cena 27)",
   "conferido": false
  },
@@ -590,14 +598,15 @@
   "conferido": false
  },
  {
-  "frase": "Ele recebeu uma indenização pelo ataque de 1930 e usou parte dela para construir uma sede nova, em 1939.",
+  "frase": "Ele recebeu do governo uma indenização pelos estragos no jornal. Em 1939, inaugurou uma sede nova.",
   "situacao": "Confirmado",
-  "fonte": "Artigo acadêmico sobre A Gazeta Esportiva (Amelica)",
+  "fonte": "Monografia sobre A Gazeta, ECA-USP; Artigo acadêmico sobre A Gazeta Esportiva (Amelica)",
   "links": [
-   "https://portal.amelica.org/ameli/journal/507/5075483016/#:~:text=recebeu%20ent%C3%A3o%20uma%20indeniza%C3%A7%C3%A3o%20do%20governo"
+   "https://www2.eca.usp.br/pjbr/arquivos/monografia1_i.htm#:~:text=O%20passo%20mais%20ousado%20%C3%A9%20dado%20em%201939",
+   "https://portal.amelica.org/ameli/journal/507/5075483016/"
   ],
-  "trecho": "AME: \"recebeu então uma indenização do governo pelo empastelamento do jornal em 1930, do qual parte do dinheiro foi usado para a construção da nova sede d’A Gazeta em 1939\".",
-  "obs": "(cena 31)",
+  "trecho": "ECA: \"conseguindo uma indenização pelos danos materiais de 1932\"; \"O passo mais ousado é dado em 1939, com a inauguração da nova sede\". AME: \"recebeu então uma indenização do governo pelo empastelamento do jornal em 1930\".",
+  "obs": "As fontes discordam se a indenização foi pelo ataque de 1930 ou de 1932; por isso, a narração não diz o ano. (cena 31)",
   "conferido": false
  },
  {
@@ -612,15 +621,15 @@
   "conferido": false
  },
  {
-  "frase": "Em março de 1943, ele criou a Rádio Gazeta.",
+  "frase": "Em março de 1943, uma rádio que ele tinha comprado virou a Rádio Gazeta.",
   "situacao": "Confirmado",
-  "fonte": "Gazeta Esportiva, personagens; CPDOC, Fundação Getulio Vargas",
+  "fonte": "Gazeta Esportiva, personagens; Gazeta Esportiva, legado",
   "links": [
    "https://www.gazetaesportiva.com/especiais/personagens/#:~:text=Em%2015%20de%20mar%C3%A7o%20de%201943%2C%20surgiu%20a%20R%C3%A1dio%20Gazeta",
-   "https://cpdoc.fgv.br/sites/default/files/verbetes/primeira-republica/L%C3%8DBERO,%20C%C3%A1sper.pdf"
+   "https://www.gazetaesportiva.com/especiais/legado-comunicacao/"
   ],
-  "trecho": "PER: \"Em 15 de março de 1943, surgiu a Rádio Gazeta.\" CPDOC: \"Criou também a Rádio Gazeta\".",
-  "obs": "(cena 32)",
+  "trecho": "PER: \"comprou a Rádio Educadora Paulista. Em 15 de março de 1943, surgiu a Rádio Gazeta.\"",
+  "obs": "Um artigo acadêmico fala em janeiro de 1943. (cena 32)",
   "conferido": false
  },
  {
@@ -636,18 +645,6 @@
   "conferido": false
  },
  {
-  "frase": "Ele está sepultado no Obelisco de São Paulo, o monumento da revolução de 32.",
-  "situacao": "Confirmado",
-  "fonte": "Wikipédia, Cásper Líbero; Wikipédia, Obelisco de São Paulo",
-  "links": [
-   "https://pt.wikipedia.org/wiki/C%C3%A1sper_L%C3%ADbero#:~:text=Encontra-se%20sepultado%20no%20Obelisco",
-   "https://pt.wikipedia.org/wiki/Obelisco_de_S%C3%A3o_Paulo"
-  ],
-  "trecho": "WCL: \"Encontra-se sepultado no Obelisco de São Paulo.\" OBE: \"Símbolo da Revolução Constitucionalista de 1932, o obelisco é o maior monumento da cidade\".",
-  "obs": "(cena 32)",
-  "conferido": false
- },
- {
   "frase": "Cásper não teve filhos. No testamento, deixou todos os bens para criar uma fundação.",
   "situacao": "Confirmado",
   "fonte": "Gazeta Esportiva, legado",
@@ -659,7 +656,7 @@
   "conferido": false
  },
  {
-  "frase": "Dela vieram a primeira escola de jornalismo do país e a TV Gazeta.",
+  "frase": "Dela vieram a TV Gazeta e uma escola de jornalismo considerada a primeira do país.",
   "situacao": "Confirmado",
   "fonte": "Gazeta Esportiva, personagens; Gazeta Esportiva, legado",
   "links": [
@@ -667,7 +664,7 @@
    "https://www.gazetaesportiva.com/especiais/legado-comunicacao/"
   ],
   "trecho": "PER: \"criou a primeira escola de Jornalismo do país\"; \"A Faculdade Cásper Líbero e TV Gazeta, já imaginada pelo jornalista, foram alguns dos muitos legados\".",
-  "obs": "(cena 33)",
+  "obs": "Houve um curso de jornalismo no Rio em 1935, que durou pouco; por isso, \"considerada\". (cena 33)",
   "conferido": false
  },
  {
@@ -783,6 +780,18 @@
   "conferido": false
  },
  {
+  "frase": "Ele tinha descoberto a prova por acaso, em 1973, quando fazia uma entrega e encontrou a rua fechada para a corrida.",
+  "situacao": "Confirmado",
+  "fonte": "Jornal de Brasília, com a Gazeta Esportiva, José João da Silva; Livro San Silvestre, el historial, de Luis Vinker (2025)",
+  "links": [
+   "https://jornaldebrasilia.com.br/mais-esportes/bicampeao-da-sao-silvestre-jose-joao-da-silva-relembra-a-carreira/#:~:text=quando%20foi%20barrado%20por%20um%20policial",
+   "https://cada-atletismo.com/wp-content/uploads/2025/11/san_silvestre_historial_book.pdf"
+  ],
+  "trecho": "JJB: \"José estava a caminho de uma entrega próximo à Avenida Paulista quando foi barrado por um policial\"; \"O menino nada sabia sobre a prova\". VIN: \"no pudo cruzar la Avenida Paulista: estaba vallada por el paso de la carrera\".",
+  "obs": "(cena 38)",
+  "conferido": false
+ },
+ {
   "frase": "Entre as mulheres, a primeira brasileira campeã foi Carmem de Oliveira, em 1995.",
   "situacao": "Confirmado",
   "fonte": "Gazeta Esportiva, Hall da Fama da São Silvestre; Gazeta Esportiva, Carmem de Oliveira (29/12/2025)",
@@ -808,12 +817,13 @@
  {
   "frase": "Em 1989 ela mudou para a tarde e, em 2012, para a manhã.",
   "situacao": "Confirmado",
-  "fonte": "A Tarde, São Silvestre de 2012; Agência Brasil, História Hoje (2014)",
+  "fonte": "A Tarde, São Silvestre de 2012; Agência Brasil, História Hoje (2014); Jornal de Brasília, novo horário da São Silvestre em 2012",
   "links": [
    "https://atarde.com.br/esportes/corrida-de-sao-silvestre-reune-25-mil-pessoas-487098#:~:text=as%20largadas%20ocorrem%20neste%20hor%C3%A1rio%20da%20manh%C3%A3",
-   "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2014-12/corrida-de-sao-silvestre-completa-89-anos-de-existencia"
+   "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2014-12/corrida-de-sao-silvestre-completa-89-anos-de-existencia",
+   "https://jornaldebrasilia.com.br/mais-esportes/sao-silvestre-tera-novo-percurso-e-horario-para-2012/"
   ],
-  "trecho": "ATA: \"Pela primeira vez, as largadas ocorrem neste horário da manhã depois de 64 edições em que foram feitas à noite e 23, à tarde.\" ABR: \"Em 1989 o horário foi alterado, passando às três horas da tarde para mulheres e às cinco horas da tarde para homens\".",
+  "trecho": "JBR: \"A 88ª edição da Corrida Internacional de São Silvestre acontecerá no período da manhã\". ATA: \"Pela primeira vez, as largadas ocorrem neste horário da manhã depois de 64 edições em que foram feitas à noite e 23, à tarde.\" ABR: \"Em 1989 o horário foi alterado, passando às três horas da tarde para mulheres e às cinco horas da tarde para homens\".",
   "obs": "A Wikipédia diz 2011, mas está errada: o jornal A Tarde, no dia da prova de 2012, noticiou a mudança. (cena 39)",
   "conferido": false
  },
@@ -829,14 +839,13 @@
   "conferido": false
  },
  {
-  "frase": "De 48 corredores, passou para 55 mil vagas.",
+  "frase": "Este ano, são 55 mil vagas.",
   "situacao": "Confirmado",
-  "fonte": "Wikipédia, Corrida de São Silvestre; Gazeta Esportiva, corridas inspiradas pela São Silvestre (2026)",
+  "fonte": "Gazeta Esportiva, corridas inspiradas pela São Silvestre (2026)",
   "links": [
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre#:~:text=48%20compareceram%20para%20disputar%20a%20prova",
-   "https://www.gazetaesportiva.com/?p=3869275"
+   "https://www.gazetaesportiva.com/?p=3869275#:~:text=a%20organiza%C3%A7%C3%A3o%20disponibilizou%2055%20mil%20vagas"
   ],
-  "trecho": "WSS: \"48 compareceram para disputar a prova\". INS: \"a organização disponibilizou 55 mil vagas aos participantes\".",
+  "trecho": "INS: \"a organização disponibilizou 55 mil vagas aos participantes\".",
   "obs": "(cena 40)",
   "conferido": false
  },
@@ -900,16 +909,17 @@
   "conferido": false
  },
  {
-  "frase": "Em 1924, o jornalista Cásper Líbero viu, na França, atletas correndo à noite com tochas acesas.",
+  "frase": "Em meados dos anos 20, o jornalista Cásper Líbero viu, em Paris, atletas correndo à noite com tochas acesas.",
   "situacao": "Confirmado",
-  "fonte": "Gazeta Esportiva, realizações de Cásper Líbero; Folha de Pernambuco, com a EBC (2025); Agência Brasil, História Hoje (2014)",
+  "fonte": "Artigo da revista Projeto História, PUC-SP (2024); Gazeta Esportiva, realizações de Cásper Líbero; Folha de Pernambuco, com a EBC (2025); Agência Brasil, História Hoje (2014)",
   "links": [
-   "https://www.gazetaesportiva.com/especiais/realizacoes/#:~:text=Em%201924%2C%20o%20jornalista%2C%20na%20Fran%C3%A7a",
+   "https://revistas.pucsp.br/index.php/revph/article/download/62100/45622/222101",
+   "https://www.gazetaesportiva.com/especiais/realizacoes/",
    "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/",
    "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2014-12/corrida-de-sao-silvestre-completa-89-anos-de-existencia"
   ],
-  "trecho": "REA: \"Em 1924, o jornalista, na França, assistiu a \"March Flambeaux\", uma corrida noturna, na qual os atletas carregavam tochas\". ABR: \"voltou maravilhado com uma corrida realizada à noite, em que os corredores carregavam tochas ao longo do percurso\".",
-  "obs": "(Short tochas)",
+  "trecho": "PUC: \"ao ver uma multidão de corredores passando com uma tocha na mão, imaginou uma prova nos mesmos moldes\". REA: \"uma corrida noturna, na qual os atletas carregavam tochas\". ABR: \"voltou maravilhado com uma corrida realizada à noite, em que os corredores carregavam tochas ao longo do percurso\".",
+  "obs": "O ano diverge (1924 ou 1925). Há outra versão: um veterano do jornal achava mais provável que fosse a maratona olímpica de 1924, terminada à luz de tochas (livro de Luis Vinker). (Short tochas)",
   "conferido": false
  },
  {
@@ -924,16 +934,16 @@
   "conferido": false
  },
  {
-  "frase": "A primeira foi na virada de 1925, à meia-noite, com 48 corredores.",
+  "frase": "A primeira foi em 31 de dezembro de 1925, perto da meia-noite.",
   "situacao": "Confirmado",
-  "fonte": "Gazeta Esportiva, realizações de Cásper Líbero; Wikipédia, Corrida de São Silvestre; Agência Brasil, História Hoje (2014)",
+  "fonte": "Gazeta Esportiva, realizações de Cásper Líbero; Gazeta Esportiva, 100 edições de história; Livro San Silvestre, el historial, de Luis Vinker (2025)",
   "links": [
    "https://www.gazetaesportiva.com/especiais/realizacoes/#:~:text=no%20%C3%BAltimo%20dia%20de%20dezembro%20de%201925%2C%20%C3%A0s%2024%20horas",
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre",
-   "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2014-12/corrida-de-sao-silvestre-completa-89-anos-de-existencia"
+   "https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-100-edicoes-historia/",
+   "https://cada-atletismo.com/wp-content/uploads/2025/11/san_silvestre_historial_book.pdf"
   ],
-  "trecho": "REA: \"no último dia de dezembro de 1925, às 24 horas\". ABR: \"de 60 inscritos 48 compareceram para disputar a prova\". WSS: \"de 60 inscritos, 48 compareceram para disputar a prova\".",
-  "obs": "(Short tochas)",
+  "trecho": "REA: \"no último dia de dezembro de 1925, às 24 horas\". GEH: \"com largada às 23h40 e percurso de 6.200 metros\".",
+  "obs": "O horário diverge: meia-noite ou 23h40. O número de corredores também (46 a 146), e por isso não aparece. (Short tochas)",
   "conferido": false
  },
  {
@@ -964,7 +974,7 @@
   "fonte": "Texto do canal",
   "links": [],
   "trecho": "",
-  "obs": "(Short tochas) Também em: Short alfredo. Também em: Short virada. Também em: Short jorgeben. Também em: Short mulheres. Também em: Short jejum.",
+  "obs": "(Short tochas) Também em: Short alfredo. Também em: Short virada. Também em: Short jorgeben. Também em: Short mulheres. Também em: Short entregador.",
   "conferido": false
  },
  {
@@ -973,18 +983,19 @@
   "fonte": "Texto do canal",
   "links": [],
   "trecho": "",
-  "obs": "(Short tochas) Também em: Short alfredo. Também em: Short virada. Também em: Short jorgeben. Também em: Short mulheres. Também em: Short jejum.",
+  "obs": "(Short tochas) Também em: Short alfredo. Também em: Short virada. Também em: Short jorgeben. Também em: Short mulheres. Também em: Short entregador.",
   "conferido": false
  },
  {
   "frase": "O primeiro campeão da São Silvestre era neto de pessoas escravizadas.",
   "situacao": "Confirmado",
-  "fonte": "Alma Preta, a história de Alfredo Gomes; Aventuras na História, Alfredo Gomes",
+  "fonte": "Alma Preta, a história de Alfredo Gomes; O Povo, livro sobre Alfredo Gomes (2018); Aventuras na História, Alfredo Gomes",
   "links": [
    "https://almapreta.com.br/?p=31881#:~:text=Neto%20de%20escravizados",
+   "https://www.opovo.com.br/esportes/maisesportes/2018/12/vencedor-da-primeira-sao-silvestre-alfredo-gomes-ganha-livro-sobre-su.html",
    "https://aventurasnahistoria.com.br/noticias/reportagem/homem-elastico-alfredo-gomes-o-primeiro-negro-brasileiro-nas-olimpiadas.phtml"
   ],
-  "trecho": "ALMA: \"Neto de escravizados\"; \"se tornou o primeiro vencedor da tradicional prova de atletismo brasileiro, a São Silvestre\".",
+  "trecho": "OPO: \"Neto de escravos\". ALMA: \"Neto de escravizados\"; \"se tornou o primeiro vencedor da tradicional prova de atletismo brasileiro, a São Silvestre\".",
   "obs": "(Short alfredo)",
   "conferido": false
  },
@@ -1025,12 +1036,13 @@
  {
   "frase": "Dava para largar em um ano e chegar no outro. Assim era a São Silvestre.",
   "situacao": "Confirmado",
-  "fonte": "Wikipédia, Corrida de São Silvestre; Super Rádio Tupi, 7 curiosidades da São Silvestre (2025)",
+  "fonte": "Livro San Silvestre, el historial, de Luis Vinker (2025); Wikipédia, Corrida de São Silvestre; Super Rádio Tupi, 7 curiosidades da São Silvestre (2025)",
   "links": [
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre#:~:text=j%C3%A1%20nos%20primeiros%20minutos%20do%20novo%20ano",
+   "https://cada-atletismo.com/wp-content/uploads/2025/11/san_silvestre_historial_book.pdf",
+   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre",
    "https://www.tupi.fm/?p=2247050"
   ],
-  "trecho": "TUP: \"aconteceu exatamente às 23h40, com o vencedor cruzando a linha de chegada já nos primeiros minutos do novo ano\". WSS: \"geralmente iniciando-se às 23h30\".",
+  "trecho": "VIN: \"A las 23.40 del 31 de diciembre de 1959\". TUP: \"aconteceu exatamente às 23h40, com o vencedor cruzando a linha de chegada já nos primeiros minutos do novo ano\". WSS: \"geralmente iniciando-se às 23h30\".",
   "obs": "(Short virada)",
   "conferido": false
  },
@@ -1061,11 +1073,12 @@
  {
   "frase": "E a corrida de manhã é bem recente: só começou em 2012.",
   "situacao": "Confirmado",
-  "fonte": "A Tarde, São Silvestre de 2012",
+  "fonte": "A Tarde, São Silvestre de 2012; Jornal de Brasília, novo horário da São Silvestre em 2012",
   "links": [
-   "https://atarde.com.br/esportes/corrida-de-sao-silvestre-reune-25-mil-pessoas-487098#:~:text=as%20largadas%20ocorrem%20neste%20hor%C3%A1rio%20da%20manh%C3%A3"
+   "https://atarde.com.br/esportes/corrida-de-sao-silvestre-reune-25-mil-pessoas-487098#:~:text=as%20largadas%20ocorrem%20neste%20hor%C3%A1rio%20da%20manh%C3%A3",
+   "https://jornaldebrasilia.com.br/mais-esportes/sao-silvestre-tera-novo-percurso-e-horario-para-2012/"
   ],
-  "trecho": "ATA: \"Pela primeira vez, as largadas ocorrem neste horário da manhã depois de 64 edições em que foram feitas à noite e 23, à tarde.\"",
+  "trecho": "JBR: \"A 88ª edição da Corrida Internacional de São Silvestre acontecerá no período da manhã\". ATA: \"Pela primeira vez, as largadas ocorrem neste horário da manhã depois de 64 edições em que foram feitas à noite e 23, à tarde.\"",
   "obs": "A Wikipédia diz 2011, mas A Tarde noticiou a mudança no dia da prova de 2012. (Short virada)",
   "conferido": false
  },
@@ -1165,62 +1178,74 @@
  {
   "frase": "Em 1995, ela venceu. Em 2025, as mulheres já eram 47 por cento dos inscritos.",
   "situacao": "Confirmado",
-  "fonte": "Gazeta Esportiva, Hall da Fama da São Silvestre; Gazeta Esportiva, Carmem de Oliveira (29/12/2025); Super Rádio Tupi, 7 curiosidades da São Silvestre (2025)",
+  "fonte": "Gazeta Esportiva, Hall da Fama da São Silvestre; Gazeta Esportiva, Carmem de Oliveira (29/12/2025); Brasil de Fato, mulheres na São Silvestre de 2025; Super Rádio Tupi, 7 curiosidades da São Silvestre (2025)",
   "links": [
    "https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-hall-da-fama/#:~:text=o%20percentual%20de%20inscritas%20%C3%A9%20de%2047%25",
    "https://www.gazetaesportiva.com/?p=3744622",
+   "https://www.brasildefato.com.br/2025/12/30/sao-silvestre-2025-tem-numero-recorde-de-participacao-de-mulheres/",
    "https://www.tupi.fm/?p=2247050"
   ],
-  "trecho": "TUP: \"elas representam 47% do total de inscritos\". HAL: \"foi a primeira brasileira a vencer a prova após a sua internacionalização, em 1995\". CAR: \"o percentual de inscritas é de 47% de 55 mil corredores\".",
+  "trecho": "BDF: \"47% são de atletas femininas\". TUP: \"elas representam 47% do total de inscritos\". HAL: \"foi a primeira brasileira a vencer a prova após a sua internacionalização, em 1995\". CAR: \"o percentual de inscritas é de 47% de 55 mil corredores\".",
   "obs": "(Short mulheres)",
   "conferido": false
  },
  {
-  "frase": "Por 34 anos, nenhum brasileiro venceu a São Silvestre.",
+  "frase": "Um entregador foi barrado por causa da São Silvestre. Anos depois, ele venceu a corrida.",
   "situacao": "Confirmado",
-  "fonte": "Folha de Pernambuco, com a EBC (2025); Wikipédia, Corrida de São Silvestre; Agência Brasil, História Hoje (2014)",
+  "fonte": "Jornal de Brasília, com a Gazeta Esportiva, José João da Silva; Livro San Silvestre, el historial, de Luis Vinker (2025)",
+  "links": [
+   "https://jornaldebrasilia.com.br/mais-esportes/bicampeao-da-sao-silvestre-jose-joao-da-silva-relembra-a-carreira/#:~:text=quando%20foi%20barrado%20por%20um%20policial",
+   "https://cada-atletismo.com/wp-content/uploads/2025/11/san_silvestre_historial_book.pdf"
+  ],
+  "trecho": "JJB: \"José estava a caminho de uma entrega próximo à Avenida Paulista quando foi barrado por um policial\"; \"em 80, José João da Silva se sagrou campeão da corrida mais tradicional do país\".",
+  "obs": "(Short entregador)",
+  "conferido": false
+ },
+ {
+  "frase": "Na última noite de 1973, José João da Silva levava uma entrega perto da Avenida Paulista. Um policial não deixou passar: por ali vinha a corrida.",
+  "situacao": "Confirmado",
+  "fonte": "Jornal de Brasília, com a Gazeta Esportiva, José João da Silva; Livro San Silvestre, el historial, de Luis Vinker (2025)",
+  "links": [
+   "https://jornaldebrasilia.com.br/mais-esportes/bicampeao-da-sao-silvestre-jose-joao-da-silva-relembra-a-carreira/#:~:text=Certa%20noite%2C%20a%20%C3%BAltima%20do%20ano%20de%201973",
+   "https://cada-atletismo.com/wp-content/uploads/2025/11/san_silvestre_historial_book.pdf"
+  ],
+  "trecho": "JJB: \"Certa noite, a última do ano de 1973\"; \"“Você não pode vir por aqui porque vai passar o pelotão de frente da São Silvestre”\". VIN: \"no pudo cruzar la Avenida Paulista: estaba vallada por el paso de la carrera\".",
+  "obs": "O lugar da entrega varia: o livro de Luis Vinker fala em um hospital. Por isso, não aparece na narração. (Short entregador)",
+  "conferido": false
+ },
+ {
+  "frase": "Ele não sabia nada sobre a prova. Ficou apaixonado e começou a correr.",
+  "situacao": "Confirmado",
+  "fonte": "Jornal de Brasília, com a Gazeta Esportiva, José João da Silva",
+  "links": [
+   "https://jornaldebrasilia.com.br/mais-esportes/bicampeao-da-sao-silvestre-jose-joao-da-silva-relembra-a-carreira/#:~:text=O%20menino%20nada%20sabia%20sobre%20a%20prova"
+  ],
+  "trecho": "JJB: \"O menino nada sabia sobre a prova\"; \"Eu queria correr, fiquei apaixonado\".",
+  "obs": "(Short entregador)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 1980, ele venceu. Fazia 34 anos que nenhum brasileiro ganhava a São Silvestre.",
+  "situacao": "Confirmado",
+  "fonte": "Folha de Pernambuco, com a EBC (2025); Agência Brasil, História Hoje (2014); Livro San Silvestre, el historial, de Luis Vinker (2025)",
   "links": [
    "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/#:~:text=um%20per%C3%ADodo%20de%2034%20anos%20sem%20vit%C3%B3rias%20de%20atletas%20brasileiros",
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre",
-   "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2014-12/corrida-de-sao-silvestre-completa-89-anos-de-existencia"
+   "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2014-12/corrida-de-sao-silvestre-completa-89-anos-de-existencia",
+   "https://cada-atletismo.com/wp-content/uploads/2025/11/san_silvestre_historial_book.pdf"
   ],
-  "trecho": "ABR: \"um período de 34 anos no qual nenhum brasileiro venceria a prova\". FPE: \"um período de 34 anos sem vitórias de atletas brasileiros, o que só foi superado em 1980\".",
-  "obs": "(Short jejum)",
+  "trecho": "FPE: \"um período de 34 anos sem vitórias de atletas brasileiros, o que só foi superado em 1980\". ABR: \"um período de 34 anos no qual nenhum brasileiro venceria a prova\".",
+  "obs": "(Short entregador)",
   "conferido": false
  },
  {
-  "frase": "No começo, só corria quem morava no Brasil. Depois da guerra, a prova se abriu para o mundo, e vieram craques como o tcheco Emil Zátopek, campeão em 1953.",
-  "situacao": "Confirmado",
-  "fonte": "Wikipédia, Corrida de São Silvestre; Folha de Pernambuco, com a EBC (2025)",
-  "links": [
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre#:~:text=o%20tcheco%20Emil%20Zatopek%2C%20campe%C3%A3o%20em%201953",
-   "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/"
-  ],
-  "trecho": "WSS: \"nos anos seguintes a inscrição foi permitida a estrangeiros morando no Brasil\"; \"o tcheco Emil Zatopek, campeão em 1953\".",
-  "obs": "Houve também o italiano Heitor Blasi, radicado em São Paulo, que venceu em 1927 e 1929 (WSS). (Short jejum)",
-  "conferido": false
- },
- {
-  "frase": "Até que, em 1980, apareceu José João da Silva, um pernambucano que trabalhou na roça quando criança.",
-  "situacao": "Confirmado",
-  "fonte": "Folha de Pernambuco, com a EBC (2025); Wikipédia, Corrida de São Silvestre",
-  "links": [
-   "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/#:~:text=ainda%20crian%C3%A7a%2C%20nas%20ro%C3%A7as%20de%20Pernambuco",
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre"
-  ],
-  "trecho": "FPE: \"que começou a trabalhar muito cedo, ainda criança, nas roças de Pernambuco\"; \"com a vitória do pernambucano José João da Silva\". WSS: \"o garçom pernambucano José João da Silva venceu a edição de 1980\".",
-  "obs": "(Short jejum)",
-  "conferido": false
- },
- {
-  "frase": "Ele lembra assim: parou o país, foi como uma Copa do Mundo. O povo queria invadir e foi contido pela polícia.",
+  "frase": "Nas palavras dele, parou o país. Foi como uma Copa do Mundo.",
   "situacao": "Confirmado",
   "fonte": "Folha de Pernambuco, com a EBC (2025)",
   "links": [
    "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/#:~:text=Parou%20o%20pa%C3%ADs.%20Foi%20como%20uma%20Copa%20do%20Mundo"
   ],
-  "trecho": "FPE: \"Parou o país. Foi como uma Copa do Mundo. O povo queria invadir e foi contido pela polícia.\"",
-  "obs": "(Short jejum)",
+  "trecho": "FPE: \"Parou o país. Foi como uma Copa do Mundo.\"",
+  "obs": "(Short entregador)",
   "conferido": false
  }
 ]

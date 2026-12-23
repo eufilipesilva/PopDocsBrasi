@@ -39,7 +39,7 @@
   "bg": "casper",
   "cap": "Cásper Líbero, nascido em Bragança Paulista",
   "date": "",
-  "n": "Cásper nasceu em Bragança Paulista, no interior de São Paulo, em dois de março de 1889. O pai, Honório Líbero, foi um dos fundadores do Partido Republicano Paulista."
+  "n": "Cásper nasceu em Bragança Paulista, no interior de São Paulo, em dois de março de 1889. O pai, Honório Líbero, era médico e político."
  },
  {
   "t": "timeline",
@@ -93,15 +93,6 @@
   "n": "Cásper trouxe máquinas da Alemanha e transformou A Gazeta em um dos maiores jornais da época. E apostou no que quase ninguém tratava como notícia importante: o esporte."
  },
  {
-  "t": "fact",
-  "kicker": "1924",
-  "big": "A TRAVESSIA DO TIETÊ",
-  "sub": "Cinco quilômetros e meio a nado, até a Ponte Grande",
-  "src": "Gazeta Esportiva",
-  "bg": "paulista_1928",
-  "n": "Antes da corrida, ele já tinha criado outra prova: uma travessia a nado pelo rio Tietê. A prova durou até 1944, quando a poluição já afetava o rio."
- },
- {
   "t": "chapter",
   "num": "02",
   "name": "De onde veio a ideia da corrida?",
@@ -112,17 +103,17 @@
   "t": "photo",
   "bg": "jo_estadio",
   "cap": "Abertura da Olimpíada de Paris",
-  "date": "5 de julho de 1924",
-  "n": "Em 1924, ano da Olimpíada de Paris, Cásper estava na França. Lá, ele assistiu a uma corrida noturna em que os atletas levavam tochas acesas."
+  "date": "1924",
+  "n": "Em meados dos anos 20, Cásper estava em Paris. Lá, ele viu uma corrida noturna em que os atletas levavam tochas acesas."
  },
  {
   "t": "fact",
   "kicker": "A PRIMEIRA",
   "big": "31/12/1925",
-  "sub": "À meia-noite, pela rua, em São Paulo",
+  "sub": "Na virada do ano, pelas ruas de São Paulo",
   "src": "Gazeta Esportiva · Alma Preta",
   "bg": "paulista_1920",
-  "n": "No ano seguinte, ele fez a versão paulistana: uma corrida à meia-noite do dia 31 de dezembro."
+  "n": "Em 31 de dezembro de 1925, ele fez a versão paulistana: uma corrida na virada do ano."
  },
  {
   "t": "fact",
@@ -138,25 +129,21 @@
   "kicker": "A PRIMEIRA CORRIDA",
   "rows": [
    [
-    "Inscritos",
-    "60"
+    "Saída",
+    "Avenida Paulista"
    ],
    [
-    "Na largada",
-    "48"
-   ],
-   [
-    "Classificados",
-    "37"
+    "Chegada",
+    "Ponte Grande"
    ],
    [
     "Distância",
     "6,2 km"
    ]
   ],
-  "src": "Wikipédia · Gazeta Esportiva",
+  "src": "Alma Preta · Gazeta Esportiva",
   "bg": "paulista_1928",
-  "n": "Eram sessenta inscritos. Apareceram quarenta e oito. E a regra era dura: só valia quem chegasse até três minutos depois do vencedor. O percurso saía da Avenida Paulista e ia até a Ponte Grande."
+  "n": "O número de corredores varia conforme a fonte: de 46 a 146 inscritos. E só entrava na classificação quem chegasse poucos minutos depois do vencedor. O percurso saía da Avenida Paulista e ia até a Ponte Grande."
  },
  {
   "t": "fact",
@@ -258,6 +245,15 @@
  },
  {
   "t": "fact",
+  "kicker": "1932 A 1944",
+  "big": "A TRAVESSIA DO TIETÊ",
+  "sub": "A Gazeta traz de volta a prova de natação que tinha parado em 1928",
+  "src": "Artigos acadêmicos, UFPR e PUC-SP",
+  "bg": "paulista_1928",
+  "n": "O esporte continuava. Em 1932, o jornal dele trouxe de volta uma prova que tinha parado: a travessia de São Paulo a nado, pelo rio Tietê. Ela durou até 1944, quando a poluição já afetava o rio."
+ },
+ {
+  "t": "fact",
   "kicker": "1933",
   "big": "9 DE JULHO",
   "sub": "Prova ciclística em homenagem à revolução de 32",
@@ -293,17 +289,17 @@
   "t": "fact",
   "kicker": "1939",
   "big": "O PALÁCIO DA IMPRENSA",
-  "sub": "A sede nova, feita em parte com a indenização pelo ataque de 1930",
-  "src": "Artigo acadêmico, com base em Stycer (2008) · Wikipédia",
+  "sub": "A sede nova de A Gazeta",
+  "src": "Monografia da ECA-USP · Wikipédia",
   "bg": "paulista_1928",
-  "n": "Ele recebeu uma indenização pelo ataque de 1930 e usou parte dela para construir uma sede nova, em 1939. Era o Palácio da Imprensa. A rua hoje se chama Avenida Cásper Líbero."
+  "n": "Ele recebeu do governo uma indenização pelos estragos no jornal. Em 1939, inaugurou uma sede nova. Era o Palácio da Imprensa. A rua hoje se chama Avenida Cásper Líbero."
  },
  {
   "t": "photo",
-  "bg": "obelisco",
-  "cap": "Obelisco de São Paulo, no Ibirapuera",
-  "date": "2014",
-  "n": "Em março de 1943, ele criou a Rádio Gazeta. Cinco meses depois, um acidente de avião no Rio de Janeiro tirou a vida dele, aos 54 anos. Ele está sepultado no Obelisco de São Paulo, o monumento da revolução de 32."
+  "bg": "casper",
+  "cap": "Cásper Líbero (1889-1943)",
+  "date": "",
+  "n": "Em março de 1943, uma rádio que ele tinha comprado virou a Rádio Gazeta. Cinco meses depois, um acidente de avião no Rio de Janeiro tirou a vida dele, aos 54 anos."
  },
  {
   "t": "fact",
@@ -312,7 +308,7 @@
   "sub": "Criada em 10 de agosto de 1944, com o nome dele",
   "src": "Gazeta Esportiva · Wikipédia",
   "bg": "gazeta_predio",
-  "n": "Cásper não teve filhos. No testamento, deixou todos os bens para criar uma fundação. Dela vieram a primeira escola de jornalismo do país e a TV Gazeta. E é ela que organiza a São Silvestre até hoje."
+  "n": "Cásper não teve filhos. No testamento, deixou todos os bens para criar uma fundação. Dela vieram a TV Gazeta e uma escola de jornalismo considerada a primeira do país. E é ela que organiza a São Silvestre até hoje."
  },
  {
   "t": "chapter",
@@ -352,7 +348,7 @@
   "who": "José João da Silva, campeão em 1980",
   "src": "Caminhos da Reportagem, EBC, via Folha de Pernambuco",
   "bg": "ss_multidao",
-  "n": "Os brasileiros passaram 34 anos sem vencer. Quem quebrou o jejum, em 1980, foi o pernambucano José João da Silva. Entre as mulheres, a primeira brasileira campeã foi Carmem de Oliveira, em 1995."
+  "n": "Os brasileiros passaram 34 anos sem vencer. Quem quebrou o jejum, em 1980, foi o pernambucano José João da Silva. Ele tinha descoberto a prova por acaso, em 1973, quando fazia uma entrega e encontrou a rua fechada para a corrida. Entre as mulheres, a primeira brasileira campeã foi Carmem de Oliveira, em 1995."
  },
  {
   "t": "timeline",
@@ -382,11 +378,11 @@
  {
   "t": "fact",
   "kicker": "DE 1925 A 2026",
-  "big": "48 → 55 MIL",
-  "sub": "Corredores na primeira edição e vagas na 101ª",
-  "src": "Wikipédia · Gazeta Esportiva, 2026",
+  "big": "55 MIL VAGAS",
+  "sub": "Na 101ª edição, em 31 de dezembro de 2026",
+  "src": "Gazeta Esportiva, 2026",
   "bg": "ss_largada",
-  "n": "Em mais de cem anos, ela só não aconteceu em 2020, na pandemia. De 48 corredores, passou para 55 mil vagas."
+  "n": "Em mais de cem anos, ela só não aconteceu em 2020, na pandemia. Este ano, são 55 mil vagas."
  },
  {
   "t": "photo",

@@ -41,7 +41,7 @@
    },
    {
     "cena": 1,
-    "n": "Em 1924, o jornalista Cásper Líbero viu, na França, atletas correndo à noite com tochas acesas. Ele quis fazer igual em São Paulo.",
+    "n": "Em meados dos anos 20, o jornalista Cásper Líbero viu, em Paris, atletas correndo à noite com tochas acesas. Ele quis fazer igual em São Paulo.",
     "pre": 0.1,
     "post": 0.2,
     "fotos": [
@@ -53,9 +53,9 @@
       ]
      },
      {
-      "tipo": "data",
-      "kicker": "PARIS",
-      "big": "1924",
+      "tipo": "fato",
+      "kicker": "ANOS 1920",
+      "big": "PARIS",
       "sub": "Uma corrida noturna com tochas",
       "fundo": "jo_desfile",
       "src": ""
@@ -67,15 +67,15 @@
    },
    {
     "cena": 1,
-    "n": "A primeira foi na virada de 1925, à meia-noite, com 48 corredores. E o nome? É o santo do dia 31 de dezembro.",
+    "n": "A primeira foi em 31 de dezembro de 1925, perto da meia-noite. E o nome? É o santo do dia 31 de dezembro.",
     "pre": 0.1,
     "post": 0.2,
     "fotos": [
      {
       "tipo": "data",
-      "kicker": "MEIA-NOITE",
+      "kicker": "PERTO DA MEIA-NOITE",
       "big": "31/12/1925",
-      "sub": "48 corredores, 6,2 quilômetros",
+      "sub": "A primeira tinha 6,2 quilômetros",
       "fundo": "paulista_1928",
       "src": ""
      },
@@ -645,24 +645,25 @@
   ]
  },
  {
-  "nome": "jejum",
+  "nome": "entregador",
   "capa": {
    "foto": "ss_multidao",
    "foco": [
     0.5,
     0.5
    ],
-   "titulo": "34 ANOS|SEM VENCER",
-   "faixa": "até aparecer José João",
-   "tam": 165
+   "titulo": "O ENTREGADOR|CAMPEÃO",
+   "faixa": "barrado em 1973, campeão em 1980",
+   "tam": 150
   },
   "titulo": "SÃO SILVESTRE",
   "nota": "",
   "destaques": [
-   "34",
-   "jejum",
-   "copa",
-   "pernambucano"
+   "entregador",
+   "barrado",
+   "1973",
+   "1980",
+   "34"
   ],
   "gigantes": [
    "34"
@@ -670,57 +671,49 @@
   "cenas": [
    {
     "cena": 1,
-    "n": "Por 34 anos, nenhum brasileiro venceu a São Silvestre.",
+    "n": "Um entregador foi barrado por causa da São Silvestre. Anos depois, ele venceu a corrida.",
     "pre": 0.05,
     "post": 0.2,
     "fotos": [
      {
+      "foto": "paulista_noite",
+      "leg": "FOTO DE 2016"
+     },
+     {
       "foto": "ss_multidao",
       "leg": "FOTO DE 2010"
-     },
-     {
-      "foto": "ss_largada",
-      "leg": "FOTO DE 2011"
      }
     ]
    },
    {
     "cena": 1,
-    "n": "No começo, só corria quem morava no Brasil. Depois da guerra, a prova se abriu para o mundo, e vieram craques como o tcheco Emil Zátopek, campeão em 1953.",
-    "pre": 0.1,
-    "post": 0.2,
-    "fotos": [
-     {
-      "foto": "paulista_1928",
-      "leg": "FOTO DE 1928"
-     },
-     {
-      "tipo": "data",
-      "kicker": "EMIL ZÁTOPEK",
-      "big": "1953",
-      "sub": "A Locomotiva Humana",
-      "fundo": "zatopek",
-      "src": ""
-     },
-     {
-      "foto": "zatopek",
-      "leg": "FOTO DE 1952"
-     }
-    ]
-   },
-   {
-    "cena": 1,
-    "n": "Até que, em 1980, apareceu José João da Silva, um pernambucano que trabalhou na roça quando criança.",
+    "n": "Na última noite de 1973, José João da Silva levava uma entrega perto da Avenida Paulista. Um policial não deixou passar: por ali vinha a corrida.",
     "pre": 0.1,
     "post": 0.2,
     "fotos": [
      {
       "tipo": "data",
-      "kicker": "JOSÉ JOÃO DA SILVA",
-      "big": "1980",
-      "sub": "O fim do jejum",
+      "kicker": "RUA FECHADA",
+      "big": "31/12/1973",
+      "sub": "Ia passar a São Silvestre",
       "fundo": "ss_noite",
       "src": ""
+     },
+     {
+      "foto": "ss_pelotao",
+      "leg": "FOTO DE 2010"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Ele não sabia nada sobre a prova. Ficou apaixonado e começou a correr.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "ss_dupla",
+      "leg": "FOTO DE 2010"
      },
      {
       "foto": "ss_paulista",
@@ -730,19 +723,23 @@
    },
    {
     "cena": 1,
-    "n": "Ele lembra assim: parou o país, foi como uma Copa do Mundo. O povo queria invadir e foi contido pela polícia.",
+    "n": "Em 1980, ele venceu. Fazia 34 anos que nenhum brasileiro ganhava a São Silvestre. Nas palavras dele, parou o país. Foi como uma Copa do Mundo.",
     "pre": 0.1,
     "post": 0.2,
     "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "O FIM DO JEJUM",
+      "big": "1980",
+      "sub": "34 anos sem vitória brasileira",
+      "fundo": "ss_mar",
+      "src": ""
+     },
      {
       "tipo": "citacao",
       "q": "Parou o país. Foi como uma Copa do Mundo.",
       "who": "JOSÉ JOÃO DA SILVA",
       "fundo": "ss_multidao"
-     },
-     {
-      "foto": "ss_largada",
-      "leg": "FOTO DE 2011"
      }
     ]
    },
