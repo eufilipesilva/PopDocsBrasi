@@ -31,12 +31,15 @@
  ],
  "music_volume": 0.2,
  "thumb": {
-  "photo": "casper",
+  "photo": "ss_mar",
+  "cheia": true,
   "face_x": 0.5,
+  "pos": "center 38%",
   "title": "A CORRIDA DA MEIA-NOITE",
-  "band": "Ele criou a São Silvestre",
-  "size": 138,
-  "kick": "O DOSSIÊ COMPLETO",
+  "band": "Cásper Líbero, o jornalista que criou a São Silvestre",
+  "size": 172,
+  "band_size": 45,
+  "kick": "",
   "stamp": ""
  },
  "cores": {
@@ -70,21 +73,21 @@
  ],
  "thumbs": [
   {
+   "photo": "casper",
+   "face_x": 0.5,
+   "title": "A CORRIDA DA MEIA-NOITE",
+   "band": "Ele criou a São Silvestre",
+   "size": 138,
+   "kick": "O DOSSIÊ COMPLETO",
+   "stamp": "",
+   "nome": "retrato"
+  },
+  {
    "nome": "jornal",
    "photo": "casper",
    "face_x": 0.5,
    "title": "QUEIMARAM O JORNAL DELE",
    "band": "o criador da São Silvestre",
-   "size": 118,
-   "kick": "DOSSIÊ · CÁSPER LÍBERO",
-   "stamp": ""
-  },
-  {
-   "nome": "corrida",
-   "photo": "ss_multidao",
-   "face_x": 0.5,
-   "title": "QUEM CRIOU ESTA CORRIDA?",
-   "band": "a história da São Silvestre",
    "size": 118,
    "kick": "DOSSIÊ · CÁSPER LÍBERO",
    "stamp": ""

@@ -341,7 +341,8 @@ class Video:
         if self.hashes.get(os.path.basename(out)) == k and os.path.exists(out): return
         im = still(src, float(T.get('t', 1.0))); h, w = im.shape[:2]
         cx = float(T.get('face_x', 0.5)); cw = int(min(w, h * 0.62 * 0.95)); x0 = int(max(0, min(w - cw, cx * w - cw / 2)))
-        cv2.imwrite(self.w('thumb_face.png'), treat(im[0:int(h * 0.95), x0:x0 + cw], self.cores(), clahe=2.0, modo=self.fotos.get(T['photo'], {}).get('modo')))
+        rec = im if T.get('cheia') else im[0:int(h * 0.95), x0:x0 + cw]   # cheia: the photo fills the whole cover, text over it
+        cv2.imwrite(self.w('thumb_face.png'), treat(rec, self.cores(), clahe=2.0, modo=self.fotos.get(T['photo'], {}).get('modo')))
         T['photo'] = 'thumb_face.png'; T['cores'] = self.cores(); shutil.copy(f'{HERE}/templates/thumb.html', self.w('thumb.html'))
         js = ("const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1280,height:720}});"
               "await p.goto(require('url').pathToFileURL(require('path').join(process.cwd(),'thumb.html')).href);await p.evaluate(T=>window.setT(T)," + json.dumps(T, ensure_ascii=False) + ");"
