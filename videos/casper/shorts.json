@@ -61,7 +61,11 @@
       "src": ""
      },
      {
-      "foto": "paulista_1920"
+      "foto": "paulista_1920",
+      "foco": [
+       0.82,
+       0.5
+      ]
      }
     ]
    },
@@ -162,7 +166,11 @@
     "post": 0.2,
     "fotos": [
      {
-      "foto": "paulista_1920"
+      "foto": "paulista_1920",
+      "foco": [
+       0.82,
+       0.5
+      ]
      },
      {
       "foto": "ss_multidao",
@@ -185,7 +193,11 @@
       "src": ""
      },
      {
-      "foto": "paulista_1920"
+      "foto": "paulista_1920",
+      "foco": [
+       0.82,
+       0.5
+      ]
      }
     ]
    },
@@ -433,6 +445,10 @@
      },
      {
       "foto": "ss_dupla",
+      "foco": [
+       0.7,
+       0.5
+      ],
       "leg": "FOTO DE 2010"
      }
     ]
@@ -713,6 +729,10 @@
     "fotos": [
      {
       "foto": "ss_dupla",
+      "foco": [
+       0.7,
+       0.5
+      ],
       "leg": "FOTO DE 2010"
      },
      {

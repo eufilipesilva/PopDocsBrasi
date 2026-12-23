@@ -231,6 +231,7 @@ def html_arte(a, E):
                  f'<div style="{mono};font-size:30px;letter-spacing:3px;margin-top:46px;opacity:.9">{e("who")}</div>')
     else:
         tam = 230 if a.get('tipo') == 'data' else 170
+        tam = min(tam, int(888 / (.53 * max(map(len, a.get('big', '').split()), default=1))))   # a palavra mais longa cabe na largura (31/12/1925 saía cortado)
         corpo = (f'<div style="{mono};font-size:34px;letter-spacing:6px;opacity:.9">{e("kicker")}</div>'
                  f'<div style="font-weight:700;font-size:{tam}px;line-height:1;color:{AMARELO};margin-top:22px">{e("big")}</div>'
                  f'<div style="width:140px;height:8px;background:{AMARELO};margin:38px 0"></div>'

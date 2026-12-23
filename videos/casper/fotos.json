@@ -78,7 +78,8 @@
   "foco": [
    0.5,
    0.35
-  ]
+  ],
+  "enquadrar": "inteira"
  },
  "paulista_1920": {
   "cap": "Avenida Paulista e Belvedere Trianon, anos 1920",
@@ -99,7 +100,11 @@
   "credit": "Foto: autor desconhecido / Wikimedia Commons · domínio público",
   "license": "domínio público",
   "source": "https://commons.wikimedia.org/wiki/File:Emil-Zatopek-1952-5000m.jpg",
-  "file": "File:Emil-Zatopek-1952-5000m.jpg"
+  "file": "File:Emil-Zatopek-1952-5000m.jpg",
+  "foco": [
+   0.55,
+   0.12
+  ]
  },
  "rev32": {
   "cap": "Soldados paulistas em Amparo, 1932",
