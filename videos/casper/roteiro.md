@@ -1,6 +1,6 @@
 # Roteiro: A Corrida da Meia-Noite: Cásper Líbero, o jornalista que criou a São Silvestre
 
-Longo: 43 cenas, 5941 caracteres, cerca de 7 minutos. Shorts: 6, 2520 caracteres de voz nova.
+Longo: 43 cenas, 5941 caracteres, cerca de 7 minutos. Shorts: 6, 2546 caracteres de voz nova.
 
 **1.** Todo dia 31 de dezembro, milhares de pessoas correm quinze quilômetros pelas ruas de São Paulo. A chegada é na frente de um prédio com o nome do homem que inventou tudo isso.  
 **2.** Era um jornalista que viu uma corrida à noite, em Paris, com os atletas levando tochas acesas. Queimaram o jornal dele. Ele foi preso, foi para o exílio, e a corrida que criou passou dos cem anos.  
@@ -96,7 +96,7 @@ Títulos: Jorge Ben tentou correr a São Silvestre / 700 atletas, 250 vagas e Jo
 
 Jorge Ben tentou correr a São Silvestre. E ficou de fora.  
 Naquele tempo, não bastava se inscrever. Quem não era convidado precisava passar por uma seletiva.  
-Em dezembro de 1968, foram 700 atletas para 250 vagas. O cantor estava lá, e não conseguiu.  
+Conta a Gazeta Esportiva: em dezembro de 1968, foram 700 atletas para 250 vagas. O cantor estava lá, e não conseguiu.  
 O percurso tinha oito quilômetros e setecentos metros. E, no dia 31, quem venceu foi o belga Gaston Roelants, pela quarta vez.  
 Quer saber o resto da história? O dossiê completo de Cásper Líbero e da São Silvestre está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.  
 
