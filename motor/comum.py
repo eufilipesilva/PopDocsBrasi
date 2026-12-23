@@ -47,7 +47,10 @@ def work_dir(slug):
     Com POPDOCS_WORK=F:/popdocs-work/<ep> (como no LEIA-ME), o episodio usa essa pasta e cada Short dele a pasta
     vizinha F:/popdocs-work/<ep>-<nome>: antes os Shorts usavam a mesma pasta do episodio e estragavam o cache dele.
     Com POPDOCS_WORK=F:/popdocs-work (sem o episodio), cada video ganha a sua subpasta."""
-    w = os.environ.get('POPDOCS_WORK')
+    w = os.environ.get('POPDOCS_WORK'); f = os.path.expanduser('~/.popdocs/pasta-de-trabalho.txt')   # sem a variavel, vale a pasta escrita nesse arquivo (o disco C: do PC enche)
+    if not w and os.path.exists(f):
+        w = open(f, encoding='utf-8').read().strip()
+        if not os.path.isdir(os.path.dirname(w)): w = None   # disco externo ausente
     if not w: return os.path.join(tempfile.gettempdir(), 'popdocs-work', slug)
     w = os.path.normpath(w); b = os.path.basename(w)
     if b == slug: return w
