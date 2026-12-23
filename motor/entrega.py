@@ -42,7 +42,7 @@ def textos(E, M=None):
     for sh in sorted(M.S, key=lambda s: M.ORDEM.index(s['nome'])) if hasattr(M, 'ORDEM') else M.S:
         cr = dict.fromkeys(f'{autor(F[k])} ({F[k]["license"]})' for k in fotos_do_short(J[sh['nome']]))
         shorts.append(dict(nome=sh['nome'], pasta=sh.get('pasta') or sh['nome'].capitalize(), titulos=[t + ' #shorts' for t in sh['yt']], tags=junta(Y['tags'], sh.get('tags'), 'shorts'), descricao='\n'.join([sh['desc'], '',
-            f'O dossiê completo, "{Y["titulo"].split(":")[0]}", está no canal: {M.LINK or SEM_LINK}', 'Fontes no comentário fixado do vídeo completo.', f'{voz} Música: {mus[0]}. Fotos{via}: {"; ".join(cr)}.', '', Y['hashtags_shorts']])))
+            f'O dossiê completo, "{Y["titulo"].split(":")[0]}", está no canal @PopDocsBrasil: {M.LINK or SEM_LINK}', 'Fontes no comentário fixado do vídeo completo.', f'{voz} Música: {mus[0]}. Fotos{via}: {"; ".join(cr)}.', '', Y['hashtags_shorts']])))
     return dict(longo=dict(titulo=Y['titulo'], descricao=desc, comentario=com, tags=junta(Y['tags'], Y.get('tags_longo'))), shorts=shorts)
 
 
@@ -88,7 +88,7 @@ def entrega(E, destino=None):
     txt('LEIA PRIMEIRO.txt', '\n'.join(['COMO PUBLICAR', '', *(['ANTES DE TUDO, CONFIRA DE NOVO:', *[f'- {x}' for x in M.RECONFERIR], ''] if M.RECONFERIR else []),
         '1. Suba o vídeo longo (pasta 1). Em "Uso de IA", marque NÃO.', '2. Depois de publicado, cole o texto "6 comentario fixado" num comentário e fixe.',
         *([] if M.LINK else [f'3. Copie o link do vídeo longo e cole na descrição de cada Short, no lugar de {SEM_LINK}.']),
-        '4. Poste um Short por dia, na ordem das pastas. Em "Vídeo relacionado", escolha o vídeo longo.', '5. Capa do Short: no YouTube Studio pelo computador, em Conteúdo > Shorts > Miniatura. O vídeo já abre com ela.']))
+        '4. Poste um Short por dia, na ordem das pastas. Se o canal já tiver o campo "Vídeo relacionado", escolha o vídeo longo.', '5. Capa do Short: no YouTube Studio pelo computador, em Conteúdo > Shorts > Miniatura. O vídeo já abre com ela.']))
     velha = D + '.velha'; shutil.rmtree(velha, ignore_errors=True)
     try:   # troca de uma vez: se um arquivo está aberto (um envio para o YouTube, por exemplo), a pasta atual fica intacta
         if os.path.isdir(D): os.rename(D, velha)
