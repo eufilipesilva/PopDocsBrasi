@@ -1,0 +1,171 @@
+[
+ {
+  "frase": "Ele perdeu o próprio sobrenome para o irmão.",
+  "situacao": "Interpretação",
+  "fonte": "Science History Institute (2017); Kellogg v. Kellogg Toasted Corn Flake Co., 1920 (CourtListener)",
+  "links": [
+   "https://www.sciencehistory.org/stories/magazine/a-recipe-for-good-health/#:~:text=Sugar%20repulsed%20John%20Harvey",
+   "https://www.courtlistener.com/opinion/7997233/kellogg-v-kellogg-toasted-corn-flake-co/"
+  ],
+  "trecho": "Conclusão do roteiro a partir das cenas 3, 42 e 59.",
+  "obs": "Mesma ideia da cena 51 do episódio (Interpretação): ele não perdeu o nome civil, perdeu o nome Kellogg como marca de alimentos.",
+  "conferido": false
+ },
+ {
+  "frase": "E a Justiça escreveu: o nome virou marca não pelo doutor Kellogg, mas apesar dele.",
+  "situacao": "Confirmado",
+  "fonte": "Kellogg v. Kellogg Toasted Corn Flake Co., 1920 (CourtListener); Kellogg v. Kellogg Toasted Corn Flake Co., 1920 (CourtListener); Markel na NPR Fresh Air (transcrição WFAE)",
+  "links": [
+   "https://www.courtlistener.com/opinion/7997233/kellogg-v-kellogg-toasted-corn-flake-co/#:~:text=in%20spite%20of%20him",
+   "https://www.courtlistener.com/opinion/7997233/kellogg-v-kellogg-toasted-corn-flake-co/#:~:text=millions%20of%20dollars",
+   "https://www.wfae.org/2018-07-06/how-the-battling-kellogg-brothers-revolutionized-american-breakfast#:~:text=tiny%20writing"
+  ],
+  "trecho": "Texto da 1ª instância, reproduzido na decisão: \"the name Kellogg was commercialized not by Dr. Kellogg, but in spite of him\"; \"had already spent millions of dollars in a consistent and persistent effort to commercialize the name\". NPR (Markel): \"he could only put his name in tiny writing on the bottom of the box\".",
+  "obs": "Frase da sentença de 1ª instância, reproduzida na decisão da Suprema Corte de Michigan. Tradução livre de \"commercialized not by Dr. Kellogg, but in spite of him\".",
+  "conferido": false
+ },
+ {
+  "frase": "John Harvey Kellogg, médico de terno branco, receitava enemas em série.",
+  "situacao": "Confirmado",
+  "fonte": "Markel, coluna na PBS (2017); Markel, coluna na PBS (2017); Mütter Museum, light therapy; History.com (2019), não reaberta: bloqueada no Brasil; Science History Institute (2017)",
+  "links": [
+   "https://www.pbs.org/newshour/health/dr-kelloggs-world-renowned-health-spa-made-wellness-titan#:~:text=dressed%20entirely%20in%20white",
+   "https://www.pbs.org/newshour/health/dr-kelloggs-world-renowned-health-spa-made-wellness-titan#:~:text=enema%20machines",
+   "https://muttermuseum.org/stories/posts/light-therapy/#:~:text=electric%20light%20bath",
+   "https://www.history.com/news/dr-john-kellogg-cereal-wellness-wacky-sanitarium-treatments",
+   "https://www.sciencehistory.org/stories/magazine/a-recipe-for-good-health/#:~:text=Sugar%20repulsed%20John%20Harvey"
+  ],
+  "trecho": "PBS (Markel): \"dressed entirely in white\"; \"enema machines\". Mütter: \"electric light bath\". History.com (trecho visto no Google): \"a plain wooden chair that shook up to 60 times a second\". Science History: \"Sugar repulsed John Harvey\".",
+  "obs": "Frase já gravada no Short escrito.",
+  "conferido": false
+ },
+ {
+  "frase": "E condenava o açúcar.",
+  "situacao": "Confirmado",
+  "fonte": "Markel, coluna na PBS (2017); Markel, coluna na PBS (2017); Mütter Museum, light therapy; History.com (2019), não reaberta: bloqueada no Brasil; Science History Institute (2017)",
+  "links": [
+   "https://www.pbs.org/newshour/health/dr-kelloggs-world-renowned-health-spa-made-wellness-titan#:~:text=dressed%20entirely%20in%20white",
+   "https://www.pbs.org/newshour/health/dr-kelloggs-world-renowned-health-spa-made-wellness-titan#:~:text=enema%20machines",
+   "https://muttermuseum.org/stories/posts/light-therapy/#:~:text=electric%20light%20bath",
+   "https://www.history.com/news/dr-john-kellogg-cereal-wellness-wacky-sanitarium-treatments",
+   "https://www.sciencehistory.org/stories/magazine/a-recipe-for-good-health/#:~:text=Sugar%20repulsed%20John%20Harvey"
+  ],
+  "trecho": "PBS (Markel): \"dressed entirely in white\"; \"enema machines\". Mütter: \"electric light bath\". History.com (trecho visto no Google): \"a plain wooden chair that shook up to 60 times a second\". Science History: \"Sugar repulsed John Harvey\".",
+  "obs": "Frase já gravada no Short escrito.",
+  "conferido": false
+ },
+ {
+  "frase": "Segundo o jornalista Gary Taubes, o irmão, Will, pôs açúcar nos flocos.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Gary Taubes no Globe and Mail (2016)",
+  "links": [
+   "https://www.theglobeandmail.com/life/health-and-fitness/health/how-breakfast-cereal-got-its-sugarfix/article33424473/#:~:text=away%20in%20Europe%20in%201902"
+  ],
+  "trecho": "Taubes: \"while the elder Kellogg was away in Europe in 1902, W.K. added sugar to the toasted cornflakes ... John Harvey was said to be outraged when he returned – 'he felt that sugar was unhealthy'\".",
+  "obs": "Frase já gravada no Short escrito. Atribuída a Taubes.",
+  "conferido": false
+ },
+ {
+  "frase": "John ficou furioso.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Gary Taubes no Globe and Mail (2016)",
+  "links": [
+   "https://www.theglobeandmail.com/life/health-and-fitness/health/how-breakfast-cereal-got-its-sugarfix/article33424473/#:~:text=away%20in%20Europe%20in%201902"
+  ],
+  "trecho": "Taubes: \"while the elder Kellogg was away in Europe in 1902, W.K. added sugar to the toasted cornflakes ... John Harvey was said to be outraged when he returned – 'he felt that sugar was unhealthy'\".",
+  "obs": "Frase já gravada no Short escrito. Atribuída a Taubes.",
+  "conferido": false
+ },
+ {
+  "frase": "Em 1906, Will abriu a própria empresa e pôs a assinatura dele em cada caixa.",
+  "situacao": "Confirmado",
+  "fonte": "Arquivos de Michigan, Cereal City; Kellogg v. Kellogg Toasted Corn Flake Co., 1920 (CourtListener); The Henry Ford (2020); The Henry Ford (2020)",
+  "links": [
+   "https://michiganology.org/stories/cereal-city#:~:text=On%20February%2016%2C%201906",
+   "https://www.courtlistener.com/opinion/7997233/kellogg-v-kellogg-toasted-corn-flake-co/#:~:text=19th%20day%20of%20February%2C%201906",
+   "https://www.thehenryford.org/collections/explore/articles/kellogg-s-breakfast-revolution#:~:text=added%20%28to%20his%20brother",
+   "https://www.thehenryford.org/collections/explore/articles/kellogg-s-breakfast-revolution#:~:text=By%20adding%20his%20signature"
+  ],
+  "trecho": "Arquivos de Michigan: \"On February 16, 1906, Kellogg Founded the Battle Creek Toasted Corn Flake Company\". Decisão de 1920: incorporada em \"the 19th day of February, 1906\". The Henry Ford: \"replaced the wheat with ... corn, and added ... malt, sugar, and salt\"; \"By adding his signature to the front of each cereal box\".",
+  "obs": "Frase nova (precisa de voz).",
+  "conferido": false
+ },
+ {
+  "frase": "Os dois brigaram na Justiça.",
+  "situacao": "Confirmado",
+  "fonte": "Bentley Historical Library, Citizen Grain (2018); Science History Institute (2017)",
+  "links": [
+   "https://bentley.umich.edu/about/collections-magazine/spring-2018/citizen-grain/#:~:text=filing%20lawsuits%20in%201910",
+   "https://www.sciencehistory.org/stories/magazine/a-recipe-for-good-health/#:~:text=employing%20the%20family%20name"
+  ],
+  "trecho": "Bentley: \"both brothers filing lawsuits in 1910, each claiming the exclusive right to the Kellogg name.\" Science History: John passou a usar \"the family name to sell his own line of cornflakes\".",
+  "obs": "Frase já gravada no Short escrito.",
+  "conferido": false
+ },
+ {
+  "frase": "Em 1920, a marca Kellogg ficou com a empresa de Will.",
+  "situacao": "Confirmado",
+  "fonte": "Kellogg v. Kellogg Toasted Corn Flake Co., 1920 (CourtListener)",
+  "links": [
+   "https://www.courtlistener.com/opinion/7997233/kellogg-v-kellogg-toasted-corn-flake-co/#:~:text=The%20decree%20below%20is%20affirmed"
+  ],
+  "trecho": "Decisão de 21/12/1920: \"the court below properly dismissed plaintiffs' bill and granted relief to defendants on their cross-bill\"; \"The decree below is affirmed, with costs to the defendants.\"",
+  "obs": "Frase já gravada no Short escrito.",
+  "conferido": false
+ },
+ {
+  "frase": "Em 1941, John escreveu ao irmão que queria reparar qualquer injustiça.",
+  "situacao": "Confirmado",
+  "fonte": "Bentley Historical Library, Citizen Grain (2018)",
+  "links": [
+   "https://bentley.umich.edu/about/collections-magazine/spring-2018/citizen-grain/#:~:text=He%20penned%20a%20letter%20in%201941"
+  ],
+  "trecho": "Bentley: \"He penned a letter in 1941, writing, ... I earnestly desire to make amends for any wrong or injustice of any sort I have done to you. The letter was never sent.\"",
+  "obs": "Frase já gravada no Short escrito.",
+  "conferido": false
+ },
+ {
+  "frase": "A carta nunca foi enviada.",
+  "situacao": "Confirmado",
+  "fonte": "Bentley Historical Library, Citizen Grain (2018)",
+  "links": [
+   "https://bentley.umich.edu/about/collections-magazine/spring-2018/citizen-grain/#:~:text=He%20penned%20a%20letter%20in%201941"
+  ],
+  "trecho": "Bentley: \"He penned a letter in 1941, writing, ... I earnestly desire to make amends for any wrong or injustice of any sort I have done to you. The letter was never sent.\"",
+  "obs": "Frase já gravada no Short escrito.",
+  "conferido": false
+ },
+ {
+  "frase": "Will só recebeu a carta em 1948.",
+  "situacao": "Confirmado",
+  "fonte": "Britannica; Bentley Historical Library, Citizen Grain (2018)",
+  "links": [
+   "https://www.britannica.com/biography/John-Harvey-Kellogg#:~:text=died%20December%2014%2C%201943",
+   "https://bentley.umich.edu/about/collections-magazine/spring-2018/citizen-grain/#:~:text=delivered%20to%20W.K.%20in%201948"
+  ],
+  "trecho": "Britannica: \"died December 14, 1943, Battle Creek, Michigan\" (nascido em 26/02/1852: 91 anos). Bentley: \"The letter was found later and delivered to W.K. in 1948.\"",
+  "obs": "Frase nova (precisa de voz).",
+  "conferido": false
+ },
+ {
+  "frase": "Já estava cego.",
+  "situacao": "Confirmado",
+  "fonte": "Bentley Historical Library, Citizen Grain (2018); The Henry Ford (2020)",
+  "links": [
+   "https://bentley.umich.edu/about/collections-magazine/spring-2018/citizen-grain/#:~:text=read%20to%20him%20by%20a%20nurse",
+   "https://www.thehenryford.org/collections/explore/articles/kellogg-s-breakfast-revolution#:~:text=1860-1951"
+  ],
+  "trecho": "Bentley: \"It had to be read to him by a nurse, as W.K. had gone blind from glaucoma.\" The Henry Ford: \"Will Keith (1860-1951)\".",
+  "obs": "Frase nova (precisa de voz).",
+  "conferido": false
+ },
+ {
+  "frase": "Quer saber o resto da história? O dossiê completo, O médico de branco, está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos dossiês. Te espero lá!",
+  "situacao": "Texto autoral",
+  "fonte": "",
+  "links": [],
+  "trecho": "",
+  "obs": "Chamada para o vídeo completo e o canal, escrita pelo Filipe em 20/12/2026 (\"Te espera\" corrigido para \"Te espero\").",
+  "conferido": false
+ }
+]

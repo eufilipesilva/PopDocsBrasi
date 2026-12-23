@@ -1,0 +1,417 @@
+[
+ {
+  "t": "fact",
+  "kicker": "BOSTON, 1920",
+  "big": "US$ 15 MILHÕES",
+  "sub": "Recebidos em cerca de oito meses, segundo o Arquivo Nacional dos EUA",
+  "src": "Arquivo Nacional dos EUA, Prologue (2010)",
+  "bg": "ponzi_mug",
+  "n": "Em 1920, em Boston, um imigrante italiano recebeu cerca de quinze milhões de dólares em oito meses. Prometia lucro de cinquenta por cento a quem lhe confiasse dinheiro."
+ },
+ {
+  "t": "fact",
+  "kicker": "RIO DE JANEIRO, 1949",
+  "big": "US$ 75",
+  "sub": "O que ele deixou ao morrer, segundo a revista Life",
+  "src": "Time (2017) (citando a Life, 1949)",
+  "bg": "rio_1940",
+  "n": "Vinte e nove anos depois, ele morreu numa ala de caridade de um hospital no Rio de Janeiro. Segundo a revista Life, deixou setenta e cinco dólares."
+ },
+ {
+  "t": "name",
+  "name": "CHARLES PONZI",
+  "role": "Italiano, nascido em 1882 · morreu no Rio em 1949",
+  "src": "Time, 31/01/1949 · Wikipédia",
+  "bg": "ponzi_mug",
+  "n": "O nome dele virou sinônimo de golpe no mundo inteiro. Este é o dossiê de Charles Ponzi."
+ },
+ {
+  "t": "title",
+  "dur": 6,
+  "bg": "dont_ponzied",
+  "n": ""
+ },
+ {
+  "t": "chapter",
+  "num": "01",
+  "name": "Antes dos cupons",
+  "bg": "boston_1900",
+  "n": "Capítulo um. Antes dos cupons."
+ },
+ {
+  "t": "fact",
+  "kicker": "ORIGEM",
+  "big": "ITÁLIA, 1882",
+  "sub": "Lugo, segundo a Wikipédia; Parma, segundo o próprio Ponzi ao New York Times. Algumas fontes dão 1883",
+  "src": "Wikipédia · u-s-history.com",
+  "bg": "ponzi_1920",
+  "n": "Carlo Ponzi nasceu na Itália, em 1882, segundo a maioria das fontes; algumas dizem 1883. As fontes não concordam sobre a cidade: a Wikipédia diz Lugo, e o próprio Ponzi disse ao New York Times que a família era de Parma."
+ },
+ {
+  "t": "quote",
+  "q": "Desembarquei neste país com 2,50 dólares em dinheiro e 1 milhão de dólares em esperanças.",
+  "who": "Charles Ponzi, sobre a chegada aos EUA",
+  "src": "Wikipédia (citando a Smithsonian)",
+  "bg": "boston_1900",
+  "n": "Ele chegou aos Estados Unidos em 1903. Segundo o próprio Ponzi, desembarcou com dois dólares e cinquenta centavos no bolso e um milhão de dólares em esperanças."
+ },
+ {
+  "t": "photo",
+  "bg": "montreal_1900",
+  "cap": "Montreal, Canadá, começo do século 20",
+  "date": "c. 1900-1910",
+  "n": "Nos anos seguintes, passou por empregos avulsos. Depois foi para Montreal, no Canadá, onde trabalhou num banco de um italiano, Luigi Zarossi, segundo a Wikipédia."
+ },
+ {
+  "t": "status",
+  "rows": [
+   [
+    "Canadá",
+    "preso por falsificar um cheque"
+   ],
+   [
+    "Atlanta (EUA)",
+    "preso por levar cinco italianos ilegalmente do Canadá"
+   ]
+  ],
+  "src": "Arquivo Nacional dos EUA, Prologue (2010)",
+  "bg": "atlanta_pen",
+  "n": "Foi ali que veio a primeira prisão. Segundo o Arquivo Nacional dos Estados Unidos, Ponzi foi preso no Canadá por falsificar um cheque. Logo depois, foi preso de novo, agora nos Estados Unidos, por levar cinco italianos ilegalmente do Canadá. Cumpriu pena na penitenciária federal de Atlanta."
+ },
+ {
+  "t": "photo",
+  "bg": "ponzi_mug",
+  "cap": "Charles Ponzi, foto policial",
+  "date": "sem data confirmada",
+  "n": "Duas prisões, antes de qualquer golpe famoso. Esse passado ia voltar para derrubá-lo."
+ },
+ {
+  "t": "fact",
+  "kicker": "BOSTON",
+  "big": "1916",
+  "sub": "Ano em que chegou a Boston, segundo o biógrafo Mitchell Zuckoff",
+  "src": "BU Bridge (2005) · Wikipédia",
+  "bg": "boston_1910",
+  "n": "Depois das prisões, segundo o biógrafo Mitchell Zuckoff, Ponzi chegou a Boston em 1916. Ali, em 1918, se casou com Rose Gnecco."
+ },
+ {
+  "t": "chapter",
+  "num": "02",
+  "name": "O cupom",
+  "bg": "irc_cupom",
+  "n": "Capítulo dois. O cupom."
+ },
+ {
+  "t": "fact",
+  "kicker": "A IDEIA",
+  "big": "CUPOM POSTAL",
+  "sub": "Comprado num país e trocado por selos em outro",
+  "src": "EBSCO Research Starters",
+  "bg": "irc_cupom",
+  "n": "A ideia veio de um papel pequeno: o cupom de resposta postal internacional. Quem mandava uma carta para outro país podia incluir o cupom, e quem recebia trocava por selos para responder."
+ },
+ {
+  "t": "fact",
+  "kicker": "A PROMESSA",
+  "big": "50%",
+  "sub": "Lucro prometido em até 90 dias, segundo o Arquivo Nacional. Outras fontes falam em 45 dias",
+  "src": "Arquivo Nacional dos EUA, Prologue (2010) · EBSCO Research Starters",
+  "bg": "boston_1920",
+  "n": "Ponzi dizia que ganhava dinheiro comprando cupons onde eram baratos e trocando onde valiam mais. Prometia cinquenta por cento de lucro em até noventa dias, segundo o Arquivo Nacional. Outras fontes falam em quarenta e cinco dias."
+ },
+ {
+  "t": "fact",
+  "kicker": "1919-1920",
+  "big": "SECURITIES EXCHANGE COMPANY",
+  "sub": "A empresa que ele abriu em Boston para receber o dinheiro",
+  "src": "Biblioteca Estadual de Massachusetts (2019) · Wikipédia",
+  "bg": "boston_1920",
+  "n": "Entre o fim de 1919 e o começo de 1920, ele abriu em Boston a Securities Exchange Company. No primeiro mês, segundo a Wikipédia, foram dezoito investidores."
+ },
+ {
+  "t": "fact",
+  "kicker": "O QUE ELE FAZIA DE VERDADE",
+  "big": "PEDRO E PAULO",
+  "sub": "Os primeiros eram pagos com o dinheiro dos que chegavam depois",
+  "src": "Arquivo Nacional dos EUA, Prologue (2010) · BU Bridge (2005), entrevista com Mitchell Zuckoff",
+  "bg": "boston_1920",
+  "n": "Mas o negócio dos cupons não existia na prática. Segundo o Arquivo Nacional, ele pagava os primeiros investidores com o dinheiro dos novos. O biógrafo Mitchell Zuckoff disse que Ponzi nunca resgatou um cupom."
+ },
+ {
+  "t": "chapter",
+  "num": "03",
+  "name": "A fila na porta",
+  "bg": "boston_1920",
+  "n": "Capítulo três. A fila na porta."
+ },
+ {
+  "t": "timeline",
+  "kicker": "1920",
+  "ev": [
+   [
+    "junho",
+    "mais de US$ 2,5 milhões no mês"
+   ],
+   [
+    "julho",
+    "quase US$ 6,5 milhões, de mais de 20 mil investidores"
+   ]
+  ],
+  "cur": 1,
+  "src": "EBSCO Research Starters",
+  "bg": "boston_1920",
+  "n": "O dinheiro começou a chegar devagar, mas logo acelerou. Segundo a EBSCO, só em junho de 1920 foram mais de dois milhões e meio de dólares. Em julho, quase seis milhões e meio, de mais de vinte mil investidores."
+ },
+ {
+  "t": "fact",
+  "kicker": "A FILA",
+  "big": "20 POLICIAIS",
+  "sub": "A fila para investir foi tão longa que vinte policiais foram enviados",
+  "src": "Time (2017)",
+  "bg": "boston_1920",
+  "n": "A revista Time conta que a fila para investir com ele ficou tão longa que vinte policiais foram enviados para controlar a multidão. Segundo uma reportagem de 29 de julho de 1920 citada pela Time, Ponzi distribuía cachorro-quente e café para quem esperava na fila para pegar o dinheiro de volta."
+ },
+ {
+  "t": "fact",
+  "kicker": "O BANCO",
+  "big": "HANOVER TRUST",
+  "sub": "Ponzi, com amigos, chegou a comprar o controle de um banco de Boston",
+  "src": "Wikipédia",
+  "bg": "boston_1910",
+  "n": "Segundo a Wikipédia, ele chegou a comprar, com a ajuda de amigos, o controle de um banco de Boston, o Hanover Trust."
+ },
+ {
+  "t": "chapter",
+  "num": "04",
+  "name": "O jornal",
+  "bg": "boston_post",
+  "n": "Capítulo quatro. O jornal."
+ },
+ {
+  "t": "fact",
+  "kicker": "4 DE JULHO DE 1920",
+  "big": "BOSTON POST",
+  "sub": "O editor Richard Grozier desconfiou dos lucros e mandou investigar",
+  "src": "Poynter (2009)",
+  "bg": "boston_post",
+  "n": "Um jornal desconfiou. Em julho de 1920, o editor do Boston Post, Richard Grozier, achou que os lucros não fechavam e mandou investigar. Foram cerca de dois meses de reportagens."
+ },
+ {
+  "t": "fact",
+  "kicker": "A CONTA",
+  "big": "160 MILHÕES x 27 MIL",
+  "sub": "Cupons necessários para pagar o prometido x cupons existentes",
+  "src": "Wikipédia (trecho sem referência)",
+  "bg": "irc_cupom",
+  "n": "Um dos especialistas ouvidos foi Clarence Barron, que publicava notícias financeiras em Boston. Ele fez uma conta. Segundo a Wikipédia, Barron apontou que, para cobrir o que tinha sido investido, seriam necessários cerca de cento e sessenta milhões de cupons em circulação. Segundo a Wikipédia, existiam cerca de vinte e sete mil."
+ },
+ {
+  "t": "fact",
+  "kicker": "1920",
+  "big": "O TELEGRAMA",
+  "sub": "O editor de cidade do Post telegrafou ao diretor da prisão de Atlanta para confirmar o passado de Ponzi",
+  "src": "Arquivo Nacional dos EUA, Prologue (2010)",
+  "bg": "atlanta_pen",
+  "n": "O jornal foi atrás do passado dele. O Arquivo Nacional dos Estados Unidos guarda o telegrama que o editor de cidade do Post mandou ao diretor da prisão de Atlanta para confirmar que Ponzi tinha estado preso ali."
+ },
+ {
+  "t": "fact",
+  "kicker": "11 DE AGOSTO DE 1920",
+  "big": "PRESO NO CANADÁ",
+  "sub": "O Post publicou que Ponzi tinha cumprido pena em Montreal",
+  "src": "Poynter (2009)",
+  "bg": "boston_post",
+  "n": "Em 11 de agosto de 1920, o Post publicou a reportagem: Ponzi tinha cumprido pena no Canadá. Um repórter tinha ido a Montreal confirmar. No mesmo dia, o comissário bancário assumiu o Hanover Trust."
+ },
+ {
+  "t": "fact",
+  "kicker": "12 DE AGOSTO DE 1920",
+  "big": "RENDIÇÃO",
+  "sub": "Ponzi se entregou às autoridades federais",
+  "src": "EBSCO Research Starters · Biblioteca Estadual de Massachusetts (2019)",
+  "bg": "ponzi_1920",
+  "n": "No dia seguinte, Ponzi se entregou às autoridades federais. Segundo a EBSCO, a auditoria mostrou que as dívidas dele passavam o que ele tinha em cerca de três milhões de dólares."
+ },
+ {
+  "t": "fact",
+  "kicker": "1921",
+  "big": "PULITZER",
+  "sub": "O Boston Post ganhou o prêmio de Serviço Público pela cobertura do caso",
+  "src": "Poynter (2009) · EBSCO Research Starters",
+  "bg": "boston_post",
+  "n": "Em 1921, o Boston Post ganhou o prêmio Pulitzer de serviço público pela cobertura do caso Ponzi."
+ },
+ {
+  "t": "chapter",
+  "num": "05",
+  "name": "Os tribunais",
+  "bg": "ponzi_1920",
+  "n": "Capítulo cinco. Os tribunais."
+ },
+ {
+  "t": "timeline",
+  "kicker": "AS ACUSAÇÕES",
+  "ev": [
+   [
+    "11/09/1920",
+    "22 acusações de furto, no condado de Suffolk"
+   ],
+   [
+    "01/10/1920",
+    "duas denúncias federais, com 43 acusações de fraude postal cada"
+   ],
+   [
+    "30/11/1920",
+    "culpado de uma acusação federal: 5 anos"
+   ]
+  ],
+  "cur": 2,
+  "src": "ABA Journal",
+  "bg": "ponzi_1920",
+  "n": "As acusações vieram em série. O condado de Suffolk o acusou de vinte e dois furtos. A Justiça federal fez duas denúncias, cada uma com quarenta e três acusações de fraude postal. Em novembro de 1920, Ponzi se declarou culpado de uma acusação federal e foi condenado a cinco anos."
+ },
+ {
+  "t": "fact",
+  "kicker": "27 DE MARÇO DE 1922",
+  "big": "SUPREMA CORTE",
+  "sub": "Por unanimidade, a corte decidiu que ele podia ser julgado também pelo estado",
+  "src": "ABA Journal",
+  "bg": "ponzi_1920",
+  "n": "Ponzi tentou evitar um segundo processo, do estado de Massachusetts. Dizia que a pena federal o protegia. Em março de 1922, a Suprema Corte dos Estados Unidos decidiu contra ele, por unanimidade."
+ },
+ {
+  "t": "fact",
+  "kicker": "PENA ESTADUAL",
+  "big": "7 A 9 ANOS",
+  "sub": "Condenação pelo estado de Massachusetts",
+  "src": "Wikipédia · Time (2017)",
+  "bg": "ponzi_1920",
+  "n": "Ele acabou condenado também pelo estado, a uma pena de sete a nove anos, segundo a Wikipédia e a revista Time."
+ },
+ {
+  "t": "fact",
+  "kicker": "OUTUBRO DE 1934",
+  "big": "DEPORTADO",
+  "sub": "Mandado de volta para a Itália",
+  "src": "Wikipédia · Time (2017)",
+  "bg": "ponzi_mug",
+  "n": "Em outubro de 1934, depois de anos de prisão, Ponzi foi deportado para a Itália. Rose ficou nos Estados Unidos e se divorciou dele em 1937, segundo a Wikipédia."
+ },
+ {
+  "t": "chapter",
+  "num": "06",
+  "name": "O Brasil",
+  "bg": "rio_1940",
+  "n": "Capítulo seis. O Brasil."
+ },
+ {
+  "t": "fact",
+  "kicker": "A COMPANHIA AÉREA",
+  "big": "LATI",
+  "sub": "Linha aérea italiana que voou entre Roma e o Rio de 1939 a 1941",
+  "src": "Wikipédia, LATI",
+  "bg": "lati_aviao",
+  "n": "E como um golpista deportado foi parar no Brasil? Segundo a revista Time, Ponzi foi mandado ao Rio de Janeiro como gerente de negócios da LATI, uma companhia aérea italiana."
+ },
+ {
+  "t": "timeline",
+  "kicker": "A LATI",
+  "ev": [
+   [
+    "setembro de 1939",
+    "companhia criada na Itália"
+   ],
+   [
+    "dezembro de 1939",
+    "primeiro voo Roma-Brasil"
+   ],
+   [
+    "dezembro de 1941",
+    "fim do serviço transatlântico"
+   ]
+  ],
+  "cur": 0,
+  "src": "Wikipédia, LATI",
+  "bg": "lati_aviao",
+  "n": "A LATI foi criada em 1939 e ligava a Itália à América do Sul. O serviço sobre o Atlântico acabou em dezembro de 1941, e o Brasil proibiu a companhia de usar o território."
+ },
+ {
+  "t": "photo",
+  "bg": "rio_1940",
+  "cap": "Rio de Janeiro, então capital do Brasil",
+  "date": "anos 1940",
+  "n": "As fontes mais confiáveis não dizem exatamente quando Ponzi chegou ao Rio, nem quando perdeu o emprego. A Time diz só que a guerra acabou com o emprego dele."
+ },
+ {
+  "t": "fact",
+  "kicker": "OS ÚLTIMOS ANOS",
+  "big": "TRADUTOR",
+  "sub": "Depois da companhia aérea, ganhava a vida como tradutor",
+  "src": "Time, 31/01/1949",
+  "bg": "rio_1940b",
+  "n": "Depois disso, segundo a Time, Ponzi passou a trabalhar como tradutor."
+ },
+ {
+  "t": "fact",
+  "kicker": "JANEIRO DE 1949",
+  "big": "ALA DE CARIDADE",
+  "sub": "Internado num hospital do Rio, cego de um olho e parcialmente paralisado",
+  "src": "Time, 31/01/1949",
+  "bg": "rio_1940b",
+  "n": "Em janeiro de 1949, Charles Ponzi morreu no Rio de Janeiro. A Time conta que ele estava internado na ala de caridade de um hospital, cego de um olho e parcialmente paralisado. Tinha sessenta e seis anos, segundo a Time."
+ },
+ {
+  "t": "fact",
+  "kicker": "O QUE ELE DEIXOU",
+  "big": "US$ 75",
+  "sub": "Segundo a Life, mal dava para o enterro",
+  "src": "Time (2017) (citando a Life, 1949)",
+  "bg": "rio_1940",
+  "n": "Segundo a revista Life, ele deixou setenta e cinco dólares. Mal dava para pagar o enterro."
+ },
+ {
+  "t": "fact",
+  "kicker": "AS FONTES DIVERGEM",
+  "big": "DIA DA MORTE",
+  "sub": "15, 18 ou 19 de janeiro de 1949. A data mais citada é 18",
+  "src": "Wikipédia · New England Historical Society",
+  "n": "Até o dia da morte é incerto. As fontes falam em quinze, dezoito ou dezenove de janeiro. A data mais citada é dezoito.",
+  "bg": "rio_1940b"
+ },
+ {
+  "t": "chapter",
+  "num": "07",
+  "name": "O nome que ficou",
+  "bg": "dont_ponzied",
+  "n": "Capítulo sete. O nome que ficou."
+ },
+ {
+  "t": "photo",
+  "bg": "dont_ponzied",
+  "cap": "Anúncio de banco em Seattle: \"Don't Be Ponzied\" (Não seja ponzizado)",
+  "date": "25/09/1920",
+  "n": "O nome dele virou palavra ainda em 1920. Em setembro daquele ano, um banco de Seattle publicou um anúncio com o título: não seja ponzizado."
+ },
+ {
+  "t": "fact",
+  "kicker": "ANTES DELE",
+  "big": "520%",
+  "sub": "William Miller, o \"Miller dos 520%\", pode ter servido de inspiração, segundo a Wikipédia",
+  "src": "Wikipédia",
+  "bg": "boston_1920",
+  "n": "Mas Ponzi não foi o único. Segundo a Wikipédia, ele pode ter se inspirado num golpista anterior, William Miller, conhecido como Miller dos quinhentos e vinte por cento. Segundo a revista Time, o de Ponzi foi o que mais chamou a atenção da imprensa, pelo carisma e pela publicidade."
+ },
+ {
+  "t": "fact",
+  "kicker": "HOJE",
+  "big": "ESQUEMA PONZI",
+  "sub": "Pagar investidores antigos com o dinheiro dos novos",
+  "src": "Arquivo Nacional dos EUA, Prologue (2010)",
+  "bg": "ponzi_mug",
+  "n": "Hoje, quando alguém promete lucro alto e paga os primeiros com o dinheiro dos que chegam depois, o nome é esquema Ponzi. Um nome que saiu de Boston e terminou num hospital de caridade no Rio de Janeiro."
+ },
+ {
+  "t": "end",
+  "n": "Este dossiê foi feito só com fontes públicas, listadas no comentário fixado. Onde as fontes não concordam, nós avisamos."
+ }
+]

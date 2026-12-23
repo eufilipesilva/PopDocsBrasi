@@ -1,0 +1,73 @@
+[
+ {
+  "t": "photo",
+  "cap": "John Harvey Kellogg de terno branco",
+  "date": "c. 1915",
+  "bg": "jhk_branco",
+  "n": "John Harvey Kellogg, médico de terno branco, receitava enemas em série. E condenava o açúcar."
+ },
+ {
+  "t": "status",
+  "rows": [
+   [
+    "Flocos criados contra o desejo sexual",
+    "SEM PROVA"
+   ],
+   [
+    "A frase “café da manhã antimasturbação”",
+    "SURGIU EM 2012"
+   ],
+   [
+    "Kellogg pregava dieta sem tempero contra a masturbação",
+    "VERDADE"
+   ]
+  ],
+  "src": "Snopes · Lead Stories, 2023 · Mental Floss, 2012",
+  "bg": "plainfacts",
+  "n": "Dizem que ele criou os flocos de milho contra o desejo sexual. Isso não aparece em nenhum texto dele."
+ },
+ {
+  "t": "fact",
+  "kicker": "PATENTE US 558.393",
+  "big": "14.04.1896",
+  "sub": "“Cereais em flocos”, em nome de John Harvey Kellogg: alimento para doentes e convalescentes.",
+  "src": "Google Patents · Snopes",
+  "bg": "assinatura_jhk",
+  "n": "Documentado mesmo: em 1896, ele patenteou os cereais em flocos."
+ },
+ {
+  "t": "fact",
+  "kicker": "1902 · A VOLTA DA EUROPA",
+  "big": "AÇÚCAR",
+  "sub": "John descobre que Will adoçou os flocos de milho. Para ele, açúcar fazia mal.",
+  "src": "Gary Taubes, The Case Against Sugar",
+  "bg": "anuncio_1908b",
+  "n": "Segundo o jornalista Gary Taubes, o irmão, Will, pôs açúcar nos flocos. John ficou furioso."
+ },
+ {
+  "t": "fact",
+  "kicker": "SUPREMA CORTE DE MICHIGAN",
+  "big": "21.12.1920",
+  "sub": "A ação de John é rejeitada. O nome Kellogg, como marca de alimentos, fica com a empresa de Will.",
+  "src": "Kellogg v. Kellogg Toasted Corn Flake Co., 212 Mich. 95",
+  "bg": "anuncio_1922",
+  "n": "Os dois brigaram na Justiça. Em 1920, a marca Kellogg ficou com a empresa de Will."
+ },
+ {
+  "t": "quote",
+  "q": "Desejo sinceramente reparar qualquer erro ou injustiça que eu tenha cometido contra você.",
+  "who": "JOHN HARVEY KELLOGG, CARTA A WILL",
+  "src": "Carta de 1941, via Bentley Library · tradução livre",
+  "bg": "assinatura_jhk",
+  "n": "Em 1941, John escreveu ao irmão que queria reparar qualquer injustiça. A carta nunca foi enviada."
+ },
+ {
+  "t": "fact",
+  "kicker": "A IRONIA",
+  "big": "O SOBRENOME",
+  "sub": "O doutor que condenava o açúcar perdeu o nome, que acabou num cereal coberto de açúcar.",
+  "src": "Suprema Corte de Michigan, 1920 · The Henry Ford",
+  "bg": "wk_assinatura",
+  "n": "Como o doutor contra o açúcar perdeu o próprio nome? Está no dossiê completo, no canal. Me conta de que lado você fica."
+ }
+]

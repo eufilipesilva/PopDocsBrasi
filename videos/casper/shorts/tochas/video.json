@@ -1,0 +1,80 @@
+{
+ "slug": "casper-tochas",
+ "archive": "",
+ "brand": "POPDOCSBRASIL · DOSSIÊ CÁSPER LÍBERO",
+ "titleKick": "POPDOCSBRASIL · DOSSIÊ",
+ "title": "A CORRIDA DA MEIA-NOITE",
+ "subtitle": "Cásper Líbero, o jornalista que criou a São Silvestre",
+ "endTitle": "Fontes no comentário fixado",
+ "endNote": "Todas as fontes estão no comentário fixado.",
+ "endCredits": "Música: “Gnossienne nº 1” e “Gymnopédie nº 1”, Erik Satie, gravações de La Pianista e Robin Alciatore (Musopen), domínio público, via Wikimedia Commons. Fotos: créditos na tela e na descrição.",
+ "photoTag": "IMAGEM DE ARQUIVO",
+ "voice_id": "UNBIyLbtFB9k7FKW8wJv",
+ "voice_model": "eleven_multilingual_v2",
+ "voice_settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75
+ },
+ "music": {
+  "file": "musica/gnossienne1.mp3",
+  "credit": "“Gnossienne nº 1”, Erik Satie (1890), gravação La Pianista · Wikimedia Commons · domínio público"
+ },
+ "trilhas": [
+  {
+   "file": "musica/gnossienne1.mp3",
+   "credit": "“Gnossienne nº 1”, Erik Satie (1890), gravação La Pianista · Wikimedia Commons · domínio público"
+  },
+  {
+   "file": "musica/gymnopedie1.mp3",
+   "credit": "“Gymnopédie nº 1”, Erik Satie (1888), gravação Robin Alciatore (Musopen) · Wikimedia Commons · domínio público"
+  }
+ ],
+ "music_volume": 0.2,
+ "thumb": {
+  "photo": "casper",
+  "face_x": 0.5,
+  "title": "A CORRIDA DA MEIA-NOITE",
+  "band": "Ele criou a São Silvestre",
+  "size": 138,
+  "kick": "O DOSSIÊ COMPLETO",
+  "stamp": ""
+ },
+ "cores": {
+  "fundo": "#15110C",
+  "texto": "#F1E6D0",
+  "destaque": "#D2A85A",
+  "papel": "#E9DFC8",
+  "fotos": "cor"
+ },
+ "musicas": [
+  {
+   "file": "musica/gnossienne1.mp3",
+   "credit": "“Gnossienne nº 1”, Erik Satie (1890), gravação La Pianista · Wikimedia Commons · domínio público",
+   "cena": 1
+  }
+ ],
+ "thumbs": [
+  {
+   "nome": "jornal",
+   "photo": "casper",
+   "face_x": 0.5,
+   "title": "QUEIMARAM O JORNAL DELE",
+   "band": "o criador da São Silvestre",
+   "size": 118,
+   "kick": "DOSSIÊ · CÁSPER LÍBERO",
+   "stamp": ""
+  },
+  {
+   "nome": "corrida",
+   "photo": "ss_multidao",
+   "face_x": 0.5,
+   "title": "QUEM CRIOU ESTA CORRIDA?",
+   "band": "a história da São Silvestre",
+   "size": 118,
+   "kick": "DOSSIÊ · CÁSPER LÍBERO",
+   "stamp": ""
+  }
+ ],
+ "base": "../..",
+ "legendas": false
+}

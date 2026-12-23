@@ -1,0 +1,426 @@
+[
+ {
+  "t": "photo",
+  "bg": "machado_1890",
+  "cap": "Machado de Assis, fotografado por Marc Ferrez",
+  "date": "1890",
+  "n": "Um defunto que escreve as próprias memórias. Um médico que interna quatro quintos de uma cidade. E uma pergunta que o Brasil faz há mais de cem anos: Capitu traiu ou não traiu?"
+ },
+ {
+  "t": "photo",
+  "bg": "livramento",
+  "cap": "Morro do Livramento, no Rio de Janeiro",
+  "date": "sem data",
+  "n": "Todas essas histórias saíram da cabeça de um menino criado no Morro do Livramento, neto de escravizados, que não pôde fazer escola regular."
+ },
+ {
+  "t": "name",
+  "name": "MACHADO DE ASSIS",
+  "role": "Escritor, jornalista e primeiro presidente da Academia Brasileira de Letras · 1839-1908",
+  "src": "Academia Brasileira de Letras",
+  "bg": "machado_1904",
+  "n": "Este é o dossiê de Machado de Assis, o Bruxo do Cosme Velho."
+ },
+ {
+  "t": "title",
+  "dur": 6,
+  "bg": "rio_1889",
+  "n": ""
+ },
+ {
+  "t": "chapter",
+  "num": "01",
+  "name": "Quem foi Machado de Assis?",
+  "bg": "livramento",
+  "n": "Quem foi Machado de Assis?"
+ },
+ {
+  "t": "photo",
+  "bg": "rio_1874",
+  "cap": "Panorama do Rio de Janeiro, por Marc Ferrez",
+  "date": "c. 1874",
+  "n": "Joaquim Maria Machado de Assis nasceu no Rio de Janeiro em 21 de junho de 1839. O pai, Francisco José de Assis, era pintor e dourador, e filho de pretos forros, pessoas que tinham sido escravizadas e conseguiram a liberdade. A mãe, Maria Leopoldina, era portuguesa, dos Açores."
+ },
+ {
+  "t": "cols",
+  "kicker": "A LENDA E O DOCUMENTO",
+  "cols": [
+   [
+    "A lenda",
+    "menino miserável, nascido na pobreza do morro"
+   ],
+   [
+    "A biógrafa",
+    "família benquista, numa casa da Chácara do Livramento"
+   ]
+  ],
+  "src": "Cecília Prada, sobre Lúcia Miguel Pereira",
+  "bg": "livramento",
+  "n": "Por muito tempo se contou que ele foi um menino miserável. Segundo a biógrafa Lúcia Miguel Pereira, não é bem assim: os pais viviam numa casa da Chácara do Livramento e eram benquistos por todos. A mesma biógrafa diz que a mãe morreu quando ele tinha uns dez anos."
+ },
+ {
+  "t": "fact",
+  "kicker": "A ESCOLA",
+  "big": "ESTUDOU COMO PÔDE",
+  "sub": "Sem meios para cursos regulares",
+  "src": "Academia Brasileira de Letras",
+  "bg": "rio_1889b",
+  "n": "Escola regular, não teve. A Academia Brasileira de Letras resume assim: ele estudou como pôde."
+ },
+ {
+  "t": "chapter",
+  "num": "02",
+  "name": "Como um menino sem escola virou escritor?",
+  "bg": "imprensa",
+  "n": "Como um menino sem escola virou escritor?"
+ },
+ {
+  "t": "timeline",
+  "kicker": "OS PRIMEIROS VERSOS",
+  "ev": [
+   [
+    "1854",
+    "Primeiro soneto publicado"
+   ],
+   [
+    "1855",
+    "O poema Ela, na revista de Paula Brito"
+   ],
+   [
+    "1856",
+    "Aprendiz de tipógrafo"
+   ]
+  ],
+  "cur": 0,
+  "bg": "rio_1874",
+  "n": "Em 1854, aos quinze anos, publicou o primeiro trabalho: um soneto, no Periódico dos Pobres. No ano seguinte, começou a publicar na revista de Paula Brito, a Marmota Fluminense."
+ },
+ {
+  "t": "photo",
+  "bg": "imprensa",
+  "cap": "A Imprensa Nacional, por Marc Ferrez",
+  "date": "c. 1886",
+  "n": "Em 1856, segundo a tradição biográfica, ele entrou como aprendiz de tipógrafo na Tipografia Nacional, a atual Imprensa Nacional. Lá conheceu o escritor Manuel Antônio de Almeida, que virou seu protetor."
+ },
+ {
+  "t": "status",
+  "kicker": "DO CHÃO DA OFICINA À REDAÇÃO",
+  "rows": [
+   [
+    "1858",
+    "revisor no Correio Mercantil"
+   ],
+   [
+    "1860",
+    "redação do Diário do Rio de Janeiro"
+   ],
+   [
+    "1864",
+    "primeiro livro, Crisálidas"
+   ],
+   [
+    "1873",
+    "funcionário do Ministério da Agricultura"
+   ]
+  ],
+  "src": "Academia Brasileira de Letras · Agência Senado",
+  "bg": "rio_1889",
+  "n": "Em 1858, era revisor e colaborador do Correio Mercantil. Em 1860, a convite de Quintino Bocaiúva, foi para a redação do Diário do Rio de Janeiro. O primeiro livro de poemas, Crisálidas, saiu em 1864. E virou funcionário público: em 1873, foi nomeado para o Ministério da Agricultura."
+ },
+ {
+  "t": "chapter",
+  "num": "03",
+  "name": "Quem foi Carolina?",
+  "bg": "carolina",
+  "n": "Quem foi Carolina?"
+ },
+ {
+  "t": "photo",
+  "bg": "carolina",
+  "cap": "Carolina Augusta Xavier de Novais",
+  "date": "antes de 1904",
+  "n": "Em 1869 morreu um amigo dele, Faustino Xavier de Novais. Em 12 de novembro daquele ano, Machado se casou com a irmã dele, Carolina Augusta Xavier de Novais. Nas palavras da Academia, ela foi companheira perfeita durante 35 anos."
+ },
+ {
+  "t": "timeline",
+  "kicker": "OS PRIMEIROS ROMANCES",
+  "ev": [
+   [
+    "1872",
+    "Ressurreição"
+   ],
+   [
+    "1874",
+    "A mão e a luva"
+   ],
+   [
+    "1876",
+    "Helena"
+   ],
+   [
+    "1878",
+    "Iaiá Garcia"
+   ]
+  ],
+  "cur": 0,
+  "bg": "helena",
+  "n": "Os primeiros romances vieram na década de 1870: Ressurreição, A mão e a luva, Helena e Iaiá Garcia. Ele já era conhecido. Mas o livro que mudou tudo ainda estava por vir."
+ },
+ {
+  "t": "chapter",
+  "num": "04",
+  "name": "Um livro narrado por um morto?",
+  "bg": "machado_1890",
+  "n": "Um livro narrado por um morto?"
+ },
+ {
+  "t": "fact",
+  "kicker": "1880 · 1881",
+  "big": "BRÁS CUBAS",
+  "sub": "Memórias Póstumas de Brás Cubas, em folhetim e depois em livro",
+  "src": "Academia Brasileira de Letras",
+  "bg": "machado_1874",
+  "n": "Em 1880, um romance novo saiu em capítulos na Revista Brasileira. Em 1881, virou livro: Memórias Póstumas de Brás Cubas. O narrador é um homem que já morreu. Logo no começo, ele avisa: não é um autor defunto, é um defunto autor. Morto, pode contar tudo. Nas palavras dele, a franqueza é a primeira virtude de um defunto."
+ },
+ {
+  "t": "quote",
+  "q": "Ao verme que primeiro roeu as frias carnes do meu cadáver dedico como saudosa lembrança estas memórias póstumas.",
+  "who": "Dedicatória de Memórias Póstumas de Brás Cubas",
+  "src": "1881",
+  "bg": "machado_1874",
+  "n": "O livro é dedicado ao verme que primeiro roeu as frias carnes do cadáver dele. E termina com uma das frases mais amargas da literatura: não tive filhos, não transmiti a nenhuma criatura o legado da nossa miséria."
+ },
+ {
+  "t": "fact",
+  "kicker": "A PARTIR DAÍ",
+  "big": "AS OBRAS-PRIMAS",
+  "sub": "A nova direção da carreira de Machado",
+  "src": "Academia Brasileira de Letras",
+  "bg": "machado_1890",
+  "n": "Para a Academia Brasileira de Letras, foi aí que Machado entrou na grande fase das obras-primas."
+ },
+ {
+  "t": "status",
+  "kicker": "BRÁS CUBAS LÁ FORA",
+  "rows": [
+   [
+    "2020",
+    "tradução nova esgota em um dia nos EUA"
+   ],
+   [
+    "2024",
+    "vídeo no TikTok leva o livro ao topo da Amazon"
+   ]
+  ],
+  "src": "Exame · Correio Braziliense",
+  "bg": "machado_1904",
+  "n": "Mais de cem anos depois, o defunto ainda vende, e bastante. Em 2020, uma tradução nova em inglês, feita por Flora Thomson-DeVeaux, esgotou em um dia nos Estados Unidos. Em 2024, uma influenciadora americana que lia um livro de cada país disse que Brás Cubas devia fazer parte do cânone da literatura ocidental. O vídeo dela levou o livro ao segundo lugar dos mais vendidos da Amazon."
+ },
+ {
+  "t": "chapter",
+  "num": "05",
+  "name": "O que quer dizer: ao vencedor, as batatas?",
+  "bg": "machado_1896",
+  "n": "O que quer dizer: ao vencedor, as batatas?"
+ },
+ {
+  "t": "fact",
+  "kicker": "1891",
+  "big": "QUINCAS BORBA",
+  "sub": "O romance do filósofo do Humanitismo",
+  "src": "Agência Senado",
+  "bg": "machado_1896",
+  "n": "Em 1891 saiu Quincas Borba, que antes tinha sido publicado em capítulos numa revista. Quincas Borba é um filósofo que inventou uma doutrina, o Humanitismo, e se acha o maior homem do mundo."
+ },
+ {
+  "t": "quote",
+  "q": "Ao vencido, ódio ou compaixão; ao vencedor, as batatas.",
+  "who": "Quincas Borba, capítulo VI",
+  "src": "Machado de Assis, 1891",
+  "bg": "rio_1889b",
+  "n": "Para explicar a doutrina ao amigo Rubião, ele propõe: imagine um campo de batatas e duas tribos famintas. As batatas só dão para alimentar uma das tribos. Se as duas dividirem em paz, as duas morrem de inanição. Então uma tem que vencer a outra. E vem a frase que ficou: ao vencido, ódio ou compaixão; ao vencedor, as batatas. No fim do livro, a frase volta. Rubião enlouquece, se proclama imperador e repete: ao vencedor, as batatas! A regra dos vencedores termina na boca de um homem derrotado."
+ },
+ {
+  "t": "chapter",
+  "num": "06",
+  "name": "Quem é o louco em O Alienista?",
+  "bg": "papeis",
+  "n": "Quem é o louco em O Alienista?"
+ },
+ {
+  "t": "photo",
+  "bg": "papeis",
+  "cap": "Papéis Avulsos, primeira edição",
+  "date": "1882",
+  "n": "Em 1882, no livro Papéis Avulsos, Machado mostrou que também era um grande contista. Ali está O Alienista: a história do doutor Simão Bacamarte, médico da vila de Itaguaí."
+ },
+ {
+  "t": "fact",
+  "kicker": "ITAGUAÍ",
+  "big": "A CASA VERDE",
+  "sub": "O hospício do doutor Bacamarte, nome tirado da cor das janelas",
+  "src": "O Alienista, 1882",
+  "bg": "papeis",
+  "n": "Ele abre um hospício, a Casa Verde, e começa a internar gente. Tanta gente que a vila se revolta, no que ficou conhecido como a revolta dos Canjicas, puxada pelo barbeiro Porfírio. Até que quatro quintos da população estão lá dentro."
+ },
+ {
+  "t": "cols",
+  "kicker": "A VIRADA DO DOUTOR",
+  "cols": [
+   [
+    "Antes",
+    "interna quem parece desequilibrado"
+   ],
+   [
+    "Depois",
+    "interna quem tem o perfeito equilíbrio"
+   ]
+  ],
+  "src": "O Alienista, capítulos XI e XII",
+  "bg": "papeis",
+  "n": "Aí o doutor conclui que a teoria certa é a oposta. Solta todo mundo e passa a internar quem tem o perfeito equilíbrio das faculdades mentais. No fim, a Casa Verde fica vazia. O doutor acha em si mesmo o perfeito equilíbrio mental e moral, e se fecha lá dentro, sozinho, para estudar e curar a si mesmo. Quem é o louco? Machado deixa a pergunta para o leitor."
+ },
+ {
+  "t": "chapter",
+  "num": "07",
+  "name": "Capitu traiu ou não traiu?",
+  "bg": "machado_1904",
+  "n": "Capitu traiu ou não traiu?"
+ },
+ {
+  "t": "fact",
+  "kicker": "1899",
+  "big": "DOM CASMURRO",
+  "sub": "O romance de Bento e Capitu",
+  "src": "Agência Senado",
+  "bg": "machado_1904",
+  "n": "Em 1899, Machado publicou Dom Casmurro. O narrador, Bento, já velho, explica o apelido: casmurro, no sentido de homem calado e metido consigo. E dom, por ironia. Ele escreve para atar as duas pontas da vida e restaurar na velhice a adolescência."
+ },
+ {
+  "t": "quote",
+  "q": "Olhos de cigana oblíqua e dissimulada.",
+  "who": "José Dias, sobre Capitu",
+  "src": "Dom Casmurro, 1899",
+  "bg": "machado_1904",
+  "n": "A adolescência dele tem um nome: Capitu, a vizinha de olhos de cigana oblíqua e dissimulada, como diz um agregado da casa. Para Bento, eram olhos de ressaca, com uma força que arrastava para dentro."
+ },
+ {
+  "t": "fact",
+  "kicker": "SÓ UMA VERSÃO",
+  "big": "QUEM CONTA É BENTO",
+  "sub": "Ele acusa Capitu de traição; o leitor só ouve um lado",
+  "src": "Revista Pesquisa FAPESP",
+  "bg": "machado_1890",
+  "n": "Os dois se casam. Anos depois, Bento passa a desconfiar de Capitu com o amigo Escobar. A prova dele: o filho, Ezequiel, vai ficando parecido com Escobar. Até a voz, diz Bento, já parecia a mesma. Numa noite, ele assiste a Otelo, a peça do marido ciumento que mata a mulher inocente. E conclui: não eu, mas Capitu devia morrer. Quem conta a história é ele. O leitor só ouve um lado. Por sessenta anos, a crítica acreditou nele."
+ },
+ {
+  "t": "fact",
+  "kicker": "1960",
+  "big": "HELEN CALDWELL",
+  "sub": "O Otelo brasileiro de Machado de Assis",
+  "src": "CEB, UFG · Revista Pesquisa FAPESP",
+  "bg": "machado_1904",
+  "n": "Em 1960, a estudiosa Helen Caldwell publicou nos Estados Unidos O Otelo brasileiro de Machado de Assis, o primeiro livro inteiro sobre Dom Casmurro. Ela mostrou que o narrador não é confiável: quem está sob suspeita é o próprio Bento. Desde então, a dúvida virou, nas palavras de um pesquisador, o maior lugar-comum da leitura literária no Brasil."
+ },
+ {
+  "t": "chapter",
+  "num": "08",
+  "name": "Que outras histórias ele deixou?",
+  "bg": "varias",
+  "n": "Que outras histórias ele deixou?"
+ },
+ {
+  "t": "photo",
+  "bg": "varias",
+  "cap": "Várias Histórias, primeira edição",
+  "date": "1896",
+  "n": "Ele seguiu escrevendo contos que o Brasil lê até hoje. A Cartomante começa com uma frase de Hamlet: há mais coisas no céu e na terra do que sonha a nossa filosofia. É a história de Rita, casada com Vilela, e de Camilo, amigo de infância dele."
+ },
+ {
+  "t": "photo",
+  "bg": "cafe_1885",
+  "cap": "Pessoas escravizadas numa fazenda de café, por Marc Ferrez",
+  "date": "c. 1885",
+  "n": "Em 20 de maio de 1888, uma semana depois da Lei Áurea, Machado desfilou no cortejo que celebrou a Abolição. Anos depois, em 1906, publicou Pai contra mãe, que começa assim: a escravidão levou consigo ofícios e aparelhos."
+ },
+ {
+  "t": "quote",
+  "q": "Nem todas as crianças vingam.",
+  "who": "Pai contra mãe",
+  "src": "Machado de Assis, 1906",
+  "bg": "cafe_1885",
+  "n": "O personagem, Cândido Neves, é pobre e ganha a vida pegando escravos fugidos. Sem dinheiro, ele tem que deixar o filho na Roda dos Enjeitados. Para ficar com ele, captura uma mulher escravizada fugida, Arminda, que implora: estou grávida, meu senhor! Ela perde o bebê. Ele recebe a gratificação e volta para casa com o filho. O conto termina com o pensamento dele: nem todas as crianças vingam."
+ },
+ {
+  "t": "chapter",
+  "num": "09",
+  "name": "Como ele chegou à Academia?",
+  "bg": "machado_1896",
+  "n": "Como ele chegou à Academia?"
+ },
+ {
+  "t": "fact",
+  "kicker": "28 DE JANEIRO DE 1897",
+  "big": "ACADEMIA BRASILEIRA DE LETRAS",
+  "sub": "Machado é eleito o primeiro presidente",
+  "src": "Academia Brasileira de Letras",
+  "bg": "machado_1896",
+  "n": "Em 28 de janeiro de 1897, quando a Academia Brasileira de Letras foi instalada, Machado foi eleito presidente. Ele fundou a cadeira número 23 e escolheu como patrono José de Alencar, o autor de O Guarani. E presidiu a Academia até morrer."
+ },
+ {
+  "t": "photo",
+  "bg": "cosme_velho",
+  "cap": "O Cosme Velho, no Rio de Janeiro",
+  "date": "c. 1890",
+  "n": "Em 1904, perto de completar 35 anos de casados, Carolina morreu. Quatro anos depois, ele publicou o último romance, Memorial de Aires."
+ },
+ {
+  "t": "photo",
+  "bg": "enterro2",
+  "cap": "O enterro de Machado de Assis",
+  "date": "1908",
+  "n": "Machado morreu em casa, na Rua Cosme Velho, na madrugada de 29 de setembro de 1908. Como ele tinha pedido, foi enterrado na mesma sepultura de Carolina."
+ },
+ {
+  "t": "chapter",
+  "num": "10",
+  "name": "Por que pintaram Machado de branco?",
+  "bg": "machado_nabuco",
+  "n": "Por que pintaram Machado de branco?"
+ },
+ {
+  "t": "fact",
+  "kicker": "A CERTIDÃO DE ÓBITO",
+  "big": "COR: BRANCA",
+  "sub": "Nona linha do formulário",
+  "src": "BBC News Brasil, no Estado de Minas",
+  "bg": "machado_nabuco",
+  "n": "Na certidão de óbito, a nona linha do formulário diz que a cor dele era branca. Joaquim Nabuco chegou a escrever: o Machado para mim era branco."
+ },
+ {
+  "t": "fact",
+  "kicker": "1939",
+  "big": "UM MACHADO BRANCO",
+  "sub": "Ilustração da revista infantil O Tico-Tico",
+  "src": "Pedro Meira Monteiro, Machado de Assis em Linha",
+  "bg": "machado_1904",
+  "n": "Em 1939, uma revista infantil desenhou um Machado branco, reverenciado por duas crianças brancas."
+ },
+ {
+  "t": "photo",
+  "bg": "machado_1890",
+  "cap": "Machado de Assis, fotografado por Marc Ferrez",
+  "date": "1890",
+  "n": "Para a historiadora Raquel Campos, houve um processo de embranquecimento de Machado. E a reivindicação dele como escritor negro é recente. O neto de escravizados que estudou como pôde é, para a Academia, o escritor maior das letras brasileiras. E a pergunta de Dom Casmurro continua sem resposta. Quem decide é você."
+ },
+ {
+  "t": "end",
+  "n": "Este dossiê foi feito só com fontes públicas, listadas no comentário fixado."
+ },
+ {
+  "t": "end",
+  "credits": true,
+  "bg": "machado_1904",
+  "n": "Se esta história te fez pensar, inscreva-se no canal. Toda semana, um novo dossiê."
+ }
+]

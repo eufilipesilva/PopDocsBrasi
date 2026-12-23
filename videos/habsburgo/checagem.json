@@ -1,0 +1,1504 @@
+[
+ {
+  "frase": "Em primeiro de novembro de 1700, morreu em Madri o rei Carlos II da Espanha.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos II da Espanha",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_II_of_Spain#:~:text=1%20November%201700"
+  ],
+  "trecho": "C2: \"17 September 1665 – 1 November 1700\"; \"1 November 1700 (aged 38) Madrid, Spain\". Dois casamentos (Maria Luísa de Orléans e Maria Ana de Neuburg), sem herdeiro.",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Tinha trinta e oito anos, dois casamentos e nenhum filho.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos II da Espanha",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_II_of_Spain#:~:text=1%20November%201700"
+  ],
+  "trecho": "C2: \"17 September 1665 – 1 November 1700\"; \"1 November 1700 (aged 38) Madrid, Spain\". Dois casamentos (Maria Luísa de Orléans e Maria Ana de Neuburg), sem herdeiro.",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Os pais dele eram tio e sobrinha.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Wikipédia (inglês), Carlos II da Espanha; PLOS ONE, Alvarez et al., 15/04/2009",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_II_of_Spain#:~:text=niece",
+   "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005174#:~:text=0.254%20for%20Charles%20II"
+  ],
+  "trecho": "C2: os pais (Filipe IV e Mariana da Áustria) eram tio e sobrinha. PL: \"from 0.025 for king Philip I ... to 0.254 for Charles II\".",
+  "obs": "Número atribuído ao estudo de 2009.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Em 2009, cientistas calcularam o grau de consanguinidade de Carlos II.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Wikipédia (inglês), Carlos II da Espanha; PLOS ONE, Alvarez et al., 15/04/2009",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_II_of_Spain#:~:text=niece",
+   "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005174#:~:text=0.254%20for%20Charles%20II"
+  ],
+  "trecho": "C2: os pais (Filipe IV e Mariana da Áustria) eram tio e sobrinha. PL: \"from 0.025 for king Philip I ... to 0.254 for Charles II\".",
+  "obs": "Número atribuído ao estudo de 2009.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Chegaram a zero vírgula duzentos e cinquenta e quatro.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Wikipédia (inglês), Carlos II da Espanha; PLOS ONE, Alvarez et al., 15/04/2009",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_II_of_Spain#:~:text=niece",
+   "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005174#:~:text=0.254%20for%20Charles%20II"
+  ],
+  "trecho": "C2: os pais (Filipe IV e Mariana da Áustria) eram tio e sobrinha. PL: \"from 0.025 for king Philip I ... to 0.254 for Charles II\".",
+  "obs": "Número atribuído ao estudo de 2009.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Com a morte dele, acabou o ramo espanhol de uma das famílias mais influentes da Europa.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "ScienceDaily (2019); Wikipédia (en), Charles II of Spain",
+  "links": [
+   "https://www.sciencedaily.com/releases/2019/12/191202081651.htm#:~:text=one%20of%20the%20most%20influential%20in%20Europe",
+   "https://en.wikipedia.org/wiki/Charles_II_of_Spain#:~:text=The%20last%20member%20of%20the%20House%20of%20Habsburg%20to%20rule%20Spain"
+  ],
+  "trecho": "\"The Habsburg dynasty was one of the most influential in Europe\" / \"The last member of the House of Habsburg to rule Spain\"",
+  "obs": "Corrigida na auditoria de 16/12/2026. Antes: \"Com a morte dele, acabou o ramo espanhol da família mais poderosa da Europa.\". O fim do ramo espanhol está confirmado, mas o superlativo \"a família mais poderosa da Europa\" não está em nenhuma fonte lida (o ScienceDaily diz \"uma das mais influentes\") e é apresentado como fato.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Mas a história dos Habsburgo não termina aqui.",
+  "situacao": "Interpretação",
+  "fonte": "Wikipédia (inglês), Carlos II da Espanha",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_II_of_Spain"
+  ],
+  "trecho": "Fim do ramo espanhol em 1700 (C2; HOUSE). Carlos I morreu na Madeira em 1922 (K1).",
+  "obs": "\"Mais poderosa da Europa\" é leitura editorial; o ScienceDaily chama a dinastia de \"one of the most influential in Europe\".",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Mais de duzentos anos depois, o último imperador da família morreria no exílio, numa ilha portuguesa no Atlântico.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "habsburger.net (exílio na Madeira); Wikipédia (en), Habsburg Law",
+  "links": [
+   "https://habsburger.net/en/chapter/habsburgs-exile-i-switzerland-madeira#:~:text=On%201%20April%201922%2C%20aged%2035%2C%20Karl%20died",
+   "https://en.wikipedia.org/wiki/Habsburg_Law#:~:text=In%201961%2C%20it%20was%20also%20signed%20by%20Archduke%20Otto"
+  ],
+  "trecho": "\"On 1 April 1922, aged 35, Karl died surrounded by his family.\" (Madeira)",
+  "obs": "Corrigida na auditoria de 16/12/2026. Antes: \"Termina mais de duzentos anos depois, numa ilha portuguesa no Atlântico.\". Dizer que a história dos Habsburgo \"termina\" na Madeira é leitura editorial, e o próprio vídeo depois conta a família seguindo (Otto em 1961-1966, Zita em 1982, beatificação em 2004). O reinado acabou em 1918, em Viena; na Madeira morreu o último imperador, no exílio (1922).",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "E no meio do caminho, a família deixou um pedaço da sua história no Brasil.",
+  "situacao": "Texto autoral",
+  "fonte": "Wikipédia (inglês), Maria Leopoldina",
+  "links": [
+   "https://en.wikipedia.org/wiki/Maria_Leopoldina_of_Austria"
+  ],
+  "trecho": "",
+  "obs": "Apresentação.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Este é o dossiê dos Habsburgo.",
+  "situacao": "Texto autoral",
+  "fonte": "Wikipédia (inglês), Maria Leopoldina",
+  "links": [
+   "https://en.wikipedia.org/wiki/Maria_Leopoldina_of_Austria"
+  ],
+  "trecho": "",
+  "obs": "Apresentação.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Capítulo um.",
+  "situacao": "Texto autoral",
+  "fonte": "",
+  "links": [],
+  "trecho": "",
+  "obs": "Título de capítulo.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Um castelo na Suíça.",
+  "situacao": "Texto autoral",
+  "fonte": "",
+  "links": [],
+  "trecho": "",
+  "obs": "Título de capítulo.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Tudo começou num castelo.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Casa de Habsburgo",
+  "links": [
+   "https://en.wikipedia.org/wiki/House_of_Habsburg#:~:text=built%20in%20the%201020s%20in%20present-day%20Switzerland%20by%20Radbot%20of%20Klettgau"
+  ],
+  "trecho": "HOUSE: \"Habsburg Castle, a Swabian fortress built in the 1020s in present-day Switzerland by Radbot of Klettgau ... His grandson Otto II was the first to take the fortress name as his own\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Por volta de 1020, no território da atual Suíça, um nobre chamado Radbot construiu uma fortaleza e deu a ela o nome de Habsburgo.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Casa de Habsburgo",
+  "links": [
+   "https://en.wikipedia.org/wiki/House_of_Habsburg#:~:text=built%20in%20the%201020s%20in%20present-day%20Switzerland%20by%20Radbot%20of%20Klettgau"
+  ],
+  "trecho": "HOUSE: \"Habsburg Castle, a Swabian fortress built in the 1020s in present-day Switzerland by Radbot of Klettgau ... His grandson Otto II was the first to take the fortress name as his own\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "O neto dele foi o primeiro a usar o nome do castelo como sobrenome.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Casa de Habsburgo",
+  "links": [
+   "https://en.wikipedia.org/wiki/House_of_Habsburg#:~:text=built%20in%20the%201020s%20in%20present-day%20Switzerland%20by%20Radbot%20of%20Klettgau"
+  ],
+  "trecho": "HOUSE: \"Habsburg Castle, a Swabian fortress built in the 1020s in present-day Switzerland by Radbot of Klettgau ... His grandson Otto II was the first to take the fortress name as his own\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Em 1273, um conde da família, Rodolfo, foi eleito rei dos Romanos.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Rodolfo I",
+  "links": [
+   "https://en.wikipedia.org/wiki/Rudolf_I_of_Germany#:~:text=In%201273%2C%20he%20was%20elected%20King%20of%20the%20Romans",
+   "https://en.wikipedia.org/wiki/Rudolf_I_of_Germany#:~:text=In%20December%201282%2C%20at%20the%20Hoftag"
+  ],
+  "trecho": "RUD: \"In 1273, he was elected King of the Romans\". \"In December 1282, at the Hoftag (imperial diet) in Augsburg, Rudolf invested his sons, Albert and Rudolf II, with the duchies of Austria and Styria and so laid the foundation of the House of Habsburg.\"",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Em 1282, deu aos filhos os ducados da Áustria e da Estíria.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Rodolfo I",
+  "links": [
+   "https://en.wikipedia.org/wiki/Rudolf_I_of_Germany#:~:text=In%201273%2C%20he%20was%20elected%20King%20of%20the%20Romans",
+   "https://en.wikipedia.org/wiki/Rudolf_I_of_Germany#:~:text=In%20December%201282%2C%20at%20the%20Hoftag"
+  ],
+  "trecho": "RUD: \"In 1273, he was elected King of the Romans\". \"In December 1282, at the Hoftag (imperial diet) in Augsburg, Rudolf invested his sons, Albert and Rudolf II, with the duchies of Austria and Styria and so laid the foundation of the House of Habsburg.\"",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Segundo a Wikipédia, foi assim que ele lançou a base da casa de Habsburgo.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Rodolfo I",
+  "links": [
+   "https://en.wikipedia.org/wiki/Rudolf_I_of_Germany#:~:text=In%201273%2C%20he%20was%20elected%20King%20of%20the%20Romans",
+   "https://en.wikipedia.org/wiki/Rudolf_I_of_Germany#:~:text=In%20December%201282%2C%20at%20the%20Hoftag"
+  ],
+  "trecho": "RUD: \"In 1273, he was elected King of the Romans\". \"In December 1282, at the Hoftag (imperial diet) in Augsburg, Rudolf invested his sons, Albert and Rudolf II, with the duchies of Austria and Styria and so laid the foundation of the House of Habsburg.\"",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "A família cresceu muito por casamentos.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Casa de Habsburgo; habsburger.net, \"Tu felix Austria nube\"",
+  "links": [
+   "https://en.wikipedia.org/wiki/House_of_Habsburg#:~:text=The%20wedding%20took%20place%20on%20the%20evening%20of%2016%20August%201477",
+   "https://habsburger.net/en/stories/tu-felix-austria-nube"
+  ],
+  "trecho": "HOUSE: \"The wedding took place on the evening of 16 August 1477, and ultimately resulted in the Habsburgs acquiring control of the Burgundian Netherlands\". FELIX: o dito é citado para explicar a ascensão pelos casamentos.",
+  "obs": "Autor do dito é incerto; o vídeo não atribui.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Em 1477, o herdeiro Maximiliano casou com Maria da Borgonha, e os Habsburgo ganharam os Países Baixos.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Casa de Habsburgo; habsburger.net, \"Tu felix Austria nube\"",
+  "links": [
+   "https://en.wikipedia.org/wiki/House_of_Habsburg#:~:text=The%20wedding%20took%20place%20on%20the%20evening%20of%2016%20August%201477",
+   "https://habsburger.net/en/stories/tu-felix-austria-nube"
+  ],
+  "trecho": "HOUSE: \"The wedding took place on the evening of 16 August 1477, and ultimately resulted in the Habsburgs acquiring control of the Burgundian Netherlands\". FELIX: o dito é citado para explicar a ascensão pelos casamentos.",
+  "obs": "Autor do dito é incerto; o vídeo não atribui.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Sobre essa política de casamentos, existe um dito famoso, de autor incerto: que outros façam a guerra; tu, feliz Áustria, casa-te.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "habsburger.net, Tu felix Austria nube",
+  "links": [
+   "https://habsburger.net/en/stories/tu-felix-austria-nube#:~:text=This%20famous%20saying%20is%20invariably%20quoted"
+  ],
+  "trecho": "\"This famous saying is invariably quoted when the rise of the Habsburgs is put down to the success of their dynastic marriage policy\"",
+  "obs": "Corrigida na auditoria de 16/12/2026. Antes: \"Daí veio um dito famoso: que outros façam a guerra; tu, feliz Áustria, casa-te.\". \"Daí veio\" afirma uma origem (que o dito nasceu desse casamento/política). A fonte só diz que o dito é citado quando se atribui a ascensão aos casamentos; autoria e origem do dito são incertas (pesquisa.md).",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Mas o habsburger ponto net, uma exposição virtual feita com historiadores da Universidade de Viena, avisa que essa frase ignora os muitos golpes de sorte.",
+  "situacao": "Confirmado",
+  "fonte": "habsburger.net, Tu felix Austria nube; habsburger.net, Team",
+  "links": [
+   "https://habsburger.net/en/stories/tu-felix-austria-nube#:~:text=the%20famous%20saying%20ignores%20the%20many%20strokes%20of%20luck",
+   "https://www.habsburger.net/en/team#:~:text=The%20project%20was%20commissioned%20and%20funded%20by%20Schloss%20Sch%C3%B6nbrunn"
+  ],
+  "trecho": "\"However, the famous saying ignores the many strokes of luck that contributed to the rise of the Habsburgs\" / \"The project was commissioned and funded by Schloss Schönbrunn Kultur- und Betriebsges.m.b.H.\"",
+  "obs": "Corrigida na auditoria de 16/12/2026. Antes: \"Mas o portal de história da família, o habsburger ponto net, avisa que essa frase ignora os muitos golpes de sorte.\". O conteúdo atribuído está certo, mas o habsburger.net não é \"o portal de história da família\": é uma exposição virtual (2008-2010) encomendada pela empresa que administra Schönbrunn, com conteúdo de historiadores da Universidade de Viena. TELA (cena 10, sub): \"O portal oficial de história dos Habsburgo\" também não tem fonte para \"oficial\".",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "E que as guerras foram tão importantes quanto os casamentos.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "habsburger.net, \"Tu felix Austria nube\"",
+  "links": [
+   "https://habsburger.net/en/stories/tu-felix-austria-nube#:~:text=the%20famous%20saying%20ignores%20the%20many%20strokes%20of%20luck"
+  ],
+  "trecho": "FELIX: \"However, the famous saying ignores the many strokes of luck that contributed to the rise of the Habsburgs ... Wars were an equally important element of Habsburg policy as marriages.\"",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Capítulo dois.",
+  "situacao": "Texto autoral",
+  "fonte": "",
+  "links": [],
+  "trecho": "",
+  "obs": "Título de capítulo.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "O império onde o sol não se punha.",
+  "situacao": "Texto autoral",
+  "fonte": "",
+  "links": [],
+  "trecho": "",
+  "obs": "Título de capítulo.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "O auge veio com Carlos V, neto de Maximiliano.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos V",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor#:~:text=grandfather%20Maximilian%20in%201519",
+   "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor#:~:text=He%20won%20the%20crown%20on%2028%20June%201519"
+  ],
+  "trecho": "C5: \"...grandfather Maximilian in 1519, he inherited the Austrian hereditary lands and was elected as Holy Roman Emperor\". \"He won the crown on 28 June 1519.\"",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Ele herdou a Espanha, os Países Baixos e as terras austríacas.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos V",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor#:~:text=grandfather%20Maximilian%20in%201519",
+   "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor#:~:text=He%20won%20the%20crown%20on%2028%20June%201519"
+  ],
+  "trecho": "C5: \"...grandfather Maximilian in 1519, he inherited the Austrian hereditary lands and was elected as Holy Roman Emperor\". \"He won the crown on 28 June 1519.\"",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Em 1519, foi eleito imperador do Sacro Império.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos V",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor#:~:text=grandfather%20Maximilian%20in%201519",
+   "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor#:~:text=He%20won%20the%20crown%20on%2028%20June%201519"
+  ],
+  "trecho": "C5: \"...grandfather Maximilian in 1519, he inherited the Austrian hereditary lands and was elected as Holy Roman Emperor\". \"He won the crown on 28 June 1519.\"",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Com as terras na América, os domínios de Carlos V foram os primeiros a serem chamados de império onde o sol nunca se põe.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos V",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor#:~:text=the%20empire%20on%20which%20the%20sun%20never%20sets"
+  ],
+  "trecho": "C5: \"The personal union of the European and American territories he ruled was the first collection of realms labelled \"the empire on which the sun never sets\".\"",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Em 1556, Carlos V abdicou e dividiu a herança.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos V",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor#:~:text=abdications%20in%201556%20that%20divided%20his%20hereditary%20and%20imperial%20domains"
+  ],
+  "trecho": "C5: \"abdications in 1556 that divided his hereditary and imperial domains between the Spanish Habsburgs, headed by his son Philip II of Spain, and the Austrian Habsburgs, headed by his brother Ferdinand.\"",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "A Espanha ficou com o filho, Filipe II.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos V",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor#:~:text=abdications%20in%201556%20that%20divided%20his%20hereditary%20and%20imperial%20domains"
+  ],
+  "trecho": "C5: \"abdications in 1556 that divided his hereditary and imperial domains between the Spanish Habsburgs, headed by his son Philip II of Spain, and the Austrian Habsburgs, headed by his brother Ferdinand.\"",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "A Áustria, com o irmão, Fernando.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos V",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor#:~:text=abdications%20in%201556%20that%20divided%20his%20hereditary%20and%20imperial%20domains"
+  ],
+  "trecho": "C5: \"abdications in 1556 that divided his hereditary and imperial domains between the Spanish Habsburgs, headed by his son Philip II of Spain, and the Austrian Habsburgs, headed by his brother Ferdinand.\"",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Nasciam dois ramos da mesma família.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos V",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor#:~:text=abdications%20in%201556%20that%20divided%20his%20hereditary%20and%20imperial%20domains"
+  ],
+  "trecho": "C5: \"abdications in 1556 that divided his hereditary and imperial domains between the Spanish Habsburgs, headed by his son Philip II of Spain, and the Austrian Habsburgs, headed by his brother Ferdinand.\"",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Capítulo três.",
+  "situacao": "Texto autoral",
+  "fonte": "",
+  "links": [],
+  "trecho": "",
+  "obs": "Título de capítulo.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Casar dentro de casa.",
+  "situacao": "Texto autoral",
+  "fonte": "",
+  "links": [],
+  "trecho": "",
+  "obs": "Título de capítulo.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Para manter as coroas na família, os Habsburgo casavam entre si.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos II da Espanha",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_II_of_Spain#:~:text=Marriage%20within%20the%20same%20extended%20family%20was%20then%20common%20among%20the%20nobility"
+  ],
+  "trecho": "C2: \"Marriage within the same extended family was then common among the nobility, but the Spanish and Austrian Habsburgs were unusual in the extent to which they followed this practice\".",
+  "obs": "\"Para manter as coroas na família\" é leitura editorial.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Segundo a Wikipédia, casar dentro da mesma família era comum entre os nobres, mas os Habsburgo da Espanha e da Áustria foram incomuns no quanto fizeram isso.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos II da Espanha",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_II_of_Spain#:~:text=Marriage%20within%20the%20same%20extended%20family%20was%20then%20common%20among%20the%20nobility"
+  ],
+  "trecho": "C2: \"Marriage within the same extended family was then common among the nobility, but the Spanish and Austrian Habsburgs were unusual in the extent to which they followed this practice\".",
+  "obs": "\"Para manter as coroas na família\" é leitura editorial.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "O estudo de 2009 montou uma árvore com mais de três mil pessoas.",
+  "situacao": "Confirmado",
+  "fonte": "PLOS ONE, Alvarez et al., 15/04/2009",
+  "links": [
+   "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005174#:~:text=more%20than%203%2C000%20individuals",
+   "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005174#:~:text=0.254%20for%20Charles%20II"
+  ],
+  "trecho": "PL: \"more than 3,000 individuals. The inbreeding coefficient of the Spanish Habsburg kings increased strongly along generations from 0.025 for king Philip I ... to 0.254 for Charles II\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "O grau de consanguinidade dos reis subiu de geração em geração: de zero vírgula zero vinte e cinco, no primeiro rei, a zero vírgula duzentos e cinquenta e quatro, em Carlos II.",
+  "situacao": "Confirmado",
+  "fonte": "PLOS ONE, Alvarez et al., 15/04/2009",
+  "links": [
+   "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005174#:~:text=more%20than%203%2C000%20individuals",
+   "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005174#:~:text=0.254%20for%20Charles%20II"
+  ],
+  "trecho": "PL: \"more than 3,000 individuals. The inbreeding coefficient of the Spanish Habsburg kings increased strongly along generations from 0.025 for king Philip I ... to 0.254 for Charles II\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "O mesmo estudo contou as crianças nascidas nas famílias reais espanholas entre 1527 e 1661.",
+  "situacao": "Confirmado",
+  "fonte": "PLOS ONE, Alvarez et al., 15/04/2009",
+  "links": [
+   "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005174#:~:text=the%20Spanish%20royal%20families%20had%2034%20children"
+  ],
+  "trecho": "PL: \"From 1527 to 1661 ... the Spanish royal families had 34 children, 10 (29.4%) died before 1 year\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Foram trinta e quatro.",
+  "situacao": "Confirmado",
+  "fonte": "PLOS ONE, Alvarez et al., 15/04/2009",
+  "links": [
+   "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005174#:~:text=the%20Spanish%20royal%20families%20had%2034%20children"
+  ],
+  "trecho": "PL: \"From 1527 to 1661 ... the Spanish royal families had 34 children, 10 (29.4%) died before 1 year\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Dez morreram antes de completar um ano.",
+  "situacao": "Confirmado",
+  "fonte": "PLOS ONE, Alvarez et al., 15/04/2009",
+  "links": [
+   "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005174#:~:text=the%20Spanish%20royal%20families%20had%2034%20children"
+  ],
+  "trecho": "PL: \"From 1527 to 1661 ... the Spanish royal families had 34 children, 10 (29.4%) died before 1 year\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Em 2019, outro estudo pediu a dez cirurgiões que analisassem sessenta e seis retratos de quinze membros da família.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "ScienceDaily, 02/12/2019 (estudo Vilas et al.)",
+  "links": [
+   "https://www.sciencedaily.com/releases/2019/12/191202081651.htm#:~:text=The%20researchers%20recruited%2010%20maxillofacial%20surgeons",
+   "https://www.sciencedaily.com/releases/2019/12/191202081651.htm#:~:text=there%20is%20a%20clear%20positive%20relationship"
+  ],
+  "trecho": "SD: \"The researchers recruited 10 maxillofacial surgeons to diagnose facial deformity in 66 portraits of 15 members of the Habsburg dynasty.\" \"We show for the first time that there is a clear positive relationship\".",
+  "obs": "Os autores avisam que a amostra é pequena (pesquisa.md).",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Os pesquisadores encontraram relação entre a consanguinidade e o famoso queixo Habsburgo.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "ScienceDaily, 02/12/2019 (estudo Vilas et al.)",
+  "links": [
+   "https://www.sciencedaily.com/releases/2019/12/191202081651.htm#:~:text=The%20researchers%20recruited%2010%20maxillofacial%20surgeons",
+   "https://www.sciencedaily.com/releases/2019/12/191202081651.htm#:~:text=there%20is%20a%20clear%20positive%20relationship"
+  ],
+  "trecho": "SD: \"The researchers recruited 10 maxillofacial surgeons to diagnose facial deformity in 66 portraits of 15 members of the Habsburg dynasty.\" \"We show for the first time that there is a clear positive relationship\".",
+  "obs": "Os autores avisam que a amostra é pequena (pesquisa.md).",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "A saúde de Carlos II sempre foi frágil.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Wikipédia (inglês), Carlos II da Espanha; PLOS ONE, Alvarez et al., 15/04/2009",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_II_of_Spain#:~:text=The%20precise%20causes%20of%20Charles",
+   "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005174#:~:text=It%20is%20speculated%20that"
+  ],
+  "trecho": "C2: \"The precise causes of Charles's ill-health remain disputed\". PL: \"It is speculated that the simultaneous occurrence in Charles II ... of two different genetic disorders\".",
+  "obs": "\"Altamente especulativa\" é a palavra dos autores, segundo a pesquisa (highly speculative).",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "As causas ainda são discutidas.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Wikipédia (inglês), Carlos II da Espanha; PLOS ONE, Alvarez et al., 15/04/2009",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_II_of_Spain#:~:text=The%20precise%20causes%20of%20Charles",
+   "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005174#:~:text=It%20is%20speculated%20that"
+  ],
+  "trecho": "C2: \"The precise causes of Charles's ill-health remain disputed\". PL: \"It is speculated that the simultaneous occurrence in Charles II ... of two different genetic disorders\".",
+  "obs": "\"Altamente especulativa\" é a palavra dos autores, segundo a pesquisa (highly speculative).",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Os autores do estudo de 2009 levantaram a hipótese de duas doenças genéticas, mas eles mesmos chamam a ideia de altamente especulativa.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Wikipédia (inglês), Carlos II da Espanha; PLOS ONE, Alvarez et al., 15/04/2009",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_II_of_Spain#:~:text=The%20precise%20causes%20of%20Charles",
+   "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005174#:~:text=It%20is%20speculated%20that"
+  ],
+  "trecho": "C2: \"The precise causes of Charles's ill-health remain disputed\". PL: \"It is speculated that the simultaneous occurrence in Charles II ... of two different genetic disorders\".",
+  "obs": "\"Altamente especulativa\" é a palavra dos autores, segundo a pesquisa (highly speculative).",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Em outubro de 1700, já doente, Carlos II nomeou herdeiro um francês: Filipe de Anjou, neto do rei Luís XIV.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (es), Carlos II; Wikimedia Commons (testamento)",
+  "links": [
+   "https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a#:~:text=hizo%20testamento%20el%203%20de%20octubre%20de%201700",
+   "https://commons.wikimedia.org/wiki/File:Testamento_del_rey_Carlos_II_de_Espa%C3%B1a.jpg"
+  ],
+  "trecho": "es.wiki: \"el rey Carlos II hizo testamento el 3 de octubre de 1700 en favor de Felipe de Anjou\" / Commons: \"Last will and testament of King Charles II of Spain, October 2, 1700.\"",
+  "obs": "Corrigida na auditoria de 16/12/2026. Antes: \"Em setembro de 1700, já doente, Carlos II nomeou herdeiro um francês: Filipe de Anjou, neto do rei Luís XIV.\". Ele adoeceu em setembro, mas o testamento que nomeou Filipe de Anjou é de outubro de 1700 (2 ou 3 de outubro). A Wikipédia inglesa só diz que adoeceu em setembro e foi persuadido; não data a nomeação em setembro. A própria pesquisa lista o testamento de 02/10/1700.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Morreu em novembro.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos II da Espanha",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_II_of_Spain#:~:text=persuaded%20him%20to%20appoint%20Louis%20XIV"
+  ],
+  "trecho": "C2: \"In September 1700, Charles fell ill ... persuaded him to appoint Louis XIV's grandson, Philip of Anjou\". Guerra de Sucessão Espanhola a partir de 1701 (C2).",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Logo depois veio uma guerra pela sucessão da Espanha.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos II da Espanha",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_II_of_Spain#:~:text=persuaded%20him%20to%20appoint%20Louis%20XIV"
+  ],
+  "trecho": "C2: \"In September 1700, Charles fell ill ... persuaded him to appoint Louis XIV's grandson, Philip of Anjou\". Guerra de Sucessão Espanhola a partir de 1701 (C2).",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Capítulo quatro.",
+  "situacao": "Texto autoral",
+  "fonte": "",
+  "links": [],
+  "trecho": "",
+  "obs": "Título de capítulo.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "A herdeira.",
+  "situacao": "Texto autoral",
+  "fonte": "",
+  "links": [],
+  "trecho": "",
+  "obs": "Título de capítulo.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "O ramo austríaco também ficou sem herdeiro homem: em 1740, a linha masculina se extinguiu.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Wikipédia (en), House of Habsburg; Pragmatic Sanction",
+  "links": [
+   "https://en.wikipedia.org/wiki/House_of_Habsburg#:~:text=until%20their%20extinction%20in%20the%20male%20line%20in%201740",
+   "https://en.wikipedia.org/wiki/Pragmatic_Sanction_of_1713#:~:text=Charles%20had%20been%20the%20sole%20surviving%20male%20member"
+  ],
+  "trecho": "\"continuously occupied by the Habsburgs from 1440 until their extinction in the male line in 1740\"",
+  "obs": "Corrigida na auditoria de 16/12/2026. Antes: \"O ramo austríaco quase teve o mesmo destino.\". \"Quase teve o mesmo destino\" é leitura editorial não marcada, e imprecisa: a linha masculina do ramo austríaco de fato se extinguiu em 1740; a casa continuou pela filha (Maria Teresa) e pelo casamento com Lorena.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "O imperador Carlos VI não tinha filhos, e a lei da época impedia que uma mulher herdasse.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (en), Pragmatic Sanction of 1713",
+  "links": [
+   "https://en.wikipedia.org/wiki/Pragmatic_Sanction_of_1713#:~:text=As%20of%201713%2C%20Charles%20and%20his%20wife%20Elisabeth%20Christine%20had%20not%20had%20any%20children"
+  ],
+  "trecho": "\"As of 1713, Charles and his wife Elisabeth Christine had not had any children.\" / \"Maria Theresa, who was born four years after the signing of the Sanction.\"",
+  "obs": "Corrigida na auditoria de 16/12/2026. Antes: \"O imperador Carlos VI precisava garantir a herança para uma filha.\". A frase dá a entender que em 1713 já havia uma filha a proteger. Em 1713 Carlos VI não tinha filhos; Maria Teresa nasceu em 1717. A Sanção servia para que uma futura filha pudesse herdar, porque a lei sálica barrava mulheres.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Em 1713, ele assinou a Sanção Pragmática, que deixava as terras austríacas indivisíveis e abertas a uma herdeira mulher.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Sanção Pragmática de 1713",
+  "links": [
+   "https://en.wikipedia.org/wiki/Pragmatic_Sanction_of_1713#:~:text=daughter%20undivided"
+  ],
+  "trecho": "PS: a Sanção Pragmática de 19/04/1713 garantia que as terras habsburgo passassem indivisas a uma filha (wikitext: \"...daughter undivided\").",
+  "obs": "Conferir a frase exata na página.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Quando ele morreu, em 1740, a filha Maria Teresa assumiu.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Maria Teresa; Wikipédia (inglês), Casa de Habsburgo",
+  "links": [
+   "https://en.wikipedia.org/wiki/Maria_Theresa#:~:text=War%20of%20the%20Austrian%20Succession",
+   "https://en.wikipedia.org/wiki/House_of_Habsburg#:~:text=as%20the%20Habsburg-Lorraines%20from%201765"
+  ],
+  "trecho": "MT: Frederico da Prússia invadiu a Silésia na \"War of the Austrian Succession\"; \"Maria Theresa successfully defended her rule over most of the Habsburg\" lands. HOUSE: \"as the Habsburg-Lorraines from 1765\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Outros reis contestaram, e houve guerra.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Maria Teresa; Wikipédia (inglês), Casa de Habsburgo",
+  "links": [
+   "https://en.wikipedia.org/wiki/Maria_Theresa#:~:text=War%20of%20the%20Austrian%20Succession",
+   "https://en.wikipedia.org/wiki/House_of_Habsburg#:~:text=as%20the%20Habsburg-Lorraines%20from%201765"
+  ],
+  "trecho": "MT: Frederico da Prússia invadiu a Silésia na \"War of the Austrian Succession\"; \"Maria Theresa successfully defended her rule over most of the Habsburg\" lands. HOUSE: \"as the Habsburg-Lorraines from 1765\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Ela manteve a maior parte da herança.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Maria Teresa; Wikipédia (inglês), Casa de Habsburgo",
+  "links": [
+   "https://en.wikipedia.org/wiki/Maria_Theresa#:~:text=War%20of%20the%20Austrian%20Succession",
+   "https://en.wikipedia.org/wiki/House_of_Habsburg#:~:text=as%20the%20Habsburg-Lorraines%20from%201765"
+  ],
+  "trecho": "MT: Frederico da Prússia invadiu a Silésia na \"War of the Austrian Succession\"; \"Maria Theresa successfully defended her rule over most of the Habsburg\" lands. HOUSE: \"as the Habsburg-Lorraines from 1765\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "O marido dela, Francisco Estêvão de Lorena, foi reconhecido imperador, e a casa passou a se chamar Habsburgo-Lorena.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Maria Teresa; Wikipédia (inglês), Casa de Habsburgo",
+  "links": [
+   "https://en.wikipedia.org/wiki/Maria_Theresa#:~:text=War%20of%20the%20Austrian%20Succession",
+   "https://en.wikipedia.org/wiki/House_of_Habsburg#:~:text=as%20the%20Habsburg-Lorraines%20from%201765"
+  ],
+  "trecho": "MT: Frederico da Prússia invadiu a Silésia na \"War of the Austrian Succession\"; \"Maria Theresa successfully defended her rule over most of the Habsburg\" lands. HOUSE: \"as the Habsburg-Lorraines from 1765\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Em 1806, depois das vitórias de Napoleão, o Sacro Império deixou de existir.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Casa de Habsburgo",
+  "links": [
+   "https://en.wikipedia.org/wiki/House_of_Habsburg#:~:text=until%20its%20dissolution%20in%201806"
+  ],
+  "trecho": "HOUSE: \"until its dissolution in 1806. The dissolution resulted from a combination of factors, chief among them Napoleon's military victories in Germany.\"",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Os Habsburgo seguiram como imperadores da Áustria.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Casa de Habsburgo",
+  "links": [
+   "https://en.wikipedia.org/wiki/House_of_Habsburg#:~:text=until%20its%20dissolution%20in%201806"
+  ],
+  "trecho": "HOUSE: \"until its dissolution in 1806. The dissolution resulted from a combination of factors, chief among them Napoleon's military victories in Germany.\"",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Capítulo cinco.",
+  "situacao": "Texto autoral",
+  "fonte": "",
+  "links": [],
+  "trecho": "",
+  "obs": "Título de capítulo.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Uma Habsburgo no Brasil.",
+  "situacao": "Texto autoral",
+  "fonte": "",
+  "links": [],
+  "trecho": "",
+  "obs": "Título de capítulo.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "É aqui que a família chega ao Brasil.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Maria Leopoldina",
+  "links": [
+   "https://en.wikipedia.org/wiki/Maria_Leopoldina_of_Austria#:~:text=22%20January%201797",
+   "https://en.wikipedia.org/wiki/Maria_Leopoldina_of_Austria#:~:text=languages%3A%20her%20native%20German"
+  ],
+  "trecho": "LEO: \"22 January 1797, Hofburg, Vienna\"; \"languages: her native German, as well as Portuguese, French, Italian, English, Greek and Latin\"; \"Maria Leopoldina was interested in botany and geology\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Maria Leopoldina nasceu em Viena em 1797, filha do imperador Francisco I da Áustria.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Maria Leopoldina",
+  "links": [
+   "https://en.wikipedia.org/wiki/Maria_Leopoldina_of_Austria#:~:text=22%20January%201797",
+   "https://en.wikipedia.org/wiki/Maria_Leopoldina_of_Austria#:~:text=languages%3A%20her%20native%20German"
+  ],
+  "trecho": "LEO: \"22 January 1797, Hofburg, Vienna\"; \"languages: her native German, as well as Portuguese, French, Italian, English, Greek and Latin\"; \"Maria Leopoldina was interested in botany and geology\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Segundo a Wikipédia, falava sete línguas e se interessava por botânica e geologia.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Maria Leopoldina",
+  "links": [
+   "https://en.wikipedia.org/wiki/Maria_Leopoldina_of_Austria#:~:text=22%20January%201797",
+   "https://en.wikipedia.org/wiki/Maria_Leopoldina_of_Austria#:~:text=languages%3A%20her%20native%20German"
+  ],
+  "trecho": "LEO: \"22 January 1797, Hofburg, Vienna\"; \"languages: her native German, as well as Portuguese, French, Italian, English, Greek and Latin\"; \"Maria Leopoldina was interested in botany and geology\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Em maio de 1817, ela se casou em Viena com Dom Pedro, herdeiro do trono português.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Maria Leopoldina",
+  "links": [
+   "https://en.wikipedia.org/wiki/Maria_Leopoldina_of_Austria#:~:text=The%20marriage%20per%20procuram"
+  ],
+  "trecho": "LEO: \"The marriage per procuram (by proxy) between Maria Leopoldina and Dom Pedro took place on 13 May 1817 at the Augustinian Church in Vienna. The groom was represented by the bride's uncle, Archduke Charles\".",
+  "obs": "Infopédia diz 1818; a maioria diz 1817.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "O noivo não estava lá: quem o representou foi um tio dela, o arquiduque Carlos.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Maria Leopoldina",
+  "links": [
+   "https://en.wikipedia.org/wiki/Maria_Leopoldina_of_Austria#:~:text=The%20marriage%20per%20procuram"
+  ],
+  "trecho": "LEO: \"The marriage per procuram (by proxy) between Maria Leopoldina and Dom Pedro took place on 13 May 1817 at the Augustinian Church in Vienna. The groom was represented by the bride's uncle, Archduke Charles\".",
+  "obs": "Infopédia diz 1818; a maioria diz 1817.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Em novembro de 1817, Leopoldina chegou ao Rio de Janeiro e conheceu o marido.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Maria Leopoldina",
+  "links": [
+   "https://en.wikipedia.org/wiki/Maria_Leopoldina_of_Austria#:~:text=On%205%20November%201817%2C%20Maria%20Leopoldina%20arrived",
+   "https://en.wikipedia.org/wiki/Maria_Leopoldina_of_Austria#:~:text=two%20German%20scientists%20came%20with%20her"
+  ],
+  "trecho": "LEO: \"On 5 November 1817, Maria Leopoldina arrived to Rio de Janeiro, where she finally met her husband\". \"two German scientists came with her: botanist ... Martius and zoologist ... Spix ... The research of this mission resulted in the works Viagem pelo Brasil and Flora Brasiliensis\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Com ela vieram cientistas, como o botânico Martius e o zoólogo Spix.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Maria Leopoldina",
+  "links": [
+   "https://en.wikipedia.org/wiki/Maria_Leopoldina_of_Austria#:~:text=On%205%20November%201817%2C%20Maria%20Leopoldina%20arrived",
+   "https://en.wikipedia.org/wiki/Maria_Leopoldina_of_Austria#:~:text=two%20German%20scientists%20came%20with%20her"
+  ],
+  "trecho": "LEO: \"On 5 November 1817, Maria Leopoldina arrived to Rio de Janeiro, where she finally met her husband\". \"two German scientists came with her: botanist ... Martius and zoologist ... Spix ... The research of this mission resulted in the works Viagem pelo Brasil and Flora Brasiliensis\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "As pesquisas deles resultaram em obras como a Flora Brasiliensis.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Maria Leopoldina",
+  "links": [
+   "https://en.wikipedia.org/wiki/Maria_Leopoldina_of_Austria#:~:text=On%205%20November%201817%2C%20Maria%20Leopoldina%20arrived",
+   "https://en.wikipedia.org/wiki/Maria_Leopoldina_of_Austria#:~:text=two%20German%20scientists%20came%20with%20her"
+  ],
+  "trecho": "LEO: \"On 5 November 1817, Maria Leopoldina arrived to Rio de Janeiro, where she finally met her husband\". \"two German scientists came with her: botanist ... Martius and zoologist ... Spix ... The research of this mission resulted in the works Viagem pelo Brasil and Flora Brasiliensis\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Em 1822, Pedro viajou e deixou Leopoldina como regente, com autoridade para tomar decisões políticas, segundo o habsburger ponto net.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "habsburger.net, 2 de setembro de 1822",
+  "links": [
+   "https://www.habsburger.net/en/chapter/2nd-september-1822-brazil-becomes-independent-empire#:~:text=Leopoldina%20was%20appointed%20as%20his%20official%20representative"
+  ],
+  "trecho": "H1822: \"Leopoldina was appointed as his official representative, that is, as regent in his absence. Her status was confirmed with a document of investiture dated 13 August 1822 giving her complete authority\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Em dois de setembro de 1822, Leopoldina presidiu uma reunião do Conselho de Estado no Rio.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Maria Leopoldina",
+  "links": [
+   "https://en.wikipedia.org/wiki/Maria_Leopoldina_of_Austria#:~:text=Maria%20Leopoldina%20presides%20over%20the%20Council"
+  ],
+  "trecho": "LEO (legenda): \"Maria Leopoldina presides over the Council of Ministers as regent on 2 September 1822. The meeting resulted in the letter urging Prince Pedro to declare Brazil's independence.\" O texto fala em \"Council of State\".",
+  "obs": "A Wikipédia diz ainda que ela assinou um decreto de independência; o vídeo não usa isso.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Dali saiu uma carta para Pedro, pedindo que ele declarasse a independência.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Maria Leopoldina",
+  "links": [
+   "https://en.wikipedia.org/wiki/Maria_Leopoldina_of_Austria#:~:text=Maria%20Leopoldina%20presides%20over%20the%20Council"
+  ],
+  "trecho": "LEO (legenda): \"Maria Leopoldina presides over the Council of Ministers as regent on 2 September 1822. The meeting resulted in the letter urging Prince Pedro to declare Brazil's independence.\" O texto fala em \"Council of State\".",
+  "obs": "A Wikipédia diz ainda que ela assinou um decreto de independência; o vídeo não usa isso.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Segundo a Agência Brasil, numa dessas cartas ela escreveu: o pomo está maduro, colhe-o já, senão apodrece.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Agência Brasil, 08/2022; habsburger.net, 2 de setembro de 1822",
+  "links": [
+   "https://agenciabrasil.ebc.com.br/geral/noticia/2022-08/bicentenario-da-independencia-influencia-da-princesa-leopoldina#:~:text=O%20pomo%20est%C3%A1%20maduro",
+   "https://www.habsburger.net/en/chapter/2nd-september-1822-brazil-becomes-independent-empire#:~:text=The%20apple%20is%20ripe"
+  ],
+  "trecho": "AB: \"O pomo está maduro, colhe-o já senão apodrece.\" – escreveu Leopoldina numa das três cartas. H1822: \"'The apple is ripe, pluck it', she wrote\".",
+  "obs": "O texto exato da carta não foi conferido no documento original. 7 de setembro: LEO.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Cinco dias depois, em sete de setembro, Pedro declarou a independência.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Agência Brasil, 08/2022; habsburger.net, 2 de setembro de 1822",
+  "links": [
+   "https://agenciabrasil.ebc.com.br/geral/noticia/2022-08/bicentenario-da-independencia-influencia-da-princesa-leopoldina#:~:text=O%20pomo%20est%C3%A1%20maduro",
+   "https://www.habsburger.net/en/chapter/2nd-september-1822-brazil-becomes-independent-empire#:~:text=The%20apple%20is%20ripe"
+  ],
+  "trecho": "AB: \"O pomo está maduro, colhe-o já senão apodrece.\" – escreveu Leopoldina numa das três cartas. H1822: \"'The apple is ripe, pluck it', she wrote\".",
+  "obs": "O texto exato da carta não foi conferido no documento original. 7 de setembro: LEO.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Leopoldina morreu em dezembro de 1826, no Palácio de São Cristóvão, aos vinte e nove anos.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Maria Leopoldina",
+  "links": [
+   "https://en.wikipedia.org/wiki/Maria_Leopoldina_of_Austria#:~:text=11%20December%201826",
+   "https://en.wikipedia.org/wiki/Maria_Leopoldina_of_Austria#:~:text=There%20are%20disagreements%20about%20the%20real%20cause"
+  ],
+  "trecho": "LEO: \"11 December 1826 (aged 29) Palace of São Cristóvão\". \"There are disagreements about the real cause of death\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "A causa ainda é discutida, e as fontes não concordam.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Maria Leopoldina",
+  "links": [
+   "https://en.wikipedia.org/wiki/Maria_Leopoldina_of_Austria#:~:text=11%20December%201826",
+   "https://en.wikipedia.org/wiki/Maria_Leopoldina_of_Austria#:~:text=There%20are%20disagreements%20about%20the%20real%20cause"
+  ],
+  "trecho": "LEO: \"11 December 1826 (aged 29) Palace of São Cristóvão\". \"There are disagreements about the real cause of death\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Um ano antes, ela tinha dado à luz um menino: o futuro Dom Pedro II, imperador do Brasil.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Pedro II",
+  "links": [
+   "https://en.wikipedia.org/wiki/Pedro_II_of_Brazil#:~:text=first%20cousin%20of%20Emperors"
+  ],
+  "trecho": "P2: \"Through his mother, Pedro was ... first cousin of Emperors Napoleon II of France, Franz Joseph I of Austria-Hungary and Maximilian I of Mexico.\" Nascido em 02/12/1825.",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Pela mãe, ele era primo-irmão do imperador da Áustria, Francisco José.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Pedro II",
+  "links": [
+   "https://en.wikipedia.org/wiki/Pedro_II_of_Brazil#:~:text=first%20cousin%20of%20Emperors"
+  ],
+  "trecho": "P2: \"Through his mother, Pedro was ... first cousin of Emperors Napoleon II of France, Franz Joseph I of Austria-Hungary and Maximilian I of Mexico.\" Nascido em 02/12/1825.",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Capítulo seis.",
+  "situacao": "Texto autoral",
+  "fonte": "",
+  "links": [],
+  "trecho": "",
+  "obs": "Título de capítulo.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "O imperador das perdas.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (en), Franz Joseph I",
+  "links": [
+   "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria#:~:text=with%20whom%20he%20had%20four%20children%3A%20Sophie%2C%20Gisela%2C%20Rudolf%2C%20and%20Marie%20Valerie"
+  ],
+  "trecho": "\"he had four children: Sophie, Gisela, Rudolf, and Marie Valerie\" / \"Gisela of Austria (12 July 1856 – 27 July 1932)\"",
+  "obs": "Corrigida na auditoria de 16/12/2026. Antes: \"O imperador que perdeu todos.\". Título com fato embutido falso: \"perdeu todos\". As filhas Gisela (morreu em 1932) e Maria Valéria sobreviveram a ele (Maria Valéria aparece viva em 1914 na mesma página).",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Francisco José assumiu o trono da Áustria em 1848, aos dezoito anos.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Francisco José I",
+  "links": [
+   "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria#:~:text=eighteen",
+   "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria#:~:text=Austro-Hungarian%20Compromise%20of%201867"
+  ],
+  "trecho": "FJ: reinado \"2 December 1848 – 21 November 1916\"; assumiu aos dezoito anos; Compromisso Austro-Húngaro de 1867.",
+  "obs": "\"Quase 68 anos\": FJ, \"After ruling his domains for almost 68 years\".",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Reinou por quase sessenta e oito anos.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Francisco José I",
+  "links": [
+   "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria#:~:text=eighteen",
+   "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria#:~:text=Austro-Hungarian%20Compromise%20of%201867"
+  ],
+  "trecho": "FJ: reinado \"2 December 1848 – 21 November 1916\"; assumiu aos dezoito anos; Compromisso Austro-Húngaro de 1867.",
+  "obs": "\"Quase 68 anos\": FJ, \"After ruling his domains for almost 68 years\".",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Em 1867, criou o império duplo da Áustria-Hungria.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Francisco José I",
+  "links": [
+   "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria#:~:text=eighteen",
+   "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria#:~:text=Austro-Hungarian%20Compromise%20of%201867"
+  ],
+  "trecho": "FJ: reinado \"2 December 1848 – 21 November 1916\"; assumiu aos dezoito anos; Compromisso Austro-Húngaro de 1867.",
+  "obs": "\"Quase 68 anos\": FJ, \"After ruling his domains for almost 68 years\".",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Foi um reinado de perdas.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Francisco José I",
+  "links": [
+   "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria#:~:text=their%20only%20son%20Rudolf%20died%20by%20suicide%20in%201889",
+   "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria#:~:text=She%20was%20stabbed%20to%20death%20by%20an%20Italian%20anarchist%20in%201898"
+  ],
+  "trecho": "FJ: \"their only son Rudolf died by suicide in 1889 in the infamous Mayerling Incident\". \"She was stabbed to death by an Italian anarchist in 1898 while on a visit to Geneva.\" \"On 28 June 1914, the assassination of Archduke Franz Ferdinand in Sarajevo\".",
+  "obs": "O vídeo diz \"morreu no caso Mayerling\", sem detalhar: as versões divergem.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Em 1889, o único filho homem, Rodolfo, morreu no caso Mayerling.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Francisco José I",
+  "links": [
+   "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria#:~:text=their%20only%20son%20Rudolf%20died%20by%20suicide%20in%201889",
+   "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria#:~:text=She%20was%20stabbed%20to%20death%20by%20an%20Italian%20anarchist%20in%201898"
+  ],
+  "trecho": "FJ: \"their only son Rudolf died by suicide in 1889 in the infamous Mayerling Incident\". \"She was stabbed to death by an Italian anarchist in 1898 while on a visit to Geneva.\" \"On 28 June 1914, the assassination of Archduke Franz Ferdinand in Sarajevo\".",
+  "obs": "O vídeo diz \"morreu no caso Mayerling\", sem detalhar: as versões divergem.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Em 1898, a imperatriz Elisabeth foi esfaqueada em Genebra por um anarquista italiano.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Francisco José I",
+  "links": [
+   "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria#:~:text=their%20only%20son%20Rudolf%20died%20by%20suicide%20in%201889",
+   "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria#:~:text=She%20was%20stabbed%20to%20death%20by%20an%20Italian%20anarchist%20in%201898"
+  ],
+  "trecho": "FJ: \"their only son Rudolf died by suicide in 1889 in the infamous Mayerling Incident\". \"She was stabbed to death by an Italian anarchist in 1898 while on a visit to Geneva.\" \"On 28 June 1914, the assassination of Archduke Franz Ferdinand in Sarajevo\".",
+  "obs": "O vídeo diz \"morreu no caso Mayerling\", sem detalhar: as versões divergem.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Em 1914, o novo herdeiro, Franz Ferdinand, foi assassinado em Sarajevo.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Francisco José I",
+  "links": [
+   "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria#:~:text=their%20only%20son%20Rudolf%20died%20by%20suicide%20in%201889",
+   "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria#:~:text=She%20was%20stabbed%20to%20death%20by%20an%20Italian%20anarchist%20in%201898"
+  ],
+  "trecho": "FJ: \"their only son Rudolf died by suicide in 1889 in the infamous Mayerling Incident\". \"She was stabbed to death by an Italian anarchist in 1898 while on a visit to Geneva.\" \"On 28 June 1914, the assassination of Archduke Franz Ferdinand in Sarajevo\".",
+  "obs": "O vídeo diz \"morreu no caso Mayerling\", sem detalhar: as versões divergem.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "O assassinato de Sarajevo levou a Áustria-Hungria a declarar guerra à Sérvia.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Francisco José I",
+  "links": [
+   "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria#:~:text=resulted%20in%20Austria-Hungary"
+  ],
+  "trecho": "FJ: \"the assassination of Archduke Franz Ferdinand in Sarajevo resulted in Austria-Hungary's declaration of war against the Kingdom of Serbia ... This activated a system of alliances ... resulting in World War I.\"",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "As alianças entre os países arrastaram a Europa para a Primeira Guerra Mundial.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Francisco José I",
+  "links": [
+   "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria#:~:text=resulted%20in%20Austria-Hungary"
+  ],
+  "trecho": "FJ: \"the assassination of Archduke Franz Ferdinand in Sarajevo resulted in Austria-Hungary's declaration of war against the Kingdom of Serbia ... This activated a system of alliances ... resulting in World War I.\"",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Francisco José morreu em novembro de 1916, aos oitenta e seis anos, no meio da guerra.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Francisco José I",
+  "links": [
+   "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria#:~:text=21%20November%201916"
+  ],
+  "trecho": "FJ: \"21 November 1916 (aged 86) Schönbrunn Palace\". K1: Carlos nasceu em 17/08/1887 (29 anos em 11/1916).",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "O trono passou ao herdeiro, Carlos, de vinte e nove anos.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Francisco José I",
+  "links": [
+   "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria#:~:text=21%20November%201916"
+  ],
+  "trecho": "FJ: \"21 November 1916 (aged 86) Schönbrunn Palace\". K1: Carlos nasceu em 17/08/1887 (29 anos em 11/1916).",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Capítulo sete.",
+  "situacao": "Texto autoral",
+  "fonte": "",
+  "links": [],
+  "trecho": "",
+  "obs": "Título de capítulo.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "O último imperador.",
+  "situacao": "Texto autoral",
+  "fonte": "",
+  "links": [],
+  "trecho": "",
+  "obs": "Título de capítulo.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Carlos I reinou só dois anos.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos I da Áustria",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_I_of_Austria#:~:text=from%20November%201916%20until%20the%20monarchy%20was%20abolished%20in%20November%201918",
+   "https://en.wikipedia.org/wiki/Charles_I_of_Austria#:~:text=Austria-Hungary%20hurtled%20into%20disintegration"
+  ],
+  "trecho": "K1: \"ruler ... from November 1916 until the monarchy was abolished in November 1918\". \"Czechoslovakia and the State of Slovenes, Croats and Serbs were proclaimed, and Hungary broke monarchic ties to Austria by the end of October 1918.\"",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "No fim de 1918, com a derrota na guerra, o império se desfez.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos I da Áustria",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_I_of_Austria#:~:text=from%20November%201916%20until%20the%20monarchy%20was%20abolished%20in%20November%201918",
+   "https://en.wikipedia.org/wiki/Charles_I_of_Austria#:~:text=Austria-Hungary%20hurtled%20into%20disintegration"
+  ],
+  "trecho": "K1: \"ruler ... from November 1916 until the monarchy was abolished in November 1918\". \"Czechoslovakia and the State of Slovenes, Croats and Serbs were proclaimed, and Hungary broke monarchic ties to Austria by the end of October 1918.\"",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Tchecos, eslavos do sul e húngaros romperam com Viena.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos I da Áustria",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_I_of_Austria#:~:text=from%20November%201916%20until%20the%20monarchy%20was%20abolished%20in%20November%201918",
+   "https://en.wikipedia.org/wiki/Charles_I_of_Austria#:~:text=Austria-Hungary%20hurtled%20into%20disintegration"
+  ],
+  "trecho": "K1: \"ruler ... from November 1916 until the monarchy was abolished in November 1918\". \"Czechoslovakia and the State of Slovenes, Croats and Serbs were proclaimed, and Hungary broke monarchic ties to Austria by the end of October 1918.\"",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Em onze de novembro de 1918, Carlos assinou uma declaração renunciando a qualquer participação no governo.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos I da Áustria; habsburger.net, queda e exílio de Carlos",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_I_of_Austria#:~:text=the%20word%20itself%20was%20never%20used%20in%20either%20proclamation",
+   "https://www.habsburger.net/en/chapter/emperor-karl-last-downfall-and-exile#:~:text=regarding%20himself%20as%20vested%20by%20divine%20right"
+  ],
+  "trecho": "K1: \"Although it has widely been cited as an \"abdication\", the word itself was never used in either proclamation.\" HKARL: \"Karl refused to abdicate, regarding himself as vested by divine right\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Mas a palavra abdicação nunca foi usada.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos I da Áustria; habsburger.net, queda e exílio de Carlos",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_I_of_Austria#:~:text=the%20word%20itself%20was%20never%20used%20in%20either%20proclamation",
+   "https://www.habsburger.net/en/chapter/emperor-karl-last-downfall-and-exile#:~:text=regarding%20himself%20as%20vested%20by%20divine%20right"
+  ],
+  "trecho": "K1: \"Although it has widely been cited as an \"abdication\", the word itself was never used in either proclamation.\" HKARL: \"Karl refused to abdicate, regarding himself as vested by divine right\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Segundo o habsburger ponto net, ele se via imperador por direito divino.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos I da Áustria; habsburger.net, queda e exílio de Carlos",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_I_of_Austria#:~:text=the%20word%20itself%20was%20never%20used%20in%20either%20proclamation",
+   "https://www.habsburger.net/en/chapter/emperor-karl-last-downfall-and-exile#:~:text=regarding%20himself%20as%20vested%20by%20divine%20right"
+  ],
+  "trecho": "K1: \"Although it has widely been cited as an \"abdication\", the word itself was never used in either proclamation.\" HKARL: \"Karl refused to abdicate, regarding himself as vested by divine right\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Em março de 1919, a família foi para o exílio na Suíça.",
+  "situacao": "Confirmado",
+  "fonte": "habsburger.net, queda e exílio de Carlos; Wikipédia (inglês), Lei dos Habsburgo",
+  "links": [
+   "https://www.habsburger.net/en/chapter/emperor-karl-last-downfall-and-exile#:~:text=leaving%20for%20exile%20in%20Switzerland%20in%20March%201919",
+   "https://en.wikipedia.org/wiki/Habsburg_Law"
+  ],
+  "trecho": "HKARL: \"before leaving for exile in Switzerland in March 1919\". HL: \"Law of 3 April 1919 Concerning the Expulsion and the Takeover of the Assets of the House of Habsburg-Lorraine\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Em abril, a Áustria aprovou a Lei dos Habsburgo: a família foi banida e os bens passaram ao Estado.",
+  "situacao": "Confirmado",
+  "fonte": "habsburger.net, queda e exílio de Carlos; Wikipédia (inglês), Lei dos Habsburgo",
+  "links": [
+   "https://www.habsburger.net/en/chapter/emperor-karl-last-downfall-and-exile#:~:text=leaving%20for%20exile%20in%20Switzerland%20in%20March%201919",
+   "https://en.wikipedia.org/wiki/Habsburg_Law"
+  ],
+  "trecho": "HKARL: \"before leaving for exile in Switzerland in March 1919\". HL: \"Law of 3 April 1919 Concerning the Expulsion and the Takeover of the Assets of the House of Habsburg-Lorraine\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Em 1921, Carlos tentou duas vezes voltar ao trono da Hungria.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos I da Áustria",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_I_of_Austria#:~:text=He%20made%20two%20attempts%20to%20reclaim%20the%20Hungarian%20throne%20in%201921",
+   "https://en.wikipedia.org/wiki/Charles_I_of_Austria#:~:text=aboard%20the%20gunboat%20HMS%20Glowworm"
+  ],
+  "trecho": "K1: \"He made two attempts to reclaim the Hungarian throne in 1921, but failed\". \"On 1 November 1921 they were transported down the Danube aboard the gunboat HMS Glowworm\" (navio britânico); chegada à Madeira em 19/11/1921.",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "As duas tentativas fracassaram.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos I da Áustria",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_I_of_Austria#:~:text=He%20made%20two%20attempts%20to%20reclaim%20the%20Hungarian%20throne%20in%201921",
+   "https://en.wikipedia.org/wiki/Charles_I_of_Austria#:~:text=aboard%20the%20gunboat%20HMS%20Glowworm"
+  ],
+  "trecho": "K1: \"He made two attempts to reclaim the Hungarian throne in 1921, but failed\". \"On 1 November 1921 they were transported down the Danube aboard the gunboat HMS Glowworm\" (navio britânico); chegada à Madeira em 19/11/1921.",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Os britânicos levaram ele e a mulher, Zita, para a ilha da Madeira, em Portugal.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos I da Áustria",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_I_of_Austria#:~:text=He%20made%20two%20attempts%20to%20reclaim%20the%20Hungarian%20throne%20in%201921",
+   "https://en.wikipedia.org/wiki/Charles_I_of_Austria#:~:text=aboard%20the%20gunboat%20HMS%20Glowworm"
+  ],
+  "trecho": "K1: \"He made two attempts to reclaim the Hungarian throne in 1921, but failed\". \"On 1 November 1921 they were transported down the Danube aboard the gunboat HMS Glowworm\" (navio britânico); chegada à Madeira em 19/11/1921.",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Na Madeira, a família teve dificuldade com dinheiro.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "habsburger.net, exílio na Suíça e na Madeira",
+  "links": [
+   "https://habsburger.net/en/chapter/habsburgs-exile-i-switzerland-madeira#:~:text=an%20annual%20sum%20of"
+  ],
+  "trecho": "HEX: \"The Western powers had originally intended the successor states of the Monarchy to pay the former emperor an annual sum of £20,000, but this was never implemented and meant that Karl’s family now found it difficult to finance their accustomed lifestyle.\"",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Segundo o habsburger ponto net, as potências do Ocidente tinham previsto uma pensão anual de vinte mil libras para o ex-imperador.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "habsburger.net, exílio na Suíça e na Madeira",
+  "links": [
+   "https://habsburger.net/en/chapter/habsburgs-exile-i-switzerland-madeira#:~:text=an%20annual%20sum%20of"
+  ],
+  "trecho": "HEX: \"The Western powers had originally intended the successor states of the Monarchy to pay the former emperor an annual sum of £20,000, but this was never implemented and meant that Karl’s family now found it difficult to finance their accustomed lifestyle.\"",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Ela nunca foi paga.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "habsburger.net, exílio na Suíça e na Madeira",
+  "links": [
+   "https://habsburger.net/en/chapter/habsburgs-exile-i-switzerland-madeira#:~:text=an%20annual%20sum%20of"
+  ],
+  "trecho": "HEX: \"The Western powers had originally intended the successor states of the Monarchy to pay the former emperor an annual sum of £20,000, but this was never implemented and meant that Karl’s family now found it difficult to finance their accustomed lifestyle.\"",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Em março de 1922, segundo a Wikipédia, Carlos pegou um resfriado que virou pneumonia; o habsburger ponto net fala em gripe espanhola.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Wikipédia (en), Charles I of Austria; habsburger.net (2 páginas)",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_I_of_Austria#:~:text=On%209%20March%201922%20he%20caught%20a%20cold%20in%20town",
+   "https://www.habsburger.net/en/chapter/emperor-karl-last-downfall-and-exile#:~:text=where%20he%20died%20from%20Spanish%20influenza"
+  ],
+  "trecho": "Wiki: \"caught a cold in town, which developed into bronchitis and progressed to severe pneumonia.\" / habsburger.net: \"where he died from Spanish influenza on 1 April 1922\"",
+  "obs": "Corrigida na auditoria de 16/12/2026. Antes: \"Em março de 1922, Carlos pegou um resfriado que virou pneumonia.\". A Wikipédia fala em resfriado que virou bronquite e pneumonia; o habsburger.net diz que ele morreu de gripe espanhola. A frase (e a TELA da cena 46: \"depois de um resfriado que virou pneumonia\") não avisa da divergência, embora a pesquisa recomendasse avisar.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Morreu em primeiro de abril, na Madeira, aos trinta e quatro anos.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos I da Áustria",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_I_of_Austria#:~:text=On%209%20March%201922%20he%20caught%20a%20cold"
+  ],
+  "trecho": "K1: \"On 9 March 1922 he caught a cold in town, which developed into bronchitis and progressed to severe pneumonia. ... he died of respiratory failure on 1 April, in the presence of his wife (who was pregnant with their eighth child)\". \"1 April 1922 (aged 34)\".",
+  "obs": "O habsburger.net dá 35 anos e cita a gripe espanhola.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "A mulher estava grávida do oitavo filho.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos I da Áustria",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_I_of_Austria#:~:text=On%209%20March%201922%20he%20caught%20a%20cold"
+  ],
+  "trecho": "K1: \"On 9 March 1922 he caught a cold in town, which developed into bronchitis and progressed to severe pneumonia. ... he died of respiratory failure on 1 April, in the presence of his wife (who was pregnant with their eighth child)\". \"1 April 1922 (aged 34)\".",
+  "obs": "O habsburger.net dá 35 anos e cita a gripe espanhola.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Capítulo oito.",
+  "situacao": "Texto autoral",
+  "fonte": "",
+  "links": [],
+  "trecho": "",
+  "obs": "Título de capítulo.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "O que sobrou.",
+  "situacao": "Texto autoral",
+  "fonte": "",
+  "links": [],
+  "trecho": "",
+  "obs": "Título de capítulo.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "O filho mais velho, Otto, assinou em 1961 uma renúncia ao trono para poder voltar à Áustria.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Lei dos Habsburgo",
+  "links": [
+   "https://en.wikipedia.org/wiki/Habsburg_Law#:~:text=In%201961",
+   "https://en.wikipedia.org/wiki/Habsburg_Law#:~:text=Permission%20to%20enter%20was%20granted%20to%20the%20last%20empress"
+  ],
+  "trecho": "HL: Otto assinou em 1961; entrada em 1966 depois da \"Habsburg crisis\"; \"Permission to enter was granted to the last empress, Zita ... without a waiver, in 1982\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "A validade foi questionada, e ele só entrou no país em 1966.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Lei dos Habsburgo",
+  "links": [
+   "https://en.wikipedia.org/wiki/Habsburg_Law#:~:text=In%201961",
+   "https://en.wikipedia.org/wiki/Habsburg_Law#:~:text=Permission%20to%20enter%20was%20granted%20to%20the%20last%20empress"
+  ],
+  "trecho": "HL: Otto assinou em 1961; entrada em 1966 depois da \"Habsburg crisis\"; \"Permission to enter was granted to the last empress, Zita ... without a waiver, in 1982\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Zita só voltou em 1982.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Lei dos Habsburgo",
+  "links": [
+   "https://en.wikipedia.org/wiki/Habsburg_Law#:~:text=In%201961",
+   "https://en.wikipedia.org/wiki/Habsburg_Law#:~:text=Permission%20to%20enter%20was%20granted%20to%20the%20last%20empress"
+  ],
+  "trecho": "HL: Otto assinou em 1961; entrada em 1966 depois da \"Habsburg crisis\"; \"Permission to enter was granted to the last empress, Zita ... without a waiver, in 1982\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Em 2004, a Igreja Católica beatificou Carlos I.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (inglês), Carlos I da Áustria",
+  "links": [
+   "https://en.wikipedia.org/wiki/Charles_I_of_Austria#:~:text=beatified%20by%20the%20Catholic%20Church%20in%202004"
+  ],
+  "trecho": "K1: \"Charles was beatified by the Catholic Church in 2004\".",
+  "obs": "",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Da eleição de Rodolfo, em 1273, à declaração de Carlos, em 1918, foram seiscentos e quarenta e cinco anos.",
+  "situacao": "Texto autoral",
+  "fonte": "Wikipédia (inglês), Rodolfo I",
+  "links": [
+   "https://en.wikipedia.org/wiki/Rudolf_I_of_Germany#:~:text=In%201273%2C%20he%20was%20elected"
+  ],
+  "trecho": "",
+  "obs": "Conta do canal: 1918 - 1273 = 645. Fecho autoral.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "A família que nasceu num castelo na atual Suíça viu o último imperador morrer no exílio, numa ilha portuguesa.",
+  "situacao": "Confirmado",
+  "fonte": "Wikipédia (en), Habsburg Law; habsburger.net",
+  "links": [
+   "https://en.wikipedia.org/wiki/Habsburg_Law#:~:text=issued%20a%20proclamation%20relinquishing%20his%20right%20to%20take%20part%20in%20Austrian%20affairs%20of%20state",
+   "https://habsburger.net/en/chapter/habsburgs-exile-i-switzerland-madeira#:~:text=banished%20Karl%20and%20his%20family%20to%20the%20Portuguese%20island%20of%20Madeira"
+  ],
+  "trecho": "\"On 11 November 1918, Emperor Charles I ... issued a proclamation relinquishing his right to take part in Austrian affairs of state.\"",
+  "obs": "Corrigida na auditoria de 16/12/2026. Antes: \"A família que nasceu num castelo suíço terminou o reinado numa ilha portuguesa.\". O reinado terminou em novembro de 1918, em Viena (Schönbrunn), e não na Madeira; lá o ex-imperador viveu exilado e morreu em 1922. Menor: o castelo fica na atual Suíça.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "E deixou, do outro lado do oceano, o sangue de um imperador brasileiro.",
+  "situacao": "Texto autoral",
+  "fonte": "Wikipédia (inglês), Rodolfo I",
+  "links": [
+   "https://en.wikipedia.org/wiki/Rudolf_I_of_Germany#:~:text=In%201273%2C%20he%20was%20elected"
+  ],
+  "trecho": "",
+  "obs": "Conta do canal: 1918 - 1273 = 645. Fecho autoral.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.",
+  "situacao": "Texto autoral",
+  "fonte": "",
+  "links": [],
+  "trecho": "",
+  "obs": "Encerramento padrão do canal.",
+  "conferido": false,
+  "em": ""
+ },
+ {
+  "frase": "Onde as fontes não concordam, nós avisamos.",
+  "situacao": "Texto autoral",
+  "fonte": "",
+  "links": [],
+  "trecho": "",
+  "obs": "Encerramento padrão do canal.",
+  "conferido": false,
+  "em": ""
+ }
+]

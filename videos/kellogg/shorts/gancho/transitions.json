@@ -1,0 +1,26 @@
+[
+ {
+  "from": 0,
+  "to": 1,
+  "kind": "zoom",
+  "params": {}
+ },
+ {
+  "from": 1,
+  "to": 2,
+  "kind": "flash",
+  "params": {}
+ },
+ {
+  "from": 2,
+  "to": 3,
+  "kind": "zoom",
+  "params": {}
+ },
+ {
+  "from": 3,
+  "to": 4,
+  "kind": "zoom",
+  "params": {}
+ }
+]

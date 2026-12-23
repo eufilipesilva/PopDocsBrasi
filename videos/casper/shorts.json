@@ -1,0 +1,791 @@
+[
+ {
+  "nome": "tochas",
+  "capa": {
+   "foto": "ss_largada",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "titulo": "A CORRIDA|DAS TOCHAS",
+   "faixa": "como nasceu a São Silvestre",
+   "tam": 165
+  },
+  "titulo": "SÃO SILVESTRE",
+  "nota": "",
+  "destaques": [
+   "paris",
+   "tochas",
+   "meia-noite",
+   "santo"
+  ],
+  "gigantes": [
+   "tochas"
+  ],
+  "cenas": [
+   {
+    "cena": 1,
+    "n": "A corrida mais famosa do Brasil nasceu de uma noite em Paris.",
+    "pre": 0.05,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "ss_largada",
+      "leg": "FOTO DE 2011"
+     },
+     {
+      "foto": "jo_estadio",
+      "leg": "FOTO DE 1924"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Em meados dos anos 20, o jornalista Cásper Líbero viu, em Paris, atletas correndo à noite com tochas acesas. Ele quis fazer igual em São Paulo.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "casper",
+      "foco": [
+       0.5,
+       0.35
+      ]
+     },
+     {
+      "tipo": "fato",
+      "kicker": "ANOS 1920",
+      "big": "PARIS",
+      "sub": "Uma corrida noturna com tochas",
+      "fundo": "jo_desfile",
+      "src": ""
+     },
+     {
+      "foto": "paulista_1920",
+      "foco": [
+       0.82,
+       0.5
+      ]
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "A primeira foi em 31 de dezembro de 1925, perto da meia-noite. E o nome? É o santo do dia 31 de dezembro: o santo São Silvestre.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "PERTO DA MEIA-NOITE",
+      "big": "31/12/1925",
+      "sub": "A primeira tinha 6,2 quilômetros",
+      "fundo": "paulista_1928",
+      "src": ""
+     },
+     {
+      "tipo": "fato",
+      "kicker": "DIA DE SÃO SILVESTRE",
+      "big": "31 DE DEZEMBRO",
+      "sub": "Papa que morreu nessa data, no ano 335",
+      "fundo": "ss_noite",
+      "src": ""
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Este ano são 55 mil vagas, e a chegada é na frente do prédio da fundação que leva o nome dele.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "ss_multidao",
+      "leg": "FOTO DE 2010"
+     },
+     {
+      "foto": "gazeta_predio",
+      "leg": "FOTO DE 2013"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quer saber o resto da história? O dossiê completo de Cásper Líbero e da São Silvestre está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "casper",
+      "foco": [
+       0.5,
+       0.35
+      ]
+     },
+     {
+      "foto": "ss_largada",
+      "leg": "FOTO DE 2011"
+     },
+     {
+      "foto": "ss_paulista",
+      "leg": "FOTO DE 2009"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "alfredo",
+  "capa": {
+   "foto": "jo_desfile",
+   "foco": [
+    0.3,
+    0.5
+   ],
+   "titulo": "O PRIMEIRO|CAMPEÃO",
+   "faixa": "Alfredo Gomes, 1925",
+   "tam": 170
+  },
+  "titulo": "SÃO SILVESTRE",
+  "nota": "",
+  "destaques": [
+   "alfredo",
+   "bandeira",
+   "olimpíada",
+   "chuteira",
+   "neto"
+  ],
+  "gigantes": [
+   "bandeira"
+  ],
+  "cenas": [
+   {
+    "cena": 1,
+    "n": "O primeiro campeão da São Silvestre era neto de pessoas escravizadas.",
+    "pre": 0.05,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "paulista_1920",
+      "foco": [
+       0.82,
+       0.5
+      ]
+     },
+     {
+      "foto": "ss_multidao",
+      "leg": "FOTO DE 2010"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Alfredo Gomes trabalhava de dia na Companhia Telefônica e treinava à noite. No começo, chegou a correr de chuteira de futebol.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "fato",
+      "kicker": "O PRIMEIRO CAMPEÃO",
+      "big": "ALFREDO GOMES",
+      "sub": "Nascido em Areias, São Paulo, em 1899",
+      "fundo": "paulista_1928",
+      "src": ""
+     },
+     {
+      "foto": "paulista_1920",
+      "foco": [
+       0.82,
+       0.5
+      ]
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Em 1924, foi o primeiro atleta negro do Brasil em uma Olimpíada. E carregou a bandeira do país na abertura.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "OLIMPÍADA",
+      "big": "PARIS, 1924",
+      "sub": "Ele carregou a bandeira do Brasil",
+      "fundo": "jo_desfile",
+      "src": ""
+     },
+     {
+      "foto": "jo_bandeiras",
+      "leg": "FOTO DE 1924"
+     },
+     {
+      "foto": "jo_estadio",
+      "leg": "FOTO DE 1924"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "No ano seguinte, venceu a primeira São Silvestre, liderando do começo ao fim.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "CAMPEÃO",
+      "big": "31/12/1925",
+      "sub": "Liderou do começo ao fim",
+      "fundo": "paulista_1920",
+      "src": ""
+     },
+     {
+      "foto": "ss_largada",
+      "leg": "FOTO DE 2011"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quer saber o resto da história? O dossiê completo de Cásper Líbero e da São Silvestre está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "casper",
+      "foco": [
+       0.5,
+       0.35
+      ]
+     },
+     {
+      "foto": "ss_largada",
+      "leg": "FOTO DE 2011"
+     },
+     {
+      "foto": "ss_paulista",
+      "leg": "FOTO DE 2009"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "virada",
+  "capa": {
+   "foto": "paulista_noite",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "titulo": "LARGAVA NUM ANO|CHEGAVA NO OUTRO",
+   "faixa": "a São Silvestre era à noite",
+   "tam": 108
+  },
+  "titulo": "SÃO SILVESTRE",
+  "nota": "",
+  "destaques": [
+   "ano",
+   "meia-noite",
+   "1988",
+   "2012",
+   "manhã"
+  ],
+  "gigantes": [
+   "outro"
+  ],
+  "cenas": [
+   {
+    "cena": 1,
+    "n": "Dava para largar em um ano e chegar no outro. Assim era a São Silvestre.",
+    "pre": 0.05,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "paulista_noite",
+      "leg": "FOTO DE 2016"
+     },
+     {
+      "foto": "ss_largada",
+      "leg": "FOTO DE 2011"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "A corrida era à noite, no dia 31 de dezembro. A largada era perto das onze e meia, e os primeiros chegavam por volta da meia-noite.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "LARGADA À NOITE",
+      "big": "31 DE DEZEMBRO",
+      "sub": "Perto das 23h30",
+      "fundo": "paulista_1928",
+      "src": ""
+     },
+     {
+      "foto": "ss_noite",
+      "leg": "FOTO DE 2010"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Foi assim até 1988. Em 1989, passou para a tarde.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "PASSA PARA A TARDE",
+      "big": "1989",
+      "sub": "A última à noite foi em 1988",
+      "fundo": "ss_paulista",
+      "src": ""
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "E a corrida de manhã é bem recente: só começou em 2012. Hoje, quando o ano vira, a corrida já acabou faz tempo.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "PASSA PARA A MANHÃ",
+      "big": "2012",
+      "sub": "Largada às 9 horas",
+      "fundo": "ss_multidao",
+      "src": ""
+     },
+     {
+      "foto": "ss_mar",
+      "leg": "FOTO DE 2010"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quer saber o resto da história? O dossiê completo de Cásper Líbero e da São Silvestre está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "casper",
+      "foco": [
+       0.5,
+       0.35
+      ]
+     },
+     {
+      "foto": "ss_largada",
+      "leg": "FOTO DE 2011"
+     },
+     {
+      "foto": "ss_paulista",
+      "leg": "FOTO DE 2009"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "jorgeben",
+  "capa": {
+   "foto": "ss_mar",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "titulo": "JORGE BEN|FICOU DE FORA",
+   "faixa": "a seletiva da São Silvestre de 1968",
+   "tam": 140
+  },
+  "titulo": "SÃO SILVESTRE",
+  "nota": "",
+  "destaques": [
+   "jorge",
+   "ben",
+   "700",
+   "250",
+   "seletiva"
+  ],
+  "gigantes": [
+   "fora"
+  ],
+  "cenas": [
+   {
+    "cena": 1,
+    "n": "Jorge Ben tentou correr a São Silvestre. E ficou de fora.",
+    "pre": 0.05,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "ss_mar",
+      "leg": "FOTO DE 2010"
+     },
+     {
+      "foto": "ss_pelotao",
+      "leg": "FOTO DE 2010"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Naquele tempo, não bastava se inscrever. Quem não era convidado precisava passar por uma seletiva.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "ss_elite",
+      "leg": "FOTO DE 2014"
+     },
+     {
+      "foto": "ss_dupla",
+      "foco": [
+       0.7,
+       0.5
+      ],
+      "leg": "FOTO DE 2010"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Conta a Gazeta Esportiva: em dezembro de 1968, foram 700 atletas para 250 vagas. O cantor estava lá, e não conseguiu.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "A SELETIVA",
+      "big": "1968",
+      "sub": "700 atletas, 250 vagas",
+      "fundo": "ss_pelotao",
+      "src": ""
+     },
+     {
+      "tipo": "fato",
+      "kicker": "NÃO SE CLASSIFICOU",
+      "big": "JORGE BEN",
+      "sub": "Ele estava entre os 700",
+      "fundo": "ss_mar",
+      "src": ""
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "O percurso tinha oito quilômetros e setecentos metros. E, no dia 31, quem venceu foi o belga Gaston Roelants, pela quarta vez.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "fato",
+      "kicker": "O PERCURSO DE 1968",
+      "big": "8,7 KM",
+      "sub": "Hoje são 15 quilômetros",
+      "fundo": "ss_paulista",
+      "src": ""
+     },
+     {
+      "tipo": "fato",
+      "kicker": "GASTON ROELANTS",
+      "big": "4 TÍTULOS",
+      "sub": "Campeão em 1964, 1965, 1967 e 1968",
+      "fundo": "ss_largada",
+      "src": ""
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quer saber o resto da história? O dossiê completo de Cásper Líbero e da São Silvestre está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "casper",
+      "foco": [
+       0.5,
+       0.35
+      ]
+     },
+     {
+      "foto": "ss_largada",
+      "leg": "FOTO DE 2011"
+     },
+     {
+      "foto": "ss_paulista",
+      "leg": "FOTO DE 2009"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "mulheres",
+  "capa": {
+   "foto": "ss_mulheres",
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "titulo": "50 ANOS|SEM ELAS",
+   "faixa": "as mulheres na São Silvestre",
+   "tam": 185
+  },
+  "titulo": "SÃO SILVESTRE",
+  "nota": "",
+  "destaques": [
+   "mulheres",
+   "cinquenta",
+   "rosa",
+   "carmem",
+   "1975"
+  ],
+  "gigantes": [
+   "mulheres"
+  ],
+  "cenas": [
+   {
+    "cena": 1,
+    "n": "Mulheres esperaram cinquenta anos para poder correr a São Silvestre.",
+    "pre": 0.05,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "ss_mulheres",
+      "leg": "FOTO DE 2014"
+     },
+     {
+      "foto": "ss_largada",
+      "leg": "FOTO DE 2011"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "A corrida começou em 1925. A prova feminina só veio em 1975, no Ano Internacional da Mulher.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "SÓ HOMENS",
+      "big": "1925",
+      "sub": "A primeira São Silvestre",
+      "fundo": "paulista_1928",
+      "src": ""
+     },
+     {
+      "tipo": "data",
+      "kicker": "A PROVA FEMININA",
+      "big": "1975",
+      "sub": "Ano Internacional da Mulher",
+      "fundo": "ss_mulheres",
+      "src": ""
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "A portuguesa Rosa Mota ganhou seis vezes seguidas. E uma brasileira batia na trave: Carmem de Oliveira foi vice quatro vezes.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "fato",
+      "kicker": "ROSA MOTA",
+      "big": "6 VEZES",
+      "sub": "De 1981 a 1986",
+      "fundo": "rosa",
+      "src": ""
+     },
+     {
+      "tipo": "fato",
+      "kicker": "CARMEM DE OLIVEIRA",
+      "big": "4 VEZES VICE",
+      "sub": "“Estava engasgado o desejo dessa vitória”",
+      "fundo": "ss_multidao",
+      "src": ""
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Em 1995, ela venceu. Em 2025, as mulheres já eram 47 por cento dos inscritos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "A PRIMEIRA BRASILEIRA",
+      "big": "1995",
+      "sub": "Carmem de Oliveira",
+      "fundo": "ss_largada",
+      "src": ""
+     },
+     {
+      "foto": "ss_mulheres",
+      "leg": "FOTO DE 2014"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quer saber o resto da história? O dossiê completo de Cásper Líbero e da São Silvestre está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "casper",
+      "foco": [
+       0.5,
+       0.35
+      ]
+     },
+     {
+      "foto": "ss_largada",
+      "leg": "FOTO DE 2011"
+     },
+     {
+      "foto": "ss_paulista",
+      "leg": "FOTO DE 2009"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "entregador",
+  "capa": {
+   "foto": "ss_multidao",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "titulo": "O ENTREGADOR|CAMPEÃO",
+   "faixa": "barrado em 1973, campeão em 1980",
+   "tam": 150
+  },
+  "titulo": "SÃO SILVESTRE",
+  "nota": "",
+  "destaques": [
+   "entregador",
+   "barrado",
+   "1973",
+   "1980",
+   "34"
+  ],
+  "gigantes": [
+   "34"
+  ],
+  "cenas": [
+   {
+    "cena": 1,
+    "n": "Um entregador foi barrado por causa da São Silvestre. Anos depois, ele venceu a corrida.",
+    "pre": 0.05,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "paulista_noite",
+      "leg": "FOTO DE 2016"
+     },
+     {
+      "foto": "ss_multidao",
+      "leg": "FOTO DE 2010"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Na última noite de 1973, José João da Silva levava uma entrega perto da Avenida Paulista. Um policial não deixou passar: por ali vinha a corrida.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "RUA FECHADA",
+      "big": "31/12/1973",
+      "sub": "Ia passar a São Silvestre",
+      "fundo": "ss_noite",
+      "src": ""
+     },
+     {
+      "foto": "ss_pelotao",
+      "leg": "FOTO DE 2010"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Ele não sabia nada sobre a prova. Ficou apaixonado e começou a correr.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "ss_dupla",
+      "foco": [
+       0.7,
+       0.5
+      ],
+      "leg": "FOTO DE 2010"
+     },
+     {
+      "foto": "ss_paulista",
+      "leg": "FOTO DE 2009"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Em 1980, ele venceu. Fazia 34 anos que nenhum brasileiro ganhava a São Silvestre. Nas palavras dele, parou o país. Foi como uma Copa do Mundo.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "O FIM DO JEJUM",
+      "big": "1980",
+      "sub": "34 anos sem vitória brasileira",
+      "fundo": "ss_mar",
+      "src": ""
+     },
+     {
+      "tipo": "citacao",
+      "q": "Parou o país. Foi como uma Copa do Mundo.",
+      "who": "JOSÉ JOÃO DA SILVA",
+      "fundo": "ss_multidao"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quer saber o resto da história? O dossiê completo de Cásper Líbero e da São Silvestre está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "casper",
+      "foco": [
+       0.5,
+       0.35
+      ]
+     },
+     {
+      "foto": "ss_largada",
+      "leg": "FOTO DE 2011"
+     },
+     {
+      "foto": "ss_paulista",
+      "leg": "FOTO DE 2009"
+     }
+    ]
+   }
+  ]
+ }
+]

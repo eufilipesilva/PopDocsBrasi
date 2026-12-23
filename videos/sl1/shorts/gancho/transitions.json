@@ -1,0 +1,14 @@
+[
+ {
+  "from": 0,
+  "to": 1,
+  "kind": "zoom",
+  "params": {}
+ },
+ {
+  "from": 1,
+  "to": 2,
+  "kind": "zoom",
+  "params": {}
+ }
+]

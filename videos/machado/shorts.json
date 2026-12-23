@@ -1,0 +1,785 @@
+[
+ {
+  "nome": "defunto",
+  "capa": {
+   "foto": "machado_1874",
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "titulo": "NARRADO|POR UM MORTO",
+   "faixa": "Memórias Póstumas de Brás Cubas",
+   "tam": 160
+  },
+  "titulo": "MACHADO DE ASSIS",
+  "nota": "",
+  "destaques": [
+   "defunto",
+   "franqueza",
+   "morto",
+   "saldo",
+   "miséria"
+  ],
+  "gigantes": [
+   "defunto"
+  ],
+  "cenas": [
+   {
+    "cena": 1,
+    "n": "Um livro brasileiro narrado por um morto.",
+    "pre": 0.05,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "machado_1874",
+      "leg": "FOTO DE 1874"
+     },
+     {
+      "foto": "machado_1890",
+      "foco": [
+       0.5,
+       0.3
+      ],
+      "leg": "FOTO DE 1890"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Em 1881, Machado de Assis publicou Memórias Póstumas de Brás Cubas. Logo no começo, o narrador avisa: não é um autor defunto, é um defunto autor.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "BRÁS CUBAS",
+      "big": "1881",
+      "sub": "Memórias Póstumas",
+      "fundo": "machado_1874",
+      "src": ""
+     },
+     {
+      "foto": "rio_1874",
+      "leg": "FOTO DE 1874"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "E por que um morto? Ele mesmo explica: a franqueza é a primeira virtude de um defunto. Morto, ele não tem mais reputação a proteger. Pode contar as próprias mesquinharias.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "citacao",
+      "q": "A franqueza é a primeira virtude de um defunto.",
+      "who": "BRÁS CUBAS",
+      "fundo": "machado_1890"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "No último capítulo, ele faz o balanço: não foi ministro, não conheceu o casamento. Mas acha um pequeno saldo: não teve filhos, não transmitiu a ninguém o legado da nossa miséria.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "fato",
+      "kicker": "O ÚLTIMO CAPÍTULO",
+      "big": "O SALDO",
+      "sub": "Não teve filhos",
+      "fundo": "machado_1904",
+      "src": ""
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Em 2020, uma tradução nova em inglês esgotou em um dia nos Estados Unidos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "ESGOTOU EM UM DIA",
+      "big": "2020",
+      "sub": "Tradução de Flora Thomson-DeVeaux",
+      "fundo": "machado_1904",
+      "src": ""
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quer saber o resto da história? O dossiê completo de Machado de Assis está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "machado_1890",
+      "foco": [
+       0.5,
+       0.3
+      ],
+      "leg": "FOTO DE 1890"
+     },
+     {
+      "foto": "machado_1904",
+      "foco": [
+       0.5,
+       0.3
+      ],
+      "leg": "FOTO DE 1904"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "capitu",
+  "capa": {
+   "foto": "machado_1904",
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "titulo": "CAPITU|TRAIU?",
+   "faixa": "a dúvida de Dom Casmurro",
+   "tam": 190
+  },
+  "titulo": "MACHADO DE ASSIS",
+  "nota": "",
+  "destaques": [
+   "capitu",
+   "traiu",
+   "otelo",
+   "escobar",
+   "inocente"
+  ],
+  "gigantes": [
+   "traiu"
+  ],
+  "cenas": [
+   {
+    "cena": 1,
+    "n": "Capitu traiu ou não traiu? O Brasil discute isso há mais de cem anos.",
+    "pre": 0.05,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "machado_1904",
+      "leg": "FOTO DE 1904"
+     },
+     {
+      "foto": "rio_1889b",
+      "leg": "FOTO DE 1889"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Em Dom Casmurro, de 1899, quem conta a história é Bento, o marido. E ele acusa Capitu.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "DOM CASMURRO",
+      "big": "1899",
+      "sub": "Quem conta é o marido",
+      "fundo": "machado_1904",
+      "src": ""
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "A prova dele: o filho, Ezequiel, vai ficando parecido com o amigo Escobar. Até a voz, diz Bento, já parecia a mesma.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "fato",
+      "kicker": "A PROVA DE BENTO",
+      "big": "ESCOBAR",
+      "sub": "O filho parecido com o amigo",
+      "fundo": "rio_1874",
+      "src": ""
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Mas tem um detalhe. Bento assiste a Otelo, a peça do marido ciumento que mata a mulher. E pensa: ela era inocente. Logo depois, conclui: não eu, mas Capitu devia morrer.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "citacao",
+      "q": "Não eu, mas Capitu devia morrer.",
+      "who": "DOM CASMURRO",
+      "fundo": "machado_1904"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Em 1960, a estudiosa Helen Caldwell mostrou que o narrador não é confiável. Quem está sob suspeita é o próprio Bento. Só existe a versão dele. A resposta, Machado deixou para o leitor.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "HELEN CALDWELL",
+      "big": "1960",
+      "sub": "O narrador não é confiável",
+      "fundo": "machado_1890",
+      "src": ""
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quer saber o resto da história? O dossiê completo de Machado de Assis está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "machado_1890",
+      "foco": [
+       0.5,
+       0.3
+      ],
+      "leg": "FOTO DE 1890"
+     },
+     {
+      "foto": "machado_1904",
+      "foco": [
+       0.5,
+       0.3
+      ],
+      "leg": "FOTO DE 1904"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "batatas",
+  "capa": {
+   "foto": "machado_1896",
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "titulo": "AO VENCEDOR,|AS BATATAS",
+   "faixa": "de onde vem a frase",
+   "tam": 140
+  },
+  "titulo": "MACHADO DE ASSIS",
+  "nota": "",
+  "destaques": [
+   "batatas",
+   "tribos",
+   "vencedor",
+   "imperador",
+   "humanitismo"
+  ],
+  "gigantes": [
+   "batatas"
+  ],
+  "cenas": [
+   {
+    "cena": 1,
+    "n": "Ao vencedor, as batatas. Você sabe de onde vem essa frase?",
+    "pre": 0.05,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "machado_1896",
+      "leg": "FOTO DE 1896"
+     },
+     {
+      "foto": "rio_1889",
+      "leg": "FOTO DE 1889"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "É de Quincas Borba, romance de Machado de Assis, de 1891. O personagem é um filósofo que inventou uma doutrina, o Humanitismo.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "QUINCAS BORBA",
+      "big": "1891",
+      "sub": "O filósofo do Humanitismo",
+      "fundo": "machado_1896",
+      "src": ""
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Ele explica ao amigo Rubião: imagine um campo de batatas e duas tribos famintas. Se dividirem em paz, as duas morrem de inanição. Então uma tem que vencer a outra. Ao vencido, ódio ou compaixão. Ao vencedor, as batatas.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "fato",
+      "kicker": "UM CAMPO DE BATATAS",
+      "big": "2 TRIBOS",
+      "sub": "Só dá para uma",
+      "fundo": "rio_1874",
+      "src": ""
+     },
+     {
+      "tipo": "citacao",
+      "q": "Ao vencido, ódio ou compaixão; ao vencedor, as batatas.",
+      "who": "QUINCAS BORBA",
+      "fundo": "machado_1896"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Agora, o fim do livro. Rubião enlouquece, se proclama imperador e repete a lição: ao vencedor, as batatas! A frase que parecia a regra dos vencedores termina na boca de um homem derrotado.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "fato",
+      "kicker": "RUBIÃO, IMPERADOR",
+      "big": "O FIM",
+      "sub": "Uma coroa que só ele via",
+      "fundo": "rio_1889b",
+      "src": ""
+     },
+     {
+      "foto": "machado_1890",
+      "foco": [
+       0.5,
+       0.3
+      ],
+      "leg": "FOTO DE 1890"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quer saber o resto da história? O dossiê completo de Machado de Assis está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "machado_1890",
+      "foco": [
+       0.5,
+       0.3
+      ],
+      "leg": "FOTO DE 1890"
+     },
+     {
+      "foto": "machado_1904",
+      "foco": [
+       0.5,
+       0.3
+      ],
+      "leg": "FOTO DE 1904"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "alienista",
+  "capa": {
+   "foto": "papeis",
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "titulo": "QUEM É|O LOUCO?",
+   "faixa": "O Alienista, de Machado de Assis",
+   "tam": 180
+  },
+  "titulo": "MACHADO DE ASSIS",
+  "nota": "",
+  "destaques": [
+   "casa",
+   "verde",
+   "quintos",
+   "louco",
+   "continente"
+  ],
+  "gigantes": [
+   "louco"
+  ],
+  "cenas": [
+   {
+    "cena": 1,
+    "n": "Um médico que internou quatro quintos de uma cidade.",
+    "pre": 0.05,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "papeis",
+      "leg": "FOTO DE 1882"
+     },
+     {
+      "foto": "rio_1874",
+      "leg": "FOTO DE 1874"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "É O Alienista, de Machado de Assis, de 1882. O doutor Simão Bacamarte abre um hospício, a Casa Verde, na vila de Itaguaí.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "O ALIENISTA",
+      "big": "1882",
+      "sub": "A Casa Verde, em Itaguaí",
+      "fundo": "papeis",
+      "src": ""
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "A teoria dele: a loucura era uma ilha perdida no oceano da razão. E ele começa a suspeitar que é um continente.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "citacao",
+      "q": "Começo a suspeitar que é um continente.",
+      "who": "SIMÃO BACAMARTE",
+      "fundo": "rio_1889"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Até que conclui que a teoria certa é a oposta: solta todo mundo e passa a internar quem tem o perfeito equilíbrio mental. No fim, ele acha esse equilíbrio em si mesmo. E se interna sozinho na Casa Verde.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "fato",
+      "kicker": "A TEORIA OPOSTA",
+      "big": "A VIRADA",
+      "sub": "Agora, interna os equilibrados",
+      "fundo": "rio_1889b",
+      "src": ""
+     },
+     {
+      "tipo": "fato",
+      "kicker": "A CASA VERDE",
+      "big": "SOZINHO",
+      "sub": "O doutor lá dentro",
+      "fundo": "papeis",
+      "src": ""
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "E fica a pergunta do conto: quem decide quem é louco?",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "machado_1890",
+      "foco": [
+       0.5,
+       0.3
+      ],
+      "leg": "FOTO DE 1890"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quer saber o resto da história? O dossiê completo de Machado de Assis está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "machado_1890",
+      "foco": [
+       0.5,
+       0.3
+      ],
+      "leg": "FOTO DE 1890"
+     },
+     {
+      "foto": "machado_1904",
+      "foco": [
+       0.5,
+       0.3
+      ],
+      "leg": "FOTO DE 1904"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "branco",
+  "capa": {
+   "foto": "machado_nabuco",
+   "foco": [
+    0.4,
+    0.35
+   ],
+   "titulo": "COR:|BRANCA",
+   "faixa": "a certidão de Machado de Assis",
+   "tam": 190
+  },
+  "titulo": "MACHADO DE ASSIS",
+  "nota": "",
+  "destaques": [
+   "branca",
+   "neto",
+   "escravizados",
+   "nabuco",
+   "negro"
+  ],
+  "gigantes": [
+   "branca"
+  ],
+  "cenas": [
+   {
+    "cena": 1,
+    "n": "Na certidão de óbito de Machado de Assis, a cor registrada é branca.",
+    "pre": 0.05,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "machado_nabuco",
+      "leg": "FOTO DE 1906"
+     },
+     {
+      "foto": "enterro2",
+      "leg": "FOTO DE 1908"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Machado era neto de escravizados. O pai, pintor e dourador, era filho de pretos forros.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "NASCE NO RIO",
+      "big": "1839",
+      "sub": "Neto de escravizados",
+      "fundo": "livramento",
+      "src": ""
+     },
+     {
+      "foto": "cafe_1885",
+      "leg": "FOTO DE 1885"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Em 1908, Joaquim Nabuco escreveu: o Machado para mim era branco. Em 1939, uma revista infantil o desenhou branco.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "citacao",
+      "q": "O Machado para mim era branco.",
+      "who": "JOAQUIM NABUCO, 1908",
+      "fundo": "machado_nabuco"
+     },
+     {
+      "tipo": "data",
+      "kicker": "O TICO-TICO",
+      "big": "1939",
+      "sub": "Um Machado branco",
+      "fundo": "machado_1904",
+      "src": ""
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Para a historiadora Raquel Campos, houve um processo de embranquecimento de Machado.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "machado_1890",
+      "foco": [
+       0.5,
+       0.3
+      ],
+      "leg": "FOTO DE 1890"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quer saber o resto da história? O dossiê completo de Machado de Assis está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "machado_1890",
+      "foco": [
+       0.5,
+       0.3
+      ],
+      "leg": "FOTO DE 1890"
+     },
+     {
+      "foto": "machado_1904",
+      "foco": [
+       0.5,
+       0.3
+      ],
+      "leg": "FOTO DE 1904"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "tipografo",
+  "capa": {
+   "foto": "livramento",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "titulo": "SEM ESCOLA|ATÉ A ACADEMIA",
+   "faixa": "a trajetória de Machado de Assis",
+   "tam": 130
+  },
+  "titulo": "MACHADO DE ASSIS",
+  "nota": "",
+  "destaques": [
+   "escola",
+   "tipógrafo",
+   "morro",
+   "academia",
+   "presidente"
+  ],
+  "gigantes": [
+   "presidente"
+  ],
+  "cenas": [
+   {
+    "cena": 1,
+    "n": "Ele não pôde fazer escola regular. E virou o primeiro presidente da Academia Brasileira de Letras.",
+    "pre": 0.05,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "livramento"
+     },
+     {
+      "foto": "machado_1896",
+      "leg": "FOTO DE 1896"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Machado de Assis foi criado no Morro do Livramento, no Rio. Neto de escravizados, estudou como pôde.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "RIO DE JANEIRO",
+      "big": "1839",
+      "sub": "Criado no Morro do Livramento",
+      "fundo": "livramento",
+      "src": ""
+     },
+     {
+      "foto": "rio_1874",
+      "leg": "FOTO DE 1874"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Aos quinze anos, publicou o primeiro soneto. Depois foi aprendiz de tipógrafo, revisor e jornalista.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "O PRIMEIRO SONETO",
+      "big": "1854",
+      "sub": "Aos 15 anos",
+      "fundo": "imprensa",
+      "src": ""
+     },
+     {
+      "foto": "imprensa",
+      "leg": "FOTO DE 1886"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Em 1897, foi eleito o primeiro presidente da Academia. Para ela, é o escritor maior das letras brasileiras.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "PRESIDENTE DA ACADEMIA",
+      "big": "1897",
+      "sub": "Até morrer, em 1908",
+      "fundo": "machado_1896",
+      "src": ""
+     },
+     {
+      "foto": "machado_1904",
+      "leg": "FOTO DE 1904"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quer saber o resto da história? O dossiê completo de Machado de Assis está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "machado_1890",
+      "foco": [
+       0.5,
+       0.3
+      ],
+      "leg": "FOTO DE 1890"
+     },
+     {
+      "foto": "machado_1904",
+      "foco": [
+       0.5,
+       0.3
+      ],
+      "leg": "FOTO DE 1904"
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,494 @@
+[
+ {
+  "t": "photo",
+  "bg": "camara_2015",
+  "cap": "Cacique Raoni Metuktire na Câmara dos Deputados",
+  "date": "2015",
+  "n": "O cacique Raoni ajudou a proteger uma área de floresta maior que o estado do Rio de Janeiro. Mas a terra onde ele nasceu, e onde o pai dele está enterrado, ficou do lado de fora do mapa."
+ },
+ {
+  "t": "fact",
+  "kicker": "19 DE NOVEMBRO DE 2026",
+  "big": "25 DIAS",
+  "sub": "Entre a assinatura que reconheceu a terra e a morte do cacique Raoni",
+  "src": "Agência Gov · Open Magazine",
+  "bg": "portaria_2026",
+  "n": "Ele cobrou essa terra por mais de quarenta anos. O governo só reconheceu os limites dela em 19 de novembro de 2026. Vinte e cinco dias depois, o cacique Raoni morreu."
+ },
+ {
+  "t": "name",
+  "name": "CACIQUE RAONI",
+  "role": "Raoni Metuktire · líder do povo Mebengôkre (Kayapó)",
+  "src": "Instituto Raoni, via Open Magazine",
+  "bg": "raoni_2013",
+  "n": "Este é o dossiê do cacique Raoni, que levou a Amazônia para o mundo e pediu, até o fim, a terra onde nasceu."
+ },
+ {
+  "t": "title",
+  "dur": 6,
+  "bg": "raoni_2006",
+  "n": ""
+ },
+ {
+  "t": "chapter",
+  "num": "01",
+  "name": "De onde veio o cacique Raoni?",
+  "bg": "xingu_rio",
+  "n": "De onde veio o cacique Raoni?"
+ },
+ {
+  "t": "fact",
+  "kicker": "ANO DE NASCIMENTO",
+  "big": "1932 OU 1937?",
+  "sub": "1932 está nos documentos, e é estimativa. 1937 é a data da biografia mais recente.",
+  "src": "Revista Bula · Agência Pública",
+  "bg": "raoni_2006",
+  "n": "O cacique Raoni não tinha certeza do ano em que nasceu. Os documentos dizem 1932, mas é uma estimativa. A biografia mais recente calcula 1937."
+ },
+ {
+  "t": "quote",
+  "q": "O dia em que Tapiêt chegou com seu pessoal em Krãjmopryjakare foi justamente o dia em que eu nasci.",
+  "who": "Cacique Raoni Metuktire",
+  "src": "Memórias do Cacique, Companhia das Letras, 2025",
+  "bg": "raoni_close",
+  "n": "Mas ele sabia a história do dia. Nas memórias, o cacique Raoni conta que nasceu quando dois grupos do seu povo, que eram inimigos, combinaram de viver sem guerra."
+ },
+ {
+  "t": "photo",
+  "bg": "aldeia_ipatse",
+  "cap": "Aldeia Ipatse, no Parque Indígena do Xingu",
+  "date": "2007",
+  "n": "A aldeia ficava em cima de um morro, e de longe dava para ver os caminhos das roças. O nome dela quer dizer serra dos caminhos brancos."
+ },
+ {
+  "t": "status",
+  "kicker": "OS NOMES",
+  "rows": [
+   [
+    "Nome na língua dele",
+    "Ropni"
+   ],
+   [
+    "Como o povo se chama",
+    "Mebengôkre"
+   ],
+   [
+    "Como o Brasil chama",
+    "Kayapó"
+   ]
+  ],
+  "src": "Revista Bula · Agência Pública",
+  "bg": "kayapo_2005",
+  "n": "Na língua dele, ele se chamava Ropni. O povo se chama Mebengôkre, e o Brasil conhece como Kayapó."
+ },
+ {
+  "t": "photo",
+  "bg": "raoni_2011",
+  "foco": [
+   0.5,
+   0.42
+  ],
+  "cap": "Cacique Raoni com o botoque",
+  "date": "2011",
+  "n": "O disco de madeira no lábio é o botoque. Ele tem a ver com a palavra: é ligado à fala de quem lidera."
+ },
+ {
+  "t": "photo",
+  "bg": "villasboas_1948",
+  "foco": [
+   0.5,
+   0.02
+  ],
+  "cap": "Cláudio e Orlando Villas-Bôas",
+  "date": "1948",
+  "n": "Em 1954, o grupo do cacique Raoni fez contato com os irmãos Villas-Bôas, sertanistas que trabalhavam para o governo. Foi com eles que o cacique Raoni aprendeu português."
+ },
+ {
+  "t": "fact",
+  "kicker": "A PRIMEIRA CONVERSA",
+  "big": "LENHA",
+  "sub": "Orlando Villas-Bôas pegou um pedaço de madeira e disse o nome",
+  "src": "Raoni ao UOL Ecoa, via Open Magazine",
+  "bg": "villasboas_1948",
+  "foco": [
+   0.5,
+   0.02
+  ],
+  "n": "O cacique Raoni contava uma cena desse começo. Alguém pediu lenha numa língua que ele nunca tinha ouvido. Orlando Villas-Bôas pegou um pedaço de madeira e disse o nome. E o cacique Raoni entendeu."
+ },
+ {
+  "t": "photo",
+  "bg": "kayapo_2007",
+  "cap": "Lideranças indígenas em Brasília",
+  "date": "2007",
+  "n": "Mas o contato também trouxe doença. O cacique Raoni lembrava que muita gente morreu. Entre os anos 50 e 60, famílias foram deixando a terra onde ele nasceu. Umas buscavam remédio e proteção. Uma sobrinha dele conta que a família fugiu depois que dois homens brancos mataram um tio."
+ },
+ {
+  "t": "fact",
+  "kicker": "KAPÔT NHINORE",
+  "big": "8 CEMITÉRIOS",
+  "sub": "Num deles está enterrado Bepangati, pai do cacique Raoni. (Outras fontes dão o nome do pai como Umoro.)",
+  "src": "O Liberal · National Geographic Brasil",
+  "bg": "xingu_rio",
+  "n": "Para trás ficaram oito cemitérios. Num deles está o pai do cacique Raoni."
+ },
+ {
+  "t": "chapter",
+  "num": "02",
+  "name": "Como se para uma estrada?",
+  "bg": "xingu_rio",
+  "n": "Como se para uma estrada?"
+ },
+ {
+  "t": "timeline",
+  "kicker": "O MAPA MUDA",
+  "ev": [
+   [
+    "1961",
+    "Criado o Parque do Xingu"
+   ],
+   [
+    "anos 70",
+    "A BR-080 corta o parque"
+   ],
+   [
+    "1984",
+    "A Guerra da Balsa"
+   ]
+  ],
+  "cur": 1,
+  "bg": "xingu_rio",
+  "n": "Em 1961, o governo criou o Parque do Xingu. No começo dos anos 70, a ditadura abriu uma estrada, a BR-080, que virou o limite norte do parque. Parte da terra do grupo do cacique Raoni ficou do lado de fora."
+ },
+ {
+  "t": "photo",
+  "bg": "xingu_rio",
+  "cap": "O rio Xingu em Altamira, Pará",
+  "date": "",
+  "n": "Só que a estrada parava no rio Xingu, e para atravessar era preciso pegar uma balsa. Em 1984, o cacique Raoni e indígenas de vários povos tomaram a balsa. O trânsito parou, e funcionários da Funai ficaram retidos."
+ },
+ {
+  "t": "fact",
+  "kicker": "A GUERRA DA BALSA · 1984",
+  "big": "42 DIAS",
+  "sub": "Pela conta da Agência Pública. Outras fontes falam em cerca de 40.",
+  "src": "Agência Pública · Correio do Brasil",
+  "bg": "xingu_rio",
+  "n": "O bloqueio durou cerca de quarenta dias, em plena ditadura. Ficou conhecido como a Guerra da Balsa."
+ },
+ {
+  "t": "photo",
+  "bg": "andreazza",
+  "foco": [
+   0.5,
+   0.18
+  ],
+  "cap": "Mário Andreazza, ministro do Interior em 1984",
+  "date": "foto de 1969",
+  "n": "O acordo foi fechado em Brasília, no gabinete do ministro do Interior, Mário Andreazza. O cacique Raoni deu ao ministro uma borduna de presente. E puxou a orelha dele."
+ },
+ {
+  "t": "quote",
+  "q": "Aceito ser seu amigo, mas você tem de ouvir índio.",
+  "who": "Cacique Raoni ao ministro Mário Andreazza, 1984",
+  "src": "NeoFeed, 2026",
+  "bg": "raoni_2013",
+  "n": "Aceito ser seu amigo, disse o cacique Raoni, mas você tem de ouvir índio."
+ },
+ {
+  "t": "fact",
+  "kicker": "10 DE MAIO DE 1984",
+  "big": "DECRETO 89.643",
+  "sub": "Reconhece a área do Capoto como de ocupação indígena",
+  "src": "Presidência da República",
+  "bg": "kayapo_2005",
+  "n": "Em maio de 1984, um decreto reconheceu a área do Capoto. E os indígenas passaram a administrar a balsa. Mas a terra onde o cacique Raoni nasceu não entrou no acordo."
+ },
+ {
+  "t": "chapter",
+  "num": "03",
+  "name": "O que um cantor de rock foi fazer no Xingu?",
+  "bg": "raoni_sting",
+  "n": "O que um cantor de rock foi fazer no Xingu?"
+ },
+ {
+  "t": "photo",
+  "bg": "raoni_sting",
+  "cap": "Cacique Raoni e Sting em Paris",
+  "date": "abril de 1989",
+  "n": "O cacique Raoni já era conhecido lá fora. Um documentário com o nome dele, narrado em inglês pelo ator Marlon Brando, tinha concorrido ao Oscar em 1979. Em 1987, o cantor inglês Sting foi ao Xingu e conheceu o cacique."
+ },
+ {
+  "t": "fact",
+  "kicker": "A VIAGEM DE 1989",
+  "big": "13 A 17 PAÍSES",
+  "sub": "A conta muda de uma fonte para outra",
+  "src": "Agência Pública · Open Magazine · National Geographic Brasil",
+  "bg": "raoni_sting",
+  "n": "Dois anos depois, os dois saíram em viagem pelo mundo. Foram pelo menos treze países. Eles buscavam dinheiro e apoio para demarcar uma terra Kayapó chamada Menkragnoti."
+ },
+ {
+  "t": "photo",
+  "bg": "paris_2010",
+  "foco": [
+   0.5,
+   1
+  ],
+  "cap": "Cacique Raoni em Paris",
+  "date": "2010",
+  "n": "Em Paris, o presidente François Mitterrand recebeu o cacique Raoni no palácio. Nas ruas, as pessoas vinham abraçar o cacique e parabenizá-lo pelo trabalho. Fiquei meio esquecido, brincou Sting."
+ },
+ {
+  "t": "fact",
+  "kicker": "CONSTITUIÇÃO DE 1988",
+  "big": "ARTIGO 231",
+  "sub": "Reconhece os direitos dos povos indígenas sobre as terras que tradicionalmente ocupam",
+  "src": "Constituição Federal",
+  "bg": "indigenas_camara_2015",
+  "n": "No Brasil, a luta também era no Congresso. O cacique Raoni foi uma das vozes indígenas de destaque na Constituinte. A Constituição de 1988 reconheceu o direito desses povos às terras que tradicionalmente ocupam."
+ },
+ {
+  "t": "photo",
+  "bg": "protesto_belomonte",
+  "cap": "Cacique Raoni no Parlamento Europeu, contra a usina de Belo Monte",
+  "date": "2012",
+  "n": "Em 1989, em Altamira, no Pará, ele ajudou a organizar um encontro contra uma hidrelétrica no Xingu. O projeto parou por duas décadas. Depois voltou, com outro nome: Belo Monte."
+ },
+ {
+  "t": "fact",
+  "kicker": "19 DE AGOSTO DE 1993",
+  "big": "4,9 MILHÕES DE HECTARES",
+  "sub": "Terra Indígena Menkragnoti, homologada",
+  "src": "Decreto de 19/8/1993",
+  "bg": "raoni_2016",
+  "n": "E em agosto de 1993 veio a assinatura final da Menkragnoti. Quatro milhões e novecentos mil hectares. A terra onde o cacique Raoni nasceu continuava de fora."
+ },
+ {
+  "t": "chapter",
+  "num": "04",
+  "name": "Por que o cacique Raoni chorou?",
+  "bg": "raoni_close",
+  "n": "Por que o cacique Raoni chorou?"
+ },
+ {
+  "t": "fact",
+  "kicker": "2011",
+  "big": "A FOTO QUE CORREU O MUNDO",
+  "sub": "A legenda dizia que ele chorava pela aprovação de Belo Monte",
+  "src": "Snopes",
+  "bg": "raoni_2011",
+  "n": "Em 2011, uma foto do cacique Raoni chorando se espalhou pela internet. A legenda dizia que ele tinha acabado de saber da aprovação da usina de Belo Monte. Não era verdade."
+ },
+ {
+  "t": "quote",
+  "q": "Eu não estava chorando por causa da decisão do governo. Vou continuar lutando.",
+  "who": "Cacique Raoni Metuktire",
+  "src": "Amazon Watch, via Snopes (tradução nossa)",
+  "bg": "raoni_2016",
+  "n": "A foto é de 2009. Era um ritual de lamentações entre membros do povo Kayapó, que vieram de todo o país e não se viam havia muito tempo. Eu não estava chorando por causa da decisão do governo, disse o cacique Raoni. Vou continuar lutando."
+ },
+ {
+  "t": "photo",
+  "bg": "belomonte_usina",
+  "cap": "Usina de Belo Monte, no rio Xingu",
+  "date": "2023",
+  "n": "Mas ele era contra a usina mesmo. Em 2011, disse que a presidente Dilma teria de matá-lo em frente ao Planalto para construir Belo Monte. A usina foi construída."
+ },
+ {
+  "t": "chapter",
+  "num": "05",
+  "name": "O que ele disse aos presidentes?",
+  "bg": "posse_2023",
+  "n": "O que ele disse aos presidentes?"
+ },
+ {
+  "t": "timeline",
+  "kicker": "RAONI E O PLANALTO",
+  "ev": [
+   [
+    "1960",
+    "Pede a Juscelino que reveja o plano da Ilha do Bananal"
+   ],
+   [
+    "2007",
+    "Entrega uma carta a Lula"
+   ],
+   [
+    "2019",
+    "Responde a Bolsonaro no Congresso"
+   ],
+   [
+    "2023",
+    "Sobe a rampa"
+   ]
+  ],
+  "cur": 1,
+  "bg": "kayapo_2007",
+  "n": "O cacique Raoni cobrou presidente por mais de sessenta anos. Em 1960, pediu a Juscelino que revisse o plano de colonizar a Ilha do Bananal, onde viviam outros povos. Em 2007, entregou uma carta a Lula. Um dos pedidos era a terra onde nasceu."
+ },
+ {
+  "t": "photo",
+  "bg": "camara_2015",
+  "cap": "Cacique Raoni na Câmara dos Deputados",
+  "date": "2015",
+  "n": "Em 2019, na ONU, Jair Bolsonaro disse que líderes como o cacique Raoni eram usados como peça de manobra por governos estrangeiros. No dia seguinte, no Congresso, o cacique Raoni respondeu."
+ },
+ {
+  "t": "quote",
+  "q": "O Bolsonaro falou que eu não sou uma liderança, mas ele é que não é uma liderança.",
+  "who": "Cacique Raoni na Câmara dos Deputados, setembro de 2019",
+  "src": "NeoFeed, 2026",
+  "bg": "senado_2019",
+  "n": "O Bolsonaro falou que eu não sou uma liderança, mas ele é que não é."
+ },
+ {
+  "t": "quote",
+  "q": "Na língua kayapó, nós chamamos o dinheiro de vocês de piu caprim, folhas tristes.",
+  "who": "Cacique Raoni Metuktire, 2019",
+  "src": "The Guardian, 02/09/2019 (tradução nossa)",
+  "bg": "senado_2019b",
+  "n": "Naquele mês, ele escreveu num jornal inglês como o povo dele chama o nosso dinheiro. Folhas tristes."
+ },
+ {
+  "t": "photo",
+  "bg": "posse_2023",
+  "cap": "Posse presidencial, Palácio do Planalto",
+  "date": "1º de janeiro de 2023",
+  "n": "Em 2023, o cacique Raoni subiu a rampa do Planalto ao lado de Lula. E continuou cobrando. Em 2025, fez a ele um pedido curioso. O homem que um dia parou a balsa do Xingu pediu uma balsa nova, para o seu povo chegar ao médico."
+ },
+ {
+  "t": "chapter",
+  "num": "06",
+  "name": "E a terra do pai?",
+  "bg": "portaria_2026",
+  "n": "E a terra do pai?"
+ },
+ {
+  "t": "status",
+  "kicker": "29 ANOS DE PROCESSO",
+  "rows": [
+   [
+    "1997",
+    "primeiro pedido formal na Funai"
+   ],
+   [
+    "2012",
+    "Justiça condena a União pela demora"
+   ],
+   [
+    "2023",
+    "estudos da Funai aprovados"
+   ],
+   [
+    "2026",
+    "32 contestações analisadas e rejeitadas"
+   ]
+  ],
+  "src": "Agência Gov · Open Magazine",
+  "bg": "portaria_2026b",
+  "n": "A terra se chama Kapôt Nhinore, a ponta do cerrado. O primeiro pedido formal é de 1997. Em 2012, a Justiça condenou a União pela demora. Os estudos só foram aprovados em 2023. Vieram trinta e duas contestações, e a Funai rejeitou todas."
+ },
+ {
+  "t": "cols",
+  "kicker": "OS DOIS LADOS",
+  "cols": [
+   [
+    "Quem contesta",
+    "produtores rurais e políticos locais dizem que não foram ouvidos"
+   ],
+   [
+    "O governo",
+    "diz que seguiu as regras e que há documentos oficiais de duas décadas"
+   ]
+  ],
+  "src": "Canal Rural, 2023",
+  "bg": "aldeia_ipatse",
+  "n": "Produtores rurais e políticos da região dizem que não foram ouvidos. O governo responde que seguiu as regras."
+ },
+ {
+  "t": "fact",
+  "kicker": "DESMATAMENTO EM KAPÔT NHINORE",
+  "big": "4 MIL → 58 MIL HA",
+  "sub": "De 2000 a 2026. Ainda assim, 83% do território tem floresta.",
+  "src": "Funai, via Agência Gov",
+  "bg": "xingu_rio",
+  "n": "Enquanto o papel andava, a floresta caía. O desmatamento ali passou de quatro mil hectares, no ano 2000, para cinquenta e oito mil em 2026."
+ },
+ {
+  "t": "photo",
+  "bg": "cop30_2025",
+  "cap": "Cacique Raoni na COP30, em Belém",
+  "date": "novembro de 2025",
+  "n": "Em setembro de 2026, veio o diagnóstico: câncer no sistema digestivo. O cacique Raoni tinha dito que precisava ver a terra demarcada antes de ir."
+ },
+ {
+  "t": "photo",
+  "bg": "portaria_2026",
+  "cap": "Assinatura da portaria em Peixoto de Azevedo, Mato Grosso",
+  "date": "19 de novembro de 2026",
+  "n": "Em 19 de novembro, Lula foi a Peixoto de Azevedo, em Mato Grosso, visitou o cacique e assinou a portaria. O presidente disse que queria resolver a situação da terra com o cacique Raoni ainda vivo. São trezentos e sessenta e dois mil hectares."
+ },
+ {
+  "t": "fact",
+  "kicker": "14 DE DEZEMBRO DE 2026",
+  "big": "94 ANOS",
+  "sub": "Pela idade dos documentos",
+  "src": "Jovem Pan · Revista Bula",
+  "bg": "raoni_2023",
+  "n": "O cacique Raoni morreu em 14 de dezembro. Foi enterrado dois dias depois, na aldeia Piaraçu, com dança e canto, nos rituais do seu povo."
+ },
+ {
+  "t": "status",
+  "kicker": "O QUE AINDA FALTA · DEZEMBRO DE 2026",
+  "rows": [
+   [
+    "Portaria com os limites",
+    "assinada em 19/11/2026"
+   ],
+   [
+    "Demarcação física",
+    "falta"
+   ],
+   [
+    "Homologação do presidente",
+    "falta"
+   ],
+   [
+    "Registro da terra",
+    "falta"
+   ]
+  ],
+  "src": "O Liberal · Open Magazine, dezembro de 2026",
+  "bg": "portaria_2026b",
+  "n": "E a terra ainda não está garantida. Quando ele morreu, faltavam a demarcação no chão, a homologação do presidente e o registro."
+ },
+ {
+  "t": "quote",
+  "q": "Nós vamos continuar, eu vou continuar a lutar pela preservação do meu povo.",
+  "who": "Megaron Txucarramãe, sobrinho do cacique Raoni",
+  "src": "TV Centro América, via Tribuna do Agreste",
+  "bg": "raoni_megaron",
+  "n": "No velório, o sobrinho dele, Megaron, disse que vai continuar. Hoje, cerca de doze mil Kayapó vivem em nove terras indígenas."
+ },
+ {
+  "t": "photo",
+  "bg": "paris_2010",
+  "foco": [
+   0.5,
+   1
+  ],
+  "cap": "Cacique Raoni Metuktire",
+  "date": "2010",
+  "n": "O cacique Raoni passou a vida ajudando a pôr terras no mapa."
+ },
+ {
+  "t": "end",
+  "n": "Este dossiê foi feito só com fontes públicas, listadas no comentário fixado."
+ },
+ {
+  "t": "end",
+  "credits": true,
+  "bg": "raoni_2006",
+  "n": "Se esta história te fez pensar, inscreva-se no canal. Toda semana, um novo dossiê."
+ }
+]

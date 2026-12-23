@@ -1,0 +1,682 @@
+[
+ {
+  "nome": "branco",
+  "capa": {
+   "foto": "iemanja_branco",
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "titulo": "POR QUE|BRANCO?",
+   "faixa": "a virada de Copacabana",
+   "tam": 190
+  },
+  "titulo": "TATA TANCREDO",
+  "nota": "",
+  "destaques": [
+   "branco",
+   "flores",
+   "umbanda",
+   "iemanjá"
+  ],
+  "gigantes": [
+   "branco"
+  ],
+  "cenas": [
+   {
+    "cena": 1,
+    "n": "Você vai vestir branco na virada? Isso tem a ver com a umbanda.",
+    "pre": 0.05,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "iemanja_branco",
+      "leg": "FOTO DE 2017"
+     },
+     {
+      "foto": "fogos_2004",
+      "leg": "FOTO DE 2004"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Nos anos 50, os terreiros do Rio começaram a se juntar em Copacabana, na noite de 31 de dezembro. Iam de branco, levavam flores para Iemanjá e pulavam sete ondas.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "COPACABANA",
+      "big": "ANOS 50",
+      "sub": "Noite de 31 de dezembro",
+      "fundo": "copacabana_1957",
+      "src": ""
+     },
+     {
+      "foto": "copacabana_1957",
+      "leg": "FOTO DE 1957"
+     },
+     {
+      "foto": "iemanja_cestos",
+      "leg": "FOTO DE 2017"
+     },
+     {
+      "foto": "iemanja_mar",
+      "leg": "FOTO DE 2017"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quem mais chamou gente para essa noite foi um sambista, que também era sacerdote: Tata Tancredo.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "tata",
+      "foco": [
+       0.5,
+       0.4
+      ]
+     },
+     {
+      "tipo": "fato",
+      "kicker": "SAMBISTA E SACERDOTE",
+      "big": "TATA TANCREDO",
+      "sub": "“O grande estimulador” dessa noite, diz o historiador Simas",
+      "fundo": "tata",
+      "src": ""
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "O costume de jogar flores no mar era mais antigo que ele. Mas foi essa noite que virou o maior réveillon do Brasil.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "iemanja_flor",
+      "leg": "FOTO DE 2017"
+     },
+     {
+      "foto": "fogos_2013",
+      "leg": "FOTO DE 2013"
+     },
+     {
+      "foto": "fogos_2025",
+      "leg": "FOTO DE 2025"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quer saber o resto da história? O dossiê completo de Tata Tancredo está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "tata",
+      "foco": [
+       0.5,
+       0.4
+      ]
+     },
+     {
+      "foto": "iemanja_mar",
+      "leg": "FOTO DE 2017"
+     },
+     {
+      "foto": "fogos_2004",
+      "leg": "FOTO DE 2004"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "anuncio",
+  "capa": {
+   "foto": "copacabana_1957",
+   "foco": [
+    0.45,
+    0.5
+   ],
+   "titulo": "O CONVITE|DE 1959",
+   "faixa": "31 de dezembro, 22 horas",
+   "tam": 170
+  },
+  "titulo": "TATA TANCREDO",
+  "nota": "",
+  "destaques": [
+   "1959",
+   "lido",
+   "posto",
+   "barco",
+   "patroas"
+  ],
+  "gigantes": [
+   "patroas"
+  ],
+  "cenas": [
+   {
+    "cena": 1,
+    "n": "Em 1959, um jornal do Rio publicou um convite para passar a virada em Copacabana.",
+    "pre": 0.05,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "copacabana_1957",
+      "leg": "FOTO DE 1957"
+     },
+     {
+      "tipo": "data",
+      "kicker": "A LUTA DEMOCRÁTICA",
+      "big": "28/11/1959",
+      "sub": "Grande Concentração Espiritualista",
+      "fundo": "copacabana_postal",
+      "src": ""
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "A saída era do Lido, às dez da noite, andando pela Avenida Atlântica até o Posto Seis. Lá, um barco estaria à espera das oferendas para Oxalá e Iemanjá.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "copacabana_postal"
+     },
+     {
+      "tipo": "fato",
+      "kicker": "DO LIDO AO POSTO 6",
+      "big": "22 HORAS",
+      "sub": "31 de dezembro de 1959",
+      "fundo": "copacabana_1957",
+      "src": ""
+     },
+     {
+      "foto": "iemanja_barco",
+      "leg": "FOTO DE 2017"
+     },
+     {
+      "foto": "iemanja_mar",
+      "leg": "FOTO DE 2017"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quem organizava era o Tata Tancredo, compositor de samba e líder da umbanda.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "tata",
+      "foco": [
+       0.5,
+       0.4
+      ]
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Um ator que descreveu uma dessas noites contou que das janelas vinham gritos e saudações, e que jogavam flores. Eram as empregadas dos apartamentos ricos. As patroas vieram depois.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "rua_copacabana_1957",
+      "leg": "FOTO DE 1957"
+     },
+     {
+      "foto": "iemanja_rosas",
+      "leg": "FOTO DE 2017"
+     },
+     {
+      "tipo": "citacao",
+      "q": "Eram as empregadas dos apartamentos ricos, as patroas vieram depois.",
+      "who": "JOÃO ANGELO LABANCA, ATOR, 1967",
+      "fundo": "copacabana_1957"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quer saber o resto da história? O dossiê completo de Tata Tancredo está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "tata",
+      "foco": [
+       0.5,
+       0.4
+      ]
+     },
+     {
+      "foto": "iemanja_mar",
+      "leg": "FOTO DE 2017"
+     },
+     {
+      "foto": "fogos_2004",
+      "leg": "FOTO DE 2004"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "samba",
+  "capa": {
+   "foto": "carnaval_1959",
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "titulo": "O SAMBA QUE|PAGOU A LUTA",
+   "faixa": "General da Banda",
+   "tam": 140
+  },
+  "titulo": "TATA TANCREDO",
+  "nota": "",
+  "destaques": [
+   "samba",
+   "general",
+   "dinheiro",
+   "xangô"
+  ],
+  "gigantes": [
+   "general"
+  ],
+  "cenas": [
+   {
+    "cena": 1,
+    "n": "Um samba de Carnaval ajudou a pagar a luta de uma religião.",
+    "pre": 0.05,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "carnaval_1959",
+      "leg": "FOTO DE 1959"
+     },
+     {
+      "foto": "iemanja_tambores",
+      "leg": "FOTO DE 2017"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "O nome dele é General da Banda, sucesso na voz de Blecaute. Um dos autores era Tancredo da Silva Pinto, o Tata Tancredo.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "fato",
+      "kicker": "CARNAVAL DE 1949",
+      "big": "GENERAL DA BANDA",
+      "sub": "Tancredo Silva, Sátiro de Melo e José Alcides",
+      "fundo": "carnaval_1959b",
+      "src": ""
+     },
+     {
+      "foto": "carnaval_1959c",
+      "leg": "FOTO DE 1959"
+     },
+     {
+      "foto": "tata",
+      "foco": [
+       0.5,
+       0.4
+      ]
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Ele contava que Xangô, o orixá da justiça, mandou fundar uma sociedade para proteger os umbandistas. Tancredo não tinha dinheiro. Tinha o samba.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "iemanja_canto",
+      "leg": "FOTO DE 2017"
+     },
+     {
+      "tipo": "citacao",
+      "q": "Você deve fundar uma sociedade para proteger os umbandistas.",
+      "who": "XANGÔ, NO RELATO DE TANCREDO",
+      "fundo": "iemanja_atabaques"
+     },
+     {
+      "foto": "carnaval_1959",
+      "leg": "FOTO DE 1959"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Em 1950 nasceu a Confederação Espírita Umbandista. E, para o historiador Luiz Antonio Simas, o samba era também um louvor a Ogum.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "CONFEDERAÇÃO ESPÍRITA UMBANDISTA",
+      "big": "1950",
+      "sub": "Fundada por Tancredo e companheiros",
+      "fundo": "iemanja_cestos",
+      "src": ""
+     },
+     {
+      "foto": "iemanja_tambores",
+      "leg": "FOTO DE 2017"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quer saber o resto da história? O dossiê completo de Tata Tancredo está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "tata",
+      "foco": [
+       0.5,
+       0.4
+      ]
+     },
+     {
+      "foto": "iemanja_mar",
+      "leg": "FOTO DE 2017"
+     },
+     {
+      "foto": "fogos_2004",
+      "leg": "FOTO DE 2004"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "papa",
+  "capa": {
+   "foto": "tata",
+   "foco": [
+    0.5,
+    0.42
+   ],
+   "titulo": "O PAPA DA|UMBANDA",
+   "faixa": "que não queria ser papa",
+   "tam": 180
+  },
+  "titulo": "TATA TANCREDO",
+  "nota": "",
+  "destaques": [
+   "papa",
+   "charuto",
+   "pipoca",
+   "liberdade",
+   "maracanã"
+  ],
+  "gigantes": [
+   "liberdade"
+  ],
+  "cenas": [
+   {
+    "cena": 1,
+    "n": "Nunca vi um papa que come pipoca e farofa amarela e que fuma charuto.",
+    "pre": 0.05,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "tata",
+      "foco": [
+       0.5,
+       0.4
+      ]
+     },
+     {
+      "tipo": "citacao",
+      "q": "Nunca vi um papa que come pipoca e farofa amarela e que fuma charuto.",
+      "who": "REPÓRTER DA REVISTA LIFE, SEGUNDO SEGUIDORES",
+      "fundo": "tata"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "A frase, contam os seguidores, é de um repórter da revista Life, em 1961. O papa era Tata Tancredo, sambista e líder da umbanda.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "REVISTA LIFE",
+      "big": "1961",
+      "sub": "O apelido: Papa da Umbanda Omolocô",
+      "fundo": "maracana_1950",
+      "src": ""
+     },
+     {
+      "foto": "tata",
+      "foco": [
+       0.5,
+       0.4
+      ]
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quatro anos depois, uma ideia dele levou os orixás ao estádio do Maracanã, com cerca de duas mil pessoas no desfile final. O nome da festa era: você sabe o que é macumba?",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "maracana_1950",
+      "leg": "FOTO DE 1950"
+     },
+     {
+      "tipo": "data",
+      "kicker": "MARACANÃ",
+      "big": "13 DE MAIO DE 1965",
+      "sub": "Você sabe o que é macumba?",
+      "fundo": "maracana_1950",
+      "src": ""
+     },
+     {
+      "foto": "iemanja_canto",
+      "leg": "FOTO DE 2017"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "E o apelido de papa? Ele recusava. Dizia que o culto não precisa de papa, precisa de liberdade.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "citacao",
+      "q": "O culto não precisa de Papa. O que precisamos é de liberdade de culto.",
+      "who": "TATA TANCREDO",
+      "fundo": "tata"
+     },
+     {
+      "foto": "iemanja_tambores",
+      "leg": "FOTO DE 2017"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quer saber o resto da história? O dossiê completo de Tata Tancredo está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "tata",
+      "foco": [
+       0.5,
+       0.4
+      ]
+     },
+     {
+      "foto": "iemanja_mar",
+      "leg": "FOTO DE 2017"
+     },
+     {
+      "foto": "fogos_2004",
+      "leg": "FOTO DE 2004"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "plano",
+  "capa": {
+   "foto": "fogos_2004",
+   "foco": [
+    0.55,
+    0.4
+   ],
+   "titulo": "O PLANO|DE 1972",
+   "faixa": "antes dos fogos",
+   "tam": 195
+  },
+  "titulo": "TATA TANCREDO",
+  "nota": "",
+  "destaques": [
+   "1972",
+   "turistas",
+   "plano",
+   "fogos"
+  ],
+  "gigantes": [
+   "turistas"
+  ],
+  "cenas": [
+   {
+    "cena": 1,
+    "n": "Antes dos fogos de Copacabana, um pai de santo já tinha um plano para a virada.",
+    "pre": 0.05,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "fogos_2004",
+      "leg": "FOTO DE 2004"
+     },
+     {
+      "foto": "fogos_2013",
+      "leg": "FOTO DE 2013"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Em 1972, Tata Tancredo mandou uma proposta para a Secretaria de Turismo da Guanabara. Um dos motivos era simples: a festa na praia serviria de grande atração para os turistas.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "SECRETARIA DE TURISMO",
+      "big": "1972",
+      "sub": "O plano da passagem do ano na praia",
+      "fundo": "copacabana_postal",
+      "src": ""
+     },
+     {
+      "foto": "tata",
+      "foco": [
+       0.5,
+       0.4
+      ]
+     },
+     {
+      "foto": "copacabana_1957",
+      "leg": "FOTO DE 1957"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Os fogos só vieram depois. A data mais antiga que encontramos é 1976. Em 1993, chegaram os shows na areia.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "meridien_2006",
+      "leg": "FOTO DE 2006"
+     },
+     {
+      "tipo": "fato",
+      "kicker": "OS PRIMEIROS FOGOS",
+      "big": "1976?",
+      "sub": "Outras fontes dizem 1978 ou 1987",
+      "fundo": "fogos_2013",
+      "src": ""
+     },
+     {
+      "foto": "fogos_2025",
+      "leg": "FOTO DE 2025"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "E os terreiros, que enchiam a praia no dia 31, foram mudando de data. Muitos vão no dia 29 de dezembro.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "iemanja_barco",
+      "leg": "FOTO DE 2017"
+     },
+     {
+      "tipo": "fato",
+      "kicker": "TODO ANO, DESDE 2002",
+      "big": "29 DE DEZEMBRO",
+      "sub": "Festa de Iemanjá do Mercadão de Madureira",
+      "fundo": "iemanja_mar",
+      "src": ""
+     },
+     {
+      "foto": "iemanja_pedra",
+      "leg": "FOTO DE 2017"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quer saber o resto da história? O dossiê completo de Tata Tancredo está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "tata",
+      "foco": [
+       0.5,
+       0.4
+      ]
+     },
+     {
+      "foto": "iemanja_mar",
+      "leg": "FOTO DE 2017"
+     },
+     {
+      "foto": "fogos_2004",
+      "leg": "FOTO DE 2004"
+     }
+    ]
+   }
+  ]
+ }
+]
