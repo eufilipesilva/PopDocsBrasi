@@ -34,8 +34,8 @@
   "photo": "casper",
   "face_x": 0.5,
   "title": "A CORRIDA DA MEIA-NOITE",
-  "band": "Cásper Líbero criou a São Silvestre",
-  "size": 150,
+  "band": "Ele criou a São Silvestre",
+  "size": 138,
   "kick": "O DOSSIÊ COMPLETO",
   "stamp": ""
  },
@@ -51,6 +51,28 @@
    "file": "musica/gnossienne1.mp3",
    "credit": "“Gnossienne nº 1”, Erik Satie (1890), gravação La Pianista · Wikimedia Commons · domínio público",
    "cena": 1
+  }
+ ],
+ "thumbs": [
+  {
+   "nome": "jornal",
+   "photo": "casper",
+   "face_x": 0.5,
+   "title": "QUEIMARAM O JORNAL DELE",
+   "band": "o criador da São Silvestre",
+   "size": 118,
+   "kick": "DOSSIÊ · CÁSPER LÍBERO",
+   "stamp": ""
+  },
+  {
+   "nome": "corrida",
+   "photo": "ss_multidao",
+   "face_x": 0.5,
+   "title": "QUEM CRIOU ESTA CORRIDA?",
+   "band": "a história da São Silvestre",
+   "size": 118,
+   "kick": "DOSSIÊ · CÁSPER LÍBERO",
+   "stamp": ""
   }
  ],
  "base": "../..",
