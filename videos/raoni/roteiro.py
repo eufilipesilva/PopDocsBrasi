@@ -2,7 +2,7 @@
 from dossie import *
 
 NOME = 'Cacique Raoni'
-LINK = ''                          # link do vídeo longo, quando estiver no ar: entra sozinho na descrição dos Shorts
+LINK = 'https://youtu.be/EplL4nPJh_c'                          # link do vídeo longo, quando estiver no ar: entra sozinho na descrição dos Shorts
 SEMPRE = {'Raoni': 'cacique Raoni'}   # nunca só "Raoni" (Filipe, 22/12/2026)
 RECONFERIR = ['a Terra Indígena Kapôt Nhinore já foi homologada? O vídeo diz que não (conferido em 22/12/2026)']
 F = {
