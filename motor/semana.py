@@ -315,7 +315,7 @@ class Pintor:
         """duas imagens, cortadas pela faixa dourada; a de baixo entra quando a voz chega na metade da frase"""
         a, b = p["ks"][:2]; d = p["t1"] - p["t0"]; u = (t - p["t0"]) / d; h1 = DIV + INC // 2 + 6; h2 = H - DIV + INC // 2 + 6; k = ("k", n)
         if k not in self.tx: self.tx[k] = self.camera(self.X.B[a], W, h1, n, d, alvo=.62, ocupa=(.36, .97)), self.camera(self.X.B[b], W, h2, n + 1, d, alvo=.24, ocupa=(.03, .40))
-        q = np.empty((H, W, 3), np.uint8); q[:h1] = self.janela(a, self.tx[k][0], u, W, h1); q[h1:] = 0; e = 1 - (1 - min(1, max(0, (t - p["t0"] - .30) / .42))) ** 3; y = int(DIV + (H - DIV) * (1 - e) + 40 * (1 - e)); baixo = self.janela(b, self.tx[k][1], u, W, h2); return self.faixa(q, baixo, y)
+        q = np.empty((H, W, 3), np.uint8); q[:h1] = self.janela(a, self.tx[k][0], u, W, h1); q[h1:] = self.fundo(a)[h1:]; e = 1 - (1 - min(1, max(0, (t - p["t0"] - .30) / .42))) ** 3; y = int(DIV + (H - DIV) * (1 - e) + 40 * (1 - e)); baixo = self.janela(b, self.tx[k][1], u, W, h2); return self.faixa(q, baixo, y)
 
     def faixa(self, q, baixo, y, esp=16):
         """junta duas imagens com a faixa dourada inclinada entre elas"""
