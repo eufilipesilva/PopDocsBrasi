@@ -24,12 +24,12 @@
  {
   "frase": "Era um jornalista que viu uma corrida à noite, em Paris, com os atletas levando tochas acesas.",
   "situacao": "Confirmado",
-  "fonte": "Gazeta Esportiva, realizações de Cásper Líbero; Folha de Pernambuco, com a EBC (2025)",
+  "fonte": "Gazeta Esportiva, realizações de Cásper Líbero; Agência Brasil, a centésima São Silvestre (2025)",
   "links": [
    "https://www.gazetaesportiva.com/especiais/realizacoes/#:~:text=uma%20corrida%20noturna%2C%20na%20qual%20os%20atletas%20carregavam%20tochas",
-   "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/"
+   "https://agenciabrasil.ebc.com.br/esportes/noticia/2025-12/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao"
   ],
-  "trecho": "REA: \"Em 1924, o jornalista, na França, assistiu a \"March Flambeaux\", uma corrida noturna, na qual os atletas carregavam tochas\". FPE: \"Ele estava passeando por Paris em 1924\".",
+  "trecho": "REA: \"Em 1924, o jornalista, na França, assistiu a \"March Flambeaux\", uma corrida noturna, na qual os atletas carregavam tochas\". AGB: \"Ele estava passeando por Paris em 1924\".",
   "obs": "(cena 2)",
   "conferido": false
  },
@@ -148,13 +148,14 @@
  {
   "frase": "Cásper trouxe máquinas da Alemanha e transformou A Gazeta em um dos maiores jornais da época.",
   "situacao": "Confirmado",
-  "fonte": "Wikipédia, Cásper Líbero; CPDOC, Fundação Getulio Vargas",
+  "fonte": "Fundação Cásper Líbero, biografia; CPDOC, Fundação Getulio Vargas; Monografia sobre A Gazeta, ECA-USP",
   "links": [
-   "https://pt.wikipedia.org/wiki/C%C3%A1sper_L%C3%ADbero#:~:text=importou%20rotativas%20da%20Alemanha",
-   "https://cpdoc.fgv.br/sites/default/files/verbetes/primeira-republica/L%C3%8DBERO,%20C%C3%A1sper.pdf"
+   "https://fcl.com.br/casper-libero/#:~:text=transformando%20a%20publica%C3%A7%C3%A3o%20em%20um%20dos%20maiores%20%C3%B3rg%C3%A3os%20de%20imprensa%20da%20%C3%A9poca",
+   "https://cpdoc.fgv.br/sites/default/files/verbetes/primeira-republica/L%C3%8DBERO,%20C%C3%A1sper.pdf",
+   "https://www2.eca.usp.br/pjbr/arquivos/monografia1_i.htm"
   ],
-  "trecho": "WCL: \"modernizando-o e transformando-o num dos maiores órgãos de imprensa da época. Para esse fim, importou rotativas da Alemanha\".",
-  "obs": "(cena 9)",
+  "trecho": "FCL: \"transformando a publicação em um dos maiores órgãos de imprensa da época\"; \"com a importação de rotativas da Alemanha\"; \"substituiu o telégrafo pelo teletipo\". CPDOC: \"que se transformou, durante sua administração, em importante órgão da imprensa paulista\". ECA: \"o jornal já tem uma tiragem de 120 mil exemplares diários - um crescimento excepcional ante os 2 mil exemplares de dez anos antes\".",
+  "obs": "A frase não dá o ano das máquinas. A ECA-USP cita as da sede nova, de 1939; a Gazeta Esportiva, as compradas com a indenização do governo. (cena 9)",
   "conferido": false
  },
  {
@@ -181,26 +182,26 @@
  {
   "frase": "Em meados dos anos 20, Cásper estava em Paris.",
   "situacao": "Confirmado",
-  "fonte": "Artigo da revista Projeto História, PUC-SP (2024); Gazeta Esportiva, realizações de Cásper Líbero; Folha de Pernambuco, com a EBC (2025)",
+  "fonte": "Artigo da revista Projeto História, PUC-SP (2024); Gazeta Esportiva, realizações de Cásper Líbero; Agência Brasil, a centésima São Silvestre (2025)",
   "links": [
    "https://revistas.pucsp.br/index.php/revph/article/download/62100/45622/222101",
    "https://www.gazetaesportiva.com/especiais/realizacoes/",
-   "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/"
+   "https://agenciabrasil.ebc.com.br/esportes/noticia/2025-12/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao"
   ],
-  "trecho": "PUC: \"surgiu em 1925, quando Cásper Líbero passou uma temporada em Paris\". REA: \"Em 1924, o jornalista, na França, assistiu a\". FPE: \"Ele estava passeando por Paris em 1924\".",
+  "trecho": "PUC: \"surgiu em 1925, quando Cásper Líbero passou uma temporada em Paris\". REA: \"Em 1924, o jornalista, na França, assistiu a\". AGB: \"Ele estava passeando por Paris em 1924\".",
   "obs": "O ano diverge: 1924 na Gazeta Esportiva, 1925 nos biógrafos citados pelo artigo da PUC-SP. Por isso, \"meados dos anos 20\". (cena 11)",
   "conferido": false
  },
  {
   "frase": "Lá, ele viu uma corrida noturna em que os atletas levavam tochas acesas.",
   "situacao": "Confirmado",
-  "fonte": "Artigo da revista Projeto História, PUC-SP (2024); Gazeta Esportiva, realizações de Cásper Líbero; Folha de Pernambuco, com a EBC (2025)",
+  "fonte": "Artigo da revista Projeto História, PUC-SP (2024); Gazeta Esportiva, realizações de Cásper Líbero; Agência Brasil, a centésima São Silvestre (2025)",
   "links": [
    "https://revistas.pucsp.br/index.php/revph/article/download/62100/45622/222101",
    "https://www.gazetaesportiva.com/especiais/realizacoes/",
-   "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/"
+   "https://agenciabrasil.ebc.com.br/esportes/noticia/2025-12/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao"
   ],
-  "trecho": "PUC: \"ao ver uma multidão de corredores passando com uma tocha na mão, imaginou uma prova nos mesmos moldes\". REA: \"uma corrida noturna, na qual os atletas carregavam tochas\". FPE: \"assistiu uma prova em que os corredores empunhavam tochas\".",
+  "trecho": "PUC: \"ao ver uma multidão de corredores passando com uma tocha na mão, imaginou uma prova nos mesmos moldes\". REA: \"uma corrida noturna, na qual os atletas carregavam tochas\". AGB: \"assistiu uma prova em que os corredores empunhavam tochas\".",
   "obs": "Há outra versão: um veterano do jornal achava mais provável que fosse a maratona olímpica de 1924, terminada à luz de tochas (livro de Luis Vinker). (cena 11)",
   "conferido": false
  },
@@ -244,12 +245,12 @@
  {
   "frase": "E só entrava na classificação quem chegasse poucos minutos depois do vencedor.",
   "situacao": "Confirmado",
-  "fonte": "Wikipédia, Corrida de São Silvestre",
+  "fonte": "Assessoria de imprensa da São Silvestre, história ano a ano (ZDL, 2011)",
   "links": [
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre#:~:text=no%20m%C3%A1ximo%203%20minutos%20ap%C3%B3s%20a%20chegada%20do%20vencedor"
+   "https://zdl.pressroom.com.br/1479444c2e/saiba-um-pouco-mais-da-historia-da-sao-silvestre.html#:~:text=o%20participante%20tinha%20que%20chegar%20at%C3%A9%205%20minutos%20ap%C3%B3s%20a%20chegada%20do%20campe%C3%A3o"
   ],
-  "trecho": "WSS: \"as regras exigiam que todos os corredores cruzassem a linha de chegada no máximo 3 minutos após a chegada do vencedor\".",
-  "obs": "Outra fonte fala em cinco minutos; por isso, \"poucos minutos\". (cena 14)",
+  "trecho": "ZDL: \"Para ter o nome incluído na lista de classificação da prova, o participante tinha que chegar até 5 minutos após a chegada do campeão\"; \"somente 37 foram classificados ao chegarem três minutos atrás do primeiro colocado\".",
+  "obs": "A mesma página fala em cinco e em três minutos; por isso, \"poucos minutos\". (cena 14)",
   "conferido": false
  },
  {
@@ -266,23 +267,25 @@
  {
   "frase": "No começo, só brasileiros podiam correr. Depois, liberaram os estrangeiros que moravam aqui.",
   "situacao": "Confirmado",
-  "fonte": "Wikipédia, Corrida de São Silvestre",
+  "fonte": "Agência Brasil, a centésima São Silvestre (2025); Livro San Silvestre, el historial, de Luis Vinker (2025)",
   "links": [
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre#:~:text=Inicialmente%20aceitando%20apenas%20a%20participa%C3%A7%C3%A3o%20de%20brasileiros%20natos"
+   "https://agenciabrasil.ebc.com.br/esportes/noticia/2025-12/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao#:~:text=apenas%20atletas%20brasileiros%20participavam%20da%20prova",
+   "https://cada-atletismo.com/wp-content/uploads/2025/11/san_silvestre_historial_book.pdf"
   ],
-  "trecho": "WSS: \"Inicialmente aceitando apenas a participação de brasileiros natos, nos anos seguintes a inscrição foi permitida a estrangeiros morando no Brasil\".",
+  "trecho": "AGB: \"Em suas primeiras edições, apenas atletas brasileiros participavam da prova. Mas, a partir de 1927 foi permitida a inscrição de estrangeiros que moravam no Brasil\". VIN: \"fue una carrera exclusivamente nacional desde aquel comienzo hasta su internacionalización desde 1945\".",
   "obs": "(cena 15)",
   "conferido": false
  },
  {
   "frase": "Um deles, o italiano Heitor Blasi, venceu duas vezes, em 1927 e 1929.",
   "situacao": "Confirmado",
-  "fonte": "Wikipédia, Corrida de São Silvestre; Folha de Pernambuco, com a EBC (2025)",
+  "fonte": "Assessoria de imprensa da São Silvestre, história ano a ano (ZDL, 2011); Agência Brasil, a centésima São Silvestre (2025); Livro San Silvestre, el historial, de Luis Vinker (2025)",
   "links": [
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre#:~:text=ao%20italiano%20Heitor%20Blasi",
-   "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/"
+   "https://zdl.pressroom.com.br/1479444c2e/saiba-um-pouco-mais-da-historia-da-sao-silvestre.html#:~:text=Campe%C3%A3o%20-%20Heitor%20Blasi",
+   "https://agenciabrasil.ebc.com.br/esportes/noticia/2025-12/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao",
+   "https://cada-atletismo.com/wp-content/uploads/2025/11/san_silvestre_historial_book.pdf"
   ],
-  "trecho": "WSS: \"o que permitiu ao italiano Heitor Blasi, radicado em São Paulo\"; \"venceu duas vezes\".",
+  "trecho": "ZDL: \"3ª Corrida de São Silvestre - 1927 Campeão - Heitor Blasi\"; \"5ª Corrida de São Silvestre - 1929 Campeão - Heitor Blasi\". AGB: \"o italiano Heitor Blasi, radicado em São Paulo, vencesse as edições de 1927 e 1929\". VIN: \"Heitor (Ettore) Blasi, vencedor en 1927 y 1929\".",
   "obs": "(cena 15)",
   "conferido": false
  },
@@ -373,7 +376,7 @@
    "https://almapreta.com.br/?p=31881#:~:text=Gomes%20liderou%20o%20pelot%C3%A3o%20desde%20o%20in%C3%ADcio"
   ],
   "trecho": "ALMA: \"Gomes liderou o pelotão desde o início e cruzou a linha de chegada em primeiro lugar\".",
-  "obs": "O tempo varia: 23m10 na Gazeta Esportiva, 23m19 na Alma Preta e 33m21 na Wikipédia. Por isso, a narração não diz o tempo. (cena 20)",
+  "obs": "O tempo varia: 23m10 na Gazeta Esportiva e na assessoria da corrida, 23m19 na Alma Preta. Por isso, a narração não diz o tempo. (cena 20)",
   "conferido": false
  },
  {
@@ -401,13 +404,14 @@
  {
   "frase": "A despedida foi na trigésima edição, em 1954, quando ele já tinha mais de cinquenta anos.",
   "situacao": "Confirmado",
-  "fonte": "Alma Preta, a história de Alfredo Gomes; Wikipédia, Corrida de São Silvestre",
+  "fonte": "Alma Preta, a história de Alfredo Gomes; Assessoria de imprensa da São Silvestre, história ano a ano (ZDL, 2011); Olympedia, Alfredo Gomes",
   "links": [
    "https://almapreta.com.br/?p=31881#:~:text=na%2030%C2%AA%20edi%C3%A7%C3%A3o%20da%20prova",
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre"
+   "https://zdl.pressroom.com.br/1479444c2e/saiba-um-pouco-mais-da-historia-da-sao-silvestre.html",
+   "https://www.olympedia.org/athletes/65594"
   ],
-  "trecho": "ALMA: \"Sua despedida foi em uma ocasião marcante: na 30ª edição da prova, quando também era comemorado o quarto centenário da cidade de São Paulo.\"",
-  "obs": "A Alma Preta diz 54 anos; a Wikipédia, 55. Ele nasceu em 16/1/1899, então em 31/12/1954 tinha 55. (cena 21)",
+  "trecho": "ALMA: \"Sua despedida foi em uma ocasião marcante: na 30ª edição da prova, quando também era comemorado o quarto centenário da cidade de São Paulo.\"; \"nasceu em 16 de janeiro de 1899\". ZDL: \"30ª Corrida de São Silvestre - 1954\". OLY: \"Born 16 January 1899\".",
+  "obs": "A Alma Preta diz 54 anos. Ele nasceu em 16/1/1899, então em 31/12/1954 tinha 55. (cena 21)",
   "conferido": false
  },
  {
@@ -612,11 +616,13 @@
  {
   "frase": "Era o Palácio da Imprensa. A rua hoje se chama Avenida Cásper Líbero.",
   "situacao": "Confirmado",
-  "fonte": "Wikipédia, Cásper Líbero",
+  "fonte": "Fundação Cásper Líbero, biografia; Monografia sobre A Gazeta, ECA-USP; Gazeta Esportiva, como nasceu \"O Mais Completo\"",
   "links": [
-   "https://pt.wikipedia.org/wiki/C%C3%A1sper_L%C3%ADbero#:~:text=inaugurou%20o%20Pal%C3%A1cio%20da%20Imprensa"
+   "https://fcl.com.br/casper-libero/#:~:text=como%20seria%20chamada%20a%20sede%20do%20jornal",
+   "https://www2.eca.usp.br/pjbr/arquivos/monografia1_i.htm",
+   "https://www.gazetaesportiva.com/especiais/como-nasceu-o-mais-completo/"
   ],
-  "trecho": "WCL: \"Em 1939, inaugurou o Palácio da Imprensa, como viria a ser chamada a sede do jornal A Gazeta na antiga Rua da Conceição, atual Avenida Cásper Líbero.\"",
+  "trecho": "FCL: \"inaugura em 1939 o Palácio da Imprensa, como seria chamada a sede do jornal, na antiga Rua Conceição, 88 – atual Avenida Cásper Líbero\". ECA: \"situado na rua da Conceição (atual avenida Cásper Líbero)\". MAI: \"inaugurado em 3 de novembro de 1939, com o título de Palácio da Imprensa\".",
   "obs": "(cena 31)",
   "conferido": false
  },
@@ -647,11 +653,12 @@
  {
   "frase": "Cásper não teve filhos. No testamento, deixou todos os bens para criar uma fundação.",
   "situacao": "Confirmado",
-  "fonte": "Gazeta Esportiva, legado",
+  "fonte": "Gazeta Esportiva, legado; Fundação Cásper Líbero, a fundação",
   "links": [
-   "https://www.gazetaesportiva.com/especiais/legado-comunicacao/#:~:text=A%20ela%20foi%20destinada%20a%20totalidade%20de%20seus%20bens"
+   "https://www.gazetaesportiva.com/especiais/legado-comunicacao/#:~:text=A%20ela%20foi%20destinada%20a%20totalidade%20de%20seus%20bens",
+   "https://fcl.com.br/a-fundacao/"
   ],
-  "trecho": "LEG: \"Cásper deixou testamento, no qual constava que uma fundação deveria ser criada. A ela foi destinada a totalidade de seus bens, já que Cásper não constituiu família e não teve filhos.\"",
+  "trecho": "LEG: \"Cásper deixou testamento, no qual constava que uma fundação deveria ser criada. A ela foi destinada a totalidade de seus bens, já que Cásper não constituiu família e não teve filhos.\" FCF: \"criada em 10 de agosto de 1944\"",
   "obs": "(cena 33)",
   "conferido": false
  },
@@ -690,45 +697,47 @@
  {
   "frase": "A partir de 1945, começaram a vir corredores de outros países.",
   "situacao": "Confirmado",
-  "fonte": "Gazeta Esportiva, realizações de Cásper Líbero; Folha de Pernambuco, com a EBC (2025)",
+  "fonte": "Gazeta Esportiva, realizações de Cásper Líbero; Agência Brasil, a centésima São Silvestre (2025)",
   "links": [
    "https://www.gazetaesportiva.com/especiais/realizacoes/#:~:text=A%20partir%20de%201945%2C%20passou%20a%20receber%20sul-americanos",
-   "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/"
+   "https://agenciabrasil.ebc.com.br/esportes/noticia/2025-12/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao"
   ],
-  "trecho": "REA: \"A partir de 1945, passou a receber sul-americanos\". FPE: \"Foi só dois anos depois que ela passou a ser de fato mundial\".",
+  "trecho": "REA: \"A partir de 1945, passou a receber sul-americanos\". AGB: \"Foi só dois anos depois que ela passou a ser de fato mundial\".",
   "obs": "(cena 35)",
   "conferido": false
  },
  {
   "frase": "Em 1953, quem ganhou foi o tcheco Emil Zátopek, campeão olímpico, a Locomotiva Humana.",
   "situacao": "Confirmado",
-  "fonte": "Wikipédia, Corrida de São Silvestre",
+  "fonte": "Assessoria de imprensa da São Silvestre, história ano a ano (ZDL, 2011); Livro San Silvestre, el historial, de Luis Vinker (2025)",
   "links": [
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre#:~:text=o%20tcheco%20Emil%20Zatopek%2C%20campe%C3%A3o%20em%201953"
+   "https://zdl.pressroom.com.br/1479444c2e/saiba-um-pouco-mais-da-historia-da-sao-silvestre.html#:~:text=Campe%C3%A3o%20-%20Emil%20Zatopek",
+   "https://cada-atletismo.com/wp-content/uploads/2025/11/san_silvestre_historial_book.pdf"
   ],
-  "trecho": "WSS: \"a \"Locomotiva Humana\", o tcheco Emil Zatopek, campeão em 1953\"; \"a presença e a vitória do multicampeão olímpico tcheco Emil Zatopek\".",
+  "trecho": "ZDL: \"29ª Corrida de São Silvestre - 1953 Campeão - Emil Zatopek (Tchecoslováquia)\". VIN: \"la participación de la “Locomotora Humana”, el checo Emil Zatopek, en 1953\"; \"que el año anterior había ganado la medalla de oro en la 5.000 y 10.000 metros llanos y el maratón olímpico de Helsinki\".",
   "obs": "(cena 35)",
   "conferido": false
  },
  {
   "frase": "Em 1964, cinco atletas indígenas da Ilha do Bananal formaram uma equipe para correr.",
   "situacao": "Confirmado",
-  "fonte": "Wikipédia, Corrida de São Silvestre",
+  "fonte": "Assessoria de imprensa da São Silvestre, história ano a ano (ZDL, 2011)",
   "links": [
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre#:~:text=Cinco%20atletas%20da%20Ilha%20do%20Bananal"
+   "https://zdl.pressroom.com.br/1479444c2e/saiba-um-pouco-mais-da-historia-da-sao-silvestre.html#:~:text=uma%20equipe%20de%20cinco%20integrantes%20da%20Ilha%20do%20Bananal"
   ],
-  "trecho": "WSS: \"Em 1964, atletas indígenas se inscreveram para a 40ª corrida internacional de São Silvestre. Cinco atletas da Ilha do Bananal formaram uma equipe para competir.\"",
+  "trecho": "ZDL: \"Participaram da 40ª prova, uma equipe de cinco integrantes da Ilha do Bananal, sendo três das tribos Craós e dois Carajás.\"",
   "obs": "(cena 36)",
   "conferido": false
  },
  {
   "frase": "Quatro anos depois, até o cantor Jorge Ben tentou uma vaga na prova principal. Não conseguiu.",
   "situacao": "Confirmado",
-  "fonte": "Wikipédia, Corrida de São Silvestre",
+  "fonte": "Gazeta Esportiva, Jorge Ben na seletiva de 1968; Assessoria de imprensa da São Silvestre, história ano a ano (ZDL, 2011)",
   "links": [
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre#:~:text=O%20m%C3%BAsico%20n%C3%A3o%20conseguiu%20garantir%20o%20seu%20lugar"
+   "https://www.gazetaesportiva.com/mais-esportes/atletismo/jorge-ben-jor-disputou-seletiva-da-sao-silvestre-em-1968/#:~:text=o%20cantor%20Jorge%20Ben%20Jor%20disputou%20a%20seletiva",
+   "https://zdl.pressroom.com.br/1479444c2e/saiba-um-pouco-mais-da-historia-da-sao-silvestre.html"
   ],
-  "trecho": "WSS: \"No ano de 1968, O cantor e compositor Jorge Ben Jor tentou correr no pelotão de elite masculino\"; \"O músico não conseguiu garantir o seu lugar\".",
+  "trecho": "JBE: \"Em 1968, o cantor Jorge Ben Jor disputou a seletiva, mas não conseguiu classificação ao evento de 31 de dezembro.\" ZDL: \"O cantor não conseguiu chegar entre os 250 primeiros que cruzaram a linha de chegada. Fonte: A Gazeta Esportiva 18/12/1968, pág. 09.\"",
   "obs": "(cena 36)",
   "conferido": false
  },
@@ -758,24 +767,25 @@
  {
   "frase": "Os brasileiros passaram 34 anos sem vencer.",
   "situacao": "Confirmado",
-  "fonte": "Folha de Pernambuco, com a EBC (2025); Wikipédia, Corrida de São Silvestre",
+  "fonte": "Agência Brasil, a centésima São Silvestre (2025); Livro San Silvestre, el historial, de Luis Vinker (2025); Assessoria de imprensa da São Silvestre, história ano a ano (ZDL, 2011)",
   "links": [
-   "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/#:~:text=um%20per%C3%ADodo%20de%2034%20anos%20sem%20vit%C3%B3rias%20de%20atletas%20brasileiros",
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre"
+   "https://agenciabrasil.ebc.com.br/esportes/noticia/2025-12/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao#:~:text=um%20per%C3%ADodo%20de%2034%20anos%20sem%20vit%C3%B3rias%20de%20atletas%20brasileiros",
+   "https://cada-atletismo.com/wp-content/uploads/2025/11/san_silvestre_historial_book.pdf",
+   "https://zdl.pressroom.com.br/1479444c2e/saiba-um-pouco-mais-da-historia-da-sao-silvestre.html"
   ],
-  "trecho": "FPE: \"um período de 34 anos sem vitórias de atletas brasileiros, o que só foi superado em 1980, com a vitória do pernambucano José João da Silva\".",
-  "obs": "(cena 38)",
+  "trecho": "AGB: \"um período de 34 anos sem vitórias de atletas brasileiros, o que só foi superado em 1980, com a vitória do pernambucano José João da Silva\". VIN: \"poniendo fin a un período de 34 años sin logros nacionales\". ZDL: \"22ª Corrida de São Silvestre - 1946 Campeão - Sebastião Alves Monteiro\".",
+  "obs": "A assessoria fala em 33 anos, contando da internacionalização. Da última vitória brasileira (31/12/1946) até a seguinte (31/12/1980) são 34. (cena 38)",
   "conferido": false
  },
  {
   "frase": "Quem quebrou o jejum, em 1980, foi o pernambucano José João da Silva.",
   "situacao": "Confirmado",
-  "fonte": "Folha de Pernambuco, com a EBC (2025); Wikipédia, Corrida de São Silvestre",
+  "fonte": "Agência Brasil, a centésima São Silvestre (2025); Assessoria de imprensa da São Silvestre, história ano a ano (ZDL, 2011)",
   "links": [
-   "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/#:~:text=com%20a%20vit%C3%B3ria%20do%20pernambucano%20Jos%C3%A9%20Jo%C3%A3o%20da%20Silva",
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre"
+   "https://agenciabrasil.ebc.com.br/esportes/noticia/2025-12/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao#:~:text=com%20a%20vit%C3%B3ria%20do%20pernambucano%20Jos%C3%A9%20Jo%C3%A3o%20da%20Silva",
+   "https://zdl.pressroom.com.br/1479444c2e/saiba-um-pouco-mais-da-historia-da-sao-silvestre.html"
   ],
-  "trecho": "FPE: \"o que só foi superado em 1980, com a vitória do pernambucano José João da Silva\".",
+  "trecho": "AGB: \"o que só foi superado em 1980, com a vitória do pernambucano José João da Silva\". ZDL: \"56ª Corrida de São Silvestre - 1980 Campeão - José João da Silva\".",
   "obs": "(cena 38)",
   "conferido": false
  },
@@ -806,12 +816,13 @@
  {
   "frase": "Até 1988, a corrida era à noite, e os primeiros chegavam por volta da meia-noite.",
   "situacao": "Confirmado",
-  "fonte": "Wikipédia, Corrida de São Silvestre",
+  "fonte": "Assessoria de imprensa da São Silvestre, história ano a ano (ZDL, 2011); Livro San Silvestre, el historial, de Luis Vinker (2025)",
   "links": [
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre#:~:text=At%C3%A9%201988%2C%20a%20corrida%20era%20realizada%20%C3%A0%20noite"
+   "https://zdl.pressroom.com.br/1479444c2e/saiba-um-pouco-mais-da-historia-da-sao-silvestre.html#:~:text=Anteriormente%20disputada%20%C3%A0%20noite",
+   "https://cada-atletismo.com/wp-content/uploads/2025/11/san_silvestre_historial_book.pdf"
   ],
-  "trecho": "WSS: \"Até 1988, a corrida era realizada à noite, geralmente iniciando-se às 23h30, de forma que os primeiros classificados cruzavam a linha de chegada por volta da meia-noite\".",
-  "obs": "(cena 39)",
+  "trecho": "ZDL: \"Anteriormente disputada à noite, a partir de 1989 a Corrida Internacional de São Silvestre passou a ser realizada às 17 horas\"; \"vencedor da última prova disputada à noite (1988)\". VIN: \"Hasta 1988, el horario de largada era las 23.30\".",
+  "obs": "As largadas foram entre 23h05 e 23h50, e o campeão chegava de 20 a 40 minutos depois (lista da assessoria). (cena 39)",
   "conferido": false
  },
  {
@@ -824,17 +835,17 @@
    "https://jornaldebrasilia.com.br/mais-esportes/sao-silvestre-tera-novo-percurso-e-horario-para-2012/"
   ],
   "trecho": "JBR: \"A 88ª edição da Corrida Internacional de São Silvestre acontecerá no período da manhã\". ATA: \"Pela primeira vez, as largadas ocorrem neste horário da manhã depois de 64 edições em que foram feitas à noite e 23, à tarde.\" ABR: \"Em 1989 o horário foi alterado, passando às três horas da tarde para mulheres e às cinco horas da tarde para homens\".",
-  "obs": "A Wikipédia diz 2011, mas está errada: o jornal A Tarde, no dia da prova de 2012, noticiou a mudança. (cena 39)",
+  "obs": "O livro de Luis Vinker diz 2014; os jornais da época da prova de 2012 noticiaram a mudança naquele ano. (cena 39)",
   "conferido": false
  },
  {
   "frase": "Em mais de cem anos, ela só não aconteceu em 2020, na pandemia.",
   "situacao": "Confirmado",
-  "fonte": "Folha de Pernambuco, com a EBC (2025)",
+  "fonte": "Agência Brasil, a centésima São Silvestre (2025)",
   "links": [
-   "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/#:~:text=s%C3%B3%20deixou%20de%20ser%20realizada%20em%202020"
+   "https://agenciabrasil.ebc.com.br/esportes/noticia/2025-12/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao#:~:text=s%C3%B3%20deixou%20de%20ser%20realizada%20em%202020"
   ],
-  "trecho": "FPE: \"só deixou de ser realizada em 2020, devido à pandemia da covid-19\".",
+  "trecho": "AGB: \"só deixou de ser realizada em 2020, devido à pandemia da covid-19\".",
   "obs": "(cena 40)",
   "conferido": false
  },
@@ -899,23 +910,23 @@
  {
   "frase": "A corrida mais famosa do Brasil nasceu de uma noite em Paris.",
   "situacao": "Interpretação",
-  "fonte": "Gazeta Esportiva, realizações de Cásper Líbero; Folha de Pernambuco, com a EBC (2025)",
+  "fonte": "Gazeta Esportiva, realizações de Cásper Líbero; Agência Brasil, a centésima São Silvestre (2025)",
   "links": [
    "https://www.gazetaesportiva.com/especiais/realizacoes/#:~:text=uma%20corrida%20noturna%2C%20na%20qual%20os%20atletas%20carregavam%20tochas",
-   "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/"
+   "https://agenciabrasil.ebc.com.br/esportes/noticia/2025-12/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao"
   ],
-  "trecho": "FPE: \"Em uma viagem a Paris, o jornalista Cásper Líbero ficou maravilhado com uma corrida realizada à noite.\"",
-  "obs": "Resumo do roteiro. A Wikipédia a chama de \"a mais famosa e tradicional do Brasil\". (Short tochas)",
+  "trecho": "AGB: \"Em uma viagem a Paris, o jornalista Cásper Líbero ficou maravilhado com uma corrida realizada à noite.\"",
+  "obs": "Resumo do roteiro. A Agência Brasil a chama de \"a corrida mais tradicional e conhecida do país\". (Short tochas)",
   "conferido": false
  },
  {
   "frase": "Em meados dos anos 20, o jornalista Cásper Líbero viu, em Paris, atletas correndo à noite com tochas acesas.",
   "situacao": "Confirmado",
-  "fonte": "Artigo da revista Projeto História, PUC-SP (2024); Gazeta Esportiva, realizações de Cásper Líbero; Folha de Pernambuco, com a EBC (2025); Agência Brasil, História Hoje (2014)",
+  "fonte": "Artigo da revista Projeto História, PUC-SP (2024); Gazeta Esportiva, realizações de Cásper Líbero; Agência Brasil, a centésima São Silvestre (2025); Agência Brasil, História Hoje (2014)",
   "links": [
    "https://revistas.pucsp.br/index.php/revph/article/download/62100/45622/222101",
    "https://www.gazetaesportiva.com/especiais/realizacoes/",
-   "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/",
+   "https://agenciabrasil.ebc.com.br/esportes/noticia/2025-12/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao",
    "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2014-12/corrida-de-sao-silvestre-completa-89-anos-de-existencia"
   ],
   "trecho": "PUC: \"ao ver uma multidão de corredores passando com uma tocha na mão, imaginou uma prova nos mesmos moldes\". REA: \"uma corrida noturna, na qual os atletas carregavam tochas\". ABR: \"voltou maravilhado com uma corrida realizada à noite, em que os corredores carregavam tochas ao longo do percurso\".",
@@ -925,11 +936,11 @@
  {
   "frase": "Ele quis fazer igual em São Paulo.",
   "situacao": "Confirmado",
-  "fonte": "Folha de Pernambuco, com a EBC (2025)",
+  "fonte": "Agência Brasil, a centésima São Silvestre (2025)",
   "links": [
-   "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/#:~:text=Decidido%20a%20promover%20algo%20semelhante%20no%20Brasil"
+   "https://agenciabrasil.ebc.com.br/esportes/noticia/2025-12/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao#:~:text=Decidido%20a%20promover%20algo%20semelhante%20no%20Brasil"
   ],
-  "trecho": "FPE: \"Decidido a promover algo semelhante no Brasil, ele idealizou uma prova que deveria ocorrer sempre no último dia do ano.\"",
+  "trecho": "AGB: \"Decidido a promover algo semelhante no Brasil, ele idealizou uma prova que deveria ocorrer sempre no último dia do ano.\"",
   "obs": "(Short tochas)",
   "conferido": false
  },
@@ -1036,37 +1047,38 @@
  {
   "frase": "Dava para largar em um ano e chegar no outro. Assim era a São Silvestre.",
   "situacao": "Confirmado",
-  "fonte": "Livro San Silvestre, el historial, de Luis Vinker (2025); Wikipédia, Corrida de São Silvestre; Super Rádio Tupi, 7 curiosidades da São Silvestre (2025)",
+  "fonte": "Livro San Silvestre, el historial, de Luis Vinker (2025); Assessoria de imprensa da São Silvestre, história ano a ano (ZDL, 2011); Super Rádio Tupi, 7 curiosidades da São Silvestre (2025)",
   "links": [
    "https://cada-atletismo.com/wp-content/uploads/2025/11/san_silvestre_historial_book.pdf",
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre",
+   "https://zdl.pressroom.com.br/1479444c2e/saiba-um-pouco-mais-da-historia-da-sao-silvestre.html",
    "https://www.tupi.fm/?p=2247050"
   ],
-  "trecho": "VIN: \"A las 23.40 del 31 de diciembre de 1959\". TUP: \"aconteceu exatamente às 23h40, com o vencedor cruzando a linha de chegada já nos primeiros minutos do novo ano\". WSS: \"geralmente iniciando-se às 23h30\".",
+  "trecho": "VIN: \"A las 23.40 del 31 de diciembre de 1959\". TUP: \"aconteceu exatamente às 23h40, com o vencedor cruzando a linha de chegada já nos primeiros minutos do novo ano\". ZDL: \"Horário da Largada: 23h40\".",
   "obs": "(Short virada)",
   "conferido": false
  },
  {
   "frase": "A corrida era à noite, no dia 31 de dezembro. A largada era perto das onze e meia, e os primeiros chegavam por volta da meia-noite.",
   "situacao": "Confirmado",
-  "fonte": "Wikipédia, Corrida de São Silvestre; Agência Brasil, História Hoje (2014)",
+  "fonte": "Assessoria de imprensa da São Silvestre, história ano a ano (ZDL, 2011); Livro San Silvestre, el historial, de Luis Vinker (2025); Agência Brasil, História Hoje (2014)",
   "links": [
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre#:~:text=geralmente%20iniciando-se%20%C3%A0s%2023h30",
+   "https://zdl.pressroom.com.br/1479444c2e/saiba-um-pouco-mais-da-historia-da-sao-silvestre.html#:~:text=Anteriormente%20disputada%20%C3%A0%20noite",
+   "https://cada-atletismo.com/wp-content/uploads/2025/11/san_silvestre_historial_book.pdf",
    "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2014-12/corrida-de-sao-silvestre-completa-89-anos-de-existencia"
   ],
-  "trecho": "WSS: \"geralmente iniciando-se às 23h30, de forma que os primeiros classificados cruzavam a linha de chegada por volta da meia-noite\". ABR: \"Até 1988, a corrida era realizada à noite.\"",
-  "obs": "O horário exato varia: a Tupi diz 23h40 na primeira edição e a Wikipédia em inglês, 23h. Por isso, \"perto das\". (Short virada)",
+  "trecho": "ZDL: \"Horário da Largada: 23h40\"; \"Horário da Largada: 23h30\"; \"Anteriormente disputada à noite\". VIN: \"Hasta 1988, el horario de largada era las 23.30\". ABR: \"Até 1988, a corrida era realizada à noite.\"",
+  "obs": "O horário mudava de ano para ano, entre 23h05 e 23h50, e o campeão chegava de 20 a 40 minutos depois. Por isso, \"perto das\" e \"por volta da\". (Short virada)",
   "conferido": false
  },
  {
   "frase": "Foi assim até 1988. Em 1989, passou para a tarde.",
   "situacao": "Confirmado",
-  "fonte": "Agência Brasil, História Hoje (2014); Wikipédia, Corrida de São Silvestre",
+  "fonte": "Agência Brasil, História Hoje (2014); Assessoria de imprensa da São Silvestre, história ano a ano (ZDL, 2011)",
   "links": [
    "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2014-12/corrida-de-sao-silvestre-completa-89-anos-de-existencia#:~:text=Em%201989%20o%20hor%C3%A1rio%20foi%20alterado",
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre"
+   "https://zdl.pressroom.com.br/1479444c2e/saiba-um-pouco-mais-da-historia-da-sao-silvestre.html"
   ],
-  "trecho": "ABR: \"Até 1988, a corrida era realizada à noite. Em 1989 o horário foi alterado, passando às três horas da tarde para mulheres e às cinco horas da tarde para homens\".",
+  "trecho": "ABR: \"Até 1988, a corrida era realizada à noite. Em 1989 o horário foi alterado, passando às três horas da tarde para mulheres e às cinco horas da tarde para homens\". ZDL: \"Em 1989, a prova passou a ser disputada no período diurno\".",
   "obs": "(Short virada)",
   "conferido": false
  },
@@ -1079,7 +1091,7 @@
    "https://jornaldebrasilia.com.br/mais-esportes/sao-silvestre-tera-novo-percurso-e-horario-para-2012/"
   ],
   "trecho": "JBR: \"A 88ª edição da Corrida Internacional de São Silvestre acontecerá no período da manhã\". ATA: \"Pela primeira vez, as largadas ocorrem neste horário da manhã depois de 64 edições em que foram feitas à noite e 23, à tarde.\"",
-  "obs": "A Wikipédia diz 2011, mas A Tarde noticiou a mudança no dia da prova de 2012. (Short virada)",
+  "obs": "O livro de Luis Vinker diz 2014, mas A Tarde noticiou a mudança no dia da prova de 2012. (Short virada)",
   "conferido": false
  },
  {
@@ -1096,12 +1108,12 @@
  {
   "frase": "Jorge Ben tentou correr a São Silvestre. E ficou de fora.",
   "situacao": "Confirmado",
-  "fonte": "Gazeta Esportiva, Jorge Ben na seletiva de 1968; Wikipédia, Corrida de São Silvestre",
+  "fonte": "Gazeta Esportiva, Jorge Ben na seletiva de 1968; Assessoria de imprensa da São Silvestre, história ano a ano (ZDL, 2011)",
   "links": [
    "https://www.gazetaesportiva.com/mais-esportes/atletismo/jorge-ben-jor-disputou-seletiva-da-sao-silvestre-em-1968/#:~:text=o%20cantor%20Jorge%20Ben%20Jor%20disputou%20a%20seletiva",
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre"
+   "https://zdl.pressroom.com.br/1479444c2e/saiba-um-pouco-mais-da-historia-da-sao-silvestre.html"
   ],
-  "trecho": "JBE: \"Em 1968, o cantor Jorge Ben Jor disputou a seletiva, mas não conseguiu classificação ao evento de 31 de dezembro.\"",
+  "trecho": "JBE: \"Em 1968, o cantor Jorge Ben Jor disputou a seletiva, mas não conseguiu classificação ao evento de 31 de dezembro.\" ZDL: \"Fez sua inscrição (nº433) e participa da XV preliminar paulista da Corrida de São Silvestre\"",
   "obs": "Na época, o nome artístico era Jorge Ben. (Short jorgeben)",
   "conferido": false
  },
@@ -1119,36 +1131,36 @@
  {
   "frase": "Conta a Gazeta Esportiva: em dezembro de 1968, foram 700 atletas para 250 vagas. O cantor estava lá, e não conseguiu.",
   "situacao": "Atribuído à fonte",
-  "fonte": "Gazeta Esportiva, Jorge Ben na seletiva de 1968; Wikipédia, Corrida de São Silvestre",
+  "fonte": "Gazeta Esportiva, Jorge Ben na seletiva de 1968; Assessoria de imprensa da São Silvestre, história ano a ano (ZDL, 2011)",
   "links": [
    "https://www.gazetaesportiva.com/mais-esportes/atletismo/jorge-ben-jor-disputou-seletiva-da-sao-silvestre-em-1968/#:~:text=realizada%20em%2015%20de%20dezembro%20com%20700%20atletas",
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre"
+   "https://zdl.pressroom.com.br/1479444c2e/saiba-um-pouco-mais-da-historia-da-sao-silvestre.html"
   ],
-  "trecho": "JBE: \"250 se classificaram por meio da 15ª Preliminar Paulista, realizada em 15 de dezembro com 700 atletas. Um deles era Jorge Ben Jor, que não conseguiu vaga\". WSS: \"Jorge Ben estava entre os 700 atletas inscritos, mas havia apenas 250 vagas\".",
+  "trecho": "JBE: \"250 se classificaram por meio da 15ª Preliminar Paulista, realizada em 15 de dezembro com 700 atletas. Um deles era Jorge Ben Jor, que não conseguiu vaga\". ZDL: \"Correram 700 atletas disputando 250 vagas. O cantor não conseguiu chegar entre os 250 primeiros\".",
   "obs": "(Short jorgeben)",
   "conferido": false
  },
  {
   "frase": "O percurso tinha oito quilômetros e setecentos metros. E, no dia 31, quem venceu foi o belga Gaston Roelants, pela quarta vez.",
   "situacao": "Confirmado",
-  "fonte": "Gazeta Esportiva, Jorge Ben na seletiva de 1968; Wikipédia, Corrida de São Silvestre",
+  "fonte": "Gazeta Esportiva, Jorge Ben na seletiva de 1968; Assessoria de imprensa da São Silvestre, história ano a ano (ZDL, 2011)",
   "links": [
    "https://www.gazetaesportiva.com/mais-esportes/atletismo/jorge-ben-jor-disputou-seletiva-da-sao-silvestre-em-1968/#:~:text=o%20belga%20Gaston%20Roelants%20brilhou",
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre"
+   "https://zdl.pressroom.com.br/1479444c2e/saiba-um-pouco-mais-da-historia-da-sao-silvestre.html"
   ],
-  "trecho": "JBE: \"então com percurso de 8.700m\"; \"o belga Gaston Roelants brilhou ao cruzar este percurso em 24min32s e conquistar seu quarto e último título\".",
+  "trecho": "JBE: \"então com percurso de 8.700m\"; \"o belga Gaston Roelants brilhou ao cruzar este percurso em 24min32s e conquistar seu quarto e último título\". ZDL: \"44ª Corrida de São Silvestre - 1968 Campeão - Gaston Roelants (Bélgica)\".",
   "obs": "(Short jorgeben)",
   "conferido": false
  },
  {
   "frase": "Mulheres esperaram cinquenta anos para poder correr a São Silvestre.",
   "situacao": "Confirmado",
-  "fonte": "Gazeta Esportiva, Carmem de Oliveira (29/12/2025); Wikipédia, Corrida de São Silvestre",
+  "fonte": "Gazeta Esportiva, Carmem de Oliveira (29/12/2025); Assessoria de imprensa da São Silvestre, história ano a ano (ZDL, 2011)",
   "links": [
    "https://www.gazetaesportiva.com/?p=3744622#:~:text=As%20mulheres%20participaram%20da%20S%C3%A3o%20Silvestre%20pela%20primeira%20vez%20em%201975",
-   "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre"
+   "https://zdl.pressroom.com.br/1479444c2e/saiba-um-pouco-mais-da-historia-da-sao-silvestre.html"
   ],
-  "trecho": "CAR: \"As mulheres participaram da São Silvestre pela primeira vez em 1975.\" WSS: \"A corrida permaneceria restrita a homens até 1975\".",
+  "trecho": "CAR: \"As mulheres participaram da São Silvestre pela primeira vez em 1975.\" ZDL: \"1975 - As mulheres disputam a prova pela primeira vez.\"",
   "obs": "(Short mulheres)",
   "conferido": false
  },
@@ -1178,10 +1190,10 @@
  {
   "frase": "Em 1995, ela venceu. Em 2025, as mulheres já eram 47 por cento dos inscritos.",
   "situacao": "Confirmado",
-  "fonte": "Gazeta Esportiva, Hall da Fama da São Silvestre; Gazeta Esportiva, Carmem de Oliveira (29/12/2025); Brasil de Fato, mulheres na São Silvestre de 2025; Super Rádio Tupi, 7 curiosidades da São Silvestre (2025)",
+  "fonte": "Gazeta Esportiva, Carmem de Oliveira (29/12/2025); Gazeta Esportiva, Hall da Fama da São Silvestre; Brasil de Fato, mulheres na São Silvestre de 2025; Super Rádio Tupi, 7 curiosidades da São Silvestre (2025)",
   "links": [
-   "https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-hall-da-fama/#:~:text=o%20percentual%20de%20inscritas%20%C3%A9%20de%2047%25",
-   "https://www.gazetaesportiva.com/?p=3744622",
+   "https://www.gazetaesportiva.com/?p=3744622#:~:text=o%20percentual%20de%20inscritas%20%C3%A9%20de%2047%25",
+   "https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-hall-da-fama/",
    "https://www.brasildefato.com.br/2025/12/30/sao-silvestre-2025-tem-numero-recorde-de-participacao-de-mulheres/",
    "https://www.tupi.fm/?p=2247050"
   ],
@@ -1227,24 +1239,24 @@
  {
   "frase": "Em 1980, ele venceu. Fazia 34 anos que nenhum brasileiro ganhava a São Silvestre.",
   "situacao": "Confirmado",
-  "fonte": "Folha de Pernambuco, com a EBC (2025); Agência Brasil, História Hoje (2014); Livro San Silvestre, el historial, de Luis Vinker (2025)",
+  "fonte": "Agência Brasil, a centésima São Silvestre (2025); Agência Brasil, História Hoje (2014); Livro San Silvestre, el historial, de Luis Vinker (2025)",
   "links": [
-   "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/#:~:text=um%20per%C3%ADodo%20de%2034%20anos%20sem%20vit%C3%B3rias%20de%20atletas%20brasileiros",
+   "https://agenciabrasil.ebc.com.br/esportes/noticia/2025-12/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao#:~:text=um%20per%C3%ADodo%20de%2034%20anos%20sem%20vit%C3%B3rias%20de%20atletas%20brasileiros",
    "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2014-12/corrida-de-sao-silvestre-completa-89-anos-de-existencia",
    "https://cada-atletismo.com/wp-content/uploads/2025/11/san_silvestre_historial_book.pdf"
   ],
-  "trecho": "FPE: \"um período de 34 anos sem vitórias de atletas brasileiros, o que só foi superado em 1980\". ABR: \"um período de 34 anos no qual nenhum brasileiro venceria a prova\".",
+  "trecho": "AGB: \"um período de 34 anos sem vitórias de atletas brasileiros, o que só foi superado em 1980\". ABR: \"um período de 34 anos no qual nenhum brasileiro venceria a prova\".",
   "obs": "(Short entregador)",
   "conferido": false
  },
  {
   "frase": "Nas palavras dele, parou o país. Foi como uma Copa do Mundo.",
   "situacao": "Confirmado",
-  "fonte": "Folha de Pernambuco, com a EBC (2025)",
+  "fonte": "Agência Brasil, a centésima São Silvestre (2025)",
   "links": [
-   "https://www.folhape.com.br/noticias/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao/458536/#:~:text=Parou%20o%20pa%C3%ADs.%20Foi%20como%20uma%20Copa%20do%20Mundo"
+   "https://agenciabrasil.ebc.com.br/esportes/noticia/2025-12/com-recorde-de-atletas-corrida-de-sao-silvestre-tera-centesima-edicao#:~:text=Parou%20o%20pa%C3%ADs.%20Foi%20como%20uma%20Copa%20do%20Mundo"
   ],
-  "trecho": "FPE: \"Parou o país. Foi como uma Copa do Mundo.\"",
+  "trecho": "AGB: \"Parou o país. Foi como uma Copa do Mundo.\"",
   "obs": "(Short entregador)",
   "conferido": false
  }

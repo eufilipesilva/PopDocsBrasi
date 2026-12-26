@@ -1,0 +1,1273 @@
+{
+ "ss_multidao": {
+  "cenas": [
+   0,
+   37
+  ],
+  "chama": [
+   "Todo dia",
+   "Quem quebrou"
+  ]
+ },
+ "gazeta_predio": {
+  "cenas": [
+   0,
+   32,
+   40
+  ],
+  "chama": [
+   "A chegada é",
+   "Cásper não teve",
+   "lembre do nome"
+  ]
+ },
+ "casper": {
+  "cenas": [
+   7,
+   31,
+   40
+  ],
+  "chama": [
+   "chamar Cásper de playboy",
+   "tirou a vida",
+   "Cásper Líbero"
+  ]
+ },
+ "jo_desfile": {
+  "cenas": [
+   17,
+   18
+  ],
+  "chama": [
+   "Foi o primeiro"
+  ],
+  "coluna": {
+   "8": 3
+  }
+ },
+ "paulista_1928": {
+  "cenas": [
+   7,
+   14,
+   19
+  ],
+  "chama": [
+   "Um jornalista da casa",
+   "italiano Heitor Blasi",
+   "Na São Silvestre"
+  ]
+ },
+ "paulista_1920": {
+  "cenas": [
+   7,
+   13,
+   16
+  ],
+  "chama": [
+   "Um dos amigos",
+   "E só entrava",
+   "O vencedor foi"
+  ]
+ },
+ "jo_estadio": {
+  "cenas": [
+   17
+  ],
+  "chama": [
+   "Um ano antes"
+  ]
+ },
+ "jo_bandeiras": {
+  "cenas": [
+   17
+  ],
+  "chama": [
+   "e carregou a bandeira"
+  ]
+ },
+ "rev32b": {
+  "cenas": [
+   25
+  ],
+  "chama": [
+   "No ano seguinte"
+  ]
+ },
+ "rev32": {
+  "cenas": [
+   25
+  ],
+  "chama": [
+   "Cásper apoiou"
+  ]
+ },
+ "rev32c": {
+  "cenas": [],
+  "chama": [],
+  "coluna": {
+   "29": 1
+  }
+ },
+ "zatopek": {
+  "cenas": [
+   34
+  ],
+  "chama": [
+   "Emil Zátopek"
+  ],
+  "placa": [
+   "EMIL ZÁTOPEK",
+   "a Locomotiva Humana"
+  ]
+ },
+ "ss_mulheres": {
+  "cenas": [
+   36
+  ],
+  "chama": [
+   "E as mulheres"
+  ]
+ },
+ "ss_mar": {
+  "cenas": [
+   1
+  ],
+  "chama": [
+   "a corrida que criou"
+  ]
+ },
+ "ss_paulista": {
+  "cenas": [
+   40
+  ],
+  "chama": [
+   "A ideia ficou"
+  ]
+ },
+ "ss_largada": {
+  "cenas": [
+   37,
+   42
+  ],
+  "chama": [
+   "Entre as mulheres"
+  ]
+ },
+ "paris_torre": {
+  "arquivo": "La Tour Eiffel illuminée, publicité Citroën - btv1b53150713f.jpg",
+  "cap": "Torre Eiffel iluminada, Paris",
+  "date": "1925",
+  "cenas": [
+   1,
+   10
+  ],
+  "chama": [
+   "Era um jornalista",
+   "Em meados"
+  ],
+  "recorte": [
+   0.03,
+   0.05,
+   0.97,
+   0.97
+  ],
+  "jeito": "cheia",
+  "cam": [
+   [
+    0.5,
+    0.8,
+    0.96
+   ],
+   [
+    0.5,
+    0.42,
+    0.96
+   ]
+  ]
+ },
+ "paris_noite1": {
+  "arquivo": "Paris la nuit, les grands boulevards (le Pavillon de Hanovre, orfèvrerie Christofle, 33 boulevard des Italiens) - btv1b53150725r.jpg",
+  "cap": "Paris à noite, os grandes bulevares",
+  "date": "1925",
+  "cenas": [
+   10,
+   40
+  ],
+  "chama": [
+   "Lá, ele viu",
+   "As tochas ficaram"
+  ],
+  "recorte": [
+   0.03,
+   0.05,
+   0.96,
+   0.97
+  ],
+  "jeito": "cheia",
+  "cam": [
+   [
+    0.5,
+    0.3,
+    0.95
+   ],
+   [
+    0.5,
+    0.56,
+    0.95
+   ]
+  ]
+ },
+ "julio_prestes": {
+  "arquivo": "Júlio Prestes, sem data.tif",
+  "cap": "Júlio Prestes",
+  "cenas": [
+   7
+  ],
+  "chama": [
+   "Júlio Prestes"
+  ],
+  "placa": [
+   "JÚLIO PRESTES",
+   "amigo de Cásper, futuro governador de São Paulo"
+  ]
+ },
+ "vargas_comicio": {
+  "arquivo": "Getúlio Vargas em comício da Aliança Liberal (037SL05040).jpg",
+  "cap": "Getúlio Vargas em comício no Rio de Janeiro",
+  "date": "1930",
+  "cenas": [
+   24,
+   29
+  ],
+  "chama": [
+   "Em 24 de outubro",
+   "Mas ficar perto"
+  ],
+  "recorte": [
+   0.035,
+   0.1,
+   0.965,
+   0.94
+  ]
+ },
+ "vargas_1930": {
+  "arquivo": "Getulio Vargas (1930).jpg",
+  "cap": "Getúlio Vargas",
+  "date": "1930",
+  "cenas": [],
+  "coluna": {
+   "29": 2
+  }
+ },
+ "cruzeiro_30": {
+  "arquivo": "O Cruzeiro - Empastelamento de jornais governistas em São Paulo.jpg",
+  "cap": "Revista O Cruzeiro, 8 de novembro de 1930",
+  "date": "1930",
+  "cenas": [
+   24
+  ],
+  "chama": [
+   "invadiram e incendiaram"
+  ],
+  "jeito": "pagina",
+  "grifa": [
+   [
+    [
+     [
+      0.35,
+      0.4475,
+      0.95,
+      0.4655
+     ],
+     [
+      0.38,
+      0.466,
+      0.892,
+      0.4835
+     ]
+    ],
+    "invadiram",
+    "incendiaram"
+   ],
+   [
+    [
+     [
+      0.1865,
+      0.098,
+      0.2455,
+      0.182
+     ]
+    ],
+    "a sede",
+    "Gazeta"
+   ]
+  ],
+  "cam": [
+   [
+    0.5,
+    0.395,
+    0.985
+   ],
+   [
+    [
+     "a sede",
+     -0.45
+    ],
+    0.5,
+    0.385,
+    0.97
+   ],
+   [
+    [
+     "a sede",
+     0.7
+    ],
+    0.5,
+    0.243,
+    0.97
+   ],
+   [
+    0.5,
+    0.237,
+    0.95
+   ]
+  ]
+ },
+ "depreda_1": {
+  "arquivo": "Depredações em São Paulo na Revolução de 1930 (1).jpg",
+  "cap": "Destruição nas ruas de São Paulo, Revolução de 1930",
+  "date": "1930",
+  "cenas": [
+   30
+  ],
+  "chama": [
+   "Ele recebeu do"
+  ]
+ },
+ "depreda_2": {
+  "arquivo": "Depredações em São Paulo na Revolução de 1930 (2).jpg",
+  "cap": "Destruição nas ruas de São Paulo, Revolução de 1930",
+  "date": "1930",
+  "cenas": [
+   30
+  ],
+  "chama": []
+ },
+ "ponte_grande": {
+  "arquivo": "Guilherme Gaensly - São Paulo - Ponte Grande - Observatorio Astrônomico, Acervo do Museu Paulista da USP.jpg",
+  "cap": "Ponte Grande, São Paulo",
+  "cenas": [
+   14,
+   26
+  ],
+  "chama": [
+   "No começo",
+   "uma prova que"
+  ],
+  "recorte": [
+   0.318,
+   0.22,
+   0.762,
+   0.735
+  ],
+  "date": "c. 1900"
+ },
+ "tel_palmeiras": {
+  "arquivo": "Central Telefônica Palmeiras em 1928.jpg",
+  "cap": "Central telefônica em São Paulo",
+  "date": "1928",
+  "cenas": [
+   16
+  ],
+  "chama": [
+   "De dia"
+  ]
+ },
+ "regatas_1": {
+  "arquivo": "Guilherme Gaensly - Nr. 14. S. Paulo. Rio Tietê, Clubs de Regatas., Acervo do Museu Paulista da USP (cropped).jpg",
+  "cap": "Clubes de regatas no rio Tietê, São Paulo",
+  "cenas": [
+   16,
+   21
+  ],
+  "chama": [
+   "À noite",
+   "Nas palavras"
+  ],
+  "date": "c. 1900",
+  "recorte": [
+   0.0,
+   0.0,
+   1.0,
+   0.893
+  ]
+ },
+ "festa54_1": {
+  "arquivo": "São Paulo - Festejos do IV Centenário de São Paulo (1554-1954). Vale do Anhnagabaú e Praça da Sé, Arquivo Público do Estado de São Paulo (BR SP APESP ICO RFFSA NEG 0017 001).jpg",
+  "cap": "Festa dos 400 anos de São Paulo",
+  "date": "1954",
+  "cenas": [
+   20
+  ],
+  "chama": [
+   "na trigésima edição"
+  ],
+  "recorte": [
+   0.03,
+   0.04,
+   0.965,
+   0.935
+  ]
+ },
+ "festa54_5": {
+  "arquivo": "São Paulo - Festejos do IV Centenário de São Paulo (1554-1954). Vale do Anhnagabaú e Praça da Sé, Arquivo Público do Estado de São Paulo (BR SP APESP ICO RFFSA NEG 0017 005).jpg",
+  "cap": "Festa dos 400 anos de São Paulo",
+  "date": "1954",
+  "cenas": [
+   20
+  ],
+  "recorte": [
+   0.095,
+   0.045,
+   0.93,
+   0.935
+  ]
+ },
+ "festa54_9": {
+  "arquivo": "São Paulo - Festejos do IV Centenário de São Paulo (1554-1954). Vale do Anhnagabaú e Praça da Sé, Arquivo Público do Estado de São Paulo (BR SP APESP ICO RFFSA NEG 0017 009).jpg",
+  "cap": "Festa dos 400 anos de São Paulo",
+  "date": "1954",
+  "cenas": [
+   20
+  ],
+  "chama": [
+   "quando ele já"
+  ],
+  "recorte": [
+   0.03,
+   0.05,
+   0.965,
+   0.935
+  ]
+ },
+ "papa_1": {
+  "arquivo": "Sylvester. Silvestro I.jpg",
+  "cap": "São Silvestre, papa",
+  "cenas": [
+   12
+  ],
+  "chama": [
+   "é o dia de São Silvestre"
+  ],
+  "recorte": [
+   0.03,
+   0.055,
+   0.88,
+   0.965
+  ],
+  "date": "1580"
+ },
+ "papa_2": {
+  "arquivo": "Pope Sylvester I in byzantine style.jpg",
+  "cap": "São Silvestre, papa: ícone bizantino",
+  "cenas": [
+   12
+  ],
+  "chama": [
+   "um papa"
+  ],
+  "date": ""
+ },
+ "braganca_est": {
+  "arquivo": "Estação Bragança Paulista.jpg",
+  "cap": "Estação de Bragança, no interior de São Paulo",
+  "cenas": [
+   5
+  ],
+  "chama": [
+   "Cásper nasceu"
+  ]
+ },
+ "direito_sf": {
+  "arquivo": "Guilherme Gaensly - São Paulo - Academia de Direito, Acervo do Museu Paulista da USP.jpg",
+  "cap": "Academia de Direito de São Paulo",
+  "cenas": [
+   6
+  ],
+  "coluna": {
+   "6": 1
+  },
+  "recorte": [
+   0.048,
+   0.062,
+   0.95,
+   0.92
+  ],
+  "cartao": [
+   0.02,
+   0.18,
+   0.74,
+   0.8
+  ],
+  "date": "c. 1900"
+ },
+ "badaro_1920": {
+  "arquivo": "Guilherme Gaensly - Libero Badaró, sentido Praça do Patriarca, c. 1920.jpg",
+  "cap": "Rua Líbero Badaró, São Paulo",
+  "date": "c. 1920",
+  "cenas": [
+   2,
+   7
+  ],
+  "chama": [
+   "O sucesso surpreendeu"
+  ],
+  "coluna": {
+   "6": 3
+  }
+ },
+ "anhangabau2": {
+  "arquivo": "Guilherme Gaensly - Vale do Anhangabaú.jpg",
+  "cap": "Vale do Anhangabaú, São Paulo",
+  "date": "c. 1925",
+  "cenas": [
+   7,
+   2
+  ],
+  "chama": [
+   "Em 1918"
+  ],
+  "recorte": [
+   0.012,
+   0.012,
+   0.985,
+   0.9
+  ]
+ },
+ "plauen": {
+  "arquivo": "(1913) PLAUEN Vogtl. Maschinenfabrik Abb.6.jpg",
+  "cap": "Rotativa alemã de 64 páginas, Plauen",
+  "date": "1913",
+  "coluna": {
+   "8": 1
+  },
+  "recorte": [
+   0.02,
+   0.02,
+   0.98,
+   0.93
+  ],
+  "cartao": [
+   0.03,
+   0.0,
+   0.97,
+   1.0
+  ]
+ },
+ "ss18_c": {
+  "arquivo": "94ª Corrida Internacional de São Silvestre 2018 (46689199272).jpg",
+  "cap": "94ª São Silvestre",
+  "date": "2018",
+  "cenas": [
+   0,
+   39
+  ],
+  "chama": [
+   "pessoas correm",
+   "Este ano"
+  ]
+ },
+ "gazeta_fogo": {
+  "arquivo": "O Cruzeiro - Empastelamento de jornais governistas em São Paulo.jpg",
+  "cap": "Ataque à redação de A Gazeta, São Paulo",
+  "date": "1930",
+  "recorte": [
+   0.352,
+   0.075,
+   0.957,
+   0.4295
+  ],
+  "cenas": [
+   1,
+   24
+  ],
+  "chama": [
+   "Queimaram o jornal",
+   "Cásper foi para"
+  ],
+  "jeito": "cheia"
+ },
+ "planta_sp1": {
+  "arquivo": "Planta da Cidade de S. Paulo - 1, Acervo do Museu Paulista da USP.jpg",
+  "cap": "Planta da cidade de São Paulo",
+  "cenas": [
+   13
+  ],
+  "chama": [
+   "O percurso"
+  ],
+  "jeito": "mapa",
+  "date": "1929",
+  "recorte": [
+   0.085,
+   0.06,
+   0.985,
+   0.93
+  ],
+  "pontos": [
+   [
+    "Avenida Paulista",
+    0.1622,
+    0.7444,
+    "saída"
+   ],
+   [
+    "Ponte Grande",
+    0.6722,
+    0.1678,
+    "chegada, a 6,2 km",
+    0,
+    -150
+   ]
+  ],
+  "rota": 1
+ },
+ "teletipo": {
+  "arquivo": "Der Fernschreiber - Siemens Blattschreiber M 1933.jpg",
+  "cap": "Teletipo da Siemens, Alemanha",
+  "date": "1933",
+  "coluna": {
+   "8": 2
+  }
+ },
+ "trianon_1923": {
+  "arquivo": "Avenida Paulista 1923 Belvedere Trianon.jpg",
+  "cap": "Avenida Paulista, São Paulo",
+  "date": "1923",
+  "cenas": [
+   11,
+   19
+  ],
+  "chama": [
+   "Em 31 de dezembro",
+   "Depois disse"
+  ]
+ },
+ "trem_imig": {
+  "arquivo": "Trem com imigrantes - Hospedaria dos Imigrantes.jpg",
+  "cap": "Trem com imigrantes, São Paulo",
+  "cenas": [
+   14
+  ],
+  "chama": [
+   "liberaram os estrangeiros"
+  ]
+ },
+ "trincheira_32": {
+  "arquivo": "Sao Paulo (Brésil) - la guerre civile - soldats dans les tranchées - btv1b9035761s.jpg",
+  "cap": "Soldados nas trincheiras, São Paulo",
+  "date": "1932",
+  "cenas": [
+   25
+  ],
+  "chama": [
+   "na Revolução Constitucionalista"
+  ],
+  "recorte": [
+   0.085,
+   0.045,
+   0.935,
+   0.935
+  ]
+ },
+ "toledo_exilio": {
+  "arquivo": "Governador Pedro Manuel de Toledo e membros do seu governo no exílio em Portugal.jpg",
+  "cap": "Governo paulista de 1932 no exílio, em Lisboa",
+  "date": "1933",
+  "cenas": [
+   1,
+   25
+  ],
+  "chama": [
+   "Ele foi preso",
+   "mandado de novo"
+  ]
+ },
+ "regatas_2": {
+  "arquivo": "Guilherme Gaensly - S.Paulo - Rio Tietê. Club de Regatas., Acervo do Museu Paulista da USP.jpg",
+  "cap": "Clube de regatas no rio Tietê",
+  "cenas": [
+   26
+  ],
+  "chama": [
+   "a travessia de"
+  ],
+  "date": "c. 1900",
+  "recorte": [
+   0.045,
+   0.335,
+   0.985,
+   0.93
+  ]
+ },
+ "tiete_1937": {
+  "arquivo": "Clube de Regatas Tietê, em 1937.jpg",
+  "cap": "Club de Regatas São Paulo, no rio Tietê",
+  "date": "c. 1920",
+  "cenas": [
+   26
+  ],
+  "chama": [
+   "O esporte continuava"
+  ],
+  "recorte": [
+   0.036,
+   0.092,
+   0.962,
+   0.885
+  ]
+ },
+ "av_casper": {
+  "arquivo": "Werner Haberkorn - Vista parcial da Avenida Cásper Líbero. São Paulo-Sp., Acervo do Museu Paulista da USP.jpg",
+  "cap": "Avenida Cásper Líbero, São Paulo",
+  "cenas": [
+   30
+  ],
+  "chama": [
+   "A rua hoje"
+  ],
+  "recorte": [
+   0.112,
+   0.115,
+   0.93,
+   0.95
+  ]
+ },
+ "rua_conceicao": {
+  "arquivo": "Werner Haberkorn - Rua Conceição São Paulo - Brasil Fotolabor 173.jpg",
+  "cap": "Rua da Conceição, São Paulo",
+  "cenas": [
+   30
+  ],
+  "chama": [
+   "Em 1939"
+  ],
+  "recorte": [
+   0.012,
+   0.012,
+   0.972,
+   0.806
+  ]
+ },
+ "zatopek_2": {
+  "arquivo": "The 1952 Summer Olympics in Helsinki 10000 metres (JOKAVIU4I-2).tif",
+  "cap": "Zátopek nos 10 mil metros, Helsinque",
+  "date": "1952",
+  "cenas": [
+   34
+  ],
+  "chama": [
+   "Em 1953"
+  ]
+ },
+ "jorge_ben72": {
+  "arquivo": "Jorge Ben, 1972.jpg",
+  "cap": "Jorge Ben",
+  "date": "1972",
+  "cenas": [
+   35
+  ],
+  "chama": [
+   "Quatro anos depois"
+  ],
+  "jeito": "em pe"
+ },
+ "rosa_mota": {
+  "arquivo": "Rosa Mota carried the Olympic Flame (27962033086).jpg",
+  "cap": "Rosa Mota com a tocha olímpica",
+  "cenas": [
+   36
+  ],
+  "chama": [
+   "A portuguesa Rosa"
+  ],
+  "placa": [
+   "ROSA MOTA",
+   "seis vitórias seguidas, de 1981 a 1986"
+  ],
+  "jeito": "cartao"
+ },
+ "esperia": {
+  "arquivo": "At São Paulo 2018 330 (cropped).jpg",
+  "cap": "Clube Esperia, São Paulo",
+  "date": "2018",
+  "cenas": [
+   21
+  ],
+  "chama": [
+   "Em uma manhã"
+  ]
+ },
+ "paulista_1988": {
+  "arquivo": "Vista da Avenida Paulista em 1988.jpg",
+  "cap": "Avenida Paulista, São Paulo",
+  "date": "1988",
+  "coluna": {
+   "38": 2
+  },
+  "cenas": []
+ },
+ "casper_escada": {
+  "arquivo": "\"Eu sou da Cásper\" slogans on the stairs of the Faculdade Cásper Líbero, São Paulo.jpg",
+  "cap": "Escadaria da Faculdade Cásper Líbero",
+  "date": "",
+  "cenas": [
+   32
+  ],
+  "chama": [
+   "e uma escola"
+  ]
+ },
+ "tvgazeta": {
+  "arquivo": "Tv Gazeta- São Paulo em 2025.jpg",
+  "cap": "Fachada da Rádio e TV Gazeta, São Paulo",
+  "date": "2025",
+  "cenas": [
+   31
+  ],
+  "chama": [
+   "virou a Rádio"
+  ]
+ },
+ "aeroporto": {
+  "arquivo": "Aeroporto Santos Dumont (013RJ004028).jpg",
+  "cap": "Aeroporto Santos Dumont, Rio de Janeiro",
+  "cenas": [
+   31
+  ],
+  "chama": [
+   "um acidente de avião"
+  ],
+  "recorte": [
+   0.032,
+   0.045,
+   0.968,
+   0.955
+  ]
+ },
+ "lisboa": {
+  "arquivo": "Franz Grasser Lisboa Teatro Condes.jpg",
+  "cap": "Lisboa",
+  "cenas": [
+   25
+  ],
+  "chama": [
+   "Passou por Lisboa"
+  ]
+ },
+ "ciclismo_1": {
+  "arquivo": "Compétition de cyclisme sur piste au Vélodrome Maurice Delaunay (3).jpg",
+  "cap": "Prova de ciclismo na França",
+  "cenas": [
+   27
+  ],
+  "chama": [
+   "a corrida de bicicleta"
+  ],
+  "recorte": [
+   0.03,
+   0.055,
+   0.965,
+   0.95
+  ],
+  "tom": [
+   214,
+   207,
+   192
+  ]
+ },
+ "ss12": {
+  "arquivo": "Corrida São Silvestre 2012.jpg",
+  "cap": "88ª São Silvestre, 2012",
+  "date": "2012",
+  "coluna": {
+   "38": 4
+  },
+  "cenas": []
+ },
+ "julio_campanha": {
+  "arquivo": "Campanha de Júlio Prestes em São Paulo.jpg",
+  "cap": "Campanha de Júlio Prestes em São Paulo",
+  "date": "1929",
+  "cenas": [
+   23
+  ],
+  "chama": [
+   "Lembra de"
+  ]
+ },
+ "tiete_hoje": {
+  "arquivo": "At São Paulo 2018 306.jpg",
+  "cap": "Rio Tietê, São Paulo",
+  "date": "2018",
+  "cenas": [
+   26
+  ],
+  "chama": [
+   "Ela durou"
+  ]
+ },
+ "rio_javaes": {
+  "arquivo": "Rio Javaés.jpg",
+  "cap": "Rio Javaés, Ilha do Bananal",
+  "cenas": [
+   35
+  ],
+  "chama": [
+   "Em 1964",
+   "cinco atletas"
+  ]
+ },
+ "paulista_gazeta": {
+  "arquivo": "Avenida Paulista vista da Gazeta.jpg",
+  "cap": "Avenida Paulista, vista do prédio da Gazeta",
+  "cenas": [
+   32,
+   39
+  ],
+  "chama": [
+   "Dela vieram",
+   "Em mais de cem"
+  ]
+ },
+ "trianon_08": {
+  "arquivo": "Belvedere Trianon 08.jpg",
+  "cap": "Belvedere Trianon, Avenida Paulista",
+  "cenas": [
+   13
+  ],
+  "chama": [
+   "O número de"
+  ]
+ },
+ "zatopek_16": {
+  "arquivo": "The 1952 Summer Olympics in Helsinki 10000 metres (JOKAVIU4I-16).tif",
+  "cap": "Premiação dos 10 mil metros, Olimpíada de Helsinque",
+  "date": "1952",
+  "cenas": [
+   34
+  ],
+  "chama": [
+   "A partir de 1945"
+  ]
+ },
+ "ss_tatiele": {
+  "arquivo": "TatieleRobertaDeCarvalho.jpg",
+  "cenas": [
+   36
+  ],
+  "chama": [
+   "A prova feminina"
+  ],
+  "cap": "Tatiele de Carvalho na São Silvestre"
+ },
+ "ss_dupla": {
+  "cenas": [
+   21
+  ],
+  "chama": [
+   "Alfredo correu"
+  ]
+ },
+ "rotativa": {
+  "arquivo": "Fabrication d'un journal (les rotatives) - btv1b53200727c.jpg",
+  "cap": "Rotativas de um jornal, França",
+  "cenas": [
+   24,
+   29
+  ],
+  "chama": [
+   "Voltou ao comando",
+   "dinheiro para os jornais"
+  ],
+  "recorte": [
+   0.005,
+   0.02,
+   0.985,
+   0.955
+  ]
+ },
+ "ciclismo_2": {
+  "arquivo": "Compétition de cyclisme sur piste au Vélodrome Maurice Delaunay (1).jpg",
+  "cap": "Prova de ciclismo na França",
+  "cenas": [
+   27
+  ],
+  "chama": [
+   "Em 1933 nasceu"
+  ],
+  "recorte": [
+   0.07,
+   0.2,
+   0.95,
+   0.78
+  ],
+  "tom": [
+   214,
+   207,
+   192
+  ]
+ },
+ "vargas_carro": {
+  "arquivo": "Getúlio Vargas em carro aberto durante o desfile de inauguração da Praça Paris (037SL05021).jpg",
+  "cap": "Getúlio Vargas em carro aberto, Rio de Janeiro",
+  "cenas": [
+   29
+  ],
+  "chama": [
+   "Uma pesquisadora"
+  ],
+  "recorte": [
+   0.078,
+   0.06,
+   0.955,
+   0.94
+  ]
+ },
+ "ss_elite": {
+  "cenas": [
+   32
+  ],
+  "chama": [
+   "E é ela"
+  ],
+  "coluna": {
+   "38": 3
+  }
+ },
+ "jorge_ben71": {
+  "arquivo": "Jorge Ben e o Trio Mocotó no Teatro da Lagoa, 1971.jpg",
+  "cap": "Jorge Ben e o Trio Mocotó",
+  "date": "1971",
+  "cenas": [
+   35
+  ],
+  "chama": [
+   "na prova principal"
+  ],
+  "jeito": "cheia",
+  "cam": [
+   [
+    0.5,
+    0.44,
+    0.985
+   ],
+   [
+    0.5,
+    0.58,
+    0.93
+   ]
+  ]
+ },
+ "ss_giovani": {
+  "arquivo": "GiovanidosSantos2015.jpg",
+  "cap": "Giovani dos Santos na São Silvestre",
+  "date": "2015",
+  "cenas": [
+   37
+  ],
+  "chama": [
+   "Os brasileiros passaram"
+  ]
+ },
+ "ss_pelotao": {
+  "cenas": [
+   37
+  ],
+  "chama": [
+   "Ele tinha descoberto"
+  ]
+ },
+ "ss_atleta": {
+  "cenas": [
+   37
+  ],
+  "chama": [
+   "encontrou a rua"
+  ]
+ },
+ "ss_noite": {
+  "cenas": [
+   40
+  ],
+  "chama": [
+   "Quando a São Silvestre"
+  ]
+ },
+ "_esquemas": {
+  "13": {
+   "conta": [
+    46,
+    146
+   ],
+   "diz": [
+    "46",
+    "146"
+   ],
+   "faixa": "DE 46 A 146 INSCRITOS",
+   "tx": "o número muda conforme a fonte",
+   "ate": "E só entrava"
+  },
+  "5": {
+   "de": "O pai",
+   "pessoas": [
+    {
+     "nome": "HONÓRIO LÍBERO",
+     "tx": "médico e político"
+    },
+    {
+     "foto": "casper",
+     "nome": "CÁSPER LÍBERO",
+     "tx": "nascido em 2 de março de 1889"
+    }
+   ],
+   "liga": [
+    {
+     "de": 1,
+     "para": 2,
+     "diz": "pai de"
+    }
+   ]
+  },
+  "23": {
+   "de": "Em 1930",
+   "pessoas": [
+    {
+     "foto": "julio_prestes",
+     "nome": "JÚLIO PRESTES",
+     "tx": "candidato a presidente"
+    },
+    {
+     "foto": "casper",
+     "nome": "CÁSPER LÍBERO",
+     "tx": "dono de A Gazeta",
+     "q": "e Cásper apoiou"
+    },
+    {
+     "foto": "vargas_1930",
+     "nome": "GETÚLIO VARGAS",
+     "tx": "tomou o poder em 1930",
+     "q": "foi Getúlio"
+    }
+   ],
+   "liga": [
+    {
+     "de": 2,
+     "para": 1,
+     "diz": "apoiou",
+     "q": "apoiou"
+    },
+    {
+     "de": 2,
+     "para": 3,
+     "diz": "foi contra",
+     "q": "Getúlio",
+     "contra": true
+    }
+   ]
+  }
+ },
+ "_colunas": {
+  "6": [
+   "",
+   "mas escolheu",
+   "fechou por"
+  ],
+  "8": [
+   "",
+   "e transformou",
+   "E apostou"
+  ],
+  "29": [
+   "",
+   "Cásper passou a"
+  ]
+ },
+ "_placas": {
+  "14": [
+   {
+    "q": "italiano Heitor Blasi",
+    "faixa": "HEITOR BLASI",
+    "tx": "campeão em 1927 e 1929"
+   }
+  ],
+  "37": [
+   {
+    "q": "José João",
+    "faixa": "JOSÉ JOÃO DA SILVA",
+    "tx": "campeão em 1980"
+   },
+   {
+    "q": "Carmem de",
+    "faixa": "CARMEM DE OLIVEIRA",
+    "tx": "campeã em 1995"
+   }
+  ],
+  "35": [
+   {
+    "q": "Jorge Ben",
+    "faixa": "JORGE BEN",
+    "tx": "cantor e compositor"
+   }
+  ],
+  "40": [
+   {
+    "q": "Cásper Líbero",
+    "faixa": "CÁSPER LÍBERO",
+    "tx": "1889 - 1943"
+   }
+  ]
+ },
+ "radios_mus": {
+  "arquivo": "Radios Antigos no Museu Histórico de Monte Alto-SP - panoramio.jpg",
+  "cap": "Rádios antigos no Museu Histórico de Monte Alto, São Paulo",
+  "cenas": [
+   31
+  ],
+  "chama": [
+   "Em março de"
+  ]
+ },
+ "porto_santos": {
+  "arquivo": "Amérique du Sud - Brésil - État de São Paulo - Port de Santos, vue depuis un bateau (MédiHAL 1462036).jpg",
+  "cap": "Porto de Santos visto de um navio",
+  "cenas": [
+   18
+  ],
+  "chama": [
+   "O governo não"
+  ]
+ },
+ "paulista_noite": {
+  "coluna": {
+   "38": 1
+  },
+  "cenas": []
+ },
+ "rio_central": {
+  "arquivo": "Avenida Central na altura da Rua da Assembléia (002008OBAC040).jpg",
+  "cap": "Avenida Central, Rio de Janeiro",
+  "coluna": {
+   "6": 2
+  },
+  "cenas": []
+ },
+ "obelisco": {
+  "cenas": [
+   27
+  ],
+  "chama": [
+   "em homenagem à"
+  ]
+ }
+}
