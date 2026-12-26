@@ -1,0 +1,7081 @@
+{
+ "feito_por": "diretor.py",
+ "ate": 45,
+ "fotos": {
+  "faustino": {
+   "cap": "Faustino Xavier de Novais",
+   "date": "1870",
+   "credit": "Angelo Agostini / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Faustino_Xavier_de_Novaes.jpg",
+   "obs": "Faustino Xavier de Novaes.",
+   "file": "Faustino Xavier de Novaes.jpg",
+   "larg": 912,
+   "alt": 861
+  },
+  "casal": {
+   "cap": "Machado de Assis e Carolina",
+   "date": "sem data",
+   "credit": "Auréola / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Machado_de_Assis_and_wife_Carolina.jpg",
+   "obs": "Desenho representando Machado de Assis segurando a mão de sua esposa Carolina Augusta. Ambos tiveram uma \"vida conjugal perfeita\".",
+   "file": "Machado de Assis and wife Carolina.jpg",
+   "larg": 730,
+   "alt": 374
+  },
+  "ressurreicao": {
+   "cap": "Ressurreição, primeira edição",
+   "credit": "Biblioteca Brasiliana Guita e José Mindlin (USP) / Wikimedia Commons · domínio público",
+   "date": "1872",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Ressurei%C3%A7%C3%A3o_-_Machado_de_Assis_(Capa_da_1%C2%AA_edi%C3%A7%C3%A3o).jpg"
+  },
+  "mao_luva": {
+   "cap": "A mão e a luva, primeira edição",
+   "credit": "Biblioteca Brasiliana Guita e José Mindlin (USP) / Wikimedia Commons · domínio público",
+   "date": "1874",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:A_mao_e_a_luva_1a_edicao.png"
+  },
+  "iaia_garcia": {
+   "cap": "Iaiá Garcia, primeira edição",
+   "date": "1878",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Iaia_garcia_1a_edicao.png",
+   "pagina": 180550181,
+   "obs": "Iaiá García, Primeira edição",
+   "file": "Iaia garcia 1a edicao.png",
+   "larg": 434,
+   "alt": 668
+  },
+  "revista_1880": {
+   "cap": "A primeira página de Brás Cubas, na Revista Brasileira",
+   "date": "1880",
+   "credit": "vários autores / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Revista_Brazileira,_Tomo_03_(1880).pdf",
+   "pagina": 162113398,
+   "obs": "Tomo 3 da 2ª fase da \"Revista Brazileira\"",
+   "file": "Revista Brazileira, Tomo 03 (1880).pdf#352",
+   "larg": 2277,
+   "alt": 3993,
+   "nota": "página 352 do PDF, na resolução original, ampliada 3x com realce de contorno (sem IA)"
+  },
+  "bras_frances": {
+   "cap": "Brás Cubas em francês, edição de Paris",
+   "date": "1911",
+   "credit": "Machado de Assis / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Machado_de_Assis_-_M%C3%A9moires_posthumes_de_Bras_Cubas.djvu",
+   "pagina": 49702915,
+   "obs": "Mémoires posthumes de Braz Cubas / Machado de Assis ; traduits du portugais par Adrien Delpech. Paris, Garnier frères, 1911",
+   "file": "Machado de Assis - Mémoires posthumes de Bras Cubas.djvu#11",
+   "larg": 1920,
+   "alt": 3170
+  },
+  "strand_1": {
+   "cap": "Livraria Strand, Nova York",
+   "date": "2017",
+   "credit": "Acebarry / Wikimedia Commons · CC0",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Strand_Bookstore_shelves.jpg",
+   "obs": "View of bookshelves in Strand Bookstore",
+   "file": "Strand Bookstore shelves.jpg",
+   "larg": 3840,
+   "alt": 2880
+  },
+  "tiktok": {
+   "cap": "Aplicativo TikTok no celular",
+   "date": "2020",
+   "credit": "Solen Feyissa / Wikimedia Commons · CC BY-SA 2.0",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:TikTok_app.jpg",
+   "obs": "TikTok app icon on a mobile phone",
+   "file": "TikTok app.jpg",
+   "larg": 3240,
+   "alt": 2160
+  },
+  "strand_2": {
+   "cap": "Livraria Strand, Nova York",
+   "date": "2024",
+   "credit": "DocteurCosmos / Wikimedia Commons · CC BY 4.0",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Inside_Strand_Bookstore.jpg",
+   "obs": "Une vue de l'intérieur de la librairie Strand.",
+   "file": "Inside Strand Bookstore.jpg",
+   "larg": 2880,
+   "alt": 2160
+  },
+  "vanitas": {
+   "cap": "Vanitas, por Philippe de Champaigne",
+   "date": "c. 1671",
+   "credit": "Philippe de Champaigne / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:StillLifeWithASkull.jpg",
+   "pagina": 369918,
+   "obs": "interpolated from lower resolution, probably 664 * 509",
+   "file": "StillLifeWithASkull.jpg",
+   "larg": 3840,
+   "alt": 2944
+  },
+  "filosofo": {
+   "cap": "O filósofo em meditação, por Rembrandt",
+   "date": "1632",
+   "credit": "Rembrandt / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Philosopher_in_Meditation.jpg",
+   "pagina": 6375105,
+   "obs": "",
+   "file": "Rembrandt - The Philosopher in Meditation.jpg",
+   "larg": 1013,
+   "alt": 841
+  },
+  "napoleao": {
+   "cap": "Napoleão derrotado, por Paul Delaroche",
+   "date": "1846",
+   "credit": "Paul Delaroche / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Hippolyte_Paul_Delaroche_(1797-1856)_-_Napoleon_at_Fontainebleau,_31_March_1814_-_RCIN_405838_-_Royal_Collection.jpg",
+   "pagina": 92126204,
+   "obs": "",
+   "file": "Hippolyte Paul Delaroche (1797-1856) - Napoleon at Fontainebleau, 31 March 1814 - RCIN 405838 - Royal Collection.jpg",
+   "larg": 1124,
+   "alt": 1500
+  },
+  "itaguai_graham": {
+   "cap": "Itaguaí, por Maria Graham",
+   "date": "1823",
+   "credit": "Maria Graham / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Maria_graham_itaguai.jpg",
+   "obs": "Vila de São Francisco Xavier de Itaguaí",
+   "file": "Maria graham itaguai.jpg",
+   "larg": 3426,
+   "alt": 2284
+  },
+  "barbeiros": {
+   "cap": "Loja de barbeiros no Rio de Janeiro, por Debret",
+   "date": "1821",
+   "credit": "Jean-Baptiste Debret / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Jean_Baptiste_Debret_-_Loja_de_barbeiros,_1821.jpg",
+   "pagina": 10971502,
+   "obs": "",
+   "file": "Jean Baptiste Debret - Loja de barbeiros, 1821.jpg",
+   "larg": 845,
+   "alt": 628
+  },
+  "hospicio_1856": {
+   "cap": "Hospício Pedro II, Rio de Janeiro",
+   "date": "1856",
+   "credit": "P. G. Bertichem / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Bertichem_1856_hospicio_pedro_ii_praia_vermelha.jpg",
+   "obs": "Bertichem - 1856 - Hospício de Pedro II - Praia Vermelha",
+   "file": "Bertichem 1856 hospicio pedro ii praia vermelha.jpg",
+   "larg": 3418,
+   "alt": 2734
+  },
+  "hospicio_a": {
+   "cap": "Hospício Nacional de Alienados, Rio de Janeiro",
+   "date": "c. 1861-71",
+   "credit": "acervo Instituto Moreira Salles / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Hosp%C3%ADcio_Nacional_de_Alienados,_tamb%C3%A9m_Hosp%C3%ADcio_D._Pedro_II,_atual_UFRJ_(014GLAS064).jpg",
+   "obs": "Obra que integra o acervo do Instituto Moreira Salles . Coleção Instituto Moreira Salles.",
+   "file": "Hospício Nacional de Alienados, também Hospício D. Pedro II, atual UFRJ (014GLAS064).jpg",
+   "larg": 3840,
+   "alt": 3076
+  },
+  "hospicio_b": {
+   "cap": "Hospício Nacional de Alienados, Rio de Janeiro",
+   "date": "c. 1861-71",
+   "credit": "acervo Instituto Moreira Salles / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Hosp%C3%ADcio_Nacional_de_Alienados,_tamb%C3%A9m_Hosp%C3%ADcio_D._Pedro_II,_atual_UFRJ_(014GLAS066).jpg",
+   "obs": "Obra que integra o acervo do Instituto Moreira Salles . Coleção Instituto Moreira Salles.",
+   "file": "Hospício Nacional de Alienados, também Hospício D. Pedro II, atual UFRJ (014GLAS066).jpg",
+   "larg": 3840,
+   "alt": 3209
+  },
+  "moca_livro": {
+   "cap": "Moça com livro, por Almeida Júnior",
+   "date": "",
+   "credit": "José Ferraz de Almeida Júnior / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Almeida_J%C3%BAnior_-_Mo%C3%A7a_com_Livro.jpg",
+   "pagina": 3701472,
+   "obs": "",
+   "file": "Almeida Júnior - Moça com Livro.jpg",
+   "larg": 2976,
+   "alt": 2424
+  },
+  "ressaca_1": {
+   "cap": "Ressaca na Avenida Beira-Mar, Rio de Janeiro",
+   "date": "1925",
+   "credit": "acervo Instituto Moreira Salles / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Ressaca_na_Avenida_Beira-Mar_(002095RJ001012).jpg",
+   "obs": "Obra que integra o acervo do Instituto Moreira Salles . Coleção Instituto Moreira Salles.",
+   "file": "Ressaca na Avenida Beira-Mar (002095RJ001012).jpg",
+   "larg": 3840,
+   "alt": 2949
+  },
+  "otelo_1": {
+   "cap": "Otelo e Desdêmona, gravura da pintura de Muñoz Degrain",
+   "date": "1894",
+   "credit": "vários autores / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Die_Gartenlaube_(1894)_121.jpg",
+   "obs": "no caption",
+   "file": "Die Gartenlaube (1894) 121.jpg",
+   "larg": 3840,
+   "alt": 2910
+  },
+  "otelo_2": {
+   "cap": "Otelo e Desdêmona, por Theodor von Holst",
+   "date": "sem data",
+   "credit": "Theodor von Holst / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Theodor_von_Holst_-_Othello_and_Desdemona_-_1986.124.5_-_Yale_University_Art_Gallery.jpg",
+   "obs": "",
+   "file": "Theodor von Holst - Othello and Desdemona - 1986.124.5 - Yale University Art Gallery.jpg",
+   "larg": 1920,
+   "alt": 1568
+  },
+  "otelo_3": {
+   "cap": "Otelo e Desdêmona, por Théodore Chassériau",
+   "date": "1849",
+   "credit": "Théodore Chassériau / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Othello_and_Desdemona_in_Venice_by_Th%C3%A9odore_Chass%C3%A9riau.jpg",
+   "obs": "",
+   "file": "Othello and Desdemona in Venice by Théodore Chassériau.jpg",
+   "larg": 2250,
+   "alt": 2932
+  },
+  "hamlet": {
+   "cap": "Hamlet e Horácio, por Eugène Delacroix",
+   "date": "1839",
+   "credit": "Eugène Delacroix / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Hamlet_et_Horatio_au_cimeti%C3%A8re_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1942.jpg",
+   "pagina": 124469505,
+   "obs": "",
+   "file": "Hamlet et Horatio au cimetière - Eugène Delacroix - Musée du Louvre Peintures RF 1942.jpg",
+   "larg": 2491,
+   "alt": 3117
+  },
+  "cartomante": {
+   "cap": "A cartomante, por Albert Anker",
+   "date": "1880",
+   "credit": "Albert Anker / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Fortune_teller,_Albert_Anker,_1880.png",
+   "obs": "see source link",
+   "file": "Fortune teller, Albert Anker, 1880.png",
+   "larg": 1997,
+   "alt": 1493
+  },
+  "lei_aurea": {
+   "cap": "A Lei Áurea, assinada em 13 de maio de 1888",
+   "date": "1888",
+   "credit": "Senado Imperial / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Lei_%C3%81urea.jpg",
+   "obs": "Reprodução da Lei Áurea, de 1888. Fundo arquivístico: Ministério da Agricultura, Comércio e Obras Públicas.",
+   "file": "Lei Áurea.jpg",
+   "larg": 3840,
+   "alt": 5043
+  },
+  "povo_paco": {
+   "cap": "O povo no Paço, no dia da Abolição",
+   "date": "1888",
+   "credit": "Luiz Ferreira / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Povo_pa%C3%A7o_1888.jpg",
+   "obs": "Isabel, Princess Imperial of Brazil is cheered from the central balcony by a huge crowd below in the streets, moments after having signed the Golden Law.",
+   "file": "Povo paço 1888.jpg",
+   "larg": 1725,
+   "alt": 1352
+  },
+  "capitao_mato": {
+   "cap": "Capitão do mato, por Rugendas",
+   "date": "1823",
+   "credit": "Johann Moritz Rugendas / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Capitao-mato.jpg",
+   "pagina": 1058717,
+   "obs": "Black man on horseback, bringing escaped black man with tied hands and necklace of punishment",
+   "file": "Capitao-mato.jpg",
+   "larg": 303,
+   "alt": 405
+  },
+  "roda": {
+   "cap": "Roda dos expostos da Santa Casa, Salvador",
+   "date": "2019",
+   "credit": "Paul R. Burley / Wikimedia Commons · CC BY-SA 4.0",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Santa_Casa_de_Miseric%C3%B3rdia_Salvador_Bahia_Roda_Dos_Expostos_2019-0517.jpg",
+   "obs": "Roda dos expostos (reproduction), or foundling wheel, Igreja e Santa Casa de Misericórdia (Church and Santa Casa da Misericórdia), Salvador, Bahia, Brazil.",
+   "file": "Santa Casa de Misericórdia Salvador Bahia Roda Dos Expostos 2019-0517.jpg",
+   "larg": 3840,
+   "alt": 3072
+  },
+  "silogeu": {
+   "cap": "Silogeu Brasileiro, sede da Academia, Rio de Janeiro",
+   "date": "c. 1905-15",
+   "credit": "acervo Instituto Moreira Salles / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9dio_do_Silogeu_Brasileiro_(0072430cx067-03).jpg",
+   "obs": "Obra que integra o acervo do Instituto Moreira Salles . Coleção Instituto Moreira Salles.",
+   "file": "Prédio do Silogeu Brasileiro (0072430cx067-03).jpg",
+   "larg": 3840,
+   "alt": 3079
+  },
+  "alencar": {
+   "cap": "José de Alencar",
+   "date": "sem data",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_de_Alencar.jpg",
+   "obs": "",
+   "file": "José de Alencar.jpg",
+   "larg": 876,
+   "alt": 1152
+  },
+  "alencar_monumento": {
+   "cap": "Monumento a José de Alencar, no Rio de Janeiro",
+   "date": "2010",
+   "credit": "Halley Pacheco de Oliveira / Wikimedia Commons · CC BY-SA 3.0",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Monumento_a_Jos%C3%A9_de_Alencar.jpg",
+   "pagina": 25164280,
+   "obs": "Monumento a José de Alencar. A estátua de José de Alencar é de bronze e foi modelada pelo professor Rodolfo Bernardelli.",
+   "file": "Monumento a José de Alencar.jpg",
+   "larg": 2285,
+   "alt": 3427
+  },
+  "guarany_1857": {
+   "cap": "O Guarani, primeira edição",
+   "date": "1857",
+   "credit": "José de Alencar / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:O_Guarani.djvu",
+   "pagina": 34322826,
+   "obs": "",
+   "file": "O Guarani.djvu#7",
+   "larg": 1280,
+   "alt": 2112
+  },
+  "memorial": {
+   "cap": "Memorial de Aires, primeira edição",
+   "credit": "Biblioteca Brasiliana Guita e José Mindlin (USP) / Wikimedia Commons · domínio público",
+   "date": "1908",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Memorial_de_aires_by_Machado_de_Assis_1a_edicao.png"
+  },
+  "ticotico": {
+   "cap": "O Tico-Tico, revista infantil",
+   "date": "1921",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:O_Tico-tico,_seman%C3%A1rio_das_crian%C3%A7as,_Rio_de_Janeiro,_Brasil_01_(page_1_crop).jpg",
+   "obs": "O Tico-tico, semanário das crianças, Rio de Janeiro, Brasil",
+   "file": "O Tico-tico, semanário das crianças, Rio de Janeiro, Brasil 01 (page 1 crop).jpg",
+   "larg": 1111,
+   "alt": 984
+  },
+  "cedula": {
+   "cap": "Cédula de mil cruzados com Machado de Assis",
+   "date": "1987",
+   "credit": "EdgarFabiano / Wikimedia Commons · CC BY-SA 3.0",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Billetemachadodeassis.JPG",
+   "obs": "Billete brasileño en el que aparece el escritor Machado de Assis.",
+   "file": "Billetemachadodeassis.JPG",
+   "larg": 3059,
+   "alt": 1577
+  },
+  "leitura": {
+   "cap": "Leitura, por Almeida Júnior",
+   "date": "1892",
+   "credit": "José Ferraz de Almeida Júnior / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Almeida_J%C3%BAnior_-_Reading_-_Google_Art_Project.jpg",
+   "pagina": 21939350,
+   "obs": "",
+   "file": "Almeida Júnior - Reading - Google Art Project.jpg",
+   "larg": 3840,
+   "alt": 2605
+  },
+  "real_gabinete": {
+   "cap": "Real Gabinete Português de Leitura, Rio de Janeiro",
+   "date": "2024",
+   "credit": "PedroTorres2002 / Wikimedia Commons · CC BY-SA 4.0",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Interior_do_Real_Gabinete_Portugu%C3%AAs_de_Leitura.jpg",
+   "pagina": 152439165,
+   "obs": "biblioteca no Rio de Janeiro",
+   "file": "Interior do Real Gabinete Português de Leitura.jpg",
+   "larg": 3813,
+   "alt": 2860
+  },
+  "sao_joao_batista": {
+   "cap": "Portão do Cemitério São João Batista, Rio de Janeiro",
+   "date": "2025",
+   "credit": "Seauton / Wikimedia Commons · CC BY 4.0",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rio_de_janeiro_cemiterio_san_joao_baptista_entrance_gate_inscriptions.jpg",
+   "pagina": 165268818,
+   "obs": "Latin inscriptions on outside and inside of main gate, Cemitério São João Baptista, Rio de Janeiro",
+   "file": "Rio de janeiro cemiterio san joao baptista entrance gate inscriptions.jpg",
+   "larg": 1976,
+   "alt": 2700
+  }
+ },
+ "bases": {
+  "revista_1880": {
+   "recorte": [
+    0.05,
+    0.1,
+    0.9,
+    0.985
+   ]
+  },
+  "itaguai_graham": {
+   "recorte": [
+    0.065,
+    0.12,
+    0.925,
+    0.855
+   ]
+  },
+  "hospicio_1856": {
+   "recorte": [
+    0.08,
+    0.135,
+    0.91,
+    0.835
+   ]
+  },
+  "hospicio_a": {
+   "recorte": [
+    0.035,
+    0.035,
+    0.965,
+    0.965
+   ],
+   "niveis": [
+    63,
+    217
+   ]
+  },
+  "hospicio_b": {
+   "recorte": [
+    0.035,
+    0.04,
+    0.965,
+    0.96
+   ],
+   "niveis": [
+    44,
+    215
+   ]
+  },
+  "ressaca_1": {
+   "recorte": [
+    0.035,
+    0.04,
+    0.96,
+    0.925
+   ]
+  },
+  "otelo_1": {
+   "recorte": [
+    0.11,
+    0.125,
+    0.87,
+    0.82
+   ]
+  },
+  "otelo_2": {
+   "recorte": [
+    0.05,
+    0.06,
+    0.95,
+    0.905
+   ]
+  },
+  "povo_paco": {
+   "recorte": [
+    0.05,
+    0.055,
+    0.95,
+    0.94
+   ]
+  },
+  "silogeu": {
+   "recorte": [
+    0.035,
+    0.04,
+    0.965,
+    0.955
+   ]
+  },
+  "sao_joao_batista": {
+   "recorte": [
+    0.004,
+    0.018,
+    0.996,
+    0.492
+   ]
+  },
+  "mao_luva": {
+   "niveis": [
+    104,
+    200
+   ]
+  },
+  "cedula": {
+   "niveis": [
+    31,
+    149
+   ]
+  },
+  "iaia_garcia": {
+   "niveis": [
+    124,
+    255
+   ]
+  },
+  "machado_1874": {
+   "niveis": [
+    43,
+    209
+   ]
+  },
+  "bernardelli": {
+   "niveis": [
+    24,
+    163
+   ]
+  },
+  "caricatura": {
+   "niveis": [
+    25,
+    181
+   ]
+  },
+  "livramento": {
+   "niveis": [
+    50,
+    218
+   ]
+  }
+ },
+ "capitulos": {
+  "10": {
+   "linhas": [
+    {
+     "l": "POR QUE PINTARAM",
+     "alt": 175,
+     "depois": 34
+    },
+    {
+     "faixa": "MACHADO",
+     "alt": 225,
+     "larg": 0.84,
+     "depois": 30
+    },
+    {
+     "l": "DE BRANCO?",
+     "alt": 175
+    }
+   ],
+   "tinta": {
+    "linha": 2,
+    "folga": [
+     40,
+     0
+    ],
+    "demaos": [
+     [
+      null,
+      0,
+      3,
+      0.45
+     ]
+    ]
+   }
+  },
+  "02": {
+   "linhas": [
+    {
+     "l": "COMO UM MENINO"
+    },
+    {
+     "faixa": "SEM ESCOLA"
+    },
+    {
+     "l": "VIROU ESCRITOR?"
+    }
+   ]
+  },
+  "03": {
+   "linhas": [
+    {
+     "l": "QUEM FOI",
+     "larg": 0.7
+    },
+    {
+     "faixa": "CAROLINA?"
+    }
+   ]
+  },
+  "04": {
+   "linhas": [
+    {
+     "l": "UM LIVRO NARRADO POR"
+    },
+    {
+     "faixa": "UM MORTO?"
+    }
+   ]
+  },
+  "05": {
+   "linhas": [
+    {
+     "l": "O QUE QUER DIZER:"
+    },
+    {
+     "l": "AO VENCEDOR,",
+     "larg": 0.8
+    },
+    {
+     "faixa": "AS BATATAS?"
+    }
+   ]
+  },
+  "06": {
+   "linhas": [
+    {
+     "l": "QUEM É O LOUCO EM"
+    },
+    {
+     "faixa": "O ALIENISTA?"
+    }
+   ]
+  },
+  "07": {
+   "linhas": [
+    {
+     "l": "CAPITU",
+     "larg": 0.7
+    },
+    {
+     "faixa": "TRAIU OU NÃO TRAIU?"
+    }
+   ]
+  },
+  "08": {
+   "linhas": [
+    {
+     "l": "QUE OUTRAS"
+    },
+    {
+     "faixa": "HISTÓRIAS"
+    },
+    {
+     "l": "ELE DEIXOU?"
+    }
+   ]
+  },
+  "09": {
+   "linhas": [
+    {
+     "l": "COMO ELE CHEGOU À"
+    },
+    {
+     "faixa": "ACADEMIA?"
+    }
+   ]
+  },
+  "01": {
+   "linhas": [
+    {
+     "l": "QUEM FOI"
+    },
+    {
+     "faixa": "MACHADO DE ASSIS?"
+    }
+   ]
+  }
+ },
+ "planos": [
+  {
+   "q": [
+    0,
+    0
+   ],
+   "peca": {
+    "doc": "bc_dedicatoria",
+    "w": 2400,
+    "tom": [
+     233,
+     222,
+     194
+    ],
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.4171,
+        0.2248,
+        0.5821,
+        0.2463
+       ],
+       [
+        0.4592,
+        0.3122,
+        0.5304,
+        0.3333
+       ],
+       [
+        0.2454,
+        0.3975,
+        0.7596,
+        0.419
+       ],
+       [
+        0.36,
+        0.4899,
+        0.6396,
+        0.5118
+       ]
+      ],
+      "escreve",
+      "memórias",
+      {
+       "c": 0,
+       "mais": 0.6
+      }
+     ]
+    ],
+    "c": 0
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.345,
+     1.02
+    ],
+    [
+     null,
+     0.5,
+     0.375,
+     0.8
+    ]
+   ],
+   "mao": 1,
+   "pq": "abre a cena"
+  },
+  {
+   "q": [
+    0,
+    "Um médico"
+   ],
+   "peca": {
+    "doc": "pa_virada",
+    "w": 2400,
+    "tom": [
+     233,
+     222,
+     194
+    ],
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.2779,
+        0.6611,
+        0.9075,
+        0.6807
+       ],
+       [
+        0.0658,
+        0.6954,
+        0.7712,
+        0.7152
+       ]
+      ],
+      "quatro",
+      "cidade",
+      {
+       "c": 0,
+       "mais": 0.6
+      }
+     ]
+    ],
+    "c": 0
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.62,
+     1.02
+    ],
+    [
+     null,
+     0.5,
+     0.675,
+     0.9
+    ]
+   ],
+   "mao": 1,
+   "pq": "detalhe da mesma imagem"
+  },
+  {
+   "q": [
+    0,
+    "E uma"
+   ],
+   "trans": "fusao",
+   "dur": 0.7,
+   "peca": {
+    "doc": "machado_1904",
+    "w": 2600,
+    "tom": [
+     214,
+     207,
+     192
+    ],
+    "lapis": [],
+    "c": 0
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     null,
+     0.49,
+     0.45,
+     0.94
+    ]
+   ],
+   "mao": 1,
+   "pq": ""
+  },
+  {
+   "q": [
+    0,
+    "Capitu"
+   ],
+   "peca": {
+    "doc": "dc_cigana",
+    "w": 2400,
+    "tom": [
+     233,
+     222,
+     194
+    ],
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.3271,
+        0.355,
+        0.9771,
+        0.3797
+       ],
+       [
+        0.1058,
+        0.392,
+        0.2462,
+        0.4259
+       ]
+      ],
+      "Capitu",
+      "traiu#2",
+      {
+       "c": 0,
+       "mais": 0.4
+      }
+     ]
+    ],
+    "c": 0
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     1.03
+    ],
+    [
+     null,
+     0.52,
+     0.4,
+     0.97
+    ]
+   ],
+   "mao": 1,
+   "pq": ""
+  },
+  {
+   "q": [
+    1,
+    0
+   ],
+   "trans": "preto",
+   "peca": {
+    "doc": "mapa_1867",
+    "w": 5600,
+    "c": 1,
+    "lapis": [
+     [
+      "volta",
+      0.8394,
+      0.448,
+      0.034,
+      0.07,
+      "morro",
+      {
+       "cor": "preto",
+       "esp": 20,
+       "mais": 0.15,
+       "dur": 1.0
+      }
+     ]
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.52,
+     0.43,
+     0.96
+    ],
+    [
+     "saíram",
+     0.54,
+     0.43,
+     0.93
+    ],
+    [
+     [
+      1,
+      "morro",
+      0.1
+     ],
+     0.835,
+     0.447,
+     0.32
+    ],
+    [
+     null,
+     0.835,
+     0.447,
+     0.31
+    ]
+   ],
+   "mao": 1,
+   "pq": "abre a cena"
+  },
+  {
+   "q": [
+    1,
+    "neto"
+   ],
+   "trans": "fusao",
+   "dur": 1.1,
+   "peca": {
+    "doc": "livramento",
+    "w": 3000,
+    "tom": [
+     214,
+     207,
+     192
+    ],
+    "lapis": [],
+    "c": 1
+   },
+   "cam": [
+    [
+     null,
+     0.52,
+     0.4,
+     0.92
+    ],
+    [
+     null,
+     0.44,
+     0.36,
+     0.74
+    ]
+   ],
+   "mao": 1,
+   "pq": ""
+  },
+  {
+   "q": [
+    2,
+    0
+   ],
+   "trans": "preto",
+   "dur": 0.8,
+   "peca": {
+    "doc": "cosme_velho",
+    "w": 3200,
+    "tom": [
+     214,
+     207,
+     192
+    ],
+    "lapis": [],
+    "c": 2
+   },
+   "cam": [
+    [
+     null,
+     0.44,
+     0.46,
+     0.9
+    ],
+    [
+     null,
+     0.44,
+     0.46,
+     0.86
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "machado_1890",
+     "recorte": [
+      0.1,
+      0.17,
+      0.92,
+      0.92
+     ],
+     "x": 590,
+     "y": 532,
+     "w": 580,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "MACHADO DE ASSIS",
+     "mi": "1839 · 1908",
+     "x": 1320,
+     "y": 500,
+     "alt": 130,
+     "tam": 44,
+     "q": "Machado"
+    }
+   ],
+   "mao": 1,
+   "pq": "fundo do retrato"
+  },
+  {
+   "q": [
+    3,
+    0.1
+   ],
+   "trans": "fusao",
+   "dur": 1.4,
+   "peca": {
+    "doc": "cosme_velho",
+    "w": 3200,
+    "tom": [
+     214,
+     207,
+     192
+    ],
+    "lapis": [],
+    "c": 3
+   },
+   "cam": [
+    [
+     null,
+     0.44,
+     0.46,
+     0.86
+    ],
+    [
+     null,
+     0.56,
+     0.42,
+     0.86
+    ]
+   ],
+   "placas": [
+    {
+     "faixa": "O BRUXO DO COSME VELHO",
+     "mi": "A vida e as histórias de Machado de Assis",
+     "x": 960,
+     "y": 780,
+     "alt": 104,
+     "tam": 38,
+     "q": 1.6
+    }
+   ],
+   "mao": 1,
+   "pq": "fundo do título"
+  },
+  {
+   "q": [
+    4,
+    0
+   ],
+   "capitulo": 4,
+   "mao": 1,
+   "pq": ""
+  },
+  {
+   "q": [
+    5,
+    0
+   ],
+   "peca": {
+    "doc": "rio_1874",
+    "w": 4200,
+    "tom": [
+     214,
+     207,
+     192
+    ],
+    "lapis": [],
+    "c": 5
+   },
+   "cam": [
+    [
+     null,
+     0.33,
+     0.5,
+     0.6
+    ],
+    [
+     null,
+     0.63,
+     0.5,
+     0.6
+    ]
+   ],
+   "mao": 1,
+   "pq": "abre a cena"
+  },
+  {
+   "q": [
+    5,
+    "O pai",
+    -0.2
+   ],
+   "trans": "fusao",
+   "dur": 0.8,
+   "peca": {
+    "quadro": [
+     [
+      "circ",
+      740,
+      240,
+      400,
+      {
+       "q": "pretos",
+       "c": 5,
+       "ry": 132,
+       "cor": "creme",
+       "esp": 15,
+       "dur": 1.0
+      }
+     ],
+     [
+      "txt",
+      740,
+      212,
+      "PRETOS FORROS",
+      62,
+      {
+       "q": "pretos",
+       "c": 5,
+       "cor": "creme"
+      }
+     ],
+     [
+      "txt",
+      740,
+      302,
+      "os avós paternos",
+      30,
+      {
+       "q": "pretos",
+       "c": 5,
+       "f": "mono",
+       "cor": "ouro",
+       "mais": 0.1
+      }
+     ],
+     [
+      "circ",
+      740,
+      640,
+      400,
+      {
+       "q": "Francisco",
+       "c": 5,
+       "ry": 132,
+       "cor": "creme",
+       "esp": 15,
+       "dur": 1.0
+      }
+     ],
+     [
+      "txt",
+      740,
+      612,
+      "FRANCISCO JOSÉ",
+      62,
+      {
+       "q": "Francisco",
+       "c": 5,
+       "cor": "creme"
+      }
+     ],
+     [
+      "txt",
+      740,
+      702,
+      "pintor e dourador",
+      30,
+      {
+       "q": "pintor",
+       "c": 5,
+       "f": "mono",
+       "cor": "ouro",
+       "mais": 0.1
+      }
+     ],
+     [
+      "linha",
+      740,
+      378,
+      740,
+      502,
+      {
+       "q": "filho",
+       "c": 5,
+       "cor": "ouro",
+       "esp": 15,
+       "dur": 0.8
+      }
+     ],
+     [
+      "circ",
+      1860,
+      640,
+      430,
+      {
+       "q": "Maria#2",
+       "c": 5,
+       "ry": 132,
+       "cor": "creme",
+       "esp": 15,
+       "dur": 1.0
+      }
+     ],
+     [
+      "txt",
+      1860,
+      612,
+      "MARIA LEOPOLDINA",
+      62,
+      {
+       "q": "Maria#2",
+       "c": 5,
+       "cor": "creme"
+      }
+     ],
+     [
+      "txt",
+      1860,
+      702,
+      "portuguesa",
+      30,
+      {
+       "q": "portuguesa",
+       "c": 5,
+       "f": "mono",
+       "cor": "ouro",
+       "mais": 0.1
+      }
+     ],
+     [
+      "linha",
+      880,
+      778,
+      1130,
+      912,
+      {
+       "q": "mãe",
+       "c": 5,
+       "cor": "ouro",
+       "esp": 15,
+       "dur": 0.8,
+       "mais": 0.9
+      }
+     ],
+     [
+      "linha",
+      1720,
+      778,
+      1470,
+      912,
+      {
+       "q": "mãe",
+       "c": 5,
+       "cor": "ouro",
+       "esp": 15,
+       "dur": 0.8,
+       "mais": 1.1
+      }
+     ],
+     [
+      "circ",
+      1300,
+      1030,
+      400,
+      {
+       "q": "mãe",
+       "c": 5,
+       "ry": 132,
+       "cor": "ouro",
+       "esp": 15,
+       "dur": 1.0
+      }
+     ],
+     [
+      "txt",
+      1300,
+      1002,
+      "JOAQUIM MARIA",
+      62,
+      {
+       "q": "mãe",
+       "c": 5,
+       "cor": "ouro"
+      }
+     ],
+     [
+      "txt",
+      1300,
+      1092,
+      "1839",
+      40,
+      {
+       "q": "mãe",
+       "c": 5,
+       "f": "mono",
+       "cor": "ouro",
+       "mais": 0.1
+      }
+     ]
+    ],
+    "tam": [
+     2600,
+     1500
+    ],
+    "c": 5,
+    "semente": 61,
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.29,
+     0.37,
+     0.7
+    ],
+    [
+     [
+      5,
+      "liberdade"
+     ],
+     0.29,
+     0.36,
+     0.66
+    ],
+    [
+     [
+      5,
+      "Maria#2",
+      0.4
+     ],
+     0.5,
+     0.497,
+     0.98
+    ],
+    [
+     null,
+     0.5,
+     0.497,
+     0.97
+    ]
+   ],
+   "mao": 1,
+   "pq": "detalhe da mesma imagem"
+  },
+  {
+   "q": [
+    5,
+    "portuguesa",
+    0.7
+   ],
+   "trans": "fusao",
+   "dur": 0.8,
+   "peca": {
+    "doc": "acores_1863",
+    "w": 3700,
+    "tom": null,
+    "c": 5,
+    "lapis": []
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.94
+    ],
+    [
+     null,
+     0.5,
+     0.58,
+     0.72
+    ]
+   ],
+   "mao": 1,
+   "pq": ""
+  },
+  {
+   "q": [
+    6,
+    0
+   ],
+   "peca": {
+    "doc": "livramento",
+    "w": 3000,
+    "tom": [
+     214,
+     207,
+     192
+    ],
+    "lapis": [],
+    "c": 6
+   },
+   "cam": [
+    [
+     null,
+     0.44,
+     0.36,
+     0.86
+    ],
+    [
+     null,
+     0.55,
+     0.44,
+     0.8
+    ]
+   ],
+   "mao": 1,
+   "pq": "abre a cena"
+  },
+  {
+   "q": [
+    6,
+    "Segundo"
+   ],
+   "trans": "fusao",
+   "dur": 1.0,
+   "peca": {
+    "doc": "gamboa",
+    "w": 3500,
+    "tom": [
+     214,
+     207,
+     192
+    ],
+    "lapis": [],
+    "c": 6
+   },
+   "cam": [
+    [
+     null,
+     0.42,
+     0.45,
+     0.84
+    ],
+    [
+     null,
+     0.55,
+     0.48,
+     0.84
+    ]
+   ],
+   "mao": 1,
+   "pq": ""
+  },
+  {
+   "q": [
+    6,
+    "os pais"
+   ],
+   "peca": {
+    "doc": "mapa_1867",
+    "w": 5600,
+    "c": 6,
+    "lapis": [
+     [
+      "volta",
+      0.8394,
+      0.448,
+      0.034,
+      0.07,
+      "Chácara",
+      {
+       "cor": "preto",
+       "esp": 20,
+       "dur": 1.0
+      }
+     ]
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.8,
+     0.4,
+     0.3
+    ],
+    [
+     null,
+     0.85,
+     0.47,
+     0.25
+    ]
+   ],
+   "mao": 1,
+   "pq": "abre a cena"
+  },
+  {
+   "q": [
+    6,
+    "A mesma"
+   ],
+   "trans": "fusao",
+   "dur": 0.9,
+   "peca": {
+    "quadro": [
+     [
+      "circ",
+      740,
+      240,
+      400,
+      {
+       "ry": 132,
+       "cor": "creme",
+       "esp": 15,
+       "dur": 1.0
+      }
+     ],
+     [
+      "txt",
+      740,
+      212,
+      "PRETOS FORROS",
+      62,
+      {
+       "cor": "creme"
+      }
+     ],
+     [
+      "txt",
+      740,
+      302,
+      "os avós paternos",
+      30,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "mais": 0.1
+      }
+     ],
+     [
+      "circ",
+      740,
+      640,
+      400,
+      {
+       "ry": 132,
+       "cor": "creme",
+       "esp": 15,
+       "dur": 1.0
+      }
+     ],
+     [
+      "txt",
+      740,
+      612,
+      "FRANCISCO JOSÉ",
+      62,
+      {
+       "cor": "creme"
+      }
+     ],
+     [
+      "txt",
+      740,
+      702,
+      "pintor e dourador",
+      30,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "mais": 0.1
+      }
+     ],
+     [
+      "linha",
+      740,
+      378,
+      740,
+      502,
+      {
+       "cor": "ouro",
+       "esp": 15,
+       "dur": 0.8
+      }
+     ],
+     [
+      "circ",
+      1860,
+      640,
+      430,
+      {
+       "ry": 132,
+       "cor": "creme",
+       "esp": 15,
+       "dur": 1.0
+      }
+     ],
+     [
+      "txt",
+      1860,
+      612,
+      "MARIA LEOPOLDINA",
+      62,
+      {
+       "cor": "creme"
+      }
+     ],
+     [
+      "txt",
+      1860,
+      702,
+      "portuguesa",
+      30,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "mais": 0.1
+      }
+     ],
+     [
+      "linha",
+      880,
+      778,
+      1130,
+      912,
+      {
+       "cor": "ouro",
+       "esp": 15,
+       "dur": 0.8,
+       "mais": 0.9
+      }
+     ],
+     [
+      "linha",
+      1720,
+      778,
+      1470,
+      912,
+      {
+       "cor": "ouro",
+       "esp": 15,
+       "dur": 0.8,
+       "mais": 1.1
+      }
+     ],
+     [
+      "circ",
+      1300,
+      1030,
+      400,
+      {
+       "ry": 132,
+       "cor": "ouro",
+       "esp": 15,
+       "dur": 1.0
+      }
+     ],
+     [
+      "txt",
+      1300,
+      1002,
+      "JOAQUIM MARIA",
+      62,
+      {
+       "cor": "ouro"
+      }
+     ],
+     [
+      "txt",
+      1300,
+      1092,
+      "1839",
+      40,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "mais": 0.1
+      }
+     ],
+     [
+      "circ",
+      1860,
+      640,
+      480,
+      {
+       "q": "mãe",
+       "c": 6,
+       "cor": "vivo",
+       "esp": 22,
+       "ry": 172,
+       "dur": 1.1
+      }
+     ],
+     [
+      "mao",
+      1680,
+      400,
+      "morreu quando ele tinha uns dez anos",
+      88,
+      {
+       "q": "uns dez",
+       "c": 6,
+       "cor": "vivo"
+      }
+     ]
+    ],
+    "tam": [
+     2600,
+     1500
+    ],
+    "c": 5,
+    "semente": 61,
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.497,
+     0.98
+    ],
+    [
+     [
+      6,
+      "mãe",
+      -0.4
+     ],
+     0.5,
+     0.497,
+     0.97
+    ],
+    [
+     [
+      6,
+      "quando",
+      0.6
+     ],
+     0.53,
+     0.5,
+     0.92
+    ],
+    [
+     null,
+     0.53,
+     0.5,
+     0.92
+    ]
+   ],
+   "mao": 1,
+   "pq": ""
+  },
+  {
+   "q": [
+    7,
+    0
+   ],
+   "trans": "preto",
+   "dur": 0.8,
+   "peca": {
+    "doc": "centro_castelo",
+    "w": 3600,
+    "tom": [
+     214,
+     207,
+     192
+    ],
+    "lapis": [],
+    "c": 7
+   },
+   "cam": [
+    [
+     null,
+     0.42,
+     0.56,
+     0.72
+    ],
+    [
+     null,
+     0.58,
+     0.56,
+     0.66
+    ]
+   ],
+   "mao": 1,
+   "pq": "abre a cena"
+  },
+  {
+   "q": [
+    7,
+    "ele estudou"
+   ],
+   "trans": "fusao",
+   "dur": 1.0,
+   "peca": {
+    "doc": "jovem",
+    "w": 2300,
+    "tom": [
+     214,
+     207,
+     192
+    ],
+    "lapis": [],
+    "c": 7
+   },
+   "cam": [
+    [
+     null,
+     0.43,
+     0.4,
+     0.84
+    ],
+    [
+     null,
+     0.42,
+     0.37,
+     0.74
+    ]
+   ],
+   "mao": 1,
+   "pq": "detalhe da mesma imagem"
+  },
+  {
+   "q": [
+    8,
+    0
+   ],
+   "capitulo": 8,
+   "mao": 1,
+   "pq": ""
+  },
+  {
+   "q": [
+    9,
+    0
+   ],
+   "peca": {
+    "doc": "per_capa",
+    "w": 3000,
+    "tom": [
+     233,
+     222,
+     194
+    ],
+    "lapis": [],
+    "c": 9
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.98
+    ],
+    [
+     null,
+     0.5,
+     0.24,
+     0.74
+    ]
+   ],
+   "mao": 1,
+   "pq": "painel"
+  },
+  {
+   "q": [
+    9,
+    "um soneto"
+   ],
+   "trans": "folha",
+   "dur": 1.3,
+   "peca": {
+    "doc": "per_soneto",
+    "w": 3000,
+    "tom": [
+     233,
+     222,
+     194
+    ],
+    "lapis": [
+     [
+      "volta",
+      0.246,
+      0.4544,
+      0.078,
+      0.03,
+      "pobres",
+      {
+       "cor": "ambar",
+       "esp": 20,
+       "mais": 0.6,
+       "c": 9,
+       "dur": 1.0
+      }
+     ]
+    ],
+    "c": 9
+   },
+   "cam": [
+    [
+     null,
+     0.3,
+     0.27,
+     0.6
+    ],
+    [
+     "Periódico",
+     0.27,
+     0.34,
+     0.5
+    ],
+    [
+     null,
+     0.27,
+     0.37,
+     0.46
+    ]
+   ],
+   "mao": 1,
+   "pq": ""
+  },
+  {
+   "q": [
+    9,
+    "No ano"
+   ],
+   "trans": "fusao",
+   "dur": 0.8,
+   "peca": {
+    "doc": "praca_constituicao",
+    "w": 3000,
+    "tom": [
+     214,
+     207,
+     192
+    ],
+    "lapis": [],
+    "c": 9
+   },
+   "cam": [
+    [
+     null,
+     0.44,
+     0.5,
+     0.84
+    ],
+    [
+     null,
+     0.56,
+     0.52,
+     0.8
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "paula_brito",
+     "x": 640,
+     "y": 520,
+     "w": 480,
+     "q": "Paula",
+     "giro": 1.2
+    },
+    {
+     "foto": "marmota_1857",
+     "recorte": [
+      0,
+      0,
+      1,
+      0.8
+     ],
+     "tom": [
+      233,
+      222,
+      194
+     ],
+     "x": 1290,
+     "y": 520,
+     "w": 520,
+     "q": "a Marmota",
+     "giro": -1.4
+    }
+   ],
+   "mao": 1,
+   "pq": ""
+  },
+  {
+   "q": [
+    10,
+    0
+   ],
+   "peca": {
+    "doc": "imprensa",
+    "w": 3200,
+    "tom": [
+     214,
+     207,
+     192
+    ],
+    "lapis": [],
+    "c": 10
+   },
+   "cam": [
+    [
+     null,
+     0.38,
+     0.52,
+     0.8
+    ],
+    [
+     null,
+     0.6,
+     0.5,
+     0.8
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "manuel_almeida",
+     "x": 680,
+     "y": 520,
+     "w": 420,
+     "q": "Manuel",
+     "giro": -1.0
+    },
+    {
+     "foto": "sargento_1854",
+     "tom": [
+      233,
+      222,
+      194
+     ],
+     "x": 1240,
+     "y": 520,
+     "w": 500,
+     "q": "almeida",
+     "giro": 1.4
+    }
+   ],
+   "mao": 1,
+   "pq": "fala em \"Imprensa Nacional\""
+  },
+  {
+   "q": [
+    11,
+    0
+   ],
+   "trans": "preto",
+   "dur": 0.7,
+   "peca": {
+    "doc": "rua_direita",
+    "w": 2600,
+    "tom": [
+     214,
+     207,
+     192
+    ],
+    "lapis": [],
+    "c": 11
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.64,
+     0.98
+    ],
+    [
+     null,
+     0.56,
+     0.66,
+     0.82
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "quintino",
+     "x": 960,
+     "y": 530,
+     "w": 480,
+     "q": "Quintino",
+     "giro": 1.0
+    }
+   ],
+   "mao": 1,
+   "pq": "painel"
+  },
+  {
+   "q": [
+    11,
+    "o primeiro"
+   ],
+   "trans": "fusao",
+   "dur": 0.9,
+   "peca": {
+    "doc": "jovem",
+    "w": 2300,
+    "tom": [
+     214,
+     207,
+     192
+    ],
+    "lapis": [],
+    "c": 11
+   },
+   "cam": [
+    [
+     null,
+     0.62,
+     0.36,
+     0.8
+    ],
+    [
+     null,
+     0.66,
+     0.36,
+     0.76
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "crisalidas",
+     "tom": [
+      233,
+      222,
+      194
+     ],
+     "x": 1400,
+     "y": 536,
+     "w": 372,
+     "q": "Crisálidas",
+     "giro": -1.6,
+     "apaga": false
+    }
+   ],
+   "mao": 1,
+   "pq": ""
+  },
+  {
+   "q": [
+    11,
+    "E virou"
+   ],
+   "peca": {
+    "doc": "largo_paco",
+    "w": 3400,
+    "tom": [
+     214,
+     207,
+     192
+    ],
+    "lapis": [],
+    "c": 11
+   },
+   "cam": [
+    [
+     null,
+     0.42,
+     0.44,
+     0.84
+    ],
+    [
+     null,
+     0.56,
+     0.52,
+     0.74
+    ]
+   ],
+   "mao": 1,
+   "pq": ""
+  },
+  {
+   "q": [
+    12,
+    0
+   ],
+   "capitulo": 12,
+   "pq": ""
+  },
+  {
+   "q": [
+    13,
+    0
+   ],
+   "peca": {
+    "doc": "rio_1874",
+    "w": 2960,
+    "c": 13,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.3749,
+     0.5075,
+     0.6615
+    ],
+    [
+     null,
+     0.6449,
+     0.5075,
+     0.6615
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "faustino",
+     "recorte": [
+      0.1305,
+      0.0,
+      0.8137,
+      0.9278
+     ],
+     "x": 620,
+     "y": 520,
+     "w": 499,
+     "giro": -1.0,
+     "q": [
+      13,
+      "Faustino"
+     ]
+    },
+    {
+     "foto": "carolina",
+     "recorte": [
+      0.3295,
+      0.0,
+      0.9052,
+      0.5235
+     ],
+     "x": 1300,
+     "y": 520,
+     "w": 499,
+     "giro": 1.1,
+     "q": [
+      13,
+      "a irmã"
+     ]
+    }
+   ],
+   "pq": "fala em \"Em 1869\""
+  },
+  {
+   "q": [
+    13,
+    "Nas palavras",
+    -0.12
+   ],
+   "peca": {
+    "doc": "casal",
+    "w": 2000,
+    "c": 13,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "casal",
+     "x": 960,
+     "y": 538,
+     "w": 1240,
+     "giro": -0.8
+    }
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"Nas palavras\""
+  },
+  {
+   "q": [
+    14,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "linha",
+      322.5,
+      682,
+      747.5,
+      682,
+      {
+       "q": 4.79,
+       "cor": "ouro",
+       "esp": 9,
+       "dur": 0.6,
+       "c": 14
+      }
+     ],
+     [
+      "linha",
+      747.5,
+      682,
+      1172.5,
+      682,
+      {
+       "q": 9.28,
+       "cor": "ouro",
+       "esp": 9,
+       "dur": 0.6,
+       "c": 14
+      }
+     ],
+     [
+      "linha",
+      1172.5,
+      682,
+      1597.5,
+      682,
+      {
+       "q": 11.08,
+       "cor": "ouro",
+       "esp": 9,
+       "dur": 0.6,
+       "c": 14
+      }
+     ],
+     [
+      "txt",
+      1736,
+      82,
+      "OS PRIMEIROS ROMANCES",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "r"
+      }
+     ]
+    ],
+    "tam": [
+     1920,
+     1080
+    ],
+    "c": 14,
+    "semente": 34,
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [
+    {
+     "foto": "ressurreicao",
+     "recorte": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "x": 322,
+     "y": 421,
+     "w": 257,
+     "giro": -0.9,
+     "q": [
+      14,
+      0.3
+     ],
+     "apaga": false
+    },
+    {
+     "foto": "mao_luva",
+     "recorte": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "x": 748,
+     "y": 421,
+     "w": 266,
+     "giro": 0.7,
+     "q": [
+      14,
+      4.79
+     ],
+     "apaga": false
+    },
+    {
+     "foto": "helena",
+     "recorte": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "x": 1172,
+     "y": 421,
+     "w": 256,
+     "giro": -0.5,
+     "q": [
+      14,
+      9.28
+     ],
+     "apaga": false
+    },
+    {
+     "foto": "iaia_garcia",
+     "recorte": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "x": 1598,
+     "y": 421,
+     "w": 279,
+     "giro": 0.9,
+     "q": [
+      14,
+      11.08
+     ],
+     "apaga": false
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "1872",
+     "tx": "Ressurreição",
+     "x": 322,
+     "topo": 630,
+     "alt": 60,
+     "tam": 31,
+     "larg": 385,
+     "q": [
+      14,
+      0.55
+     ]
+    },
+    {
+     "faixa": "1874",
+     "tx": "A mão e a luva",
+     "x": 748,
+     "topo": 630,
+     "alt": 60,
+     "tam": 31,
+     "larg": 385,
+     "q": [
+      14,
+      5.04
+     ]
+    },
+    {
+     "faixa": "1876",
+     "tx": "Helena",
+     "x": 1172,
+     "topo": 630,
+     "alt": 60,
+     "tam": 31,
+     "larg": 385,
+     "q": [
+      14,
+      9.53
+     ]
+    },
+    {
+     "faixa": "1878",
+     "tx": "Iaiá Garcia",
+     "x": 1598,
+     "topo": 630,
+     "alt": 60,
+     "tam": 31,
+     "larg": 385,
+     "q": [
+      14,
+      11.33
+     ]
+    }
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "painel"
+  },
+  {
+   "q": [
+    15,
+    0
+   ],
+   "capitulo": 15,
+   "pq": ""
+  },
+  {
+   "q": [
+    16,
+    0
+   ],
+   "peca": {
+    "doc": "revista_1880",
+    "w": 2600,
+    "c": 16,
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.091,
+        0.0983,
+        0.8737,
+        0.1318
+       ]
+      ],
+      "um romance",
+      "capítulos",
+      {
+       "c": 16,
+       "mais": 0.4
+      }
+     ]
+    ],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.0938,
+     0.985
+    ],
+    [
+     null,
+     0.4925,
+     0.1242,
+     0.985
+    ]
+   ],
+   "pq": "fala em \"Em 1880\""
+  },
+  {
+   "q": [
+    16,
+    "Em 1881",
+    -0.12
+   ],
+   "peca": {
+    "doc": "bc_titulo",
+    "w": 2600,
+    "c": 16,
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.0768,
+        0.2709,
+        0.9232,
+        0.3391
+       ]
+      ],
+      "Brás",
+      "Brás",
+      {
+       "c": 16,
+       "mais": 0.4
+      }
+     ]
+    ],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.2788,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.3162,
+     0.985
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"Em 1881\""
+  },
+  {
+   "q": [
+    16,
+    "O narrador",
+    -0.12
+   ],
+   "peca": {
+    "doc": "vanitas",
+    "w": 2140,
+    "c": 16,
+    "lapis": []
+   },
+   "cam": [
+    [
+     null,
+     0.4575,
+     0.6643,
+     0.9151
+    ],
+    [
+     null,
+     0.4925,
+     0.6387,
+     0.985
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "preto",
+   "pq": "fala em \"O narrador\""
+  },
+  {
+   "q": [
+    16,
+    "Logo no",
+    -0.12
+   ],
+   "peca": {
+    "doc": "bc_defunto",
+    "w": 2600,
+    "c": 16,
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.7404,
+        0.7156,
+        0.9054,
+        0.737
+       ],
+       [
+        0.0733,
+        0.7473,
+        0.5929,
+        0.775
+       ]
+      ],
+      "um defunto",
+      "defunto autor",
+      {
+       "c": 16,
+       "mais": 0.4
+      }
+     ]
+    ],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.7142,
+     0.985
+    ],
+    [
+     null,
+     0.4925,
+     0.7586,
+     0.985
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"Logo no\""
+  },
+  {
+   "q": [
+    16,
+    "Nas palavras",
+    -0.12
+   ],
+   "peca": {
+    "doc": "bc_franqueza",
+    "w": 2600,
+    "c": 16,
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.0842,
+        0.4219,
+        0.8488,
+        0.4451
+       ]
+      ],
+      "a franqueza",
+      "defunto#3",
+      {
+       "c": 16,
+       "mais": 0.4
+      }
+     ]
+    ],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.3992,
+     0.985
+    ],
+    [
+     null,
+     0.4925,
+     0.4482,
+     0.985
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"Nas palavras\""
+  },
+  {
+   "q": [
+    17,
+    0
+   ],
+   "peca": {
+    "doc": "bc_dedicatoria",
+    "w": 2600,
+    "c": 17,
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.4171,
+        0.2248,
+        0.5821,
+        0.2463
+       ],
+       [
+        0.4592,
+        0.3122,
+        0.5304,
+        0.3333
+       ],
+       [
+        0.2454,
+        0.3975,
+        0.7596,
+        0.419
+       ],
+       [
+        0.36,
+        0.4899,
+        0.6396,
+        0.5118
+       ]
+      ],
+      "ao verme",
+      "cadáver",
+      {
+       "c": 17,
+       "mais": 0.4
+      }
+     ]
+    ],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.369,
+     0.985
+    ],
+    [
+     null,
+     0.5025,
+     0.3266,
+     0.6942
+    ]
+   ],
+   "pq": "fala em \"O livro\""
+  },
+  {
+   "q": [
+    17,
+    "E termina",
+    -0.12
+   ],
+   "peca": {
+    "doc": "bc_miseria",
+    "w": 2600,
+    "c": 17,
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.2933,
+        0.3225,
+        0.9012,
+        0.3593
+       ],
+       [
+        0.0842,
+        0.3768,
+        0.6554,
+        0.4053
+       ]
+      ],
+      "não tive",
+      "miséria",
+      {
+       "c": 17,
+       "mais": 0.4
+      }
+     ]
+    ],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.3232,
+     0.985
+    ],
+    [
+     null,
+     0.4927,
+     0.3814,
+     0.985
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"E termina\""
+  },
+  {
+   "q": [
+    18,
+    0
+   ],
+   "peca": {
+    "doc": "silogeu",
+    "w": 2448,
+    "c": 18,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5602,
+     0.5859,
+     0.8
+    ],
+    [
+     null,
+     0.4,
+     0.5859,
+     0.8
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "machado_1890",
+     "recorte": [
+      0.1989,
+      0.1315,
+      0.7997,
+      0.703
+     ],
+     "x": 960,
+     "y": 520,
+     "w": 499,
+     "giro": -1.0,
+     "q": [
+      18,
+      "Machado"
+     ]
+    }
+   ],
+   "pq": "fala em \"Para a\""
+  },
+  {
+   "q": [
+    19,
+    0
+   ],
+   "peca": {
+    "doc": "bras_frances",
+    "w": 2192,
+    "c": 19,
+    "lapis": [],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.4925,
+     0.3671,
+     0.985
+    ],
+    [
+     null,
+     0.4466,
+     0.4304,
+     0.8931
+    ]
+   ],
+   "pq": "fala em \"Mais de\""
+  },
+  {
+   "q": [
+    19,
+    5.06
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      1736,
+      82,
+      "BRÁS CUBAS LÁ FORA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "r"
+      }
+     ]
+    ],
+    "tam": [
+     1920,
+     1080
+    ],
+    "c": 19,
+    "semente": 39,
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [
+    {
+     "foto": "strand_1",
+     "recorte": [
+      0.0,
+      0.0681,
+      1.0,
+      0.957
+     ],
+     "x": 628,
+     "y": 420,
+     "w": 580,
+     "giro": -0.9,
+     "q": [
+      19,
+      5.46
+     ],
+     "apaga": false
+    },
+    {
+     "foto": "tiktok",
+     "recorte": [
+      0.0,
+      0.0,
+      1.0,
+      1
+     ],
+     "x": 1292,
+     "y": 420,
+     "w": 580,
+     "giro": 0.7,
+     "q": [
+      19,
+      15.3
+     ],
+     "apaga": false,
+     "cor": 1
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "2020",
+     "tx": "tradução nova esgota em um dia nos EUA",
+     "x": 628,
+     "topo": 614,
+     "alt": 74,
+     "tam": 34,
+     "larg": 600,
+     "q": [
+      19,
+      5.71
+     ]
+    },
+    {
+     "faixa": "2024",
+     "tx": "vídeo no TikTok leva o livro ao topo da Amazon",
+     "x": 1292,
+     "topo": 614,
+     "alt": 74,
+     "tam": 34,
+     "larg": 600,
+     "q": [
+      19,
+      15.55
+     ]
+    }
+   ],
+   "pq": "painel"
+  },
+  {
+   "q": [
+    19,
+    "O vídeo",
+    -0.12
+   ],
+   "peca": {
+    "doc": "strand_2",
+    "w": 2258,
+    "c": 19,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5667,
+     0.675,
+     0.8667
+    ],
+    [
+     null,
+     0.5075,
+     0.6306,
+     0.985
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "abre a cena"
+  },
+  {
+   "q": [
+    20,
+    0
+   ],
+   "capitulo": 20,
+   "pq": ""
+  },
+  {
+   "q": [
+    21,
+    0
+   ],
+   "peca": {
+    "doc": "qb_titulo",
+    "w": 2600,
+    "c": 21,
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.0529,
+        0.2828,
+        0.9271,
+        0.3472
+       ]
+      ],
+      "Quincas",
+      "Quincas",
+      {
+       "c": 21,
+       "mais": 0.4
+      }
+     ]
+    ],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.2909,
+     0.985
+    ],
+    [
+     null,
+     0.4925,
+     0.3253,
+     0.985
+    ]
+   ],
+   "pq": "fala em \"Em 1891\""
+  },
+  {
+   "q": [
+    21,
+    "Quincas Borba#2",
+    -0.12
+   ],
+   "peca": {
+    "doc": "filosofo",
+    "w": 2000,
+    "c": 21,
+    "lapis": []
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "filosofo",
+     "x": 960,
+     "y": 538,
+     "w": 799,
+     "giro": -0.8,
+     "cor": 1
+    }
+   ],
+   "dur": 0.8,
+   "trans": "preto",
+   "pq": "fala em \"Quincas Borba\""
+  },
+  {
+   "q": [
+    21,
+    "e se",
+    -0.12
+   ],
+   "peca": {
+    "doc": "rio_1889b",
+    "w": 2320,
+    "c": 21,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.556,
+     0.5075,
+     0.8439
+    ],
+    [
+     null,
+     0.46,
+     0.5075,
+     0.8439
+    ]
+   ],
+   "pq": "fala em \"e se\""
+  },
+  {
+   "q": [
+    22,
+    0
+   ],
+   "peca": {
+    "doc": "qb_batatas",
+    "w": 2600,
+    "c": 22,
+    "lapis": [],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.2619,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.2881,
+     0.985
+    ]
+   ],
+   "pq": "abre a cena"
+  },
+  {
+   "peca": {
+    "quadro": [
+     [
+      "batata",
+      1130,
+      520,
+      92,
+      12,
+      {
+       "q": "batatas",
+       "mais": 0.0,
+       "cor": "ouro",
+       "esp": 16
+      }
+     ],
+     [
+      "batata",
+      1330,
+      480,
+      98,
+      -18,
+      {
+       "q": "batatas",
+       "mais": 0.07,
+       "cor": "ouro",
+       "esp": 16
+      }
+     ],
+     [
+      "batata",
+      1530,
+      530,
+      90,
+      24,
+      {
+       "q": "batatas",
+       "mais": 0.14,
+       "cor": "ouro",
+       "esp": 16
+      }
+     ],
+     [
+      "batata",
+      1030,
+      700,
+      90,
+      -8,
+      {
+       "q": "batatas",
+       "mais": 0.21000000000000002,
+       "cor": "ouro",
+       "esp": 16
+      }
+     ],
+     [
+      "batata",
+      1235,
+      690,
+      100,
+      30,
+      {
+       "q": "batatas",
+       "mais": 0.28,
+       "cor": "ouro",
+       "esp": 16
+      }
+     ],
+     [
+      "batata",
+      1440,
+      710,
+      94,
+      -26,
+      {
+       "q": "batatas",
+       "mais": 0.35000000000000003,
+       "cor": "ouro",
+       "esp": 16
+      }
+     ],
+     [
+      "batata",
+      1640,
+      700,
+      86,
+      6,
+      {
+       "q": "batatas",
+       "mais": 0.42000000000000004,
+       "cor": "ouro",
+       "esp": 16
+      }
+     ],
+     [
+      "batata",
+      1140,
+      880,
+      94,
+      20,
+      {
+       "q": "batatas",
+       "mais": 0.49000000000000005,
+       "cor": "ouro",
+       "esp": 16
+      }
+     ],
+     [
+      "batata",
+      1345,
+      900,
+      96,
+      -14,
+      {
+       "q": "batatas",
+       "mais": 0.56,
+       "cor": "ouro",
+       "esp": 16
+      }
+     ],
+     [
+      "batata",
+      1550,
+      880,
+      90,
+      16,
+      {
+       "q": "batatas",
+       "mais": 0.6300000000000001,
+       "cor": "ouro",
+       "esp": 16
+      }
+     ],
+     [
+      "pessoa",
+      300,
+      470,
+      115,
+      {
+       "q": "duas tribos",
+       "mais": 0,
+       "esp": 17
+      }
+     ],
+     [
+      "pessoa",
+      600,
+      470,
+      115,
+      {
+       "q": "duas tribos",
+       "mais": 0.15,
+       "esp": 17
+      }
+     ],
+     [
+      "pessoa",
+      450,
+      830,
+      115,
+      {
+       "q": "duas tribos",
+       "mais": 0.3,
+       "esp": 17
+      }
+     ],
+     [
+      "pessoa",
+      2000,
+      470,
+      115,
+      {
+       "q": "tribos",
+       "mais": 0.2,
+       "esp": 17
+      }
+     ],
+     [
+      "pessoa",
+      2300,
+      470,
+      115,
+      {
+       "q": "tribos",
+       "mais": 0.35,
+       "esp": 17
+      }
+     ],
+     [
+      "pessoa",
+      2150,
+      830,
+      115,
+      {
+       "q": "tribos",
+       "mais": 0.5,
+       "esp": 17
+      }
+     ],
+     [
+      "txt",
+      1300,
+      195,
+      "O EXEMPLO DE QUINCAS BORBA",
+      62,
+      {
+       "f": "mono",
+       "cor": "ouro"
+      }
+     ],
+     [
+      "txt",
+      450,
+      1140,
+      "UMA TRIBO",
+      92,
+      {
+       "q": "tribos",
+       "mais": 0.3
+      }
+     ],
+     [
+      "txt",
+      2150,
+      1140,
+      "OUTRA TRIBO",
+      92,
+      {
+       "q": "tribos",
+       "mais": 0.6
+      }
+     ],
+     [
+      "linha",
+      930,
+      700,
+      740,
+      700,
+      {
+       "q": "dividirem",
+       "esp": 14,
+       "cor": "apagado"
+      }
+     ],
+     [
+      "linha",
+      1760,
+      700,
+      1880,
+      700,
+      {
+       "q": "dividirem",
+       "esp": 14,
+       "cor": "apagado",
+       "mais": 0.2
+      }
+     ],
+     [
+      "mao",
+      1285,
+      1090,
+      "não dá para as duas",
+      92,
+      {
+       "q": "só dão",
+       "mais": 0.5,
+       "cor": "ouro"
+      }
+     ],
+     [
+      "circ",
+      450,
+      645,
+      370,
+      {
+       "q": "vencer",
+       "cor": "vivo",
+       "esp": 26,
+       "ry": 395,
+       "dur": 0.8
+      }
+     ],
+     [
+      "x",
+      2150,
+      650,
+      330,
+      {
+       "q": "a outra",
+       "cor": "vivo",
+       "esp": 30
+      }
+     ]
+    ],
+    "tam": [
+     2600,
+     1560
+    ],
+    "c": 22,
+    "semente": 42,
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [],
+   "q": [
+    22,
+    "imagine",
+    -0.3
+   ],
+   "pq": "esquema"
+  },
+  {
+   "q": [
+    22,
+    "E vem",
+    -0.12
+   ],
+   "peca": {
+    "doc": "qb_batatas",
+    "w": 2600,
+    "c": 22,
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.4692,
+        0.8263,
+        0.9313,
+        0.8657
+       ],
+       [
+        0.0679,
+        0.8881,
+        0.1804,
+        0.9173
+       ]
+      ],
+      "ao vencido",
+      "compaixão",
+      {
+       "c": 22,
+       "mais": 0.4
+      }
+     ],
+     [
+      "marca",
+      [
+       [
+        0.1954,
+        0.8878,
+        0.5979,
+        0.9181
+       ]
+      ],
+      "ao vencedor",
+      "batatas#3",
+      {
+       "c": 22,
+       "mais": 0.4
+      }
+     ]
+    ],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.8021,
+     0.985
+    ],
+    [
+     null,
+     0.4996,
+     0.8021,
+     0.985
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"E vem\""
+  },
+  {
+   "q": [
+    22,
+    "No fim",
+    -0.12
+   ],
+   "peca": {
+    "doc": "qb_rubiao",
+    "w": 2600,
+    "c": 22,
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.2592,
+        0.2051,
+        0.6417,
+        0.2446
+       ]
+      ],
+      "imperador",
+      "imperador",
+      {
+       "c": 22,
+       "mais": 0.4
+      }
+     ],
+     [
+      "marca",
+      [
+       [
+        0.6658,
+        0.2141,
+        0.9521,
+        0.2446
+       ],
+       [
+        0.0946,
+        0.254,
+        0.2387,
+        0.292
+       ]
+      ],
+      "ao vencedor#2",
+      "batatas#4",
+      {
+       "c": 22,
+       "mais": 0.4
+      }
+     ]
+    ],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.2298,
+     0.985
+    ],
+    [
+     null,
+     0.5075,
+     0.2643,
+     0.985
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"No fim\""
+  },
+  {
+   "q": [
+    22,
+    "A regra",
+    -0.12
+   ],
+   "peca": {
+    "doc": "napoleao",
+    "w": 2000,
+    "c": 22,
+    "lapis": []
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "napoleao",
+     "x": 960,
+     "y": 538,
+     "w": 500,
+     "giro": -0.8,
+     "cor": 1
+    }
+   ],
+   "dur": 0.8,
+   "trans": "preto",
+   "pq": "fala em \"A regra\""
+  },
+  {
+   "q": [
+    23,
+    0
+   ],
+   "capitulo": 23,
+   "pq": ""
+  },
+  {
+   "q": [
+    24,
+    0
+   ],
+   "peca": {
+    "doc": "papeis",
+    "w": 2600,
+    "c": 24,
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.10999,
+        0.26581,
+        0.81668,
+        0.31911
+       ]
+      ],
+      "Papéis Avulsos",
+      "Avulsos",
+      {
+       "c": 24,
+       "mais": 0.4
+      }
+     ]
+    ],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.2697,
+     0.985
+    ],
+    [
+     null,
+     0.477,
+     0.3019,
+     0.954
+    ]
+   ],
+   "pq": "fala em \"Em 1882\""
+  },
+  {
+   "q": [
+    24,
+    "Ali está",
+    -0.12
+   ],
+   "peca": {
+    "doc": "pa_inicio",
+    "w": 2600,
+    "c": 24,
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.7508,
+        0.5187,
+        0.8942,
+        0.5402
+       ],
+       [
+        0.1029,
+        0.5496,
+        0.465,
+        0.5785
+       ]
+      ],
+      "doutor",
+      "médico",
+      {
+       "c": 24,
+       "mais": 0.4
+      }
+     ],
+     [
+      "marca",
+      [
+       [
+        0.5058,
+        0.4734,
+        0.7033,
+        0.5099
+       ]
+      ],
+      "vila",
+      "Itaguaí",
+      {
+       "c": 24,
+       "mais": 0.4
+      }
+     ]
+    ],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4977,
+     0.985
+    ],
+    [
+     null,
+     0.4985,
+     0.5381,
+     0.985
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"Ali está\""
+  },
+  {
+   "q": [
+    25,
+    0
+   ],
+   "peca": {
+    "doc": "hospicio_1856",
+    "w": 2242,
+    "c": 25,
+    "lapis": []
+   },
+   "cam": [
+    [
+     null,
+     0.5634,
+     0.6358,
+     0.8732
+    ],
+    [
+     null,
+     0.5075,
+     0.5892,
+     0.985
+    ]
+   ],
+   "placas": [
+    {
+     "faixa": "A CASA VERDE",
+     "tx": "O hospício do doutor Bacamarte, nome tirado da cor das janelas",
+     "esq": 90,
+     "base": 872,
+     "alt": 66,
+     "tam": 29,
+     "larg": 820,
+     "lado": 1,
+     "q": [
+      25,
+      "a Casa",
+      0.1
+     ]
+    }
+   ],
+   "pq": "fala em \"Ele abre\""
+  },
+  {
+   "q": [
+    25,
+    "Tanta",
+    -0.12
+   ],
+   "peca": {
+    "doc": "itaguai_graham",
+    "w": 2448,
+    "c": 25,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.4948,
+     0.6048,
+     0.8
+    ],
+    [
+     null,
+     0.4428,
+     0.6048,
+     0.8
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "preto",
+   "pq": "fala em \"Tanta gente\""
+  },
+  {
+   "q": [
+    25,
+    "no que",
+    -0.12
+   ],
+   "peca": {
+    "doc": "barbeiros",
+    "w": 2000,
+    "c": 25,
+    "lapis": []
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "barbeiros",
+     "x": 960,
+     "y": 538,
+     "w": 893,
+     "giro": -0.8,
+     "cor": 1
+    }
+   ],
+   "pq": "fala em \"no que\""
+  },
+  {
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "ITAGUAÍ",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ],
+     [
+      "gente",
+      340.0,
+      205,
+      62.0,
+      21,
+      0,
+      80,
+      "pessoa",
+      52,
+      {
+       "c": 25,
+       "q": "quatro",
+       "dur": 0.8,
+       "cor": "ouro"
+      }
+     ],
+     [
+      "gente",
+      340.0,
+      205,
+      62.0,
+      21,
+      80,
+      100,
+      "pessoa",
+      52,
+      {
+       "c": 25,
+       "q": "população",
+       "dur": 1.3,
+       "cor": "creme"
+      }
+     ]
+    ],
+    "tam": [
+     1920,
+     1080
+    ],
+    "c": 25,
+    "semente": 45,
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "QUATRO EM CADA CINCO",
+     "tx": "moradores dentro da Casa Verde",
+     "x": 960,
+     "topo": 558,
+     "alt": 80,
+     "tam": 31,
+     "larg": 1240,
+     "q": [
+      25,
+      "quatro",
+      0.3
+     ]
+    }
+   ],
+   "q": [
+    25,
+    "Até que",
+    -0.3
+   ],
+   "pq": "esquema"
+  },
+  {
+   "q": [
+    26,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "linha",
+      628.0,
+      452,
+      1292.0,
+      452,
+      {
+       "q": 4.56,
+       "cor": "ouro",
+       "esp": 9,
+       "dur": 0.6,
+       "c": 26
+      }
+     ],
+     [
+      "txt",
+      130,
+      104,
+      "A VIRADA DO DOUTOR",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "tam": [
+     1920,
+     1080
+    ],
+    "c": 26,
+    "semente": 46,
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "ANTES",
+     "tx": "interna quem parece desequilibrado",
+     "x": 628,
+     "topo": 400,
+     "alt": 112,
+     "tam": 40,
+     "larg": 600,
+     "q": [
+      26,
+      0.55
+     ]
+    },
+    {
+     "faixa": "DEPOIS",
+     "tx": "interna quem tem o perfeito equilíbrio",
+     "x": 1292,
+     "topo": 400,
+     "alt": 112,
+     "tam": 40,
+     "larg": 600,
+     "q": [
+      26,
+      4.81
+     ]
+    }
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "painel"
+  },
+  {
+   "q": [
+    26,
+    "No fim",
+    -0.12
+   ],
+   "peca": {
+    "doc": "hospicio_a",
+    "w": 2270,
+    "c": 26,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.4925,
+     0.6542,
+     0.985
+    ],
+    [
+     null,
+     0.4312,
+     0.6578,
+     0.8624
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"No fim\""
+  },
+  {
+   "q": [
+    26,
+    "e se",
+    -0.12
+   ],
+   "peca": {
+    "doc": "hospicio_b",
+    "w": 2448,
+    "c": 26,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.4,
+     0.7278,
+     0.8
+    ],
+    [
+     null,
+     0.58,
+     0.7278,
+     0.8
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "machado_1896",
+     "recorte": [
+      0.0644,
+      0.0239,
+      0.8966,
+      0.7515
+     ],
+     "x": 960,
+     "y": 520,
+     "w": 499,
+     "giro": -1.0,
+     "q": [
+      26,
+      "Quem é"
+     ]
+    }
+   ],
+   "pq": "fala em \"e se\""
+  },
+  {
+   "q": [
+    27,
+    0
+   ],
+   "capitulo": 27,
+   "pq": ""
+  },
+  {
+   "q": [
+    28,
+    0
+   ],
+   "peca": {
+    "doc": "dc_titulo",
+    "w": 2600,
+    "c": 28,
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.0372,
+        0.059,
+        0.8928,
+        0.131
+       ]
+      ],
+      "Dom Casmurro",
+      "Dom Casmurro",
+      {
+       "c": 28,
+       "mais": 0.4
+      }
+     ]
+    ],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.1248,
+     0.985
+    ],
+    [
+     null,
+     0.4925,
+     0.1248,
+     0.985
+    ]
+   ],
+   "pq": "fala em \"Em 1899\""
+  },
+  {
+   "q": [
+    28,
+    "O narrador",
+    -0.12
+   ],
+   "peca": {
+    "doc": "dc_apelido",
+    "w": 2600,
+    "c": 28,
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.3554,
+        0.6187,
+        0.9363,
+        0.6449
+       ]
+      ],
+      "homem",
+      "consigo",
+      {
+       "c": 28,
+       "mais": 0.4
+      }
+     ],
+     [
+      "marca",
+      [
+       [
+        0.0846,
+        0.6592,
+        0.465,
+        0.678
+       ]
+      ],
+      "dom por",
+      "ironia",
+      {
+       "c": 28,
+       "mais": 0.4
+      }
+     ]
+    ],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.62,
+     0.985
+    ],
+    [
+     null,
+     0.5075,
+     0.6605,
+     0.985
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"O narrador\""
+  },
+  {
+   "q": [
+    28,
+    "Ele escreve",
+    -0.12
+   ],
+   "peca": {
+    "doc": "dc_pontas",
+    "w": 2600,
+    "c": 28,
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.5396,
+        0.4275,
+        0.9387,
+        0.4568
+       ],
+       [
+        0.0846,
+        0.4727,
+        0.8267,
+        0.4989
+       ]
+      ],
+      "atar",
+      "adolescência",
+      {
+       "c": 28,
+       "mais": 0.4
+      }
+     ]
+    ],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4279,
+     0.985
+    ],
+    [
+     null,
+     0.5075,
+     0.4783,
+     0.985
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"Ele escreve\""
+  },
+  {
+   "q": [
+    29,
+    0
+   ],
+   "peca": {
+    "doc": "moca_livro",
+    "w": 2448,
+    "c": 29,
+    "lapis": []
+   },
+   "cam": [
+    [
+     null,
+     0.4,
+     0.321,
+     0.8
+    ],
+    [
+     null,
+     0.452,
+     0.321,
+     0.8
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "preto",
+   "pq": "fala em \"A adolescência\""
+  },
+  {
+   "q": [
+    29,
+    "Capitu",
+    -0.12
+   ],
+   "peca": {
+    "doc": "dc_cigana",
+    "w": 2600,
+    "c": 29,
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.3271,
+        0.355,
+        0.9771,
+        0.3797
+       ],
+       [
+        0.1058,
+        0.392,
+        0.2462,
+        0.4259
+       ]
+      ],
+      "olhos de cigana",
+      "dissimulada",
+      {
+       "c": 29,
+       "mais": 0.4
+      }
+     ]
+    ],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.3546,
+     0.985
+    ],
+    [
+     null,
+     0.5075,
+     0.4058,
+     0.985
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"a vizinha\""
+  },
+  {
+   "q": [
+    29,
+    "Para Bento",
+    -0.12
+   ],
+   "peca": {
+    "doc": "dc_ressaca",
+    "w": 2600,
+    "c": 29,
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.5842,
+        0.3431,
+        0.8967,
+        0.3782
+       ]
+      ],
+      "olhos de ressaca",
+      "ressaca",
+      {
+       "c": 29,
+       "mais": 0.4
+      }
+     ]
+    ],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.3235,
+     0.985
+    ],
+    [
+     null,
+     0.69,
+     0.3707,
+     0.62
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"Para Bento\""
+  },
+  {
+   "q": [
+    29,
+    "com uma",
+    -0.12
+   ],
+   "peca": {
+    "doc": "ressaca_1",
+    "w": 2134,
+    "c": 29,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5415,
+     0.4702,
+     0.9169
+    ],
+    [
+     null,
+     0.5075,
+     0.4754,
+     0.985
+    ]
+   ],
+   "placas": [
+    {
+     "faixa": "JOSÉ DIAS",
+     "mi": "sobre Capitu",
+     "x": 480,
+     "y": 760,
+     "alt": 64,
+     "tam": 28
+    }
+   ],
+   "pq": "fala em \"com uma\""
+  },
+  {
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "SÓ UMA VERSÃO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ],
+     [
+      "gente",
+      340,
+      422,
+      0,
+      1,
+      0,
+      1,
+      "pessoa",
+      330,
+      {
+       "c": 30,
+       "cor": "apagado",
+       "dur": 0.1
+      }
+     ],
+     [
+      "gente",
+      960,
+      422,
+      0,
+      1,
+      0,
+      1,
+      "pessoa",
+      330,
+      {
+       "c": 30,
+       "cor": "apagado",
+       "dur": 0.1
+      }
+     ],
+     [
+      "gente",
+      1580,
+      422,
+      0,
+      1,
+      0,
+      1,
+      "pessoa",
+      330,
+      {
+       "c": 30,
+       "cor": "apagado",
+       "dur": 0.1,
+       "q": "Escobar A"
+      }
+     ],
+     [
+      "seta",
+      551.0,
+      422,
+      749.0,
+      422,
+      {
+       "c": 30,
+       "cor": "ouro",
+       "esp": 13,
+       "dur": 0.6,
+       "q": "se casam",
+       "ponta": 38,
+       "curva": 0
+      }
+     ],
+     [
+      "txt",
+      650.0,
+      356,
+      "CASAM-SE",
+      27,
+      {
+       "c": 30,
+       "cor": "creme",
+       "esp": 13,
+       "dur": 0.6,
+       "q": "se casam",
+       "f": "titulo"
+      }
+     ],
+     [
+      "seta",
+      1171.0,
+      422,
+      1369.0,
+      422,
+      {
+       "c": 30,
+       "cor": "ouro",
+       "esp": 13,
+       "dur": 0.6,
+       "q": "desconfiar",
+       "ponta": 38,
+       "curva": 0
+      }
+     ],
+     [
+      "txt",
+      1270.0,
+      356,
+      "A SUSPEITA",
+      27,
+      {
+       "c": 30,
+       "cor": "creme",
+       "esp": 13,
+       "dur": 0.6,
+       "q": "desconfiar",
+       "f": "titulo"
+      }
+     ]
+    ],
+    "tam": [
+     1920,
+     1080
+    ],
+    "c": 30,
+    "semente": 50,
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "BENTO",
+     "tx": "o narrador",
+     "x": 340,
+     "topo": 649,
+     "alt": 60,
+     "tam": 28,
+     "larg": 580
+    },
+    {
+     "faixa": "CAPITU",
+     "tx": "casada com Bento",
+     "x": 960,
+     "topo": 649,
+     "alt": 60,
+     "tam": 28,
+     "larg": 580
+    },
+    {
+     "faixa": "ESCOBAR",
+     "tx": "amigo de Bento",
+     "x": 1580,
+     "topo": 649,
+     "alt": 60,
+     "tam": 28,
+     "larg": 580,
+     "q": [
+      30,
+      "Escobar A",
+      0.25
+     ]
+    }
+   ],
+   "q": [
+    30,
+    0
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "esquema"
+  },
+  {
+   "q": [
+    30,
+    "Numa noite",
+    -0.12
+   ],
+   "peca": {
+    "doc": "otelo_1",
+    "w": 2448,
+    "c": 30,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.584,
+     0.5351,
+     0.8
+    ],
+    [
+     null,
+     0.4944,
+     0.5351,
+     0.8
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"ele assiste\""
+  },
+  {
+   "q": [
+    30,
+    "que mata",
+    -0.12
+   ],
+   "peca": {
+    "doc": "otelo_2",
+    "w": 2448,
+    "c": 30,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.4,
+     0.6653,
+     0.8
+    ],
+    [
+     null,
+     0.444,
+     0.6653,
+     0.8
+    ]
+   ],
+   "pq": "fala em \"que mata\""
+  },
+  {
+   "q": [
+    30,
+    "E conclui",
+    -0.12
+   ],
+   "peca": {
+    "doc": "dc_otelo",
+    "w": 2600,
+    "c": 30,
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.3367,
+        0.3472,
+        0.9137,
+        0.3756
+       ]
+      ],
+      "não eu",
+      "morrer",
+      {
+       "c": 30,
+       "mais": 0.4
+      }
+     ]
+    ],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.3224,
+     0.985
+    ],
+    [
+     null,
+     0.6105,
+     0.3746,
+     0.779
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"E conclui\""
+  },
+  {
+   "q": [
+    30,
+    "O leitor",
+    -0.12
+   ],
+   "peca": {
+    "doc": "leitura",
+    "w": 2448,
+    "c": 30,
+    "lapis": []
+   },
+   "cam": [
+    [
+     null,
+     0.529,
+     0.4327,
+     0.8
+    ],
+    [
+     null,
+     0.4,
+     0.4327,
+     0.8
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"O leitor\""
+  },
+  {
+   "q": [
+    31,
+    0
+   ],
+   "peca": {
+    "doc": "otelo_3",
+    "w": 3264,
+    "c": 31,
+    "lapis": []
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "otelo_3",
+     "x": 960,
+     "y": 538,
+     "w": 512,
+     "giro": -0.8,
+     "cor": 1
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "HELEN CALDWELL",
+     "tx": "autora de O Otelo brasileiro de Machado de Assis",
+     "esq": 90,
+     "base": 872,
+     "alt": 66,
+     "tam": 29,
+     "larg": 820,
+     "q": [
+      31,
+      "Helen"
+     ]
+    }
+   ],
+   "dur": 0.8,
+   "trans": "preto",
+   "pq": "fala em \"Em 1960\""
+  },
+  {
+   "q": [
+    31,
+    "o primeiro",
+    -0.12
+   ],
+   "peca": {
+    "doc": "dc_titulo",
+    "w": 2600,
+    "c": 31,
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.0372,
+        0.059,
+        0.8928,
+        0.131
+       ]
+      ],
+      "Dom Casmurro",
+      "Dom Casmurro",
+      {
+       "c": 31,
+       "mais": 0.4
+      }
+     ]
+    ],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.1248,
+     0.985
+    ],
+    [
+     null,
+     0.4925,
+     0.1248,
+     0.985
+    ]
+   ],
+   "pq": "fala em \"o primeiro\""
+  },
+  {
+   "q": [
+    31,
+    "Ela mostrou",
+    -0.12
+   ],
+   "peca": {
+    "doc": "dc_apelido",
+    "w": 2600,
+    "c": 31,
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.12077,
+        0.55149,
+        0.58784,
+        0.57815
+       ]
+      ],
+      "não é confiável",
+      "Bento",
+      {
+       "c": 31,
+       "mais": 0.4
+      }
+     ]
+    ],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5365,
+     0.985
+    ],
+    [
+     null,
+     0.3543,
+     0.5726,
+     0.6305
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"Ela mostrou\""
+  },
+  {
+   "q": [
+    31,
+    "Desde",
+    -0.12
+   ],
+   "peca": {
+    "doc": "machado_1904",
+    "w": 3264,
+    "c": 31,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "machado_1904",
+     "x": 960,
+     "y": 538,
+     "w": 541,
+     "giro": -0.8
+    }
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"a dúvida\""
+  },
+  {
+   "q": [
+    31,
+    "o maior",
+    -0.12
+   ],
+   "peca": {
+    "doc": "real_gabinete",
+    "w": 2172,
+    "c": 31,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5075,
+     0.3693,
+     0.985
+    ],
+    [
+     null,
+     0.5247,
+     0.3703,
+     0.9012
+    ]
+   ],
+   "pq": "fala em \"o maior\""
+  },
+  {
+   "q": [
+    32,
+    0
+   ],
+   "capitulo": 32,
+   "pq": ""
+  },
+  {
+   "q": [
+    33,
+    0
+   ],
+   "peca": {
+    "doc": "varias",
+    "w": 2000,
+    "c": 33,
+    "lapis": [],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.4925,
+     0.4628,
+     0.985
+    ],
+    [
+     null,
+     0.4925,
+     0.401,
+     0.985
+    ]
+   ],
+   "pq": "fala em \"Ele seguiu\""
+  },
+  {
+   "q": [
+    33,
+    "A Cartomante",
+    -0.12
+   ],
+   "peca": {
+    "doc": "cartomante",
+    "w": 2448,
+    "c": 33,
+    "lapis": []
+   },
+   "cam": [
+    [
+     null,
+     0.5004,
+     0.4204,
+     0.8
+    ],
+    [
+     null,
+     0.5804,
+     0.4204,
+     0.8
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"A Cartomante\""
+  },
+  {
+   "q": [
+    33,
+    "há mais",
+    -0.12
+   ],
+   "peca": {
+    "doc": "hamlet",
+    "w": 3264,
+    "c": 33,
+    "lapis": []
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "hamlet",
+     "x": 960,
+     "y": 538,
+     "w": 533,
+     "giro": -0.8,
+     "cor": 1
+    }
+   ],
+   "dur": 0.8,
+   "trans": "preto",
+   "pq": "fala em \"há mais\""
+  },
+  {
+   "peca": {
+    "quadro": [
+     [
+      "gente",
+      340,
+      422,
+      0,
+      1,
+      0,
+      1,
+      "pessoa",
+      330,
+      {
+       "c": 33,
+       "cor": "apagado",
+       "dur": 0.1,
+       "q": "Vilela"
+      }
+     ],
+     [
+      "gente",
+      960,
+      422,
+      0,
+      1,
+      0,
+      1,
+      "pessoa",
+      330,
+      {
+       "c": 33,
+       "cor": "apagado",
+       "dur": 0.1,
+       "q": "Rita casada"
+      }
+     ],
+     [
+      "gente",
+      1580,
+      422,
+      0,
+      1,
+      0,
+      1,
+      "pessoa",
+      330,
+      {
+       "c": 33,
+       "cor": "apagado",
+       "dur": 0.1,
+       "q": "Camilo"
+      }
+     ],
+     [
+      "seta",
+      749.0,
+      422,
+      551.0,
+      422,
+      {
+       "c": 33,
+       "cor": "ouro",
+       "esp": 13,
+       "dur": 0.6,
+       "q": "casada",
+       "ponta": 38,
+       "curva": 0
+      }
+     ],
+     [
+      "txt",
+      650.0,
+      356,
+      "CASADA COM",
+      27,
+      {
+       "c": 33,
+       "cor": "creme",
+       "esp": 13,
+       "dur": 0.6,
+       "q": "casada",
+       "f": "titulo"
+      }
+     ]
+    ],
+    "tam": [
+     1920,
+     1080
+    ],
+    "c": 33,
+    "semente": 53,
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "VILELA",
+     "tx": "o marido",
+     "x": 340,
+     "topo": 649,
+     "alt": 60,
+     "tam": 28,
+     "larg": 580,
+     "q": [
+      33,
+      "Vilela",
+      0.25
+     ]
+    },
+    {
+     "faixa": "RITA",
+     "tx": "",
+     "x": 960,
+     "topo": 649,
+     "alt": 60,
+     "tam": 28,
+     "larg": 580,
+     "q": [
+      33,
+      "Rita casada",
+      0.25
+     ]
+    },
+    {
+     "faixa": "CAMILO",
+     "tx": "amigo de infância de Vilela",
+     "x": 1580,
+     "topo": 649,
+     "alt": 60,
+     "tam": 28,
+     "larg": 580,
+     "q": [
+      33,
+      "Camilo",
+      0.25
+     ]
+    }
+   ],
+   "q": [
+    33,
+    "É a",
+    -0.3
+   ],
+   "pq": "esquema"
+  },
+  {
+   "q": [
+    34,
+    0
+   ],
+   "peca": {
+    "doc": "missa",
+    "w": 2000,
+    "c": 34,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5056,
+     0.5242,
+     0.985
+    ],
+    [
+     null,
+     0.5056,
+     0.5242,
+     0.985
+    ]
+   ],
+   "sobre": [
+    {
+     "data": "20/5/1888",
+     "x": 1590,
+     "y": 470,
+     "q": [
+      34,
+      "20 de"
+     ]
+    }
+   ],
+   "pq": "fala em \"Em 20\""
+  },
+  {
+   "q": [
+    34,
+    "depois da",
+    -0.12
+   ],
+   "peca": {
+    "doc": "lei_aurea",
+    "w": 2000,
+    "c": 34,
+    "lapis": [],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.4925,
+     0.4024,
+     0.985
+    ],
+    [
+     null,
+     0.4925,
+     0.3573,
+     0.985
+    ]
+   ],
+   "pq": "fala em \"depois da\""
+  },
+  {
+   "q": [
+    34,
+    "no cortejo",
+    -0.12
+   ],
+   "peca": {
+    "doc": "povo_paco",
+    "w": 2140,
+    "c": 34,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5213,
+     0.6329,
+     0.9148
+    ],
+    [
+     null,
+     0.5075,
+     0.6405,
+     0.985
+    ]
+   ],
+   "pq": "fala em \"no cortejo\""
+  },
+  {
+   "q": [
+    34,
+    "Anos depois",
+    -0.12
+   ],
+   "peca": {
+    "doc": "rc_escravidao",
+    "w": 2600,
+    "c": 34,
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.2589,
+        0.2349,
+        0.7611,
+        0.2771
+       ]
+      ],
+      "Pai",
+      "Pai",
+      {
+       "c": 34,
+       "mais": 0.4
+      }
+     ],
+     [
+      "marca",
+      [
+       [
+        0.0908,
+        0.424,
+        0.9492,
+        0.4484
+       ]
+      ],
+      "a escravidão",
+      "aparelhos",
+      {
+       "c": 34,
+       "mais": 0.4
+      }
+     ]
+    ],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.3373,
+     0.985
+    ],
+    [
+     null,
+     0.5075,
+     0.3473,
+     0.985
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"Anos depois\""
+  },
+  {
+   "q": [
+    35,
+    0
+   ],
+   "peca": {
+    "doc": "capitao_mato",
+    "w": 2000,
+    "c": 35,
+    "lapis": []
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "capitao_mato",
+     "x": 960,
+     "y": 538,
+     "w": 499,
+     "giro": -0.8,
+     "cor": 1
+    }
+   ],
+   "dur": 0.8,
+   "trans": "preto",
+   "pq": "fala em \"O personagem\""
+  },
+  {
+   "q": [
+    35,
+    "Sem dinheiro",
+    -0.12
+   ],
+   "peca": {
+    "doc": "roda",
+    "w": 2176,
+    "c": 35,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5075,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.5501,
+     0.5,
+     0.8998
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"Sem dinheiro\""
+  },
+  {
+   "q": [
+    35,
+    "Para ficar",
+    -0.12
+   ],
+   "peca": {
+    "doc": "rc_gravida",
+    "w": 2600,
+    "c": 35,
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.1046,
+        0.2465,
+        0.3196,
+        0.2758
+       ]
+      ],
+      "Arminda",
+      "Arminda",
+      {
+       "c": 35,
+       "mais": 0.4
+      }
+     ],
+     [
+      "marca",
+      [
+       [
+        0.1046,
+        0.6839,
+        0.6658,
+        0.7061
+       ]
+      ],
+      "estou grávida",
+      "senhor",
+      {
+       "c": 35,
+       "mais": 0.4
+      }
+     ]
+    ],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.2294,
+     0.985
+    ],
+    [
+     [
+      35,
+      16.39
+     ],
+     0.3788,
+     0.2716,
+     0.7576
+    ],
+    [
+     [
+      35,
+      "estou",
+      -0.3
+     ],
+     0.3852,
+     0.688,
+     0.7576
+    ],
+    [
+     null,
+     0.3852,
+     0.7055,
+     0.7576
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"captura uma\""
+  },
+  {
+   "q": [
+    35,
+    "Ela perde",
+    -0.12
+   ],
+   "peca": {
+    "doc": "cafe_1885",
+    "w": 2448,
+    "c": 35,
+    "lapis": []
+   },
+   "cam": [
+    [
+     null,
+     0.4948,
+     0.6922,
+     0.8
+    ],
+    [
+     null,
+     0.6,
+     0.6922,
+     0.8
+    ]
+   ],
+   "pq": "fala em \"Ela perde\""
+  },
+  {
+   "q": [
+    35,
+    "O conto",
+    -0.12
+   ],
+   "peca": {
+    "doc": "rc_vingam",
+    "w": 2600,
+    "c": 35,
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.1571,
+        0.5819,
+        0.7229,
+        0.6066
+       ]
+      ],
+      "nem todas",
+      "vingam",
+      {
+       "c": 35,
+       "mais": 0.4
+      }
+     ]
+    ],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5584,
+     0.985
+    ],
+    [
+     null,
+     0.44,
+     0.6062,
+     0.7638
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"O conto\""
+  },
+  {
+   "q": [
+    36,
+    0
+   ],
+   "capitulo": 36,
+   "pq": ""
+  },
+  {
+   "q": [
+    37,
+    0
+   ],
+   "peca": {
+    "doc": "silogeu",
+    "w": 2318,
+    "c": 37,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.4806,
+     0.5795,
+     0.8446
+    ],
+    [
+     null,
+     0.4925,
+     0.5893,
+     0.985
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "machado_1896",
+     "recorte": [
+      0.0644,
+      0.0239,
+      0.8966,
+      0.7515
+     ],
+     "x": 960,
+     "y": 520,
+     "w": 499,
+     "giro": -1.0
+    }
+   ],
+   "pq": "fala em \"Machado foi\""
+  },
+  {
+   "q": [
+    37,
+    "Ele fundou",
+    -0.12
+   ],
+   "peca": {
+    "doc": "alencar_monumento",
+    "w": 3264,
+    "c": 37,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "alencar_monumento",
+     "x": 960,
+     "y": 538,
+     "w": 445,
+     "giro": -0.8,
+     "cor": 1
+    }
+   ],
+   "dur": 0.8,
+   "trans": "preto",
+   "pq": "fala em \"Ele fundou\""
+  },
+  {
+   "q": [
+    37,
+    "José de",
+    -0.12
+   ],
+   "peca": {
+    "doc": "alencar_monumento",
+    "w": 3264,
+    "c": 37,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "alencar",
+     "recorte": [
+      0.0,
+      0.0,
+      1.0,
+      0.9749
+     ],
+     "x": 620,
+     "y": 520,
+     "w": 499,
+     "giro": -1.0
+    },
+    {
+     "foto": "guarany_1857",
+     "recorte": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "x": 1300,
+     "y": 520,
+     "w": 387,
+     "giro": 1.1,
+     "q": [
+      37,
+      "O Guarani"
+     ]
+    }
+   ],
+   "pq": "fala em \"Ele fundou\""
+  },
+  {
+   "q": [
+    37,
+    "E presidiu",
+    -0.12
+   ],
+   "peca": {
+    "doc": "panelinha",
+    "w": 2448,
+    "c": 37,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.4311,
+     0.3748,
+     0.8
+    ],
+    [
+     null,
+     0.5019,
+     0.3748,
+     0.8
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"E presidiu\""
+  },
+  {
+   "q": [
+    38,
+    0
+   ],
+   "peca": {
+    "doc": "cosme_velho",
+    "w": 3264,
+    "c": 38,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "carolina_retrato",
+     "recorte": [
+      0.0,
+      0.1367,
+      1.0,
+      0.9656
+     ],
+     "x": 960,
+     "y": 520,
+     "w": 499,
+     "giro": -1.0
+    }
+   ],
+   "pq": "fala em \"Em 1904\""
+  },
+  {
+   "q": [
+    38,
+    "Carolina",
+    -0.12
+   ],
+   "peca": {
+    "doc": "rc_carolina",
+    "w": 2000,
+    "c": 38,
+    "lapis": [],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5075,
+     0.5938,
+     0.985
+    ],
+    [
+     null,
+     0.5075,
+     0.6594,
+     0.985
+    ]
+   ],
+   "pq": "fala em \"Carolina morreu\""
+  },
+  {
+   "q": [
+    38,
+    "Memorial",
+    -0.12
+   ],
+   "peca": {
+    "doc": "memorial",
+    "w": 2000,
+    "c": 38,
+    "lapis": [],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.4925,
+     0.363,
+     0.985
+    ],
+    [
+     null,
+     0.4908,
+     0.3592,
+     0.9261
+    ]
+   ],
+   "pq": "fala em \"Memorial de\""
+  },
+  {
+   "q": [
+    39,
+    0
+   ],
+   "peca": {
+    "doc": "casa_foto",
+    "w": 3264,
+    "c": 39,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "casa_foto",
+     "x": 1160,
+     "y": 538,
+     "w": 585,
+     "giro": -0.8
+    }
+   ],
+   "sobre": [
+    {
+     "data": "29/9/1908",
+     "x": 330,
+     "y": 470,
+     "q": [
+      39,
+      "29 de"
+     ]
+    }
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"Machado morreu\""
+  },
+  {
+   "q": [
+    39,
+    "Como ele",
+    -0.12
+   ],
+   "peca": {
+    "doc": "enterro2",
+    "w": 2280,
+    "c": 39,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.4293,
+     0.4712,
+     0.8585
+    ],
+    [
+     null,
+     0.4556,
+     0.5075,
+     0.9111
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"Como ele\""
+  },
+  {
+   "q": [
+    39,
+    "na mesma",
+    -0.12
+   ],
+   "peca": {
+    "doc": "sao_joao_batista",
+    "w": 2448,
+    "c": 39,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.4717,
+     0.5,
+     0.8
+    ],
+    [
+     null,
+     0.4145,
+     0.5,
+     0.8
+    ]
+   ],
+   "pq": "fala em \"na mesma\""
+  },
+  {
+   "q": [
+    40,
+    0
+   ],
+   "capitulo": 40,
+   "pq": ""
+  },
+  {
+   "q": [
+    41,
+    0
+   ],
+   "peca": {
+    "doc": "certidao_obito",
+    "w": 2318,
+    "c": 41,
+    "lapis": [
+     [
+      "volta",
+      0.2381818,
+      0.53348,
+      0.1527,
+      0.020476,
+      "branca",
+      {
+       "mais": -0.12,
+       "dur": 0.8,
+       "esp": 20,
+       "cor": "ambar"
+      }
+     ]
+    ],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     [
+      41,
+      "a nona",
+      0.2
+     ],
+     0.36,
+     0.5,
+     0.7
+    ],
+    [
+     null,
+     0.33,
+     0.52,
+     0.6
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "machado_nabuco",
+     "recorte": [
+      0.1616,
+      0.0,
+      0.9681,
+      0.7945
+     ],
+     "x": 960,
+     "y": 520,
+     "w": 499,
+     "giro": -1.0,
+     "q": [
+      41,
+      "Joaquim"
+     ]
+    }
+   ],
+   "pq": "fala em \"Na certidão\""
+  },
+  {
+   "q": [
+    42,
+    0
+   ],
+   "peca": {
+    "doc": "ticotico",
+    "w": 2000,
+    "c": 42,
+    "lapis": []
+   },
+   "cam": [
+    [
+     null,
+     0.5075,
+     0.3128,
+     0.985
+    ],
+    [
+     null,
+     0.5075,
+     0.391,
+     0.985
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"Em 1939\""
+  },
+  {
+   "q": [
+    42,
+    "desenhou",
+    -0.12
+   ],
+   "peca": {
+    "doc": "machado_1904",
+    "w": 3264,
+    "c": 42,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "machado_1904",
+     "x": 960,
+     "y": 538,
+     "w": 541,
+     "giro": -0.8
+    }
+   ],
+   "pq": "fala em \"desenhou um\""
+  },
+  {
+   "peca": {
+    "quadro": [],
+    "tam": [
+     1920,
+     1080
+    ],
+    "c": 43,
+    "semente": 63,
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [
+    {
+     "foto": "jovem",
+     "recorte": [
+      0.2869,
+      0.1361,
+      0.615,
+      0.6426
+     ],
+     "x": 258,
+     "y": 495,
+     "w": 315,
+     "giro": -0.8,
+     "apaga": false,
+     "q": [
+      43,
+      0.3
+     ]
+    },
+    {
+     "foto": "machado_1874",
+     "recorte": [
+      0.0378,
+      0.0,
+      0.9234,
+      0.8316
+     ],
+     "x": 609,
+     "y": 495,
+     "w": 315,
+     "giro": 0.6,
+     "apaga": false,
+     "q": [
+      43,
+      0.85
+     ]
+    },
+    {
+     "foto": "machado_1890",
+     "recorte": [
+      0.2403,
+      0.1646,
+      0.7583,
+      0.6642
+     ],
+     "x": 960,
+     "y": 495,
+     "w": 315,
+     "giro": -0.5,
+     "apaga": false,
+     "q": [
+      43,
+      1.4
+     ]
+    },
+    {
+     "foto": "machado_1896",
+     "recorte": [
+      0.1218,
+      0.066,
+      0.8393,
+      0.702
+     ],
+     "x": 1311,
+     "y": 495,
+     "w": 315,
+     "giro": 0.9,
+     "apaga": false,
+     "q": [
+      43,
+      1.95
+     ]
+    },
+    {
+     "foto": "machado_1904",
+     "recorte": [
+      0.0,
+      0.0,
+      0.9482,
+      1
+     ],
+     "x": 1662,
+     "y": 495,
+     "w": 315,
+     "giro": -0.7,
+     "apaga": false,
+     "q": [
+      43,
+      2.5
+     ]
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "1864",
+     "x": 258,
+     "topo": 686,
+     "alt": 56,
+     "tam": 26,
+     "larg": 315,
+     "q": [
+      43,
+      0.5
+     ]
+    },
+    {
+     "faixa": "1874",
+     "x": 609,
+     "topo": 686,
+     "alt": 56,
+     "tam": 26,
+     "larg": 315,
+     "q": [
+      43,
+      1.05
+     ]
+    },
+    {
+     "faixa": "1890",
+     "x": 960,
+     "topo": 686,
+     "alt": 56,
+     "tam": 26,
+     "larg": 315,
+     "q": [
+      43,
+      1.6
+     ]
+    },
+    {
+     "faixa": "1896",
+     "x": 1311,
+     "topo": 686,
+     "alt": 56,
+     "tam": 26,
+     "larg": 315,
+     "q": [
+      43,
+      2.15
+     ]
+    },
+    {
+     "faixa": "1904",
+     "x": 1662,
+     "topo": 686,
+     "alt": 56,
+     "tam": 26,
+     "larg": 315,
+     "q": [
+      43,
+      2.7
+     ]
+    }
+   ],
+   "q": [
+    43,
+    0
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "na fila"
+  },
+  {
+   "q": [
+    43,
+    "a reivindicação",
+    -0.12
+   ],
+   "peca": {
+    "doc": "livramento",
+    "w": 3264,
+    "c": 43,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "machado_1890",
+     "recorte": [
+      0.1989,
+      0.1315,
+      0.7997,
+      0.703
+     ],
+     "x": 960,
+     "y": 520,
+     "w": 499,
+     "giro": -1.0
+    }
+   ],
+   "pq": "fala em \"O neto\""
+  },
+  {
+   "q": [
+    43,
+    "o escritor",
+    -0.12
+   ],
+   "peca": {
+    "doc": "cedula",
+    "w": 2448,
+    "c": 43,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.6,
+     0.4873,
+     0.8
+    ],
+    [
+     null,
+     0.5316,
+     0.4873,
+     0.8
+    ]
+   ],
+   "pq": "fala em \"o escritor\""
+  },
+  {
+   "q": [
+    43,
+    "E a#2",
+    -0.12
+   ],
+   "peca": {
+    "doc": "dc_titulo",
+    "w": 2600,
+    "c": 43,
+    "lapis": [
+     [
+      "marca",
+      [
+       [
+        0.0372,
+        0.059,
+        0.8928,
+        0.131
+       ]
+      ],
+      "Dom Casmurro",
+      "Dom Casmurro",
+      {
+       "c": 43,
+       "mais": 0.4
+      }
+     ]
+    ],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.1248,
+     0.985
+    ],
+    [
+     null,
+     0.4925,
+     0.1248,
+     0.985
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "preto",
+   "pq": "fala em \"E a\""
+  },
+  {
+   "q": [
+    43,
+    "Quem decide",
+    -0.12
+   ],
+   "peca": {
+    "doc": "leitura",
+    "w": 2448,
+    "c": 43,
+    "lapis": []
+   },
+   "cam": [
+    [
+     null,
+     0.4,
+     0.4327,
+     0.8
+    ],
+    [
+     null,
+     0.4498,
+     0.4327,
+     0.8
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"Quem decide\""
+  },
+  {
+   "q": [
+    44,
+    0
+   ],
+   "peca": {
+    "mural": [
+     "rio_1889",
+     "livramento",
+     "machado_1904",
+     "rio_1874",
+     "rio_1889b",
+     "imprensa",
+     "manuel_almeida",
+     "faustino",
+     "carolina",
+     "casal",
+     "ressurreicao",
+     "mao_luva",
+     "helena",
+     "iaia_garcia",
+     "revista_1880",
+     "bc_titulo",
+     "vanitas",
+     "bc_defunto",
+     "bc_franqueza",
+     "bc_dedicatoria",
+     "bc_miseria",
+     "silogeu",
+     "machado_1890",
+     "strand_1",
+     "tiktok",
+     "bras_frances",
+     "strand_2",
+     "qb_titulo",
+     "filosofo",
+     "qb_batatas",
+     "qb_rubiao",
+     "napoleao",
+     "papeis",
+     "pa_inicio",
+     "hospicio_1856",
+     "itaguai_graham",
+     "barbeiros",
+     "hospicio_a",
+     "hospicio_b",
+     "machado_1896",
+     "dc_titulo",
+     "dc_apelido",
+     "dc_pontas",
+     "moca_livro"
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.44,
+     0.3,
+     0.6
+    ],
+    [
+     null,
+     0.56,
+     0.46,
+     0.6
+    ]
+   ],
+   "placas": [
+    {
+     "faixa": "FONTES NO COMENTÁRIO FIXADO",
+     "mi": "",
+     "x": 960,
+     "y": 500,
+     "alt": 92,
+     "tam": 34,
+     "q": [
+      44,
+      0.8
+     ]
+    }
+   ],
+   "dur": 1.2,
+   "trans": "fusao",
+   "pq": ""
+  },
+  {
+   "q": [
+    45,
+    0
+   ],
+   "peca": {
+    "mural": [
+     "rio_1889",
+     "livramento",
+     "machado_1904",
+     "rio_1874",
+     "rio_1889b",
+     "imprensa",
+     "manuel_almeida",
+     "faustino",
+     "carolina",
+     "casal",
+     "ressurreicao",
+     "mao_luva",
+     "helena",
+     "iaia_garcia",
+     "revista_1880",
+     "bc_titulo",
+     "vanitas",
+     "bc_defunto",
+     "bc_franqueza",
+     "bc_dedicatoria",
+     "bc_miseria",
+     "silogeu",
+     "machado_1890",
+     "strand_1",
+     "tiktok",
+     "bras_frances",
+     "strand_2",
+     "qb_titulo",
+     "filosofo",
+     "qb_batatas",
+     "qb_rubiao",
+     "napoleao",
+     "papeis",
+     "pa_inicio",
+     "hospicio_1856",
+     "itaguai_graham",
+     "barbeiros",
+     "hospicio_a",
+     "hospicio_b",
+     "machado_1896",
+     "dc_titulo",
+     "dc_apelido",
+     "dc_pontas",
+     "moca_livro"
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.56,
+     0.46,
+     0.6
+    ],
+    [
+     null,
+     0.44,
+     0.62,
+     0.6
+    ]
+   ],
+   "placas": [
+    {
+     "faixa": "TODA SEMANA, UM NOVO DOSSIÊ",
+     "tx": "Música: “Gnossienne nº 1” e “Gymnopédie nº 1”, Erik Satie, gravações de La Pianista e Robin Alciatore (Musopen), domínio público, via Wikimedia Commons. Fotos: créditos na tela e na descrição.",
+     "x": 960,
+     "topo": 330,
+     "alt": 84,
+     "tam": 25,
+     "larg": 1180,
+     "q": [
+      45,
+      0.6
+     ]
+    }
+   ],
+   "dur": 1.2,
+   "trans": "fusao",
+   "pq": ""
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+[
+ {
+  "t": "photo",
+  "bg": "machado_1890",
+  "cap": "Machado de Assis, fotografado por Marc Ferrez",
+  "date": "1890",
+  "n": "Um livro brasileiro narrado por um morto.",
+  "pre": 0.05,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "machado_1890",
+  "cap": "Machado de Assis, fotografado por Marc Ferrez",
+  "date": "1890",
+  "n": "Em 1881, Machado de Assis publicou Memórias Póstumas de Brás Cubas. Logo no começo, o narrador avisa: não é um autor defunto, é um defunto autor.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "machado_1890",
+  "cap": "Machado de Assis, fotografado por Marc Ferrez",
+  "date": "1890",
+  "n": "E por que um morto? Ele mesmo explica: a franqueza é a primeira virtude de um defunto. Morto, ele não tem mais reputação a proteger. Pode contar as próprias mesquinharias.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "machado_1890",
+  "cap": "Machado de Assis, fotografado por Marc Ferrez",
+  "date": "1890",
+  "n": "No último capítulo, ele faz o balanço: não foi ministro, não conheceu o casamento. Mas acha um pequeno saldo: não teve filhos, não transmitiu a ninguém o legado da nossa miséria.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "machado_1890",
+  "cap": "Machado de Assis, fotografado por Marc Ferrez",
+  "date": "1890",
+  "n": "Em 2020, uma tradução nova em inglês esgotou em um dia nos Estados Unidos.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "machado_1890",
+  "cap": "Machado de Assis, fotografado por Marc Ferrez",
+  "date": "1890",
+  "n": "Quer saber o resto da história? O dossiê completo de Machado de Assis está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+  "pre": 0.1,
+  "post": 0.2
+ }
+]

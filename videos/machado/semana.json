@@ -1,0 +1,259 @@
+{
+ "assunto": "Machado de Assis",
+ "comeca": "2027-01-03",
+ "chamada": [
+  "defunto",
+  5,
+  "O dossiê",
+  "PopDocsBrasil"
+ ],
+ "reserva": [
+  "machado_1904",
+  "machado_1896",
+  "machado_1874"
+ ],
+ "focos": {
+  "moca_livro": [
+   0.43,
+   0.34
+  ]
+ },
+ "shorts": [
+  {
+   "nome": "capitu",
+   "voz": [
+    [
+     "capitu",
+     0
+    ],
+    [
+     "capitu",
+     1
+    ],
+    [
+     "capitu",
+     2
+    ],
+    [
+     "capitu",
+     3
+    ],
+    [
+     "capitu",
+     4
+    ]
+   ],
+   "pergunta": "Para você, Capitu traiu ou não traiu?",
+   "reserva": [
+    "dc_titulo",
+    "moca_livro",
+    "ressaca_1",
+    "machado_1904",
+    "leitura",
+    "otelo_3"
+   ],
+   "fotos": {
+    "Capitu.": "moca_livro",
+    "Helen Caldwell": "leitura"
+   }
+  },
+  {
+   "nome": "batatas",
+   "voz": [
+    [
+     "batatas",
+     0
+    ],
+    [
+     "batatas",
+     1
+    ],
+    [
+     "batatas",
+     2
+    ],
+    [
+     "batatas",
+     3
+    ]
+   ],
+   "pergunta": "Você já usou essa frase sem saber de onde ela vinha?",
+   "reserva": [
+    "qb_titulo",
+    "filosofo",
+    "napoleao",
+    "machado_1896",
+    "rio_1889b"
+   ],
+   "fotos": {
+    "Rubião enlouquece": "napoleao",
+    "O personagem": "filosofo",
+    "imagine um campo": "qb_batatas"
+   }
+  },
+  {
+   "nome": "alienista",
+   "voz": [
+    [
+     "alienista",
+     0
+    ],
+    [
+     "alienista",
+     1
+    ],
+    [
+     "alienista",
+     2
+    ],
+    [
+     "alienista",
+     3
+    ],
+    [
+     "alienista",
+     4
+    ]
+   ],
+   "pergunta": "Quem é o louco: o doutor ou a cidade?",
+   "reserva": [
+    "hospicio_a",
+    "hospicio_1856",
+    "pa_inicio",
+    "hospicio_b",
+    "itaguai_graham"
+   ],
+   "fotos": {
+    "Um médico": "hospicio_a"
+   }
+  },
+  {
+   "nome": "esgotou",
+   "voz": [
+    [
+     "longo",
+     19,
+     "Em 2020,",
+     "Amazon."
+    ],
+    [
+     "defunto",
+     1
+    ]
+   ],
+   "capa": {
+    "foto": "machado_1904",
+    "titulo": "ESGOTOU|EM UM DIA",
+    "faixa": "um brasileiro de 1881 nos EUA"
+   },
+   "yt": [
+    "O livro brasileiro de 1881 que esgotou nos Estados Unidos",
+    "Por que os americanos descobriram Machado de Assis?"
+   ],
+   "desc": "Em 2020, uma tradução nova de Memórias Póstumas de Brás Cubas esgotou em um dia nos Estados Unidos. Em 2024, o vídeo de uma leitora levou o livro ao segundo lugar dos mais vendidos da Amazon.",
+   "tags": "Memórias Póstumas de Brás Cubas, Flora Thomson-DeVeaux, Amazon, livros brasileiros no exterior",
+   "pergunta": "Qual livro brasileiro o mundo precisa ler agora?",
+   "reserva": [
+    "strand_1",
+    "bc_titulo",
+    "strand_2",
+    "machado_1896",
+    "bras_frances"
+   ]
+  },
+  {
+   "nome": "branco",
+   "voz": [
+    [
+     "branco",
+     0
+    ],
+    [
+     "branco",
+     1
+    ],
+    [
+     "branco",
+     2
+    ],
+    [
+     "branco",
+     3
+    ]
+   ],
+   "pergunta": "Como Machado aparecia nos seus livros da escola?",
+   "reserva": [
+    "machado_1904",
+    "machado_1896",
+    "machado_1890"
+   ],
+   "fotos": {
+    "uma revista infantil": "ticotico"
+   }
+  },
+  {
+   "nome": "defunto",
+   "voz": [
+    [
+     "defunto",
+     0
+    ],
+    [
+     "defunto",
+     1
+    ],
+    [
+     "defunto",
+     2
+    ],
+    [
+     "defunto",
+     3
+    ]
+   ],
+   "pergunta": "Que livro do Machado você leu primeiro?",
+   "reserva": [
+    "vanitas",
+    "bc_titulo",
+    "machado_1890",
+    "rio_1874",
+    "sao_joao_batista"
+   ],
+   "fotos": {
+    "não teve filhos": "bc_miseria",
+    "No último capítulo": "machado_1890"
+   }
+  },
+  {
+   "nome": "tipografo",
+   "voz": [
+    [
+     "tipografo",
+     0
+    ],
+    [
+     "tipografo",
+     1
+    ],
+    [
+     "tipografo",
+     2
+    ],
+    [
+     "tipografo",
+     3
+    ]
+   ],
+   "pergunta": "Você sabia que ele foi aprendiz de tipógrafo?",
+   "reserva": [
+    "machado_1896",
+    "jovem",
+    "rio_1874",
+    "real_gabinete"
+   ],
+   "fotos": {
+    "Neto de escravizados": "machado_1890"
+   }
+  }
+ ]
+}
