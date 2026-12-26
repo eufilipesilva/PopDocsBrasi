@@ -1,0 +1,87 @@
+# Vídeo longo em filme: do roteiro ao vídeo com dois comandos
+
+Neste modo a imagem enche a tela e troca na hora em que a voz fala dela, e a fala fica só na legenda. Serve para qualquer dossiê que já tenha `roteiro.py` e voz gravada. O caminho antigo (`motor.py ... tudo`) continua igual. Os 7 Shorts da semana saem do `semana.py` (veja abaixo).
+
+## Passo a passo
+
+| | O que é | Quem faz |
+|---|---|---|
+| 1 | `roteiro.py` com a fonte de cada frase, checagem aprovada e voz gravada | como sempre |
+| 2 | `imagens.json`: cada imagem e a palavra da narração que a chama | Claude |
+| 3 | `produz.py videos/<slug>`: prepara tudo e escreve a prancha | o motor |
+| 4 | Abrir `videos/<slug>/previas/prancha.html` e dizer o que mudar | Filipe |
+| 5 | `produz.py videos/<slug> --final`: monta o vídeo e os textos do YouTube | o motor |
+
+Os comandos, a partir da pasta do projeto:
+
+```
+"F:\Projeto IA\.venv_omni\Scripts\python.exe" motor\produz.py videos\<slug>
+"F:\Projeto IA\.venv_omni\Scripts\python.exe" motor\produz.py videos\<slug> --final
+```
+
+A preparação leva de 1 a 2 minutos quando as imagens já estão no PC. A montagem leva cerca de 1,5 vez a duração do vídeo. Se algo mudar depois, o motor refaz só os pedaços que mudaram. Nada disso gasta crédito de voz.
+
+## Os 7 Shorts da semana
+
+Um Short por dia, com a voz que já foi gravada: não gasta crédito.
+
+| | O que é | Quem faz |
+|---|---|---|
+| 1 | `semana.py videos/<slug> --propor`: rascunho com os Shorts do `roteiro.py` e, até completar 7, os melhores capítulos do vídeo longo | o motor |
+| 2 | Ajustar `semana.json`: o trecho de voz, a capa e o título de cada um | Claude |
+| 3 | `semana.py videos/<slug>`: confere e faz uma folha de quadros por Short (`previas/semana-<nome>.jpg`) | o motor |
+| 4 | Olhar as folhas e dizer o que mudar | Filipe |
+| 5 | `semana.py videos/<slug> --final`: vídeos, capas e `publicar.txt` em `saidas/semana/` | o motor |
+
+O motor escolhe a imagem de cada frase pelas mesmas palavras do `imagens.json`. Quando nada combina, usa a lista `reserva`: imagens que servem para qualquer frase daquele Short. Quase todo ajuste se resolve nessa lista. Retrato de alguém só entra quando a voz fala da pessoa.
+
+O `publicar.txt` traz, dia a dia, título, descrição, tags e o comentário fixado com as fontes e os créditos das imagens daquele Short. As opções do `semana.json` estão no começo do `semana.py`.
+
+## O que o motor confere sozinho
+
+- **Fontes:** cada trecho citado no `roteiro.py` tem de estar na página da fonte. **A Wikipédia nunca vale como fonte de texto**: serve de pista para chegar ao documento original.
+- **Imagens:** só entra licença livre, sempre com crédito na tela. Avisa rosto cortado, foto ampliada demais e foto pequena que alguém esticou.
+- **Tela:** texto por cima de texto, trecho grifado coberto ou fora da tela, plano parado, imagem repetida.
+- **Arquivo pronto:** duração, tela preta, imagem parada, erro de leitura e som igual ao do vídeo longo.
+
+Defeito para tudo até ser corrigido. Aviso só pede que alguém olhe.
+
+## Mudar um plano
+
+Cada plano tem um número na prancha: 13.2 é o segundo plano da cena 13.
+
+- Trocar a imagem ou a hora em que ela entra: `imagens.json`.
+- Mudar só aquele plano: `ajustes.json`, por exemplo `{"13.2": {"trans": "corte"}}`.
+
+Depois, rodar o passo 3 de novo. As opções dos dois arquivos estão no começo do `diretor.py`. O `filme.json` é gerado: não se edita à mão.
+
+## Onde fica cada coisa
+
+| Arquivo | O que é |
+|---|---|
+| `videos/<slug>/imagens.json`, `ajustes.json`, `semana.json` | o que se escreve |
+| `videos/<slug>/filme.json`, `previas/prancha.html` | o que o motor gera |
+| `videos/<slug>/img/acervo/acervo.json` | crédito, licença e endereço de cada imagem baixada |
+| `<pasta de trabalho>/<slug>-mesa/` | `filme.mp4`, `filme-leve.mp4`, `youtube-<slug>.txt` e `legendas-<slug>.srt` |
+
+As fotos de `img/acervo/` e a prancha não vão para o Git: o passo 3 baixa e escreve de novo.
+
+| Peça do motor | O que faz |
+|---|---|
+| `produz.py` | os dois comandos do vídeo longo |
+| `semana.py` | os 7 Shorts |
+| `fontes.py` | confere as fontes do roteiro |
+| `acervo.py` | busca e baixa imagens livres do Wikimedia Commons |
+| `tempos.py` | acerta a hora de cada palavra |
+| `diretor.py` | escolhe planos, câmera e passagens |
+| `olhar.py` | acha rostos, nitidez e texto impresso nas imagens |
+| `filme.py`, `mesa.py`, `tipografia.py` | desenham, conferem e montam |
+
+## Limites de hoje
+
+- Ainda não aceita trechos de vídeo de arquivo, só imagens.
+- O Commons deixa baixar umas 23 imagens a cada 10 minutos.
+- Precisa da placa de vídeo NVIDIA e do Windows (o leitor de texto das páginas é o dele).
+- Um vídeo por vez: a montagem já usa a placa inteira.
+
+As letras que vêm em `motor/fontes/` são livres (SIL OFL) e o detector de rostos é o YuNet, da OpenCV (MIT).
