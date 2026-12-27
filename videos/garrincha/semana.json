@@ -1,0 +1,202 @@
+{
+ "assunto": "Garrincha",
+ "comeca": "2027-02-16",
+ "chamada": [
+  "diz",
+  "O dossiê completo está no canal PopDocsBrasil. Te vejo lá!"
+ ],
+ "shorts": [
+  {
+   "nome": "tresminutos",
+   "pergunta": "Qual foi o maior drible que você já viu?",
+   "yt": [
+    "Os três maiores minutos da história do futebol",
+    "Garrincha contra a União Soviética em 3 minutos"
+   ],
+   "desc": "Em 15 de junho de 1958, Garrincha estreou em Copas e o Brasil fez 1 a 0 no terceiro minuto.",
+   "tags": "Copa de 1958, Pelé, Vavá, União Soviética, Suécia, futebol",
+   "voz": [
+    [
+     "longo",
+     12
+    ],
+    [
+     "longo",
+     13
+    ],
+    [
+     "longo",
+     14
+    ]
+   ],
+   "abre": {
+    "diz": "Três minutos bastaram para Garrincha derrubar a União Soviética."
+   },
+   "capa": {
+    "foto": "suecia_1958",
+    "titulo": "3 MINUTOS",
+    "faixa": "Garrincha, Copa de 1958"
+   }
+  },
+  {
+   "nome": "bicicleta",
+   "pergunta": "Quem mais foi recusado antes de virar gênio?",
+   "yt": [
+    "O Botafogo pagou por Garrincha o preço de uma bicicleta",
+    "Os clubes que recusaram Garrincha"
+   ],
+   "desc": "Vasco, São Cristóvão e Fluminense deixaram Garrincha passar. O Botafogo pagou 500 cruzeiros.",
+   "tags": "Botafogo, Vasco, Fluminense, São Cristóvão, Pau Grande, 1953",
+   "voz": [
+    [
+     "longo",
+     9
+    ],
+    [
+     "longo",
+     10
+    ]
+   ],
+   "abre": {
+    "diz": "Um gênio do futebol custou o preço de uma bicicleta."
+   },
+   "capa": {
+    "foto": "garrincha_1957",
+    "titulo": "O PREÇO DE|UMA BICICLETA",
+    "faixa": "Garrincha no Botafogo"
+   }
+  },
+  {
+   "nome": "expulso",
+   "pergunta": "Você deixaria ele jogar a final?",
+   "yt": [
+    "Garrincha foi expulso e mesmo assim jogou a final",
+    "O bandeirinha que sumiu na Copa de 1962"
+   ],
+   "desc": "Expulso contra o Chile, Garrincha foi liberado para a final depois que a única testemunha não apareceu.",
+   "tags": "Copa de 1962, Chile, expulsão, bicampeão, Tchecoslováquia",
+   "voz": [
+    [
+     "longo",
+     19
+    ]
+   ],
+   "abre": {
+    "diz": "Garrincha foi expulso na semifinal. E jogou a final da Copa."
+   },
+   "capa": {
+    "foto": "chile_1962",
+    "titulo": "EXPULSO|E CAMPEÃO",
+    "faixa": "Garrincha, Copa de 1962"
+   }
+  },
+  {
+   "nome": "sempele",
+   "pergunta": "Foi a maior Copa de um jogador só?",
+   "yt": [
+    "Garrincha, de que planeta você veio?",
+    "A Copa que Garrincha ganhou sem Pelé"
+   ],
+   "desc": "Sem Pelé, Garrincha fez dois gols na Inglaterra, dois no Chile e virou manchete.",
+   "tags": "Copa de 1962, Pelé, El Mercurio, Inglaterra, Chile, futebol",
+   "voz": [
+    [
+     "longo",
+     17
+    ],
+    [
+     "longo",
+     18
+    ]
+   ],
+   "abre": {
+    "diz": "Perdemos Pelé no segundo jogo da Copa. Aí apareceu outro Garrincha."
+   },
+   "capa": {
+    "foto": "garrincha_1962",
+    "titulo": "DE QUE|PLANETA?",
+    "faixa": "Garrincha sem Pelé, 1962"
+   }
+  },
+  {
+   "nome": "ole",
+   "pergunta": "Pelé ou Garrincha?",
+   "yt": [
+    "O olé do futebol nasceu com Garrincha?",
+    "Pelé ou Garrincha: quem o povo amava mais?"
+   ],
+   "desc": "Num jogo do Botafogo no México, em 1958, a torcida gritou olé como numa tourada.",
+   "tags": "olé, Botafogo, México, Pelé, Eduardo Galeano, 1958",
+   "voz": [
+    [
+     "longo",
+     21
+    ],
+    [
+     "longo",
+     22
+    ]
+   ],
+   "abre": {
+    "diz": "O grito de olé no futebol pode ter nascido por causa de Garrincha."
+   },
+   "capa": {
+    "foto": "garrincha_povo",
+    "titulo": "O PRIMEIRO|OLÉ",
+    "faixa": "México, 1958"
+   }
+  },
+  {
+   "nome": "gratidao",
+   "pergunta": "Quem merece um jogo assim hoje?",
+   "yt": [
+    "O dia em que pararam o jogo por Garrincha",
+    "131 mil pessoas pagaram para ver Garrincha pela última vez"
+   ],
+   "desc": "No Jogo da Gratidão, em 1973, 131.555 pessoas pagaram para ajudar e aplaudir Garrincha.",
+   "tags": "Jogo da Gratidão, Maracanã, 1973, Armando Marques, despedida",
+   "voz": [
+    [
+     "longo",
+     34
+    ]
+   ],
+   "abre": {
+    "diz": "Aos 30 minutos, o juiz parou o jogo. Não foi falta."
+   },
+   "capa": {
+    "foto": "maracana",
+    "titulo": "O JOGO|PAROU",
+    "faixa": "a despedida de Garrincha, 1973"
+   }
+  },
+  {
+   "nome": "estrada",
+   "pergunta": "Quem é a alegria do povo hoje?",
+   "yt": [
+    "Os 65 quilômetros de adeus a Garrincha",
+    "A última volta de Garrincha no Maracanã"
+   ],
+   "desc": "Velado no Maracanã em 1983, Garrincha foi levado até Pau Grande por uma estrada cheia de gente.",
+   "tags": "1983, Pau Grande, Magé, Maracanã, velório, Alegria do Povo",
+   "voz": [
+    [
+     "longo",
+     35
+    ],
+    [
+     "longo",
+     36
+    ]
+   ],
+   "abre": {
+    "diz": "Uma estrada inteira parou para Garrincha passar."
+   },
+   "capa": {
+    "foto": "funeral_1983",
+    "titulo": "65 KM|DE ADEUS",
+    "faixa": "Garrincha, janeiro de 1983"
+   }
+  }
+ ]
+}

@@ -1,0 +1,331 @@
+[
+ {
+  "t": "photo",
+  "bg": "garrincha_1962",
+  "cap": "Garrincha",
+  "date": "1962",
+  "n": "Pelé e Garrincha jogaram juntos 40 vezes pela Seleção. Não perderam nenhuma. Um virou rei. O outro não conseguiu nem empréstimo para comprar uma casa."
+ },
+ {
+  "t": "photo",
+  "bg": "pernas",
+  "cap": "As pernas de Garrincha",
+  "date": "1962",
+  "n": "Ele tinha as pernas tortas, uma mais curta que a outra. Um médico chegou a chamá-lo de aleijado. E foi com essas pernas que ele fez o mundo rir."
+ },
+ {
+  "t": "name",
+  "name": "GARRINCHA",
+  "role": "Ponta-direita · 1933-1983",
+  "src": "The New York Times, na Folha, 2026",
+  "bg": "garrincha_1962",
+  "n": "Este é o dossiê de Mané Garrincha."
+ },
+ {
+  "t": "title",
+  "dur": 6,
+  "bg": "maracana",
+  "n": ""
+ },
+ {
+  "t": "chapter",
+  "num": "01",
+  "name": "Quem foi Garrincha?",
+  "bg": "pau_grande",
+  "n": "Quem foi Garrincha?"
+ },
+ {
+  "t": "photo",
+  "bg": "pau_grande",
+  "cap": "Pau Grande, em Magé",
+  "date": "",
+  "n": "Manuel Francisco dos Santos nasceu em 28 de outubro de 1933, em Pau Grande, uma vila de Magé, no estado do Rio. Os avós tinham sido escravizados. A irmã Rosa achou o menino parecido com um passarinho do lugar, a garrincha. O apelido pegou."
+ },
+ {
+  "t": "quote",
+  "q": "Um passarinho pequeno, bobo, marrom, que canta bonito e não se adapta ao cativeiro.",
+  "who": "Ruy Castro, sobre a garrincha",
+  "src": "Estrela Solitária, no Sesc São Paulo",
+  "bg": "passarinho",
+  "n": "É um passarinho que canta bonito e não se adapta ao cativeiro, escreveu Ruy Castro, o biógrafo dele. A primeira bola foi feita com a meia de uma tia, cheia de jornal. Aos 14 anos, ele já era operário de fábrica."
+ },
+ {
+  "t": "photo",
+  "bg": "campo_barro",
+  "cap": "",
+  "date": "",
+  "n": "Aprendeu a driblar descalço, num campo de barro. Se perdesse a bola, ela rolava barranco abaixo."
+ },
+ {
+  "t": "chapter",
+  "num": "02",
+  "name": "Quanto custou o gênio?",
+  "bg": "garrincha_1957",
+  "n": "Quanto custou o gênio?"
+ },
+ {
+  "t": "status",
+  "kicker": "QUEM DEIXOU PASSAR",
+  "rows": [
+   [
+    "Vasco, 1950",
+    "Não treinou"
+   ],
+   [
+    "São Cristóvão, 1951",
+    "Não aproveitou"
+   ],
+   [
+    "Fluminense, 1951",
+    "Desprezou"
+   ]
+  ],
+  "src": "Jornal do Brasil, 2013",
+  "bg": "maracana",
+  "n": "Os grandes clubes do Rio deixaram Garrincha passar. No Vasco, ele nem treinou: tinha deixado a chuteira em casa, com vergonha, porque ela estava velha e rasgada. São Cristóvão e Fluminense não quiseram."
+ },
+ {
+  "t": "fact",
+  "kicker": "O PREÇO DE GARRINCHA",
+  "big": "500 CRUZEIROS",
+  "sub": "na época, uma bicicleta",
+  "src": "USP, Portal da América Latina",
+  "bg": "garrincha_1957",
+  "n": "Um jogador do Botafogo apitou uma pelada em Pau Grande e viu o ponta marcar cinco gols. Mandou ele aparecer no clube. Ele não foi. Só chegou lá em 1953, levado por um sócio. Custou 500 cruzeiros. O preço de uma bicicleta. Na estreia, fez três gols."
+ },
+ {
+  "t": "chapter",
+  "num": "03",
+  "name": "O que ele fez em três minutos?",
+  "bg": "suecia_1958",
+  "n": "O que ele fez em três minutos?"
+ },
+ {
+  "t": "photo",
+  "bg": "suecia_1958",
+  "cap": "Seleção Brasileira na Copa da Suécia",
+  "date": "1958",
+  "n": "Copa de 1958, na Suécia. Garrincha começou no banco. No terceiro jogo, contra a poderosa União Soviética, o técnico pôs em campo dois nomes novos: Garrincha e um garoto de 17 anos, Pelé."
+ },
+ {
+  "t": "timeline",
+  "kicker": "15 DE JUNHO DE 1958",
+  "ev": [
+   [
+    "Primeiro",
+    "Os dribles"
+   ],
+   [
+    "Depois",
+    "Trave e travessão"
+   ],
+   [
+    "Minuto 3",
+    "Gol de Vavá"
+   ]
+  ],
+  "cur": 2,
+  "bg": "suecia_1958",
+  "n": "A bola rolou. O drible de Garrincha deixou três soviéticos no chão, e o estádio riu. Ele chutou na trave. Passou para Pelé, que acertou o travessão. No terceiro minuto, gol de Vavá."
+ },
+ {
+  "t": "quote",
+  "q": "Os três maiores minutos da história do futebol.",
+  "who": "Gabriel Hanot, jornalista francês",
+  "src": "The New York Times, na Folha, 2026",
+  "bg": "suecia_1958",
+  "n": "Um jornalista francês chamou aquilo de os três maiores minutos da história do futebol. Duas semanas depois, o Brasil era campeão do mundo pela primeira vez."
+ },
+ {
+  "t": "fact",
+  "kicker": "A NUMERAÇÃO DE 1958",
+  "big": "CAMISA 11",
+  "sub": "pela ordem das malas na porta do hotel",
+  "src": "Lance!",
+  "bg": "suecia_1958",
+  "n": "O técnico soviético disse que nunca tinha visto um jogador igual. E Garrincha nem usava a 7, o número que ele tornou famoso. Na Suécia, a camisa saiu pela ordem das malas na porta do hotel. A dele foi a 11."
+ },
+ {
+  "t": "chapter",
+  "num": "04",
+  "name": "Como ele ganhou uma Copa sem Pelé?",
+  "bg": "garrincha_1962",
+  "n": "Como ele ganhou uma Copa sem Pelé?"
+ },
+ {
+  "t": "photo",
+  "bg": "chile_1962",
+  "cap": "Seleção Brasileira na Copa do Chile",
+  "date": "1962",
+  "n": "Copa de 1962, no Chile. No segundo jogo, Pelé se machucou e não voltou mais. Garrincha, o brincalhão, ficou sério. Fez até o que nunca fazia: gol de cabeça e de pé esquerdo. Foram dois gols na Inglaterra e dois no Chile, o dono da casa."
+ },
+ {
+  "t": "quote",
+  "q": "Garrincha, de que planeta você veio?",
+  "who": "Manchete do jornal chileno El Mercurio, 1962",
+  "src": "The New York Times, na Folha, 2026",
+  "bg": "garrincha_1962",
+  "n": "Um jornal chileno perguntou na manchete: Garrincha, de que planeta você veio?"
+ },
+ {
+  "t": "photo",
+  "bg": "chile_1962",
+  "cap": "Copa do Chile",
+  "date": "1962",
+  "n": "Só que, na semifinal, cansado de apanhar, ele deu um chute no traseiro de um chileno. Foi expulso. Estava fora da final. Mas, no julgamento, a única testemunha, um bandeirinha uruguaio, não apareceu. Conta-se que os dirigentes brasileiros pagaram uma viagem para ele. Nunca se provou. Garrincha jogou a final com febre. O Brasil foi bicampeão, e ele, o melhor da Copa."
+ },
+ {
+  "t": "chapter",
+  "num": "05",
+  "name": "Por que o povo o amava mais que Pelé?",
+  "bg": "garrincha_povo",
+  "n": "Por que o povo o amava mais que Pelé?"
+ },
+ {
+  "t": "quote",
+  "q": "Em toda a história do futebol, ninguém fez mais gente feliz.",
+  "who": "Eduardo Galeano, escritor uruguaio",
+  "src": "Futebol ao Sol e à Sombra, 1995",
+  "bg": "garrincha_povo",
+  "n": "Garrincha driblava o marcador, esperava ele voltar e driblava de novo. Num jogo no México, em 1958, a torcida começou a gritar olé, como numa tourada. Dizem que o olé do futebol nasceu ali. O escritor Eduardo Galeano resumiu: ninguém fez mais gente feliz."
+ },
+ {
+  "t": "cols",
+  "kicker": "DOIS GÊNIOS",
+  "cols": [
+   [
+    "Pelé",
+    "Simboliza vencer"
+   ],
+   [
+    "Garrincha",
+    "Simboliza jogar por prazer"
+   ]
+  ],
+  "src": "Alex Bellos, Futebol: O Brasil em Campo, 2002",
+  "bg": "garrincha_pele",
+  "n": "Pelé era admirado. Garrincha era amado. Quem escreveu isso foi Alex Bellos, num livro sobre o futebol brasileiro. Um simboliza vencer. O outro, jogar pelo prazer de jogar."
+ },
+ {
+  "t": "quote",
+  "q": "Se há um deus que regula o futebol, esse deus é sobretudo irônico e farsante.",
+  "who": "Carlos Drummond de Andrade, sobre Garrincha, em 1983",
+  "src": "Jornal do Brasil",
+  "bg": "garrincha_povo",
+  "n": "O poeta Carlos Drummond de Andrade escreveu que, se existe um deus do futebol, ele é irônico e farsante. E Garrincha foi seu enviado, para zombar de tudo e de todos."
+ },
+ {
+  "t": "chapter",
+  "num": "06",
+  "name": "O que parou Garrincha?",
+  "bg": "garrincha_1964",
+  "n": "O que parou Garrincha?"
+ },
+ {
+  "t": "photo",
+  "bg": "garrincha_1964",
+  "cap": "Garrincha",
+  "date": "1964",
+  "n": "As pernas que faziam o drible também doíam. Aos poucos, o joelho acabou. Os médicos queriam operar desde 1959. Ele fugiu da cirurgia até 1964. Já era tarde."
+ },
+ {
+  "t": "cols",
+  "kicker": "O SALÁRIO",
+  "cols": [
+   [
+    "O que ele queria",
+    "Ganhar como Pelé"
+   ],
+   [
+    "O que recebia",
+    "Menos que Amarildo"
+   ]
+  ],
+  "src": "Jornal do Brasil, 2013",
+  "bg": "garrincha_1964",
+  "n": "No Botafogo, o herói de duas Copas ganhava menos que um companheiro mais novo, Amarildo. Não guardou dinheiro. Parte ele gastou, parte outros levaram."
+ },
+ {
+  "t": "photo",
+  "bg": "garrincha_1966",
+  "cap": "Copa da Inglaterra",
+  "date": "1966",
+  "n": "Na Copa de 1966, contra a Hungria, ele fez a última partida pela Seleção. Em 50 jogos, foi a única que perdeu."
+ },
+ {
+  "t": "photo",
+  "bg": "botafogo_1964",
+  "cap": "Botafogo",
+  "date": "1964",
+  "n": "Podia ter ido embora. Juventus, Inter de Milão e Real Madrid ofereceram muito dinheiro. Ele preferiu ficar no Brasil."
+ },
+ {
+  "t": "chapter",
+  "num": "07",
+  "name": "Quem era Garrincha fora do campo?",
+  "bg": "elza_1967",
+  "n": "Quem era Garrincha fora do campo?"
+ },
+ {
+  "t": "photo",
+  "bg": "elza_1967",
+  "cap": "Elza Soares",
+  "date": "1967",
+  "n": "Em 1962, ele conheceu a cantora Elza Soares, madrinha da Seleção na Copa. Era casado, com oito filhas. Quando ele foi viver com Elza, o país se escandalizou."
+ },
+ {
+  "t": "photo",
+  "bg": "estrada_noite",
+  "cap": "",
+  "date": "",
+  "n": "A bebida foi tomando conta. Em 1969, ele bateu o carro. A mãe de Elza morreu no acidente. Em 1977, Elza foi embora, depois que ele a agrediu com socos e chutes. A alegria que ele deu ao povo não apaga isso."
+ },
+ {
+  "t": "photo",
+  "bg": "carnaval_1980",
+  "cap": "Carnaval no Rio",
+  "date": "1980",
+  "n": "Vieram as internações: quinze em quatro anos. Em 1980, a Mangueira o homenageou na avenida. Ele desfilou sob efeito de calmantes, três dias depois de sair de uma clínica."
+ },
+ {
+  "t": "chapter",
+  "num": "08",
+  "name": "Como o Brasil se despediu de Garrincha?",
+  "bg": "maracana",
+  "n": "Como o Brasil se despediu de Garrincha?"
+ },
+ {
+  "t": "fact",
+  "kicker": "JOGO DA GRATIDÃO, 1973",
+  "big": "131.555 PAGANTES",
+  "sub": "Maracanã, 19 de dezembro",
+  "src": "Jornal do Brasil, 2013",
+  "bg": "maracana",
+  "n": "Em dezembro de 1973, fizeram um jogo no Maracanã para ajudar Garrincha, que estava sem dinheiro. Mais de 131 mil pessoas pagaram para ver um homem de 40 anos correr por meia hora. Aos 30 minutos, o juiz parou o jogo. Garrincha deu a última volta olímpica, e muita gente chorou."
+ },
+ {
+  "t": "photo",
+  "bg": "funeral_1983",
+  "cap": "Despedida de Garrincha",
+  "date": "1983",
+  "n": "Ele morreu em 20 de janeiro de 1983, no Rio, aos 49 anos, por complicações do alcoolismo. O velório foi no Maracanã. O caixão deu mais uma volta no gramado, em cima de um caminhão dos bombeiros. Depois seguiu para Pau Grande. Foram 65 quilômetros com gente na beira da estrada e em cima das passarelas."
+ },
+ {
+  "t": "quote",
+  "q": "Aqui descansa em paz aquele que foi a Alegria do Povo.",
+  "who": "Lápide de Garrincha",
+  "src": "The New York Times, na Folha, 2026",
+  "bg": "pau_grande",
+  "n": "Na lápide, está escrito: aqui descansa em paz aquele que foi a alegria do povo. O menino que tinha vergonha da chuteira rasgada parou o Maracanã duas vezes."
+ },
+ {
+  "t": "end",
+  "n": "Este dossiê foi feito só com fontes públicas, listadas no comentário fixado."
+ },
+ {
+  "t": "end",
+  "credits": true,
+  "bg": "garrincha_1962",
+  "n": "Se esta história te fez pensar, inscreva-se no canal. Toda semana, um novo dossiê."
+ }
+]
