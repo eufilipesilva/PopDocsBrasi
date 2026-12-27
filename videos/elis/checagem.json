@@ -95,14 +95,14 @@
   "conferido": false
  },
  {
-  "frase": "Em 1959 veio o primeiro contrato profissional. A mãe só deixou com uma condição: boas notas no colégio.",
+  "frase": "Ainda no colégio, veio o primeiro contrato profissional. A mãe só deixou com uma condição: boas notas no colégio.",
   "situacao": "Confirmado",
   "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
   "links": [
    "https://dicionariompb.com.br/artista/elis-regina/#:~:text=com%20a%20condi%C3%A7%C3%A3o%20imposta%20pela%20m%C3%A3e"
   ],
   "trecho": "CRAVO: \"Em 1959, assinou seu primeiro contrato profissional com a Rádio Gaúcha de Porto Alegre (com a condição imposta pela mãe de que tirasse boas notas no colégio)\".",
-  "obs": "(cena 7)",
+  "obs": "O Cravo Albin data o contrato de 1959; o Jornal do Comércio, de dezembro de 1958. O ano fica fora da voz. (cena 7)",
   "conferido": false
  },
  {
@@ -246,8 +246,8 @@
   "conferido": false
  },
  {
-  "frase": "Na Europa, ela falou demais para os padrões da época. Numa entrevista de 1969, disse que o Brasil era governado por gorilas.",
-  "situacao": "Confirmado",
+  "frase": "Na Europa, ela falou demais para os padrões da época. Atribuíram a ela, numa entrevista de 1969, a frase de que o Brasil era governado por gorilas.",
+  "situacao": "Atribuído à fonte",
   "fonte": "ECO, Da vida e morte de Elis Regina Carvalho Costa; ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025)",
   "links": [
    "https://eco.sapo.pt/opiniao/da-vida-e-morte-de-elis-regina-carvalho-costa/#:~:text=governado%20por%20gorilas",
@@ -258,14 +258,15 @@
   "conferido": false
  },
  {
-  "frase": "A frase não ficou na Europa. No fim de 1971, o Exército chamou Elis para depor.",
+  "frase": "A entrevista não ficou na Europa. No fim de 1971, o Exército chamou Elis para depor. Ela negou tudo, por escrito.",
   "situacao": "Confirmado",
-  "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025)",
+  "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025); Documento do Centro de Informações do Exército sobre Elis Regina (1971), em Documentos Revelados",
   "links": [
-   "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640#:~:text=em%20fins%20de%201971%2C%20devido%20%C3%A0s%20j%C3%A1%20bastante%20conhecidas"
+   "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640#:~:text=em%20fins%20de%201971%2C%20devido%20%C3%A0s%20j%C3%A1%20bastante%20conhecidas",
+   "https://documentosrevelados.com.br/documento-confidencial-do-exercito-sobre-elis-regina/"
   ],
-  "trecho": "UFU: \"em fins de 1971, devido às já bastante conhecidas críticas que desferiu à ditadura em entrevista à revista holandesa\"; \"intimada a prestar depoimento no Centro de Relações Públicas do Exército\".",
-  "obs": "(cena 16)",
+  "trecho": "UFU: \"em fins de 1971, devido às já bastante conhecidas críticas que desferiu à ditadura em entrevista à revista holandesa\"; \"intimada a prestar depoimento no Centro de Relações Públicas do Exército\". CIE: \"Nego terminantemente ter feito as declarações publicadas naquela revista\".",
+  "obs": "Pesquisadores leem a negativa como possível defesa. (cena 16)",
   "conferido": false
  },
  {
@@ -278,7 +279,7 @@
   "conferido": false
  },
  {
-  "frase": "Meses depois, em maio de 1972, ela subiu ao palco da Olimpíada do Exército, em Porto Alegre, sua cidade.",
+  "frase": "Em maio de 1972, ela subiu ao palco da Olimpíada do Exército, em Porto Alegre, sua cidade.",
   "situacao": "Confirmado",
   "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025)",
   "links": [
@@ -322,7 +323,7 @@
   "conferido": false
  },
  {
-  "frase": "Primeiro, Elis apareceu regendo um coral de mortos-vivos. Na edição seguinte, já estava dentro do túmulo.",
+  "frase": "Primeiro, por causa da aparição na TV, Elis surgiu regendo um coral de mortos-vivos. Na edição seguinte, depois do show, já estava dentro do túmulo.",
   "situacao": "Confirmado",
   "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025)",
   "links": [
@@ -406,14 +407,14 @@
   "conferido": false
  },
  {
-  "frase": "Então outra voz cortou o barulho. Era Caetano Veloso: respeitem a maior cantora desta terra!",
+  "frase": "Então outra voz cortou o barulho. Era Caetano Veloso, pedindo respeito à maior cantora do Brasil.",
   "situacao": "Confirmado",
   "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
   "links": [
    "https://dicionariompb.com.br/artista/elis-regina/#:~:text=Respeitem%20a%20maior%20cantora%20desta%20terra"
   ],
   "trecho": "CRAVO: \"foi defendida por Caetano Veloso\"; \"e que gritou: “Respeitem a maior cantora desta terra”\".",
-  "obs": "A UFU diz que ele gritou de trás das cortinas; o Cravo Albin, que estava na plateia. O texto não diz de onde. (cena 23)",
+  "obs": "A UFU diz que ele gritou de trás das cortinas; o Cravo Albin, que estava na plateia. O texto não diz de onde. As palavras exatas também variam: \"desta terra\" (Cravo Albin) ou \"do Brasil\" (UFU). (cena 23)",
   "conferido": false
  },
  {
@@ -569,7 +570,7 @@
   "conferido": false
  },
  {
-  "frase": "No Natal de 1977, morreu Charlie Chaplin. Em Minas, João Bosco sentou para tocar uma música dele, \"Smile\".",
+  "frase": "No Natal de 1977, morreu Charlie Chaplin. Em Minas, na casa dos pais, João Bosco começou a tocar uma música dele, \"Smile\".",
   "situacao": "Confirmado",
   "fonte": "João Bosco em entrevista à revista Cult, reproduzida por Outras Palavras",
   "links": [
@@ -602,14 +603,14 @@
   "conferido": false
  },
  {
-  "frase": "O disco saiu em maio, no meio da campanha pela volta dos exilados. O apelido veio na hora: hino da anistia.",
+  "frase": "O disco saiu em maio, no meio da campanha pela volta dos exilados. E a canção ganhou um apelido: hino da anistia.",
   "situacao": "Confirmado",
   "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
   "links": [
    "https://dicionariompb.com.br/artista/elis-regina/#:~:text=cuja%20campanha%20se%20intensificava%20no%20Brasil"
   ],
   "trecho": "CRAVO: \"No dia 15 de maio, foi lançado o primeiro compacto simples gravado pela WEA\"; \"foi imediatamente apelidado de “Hino da Anistia”, cuja campanha se intensificava no Brasil\".",
-  "obs": "(cena 31)",
+  "obs": "O Cravo Albin diz que o apelido foi imediato; João Bosco, que foi um processo. (cena 31)",
   "conferido": false
  },
  {
@@ -635,7 +636,7 @@
   "conferido": false
  },
  {
-  "frase": "Então Henfil fez outro cartum. Nele, os personagens escutam a canção na voz de Elis.",
+  "frase": "Ainda em 1979, Henfil fez outro cartum. Nele, os personagens escutam a canção na voz de Elis.",
   "situacao": "Confirmado",
   "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025)",
   "links": [
@@ -657,7 +658,7 @@
   "conferido": false
  },
  {
-  "frase": "O homem que a tinha enterrado fazia as pazes do mesmo jeito: desenhando.",
+  "frase": "O homem que a tinha enterrado mostrava o perdão do mesmo jeito: desenhando.",
   "situacao": "Interpretação",
   "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025)",
   "links": [
@@ -668,14 +669,14 @@
   "conferido": false
  },
  {
-  "frase": "Naquele mesmo ano, em São Bernardo do Campo, ela cantou para cinco mil pessoas num show de apoio aos metalúrgicos em greve.",
+  "frase": "Naquele mesmo ano, em São Bernardo do Campo, ela cantou para milhares de pessoas num show para o fundo de greve dos metalúrgicos.",
   "situacao": "Confirmado",
   "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
   "links": [
    "https://dicionariompb.com.br/artista/elis-regina/#:~:text=fundo%20de%20greve%20dos%20metal%C3%BArgicos"
   ],
   "trecho": "CRAVO: \"Participou do “Show de maio”, com renda revertida para o fundo de greve dos metalúrgicos de São Paulo\"; \"em São Bernardo do Campo, com cinco mil pessoas presentes\".",
-  "obs": "(cena 33)",
+  "obs": "O Diário do Grande ABC fala em ao menos 6 mil. (cena 33)",
   "conferido": false
  },
  {
@@ -814,7 +815,7 @@
   "conferido": false
  },
  {
-  "frase": "Enterraram Elis Regina dez anos antes de ela morrer.",
+  "frase": "Num desenho, enterraram Elis Regina dez anos antes de ela morrer.",
   "situacao": "Confirmado",
   "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025); Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
   "links": [
@@ -822,7 +823,7 @@
    "https://dicionariompb.com.br/artista/elis-regina/"
   ],
   "trecho": "UFU: \"ela é colocada dentro de um jazigo no cemitério dos mortos-vivos do Cabôco Mamadô\"; \"2-8 mai. 1972\". CRAVO: \"19 de janeiro de 1982\".",
-  "obs": "Enterro desenhado: a frase seguinte do Short já explica. (Short tumulo)",
+  "obs": "Cartum de Henfil no Pasquim. (Short tumulo)",
   "conferido": false
  },
  {
@@ -838,7 +839,7 @@
   "conferido": false
  },
  {
-  "frase": "Primeiro ele a enterrou. Depois fez as pazes.",
+  "frase": "Num desenho, Henfil enterrou Elis Regina. Em outro, mostrou o perdão. Entre os dois, houve uma canção.",
   "situacao": "Interpretação",
   "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025)",
   "links": [
@@ -849,7 +850,7 @@
   "conferido": false
  },
  {
-  "frase": "Teve gente na rua contra a guitarra elétrica. Elis Regina ia na frente.",
+  "frase": "Teve gente na rua contra a guitarra elétrica. Elis Regina era uma das líderes.",
   "situacao": "Confirmado",
   "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025)",
   "links": [
@@ -860,7 +861,7 @@
   "conferido": false
  },
  {
-  "frase": "Na primeira vez diante do microfone, Elis Regina se recusou a cantar.",
+  "frase": "Na primeira chance de cantar no rádio, Elis Regina se recusou.",
   "situacao": "Confirmado",
   "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
   "links": [
@@ -882,7 +883,7 @@
   "conferido": false
  },
  {
-  "frase": "Elis Regina foi enterrada com uma camiseta que não pôde usar no palco.",
+  "frase": "Elis Regina foi velada com uma camiseta que não pôde usar no palco.",
   "situacao": "Confirmado",
   "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
   "links": [

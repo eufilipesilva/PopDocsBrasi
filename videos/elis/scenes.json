@@ -44,11 +44,11 @@
  {
   "t": "fact",
   "kicker": "O PRIMEIRO CONTRATO",
-  "big": "1959",
-  "sub": "Rádio Gaúcha, com uma condição da mãe",
+  "big": "BOAS NOTAS",
+  "sub": "a condição da mãe para o contrato com a Rádio Gaúcha",
   "src": "Dicionário Cravo Albin",
   "bg": "radio",
-  "n": "Em 1959 veio o primeiro contrato profissional. A mãe só deixou com uma condição: boas notas no colégio."
+  "n": "Ainda no colégio, veio o primeiro contrato profissional. A mãe só deixou com uma condição: boas notas no colégio."
  },
  {
   "t": "photo",
@@ -109,10 +109,10 @@
  {
   "t": "quote",
   "q": "Governado por gorilas.",
-  "who": "Elis Regina sobre o Brasil, em entrevista de 1969",
-  "src": "ECO",
+  "who": "Frase atribuída a Elis, em entrevista de 1969. Ela negou",
+  "src": "ECO; documento do Exército, 1971",
   "bg": "elis_1972",
-  "n": "Na Europa, ela falou demais para os padrões da época. Numa entrevista de 1969, disse que o Brasil era governado por gorilas. A frase não ficou na Europa. No fim de 1971, o Exército chamou Elis para depor."
+  "n": "Na Europa, ela falou demais para os padrões da época. Atribuíram a ela, numa entrevista de 1969, a frase de que o Brasil era governado por gorilas. A entrevista não ficou na Europa. No fim de 1971, o Exército chamou Elis para depor. Ela negou tudo, por escrito."
  },
  {
   "t": "chapter",
@@ -128,7 +128,7 @@
   "sub": "ginásio do Grêmio, em Porto Alegre",
   "src": "ArtCultura, UFU, 2025",
   "bg": "porto_alegre",
-  "n": "Meses depois, em maio de 1972, ela subiu ao palco da Olimpíada do Exército, em Porto Alegre, sua cidade. Também tinha aparecido na TV, chamando o povo para cantar o hino nacional numa festa do governo."
+  "n": "Em maio de 1972, ela subiu ao palco da Olimpíada do Exército, em Porto Alegre, sua cidade. Também tinha aparecido na TV, chamando o povo para cantar o hino nacional numa festa do governo."
  },
  {
   "t": "fact",
@@ -137,7 +137,7 @@
   "sub": "onde Henfil enterrava quem se aproximava da ditadura",
   "src": "ArtCultura, UFU, 2025",
   "bg": "elis_1972",
-  "n": "A resposta veio no jornal O Pasquim. Henfil tinha um personagem, o Cabôco Mamadô, dono de um cemitério. Era lá que ele enterrava os famosos que se aproximavam da ditadura. Primeiro, Elis apareceu regendo um coral de mortos-vivos. Na edição seguinte, já estava dentro do túmulo."
+  "n": "A resposta veio no jornal O Pasquim. Henfil tinha um personagem, o Cabôco Mamadô, dono de um cemitério. Era lá que ele enterrava os famosos que se aproximavam da ditadura. Primeiro, por causa da aparição na TV, Elis surgiu regendo um coral de mortos-vivos. Na edição seguinte, depois do show, já estava dentro do túmulo."
  },
  {
   "t": "cols",
@@ -176,7 +176,7 @@
   "who": "Caetano Veloso, no Phono 73",
   "src": "Dicionário Cravo Albin",
   "bg": "elis_1972",
-  "n": "Então outra voz cortou o barulho. Era Caetano Veloso: respeitem a maior cantora desta terra! Foi no mesmo dia em que cortaram os microfones de Chico Buarque e Gilberto Gil, que cantavam \"Cálice\"."
+  "n": "Então outra voz cortou o barulho. Era Caetano Veloso, pedindo respeito à maior cantora do Brasil. Foi no mesmo dia em que cortaram os microfones de Chico Buarque e Gilberto Gil, que cantavam \"Cálice\"."
  },
  {
   "t": "quote",
@@ -228,7 +228,7 @@
   "bg": "chaplin",
   "cap": "Charlie Chaplin",
   "date": "",
-  "n": "No Natal de 1977, morreu Charlie Chaplin. Em Minas, João Bosco sentou para tocar uma música dele, \"Smile\". Dali saiu outra melodia. Aldir Blanc escreveu a letra: \"O bêbado e a equilibrista\". Em janeiro de 1979, Bosco mostrou a música a Elis num camarim. Ela quis gravar imediatamente."
+  "n": "No Natal de 1977, morreu Charlie Chaplin. Em Minas, na casa dos pais, João Bosco começou a tocar uma música dele, \"Smile\". Dali saiu outra melodia. Aldir Blanc escreveu a letra: \"O bêbado e a equilibrista\". Em janeiro de 1979, Bosco mostrou a música a Elis num camarim. Ela quis gravar imediatamente."
  },
  {
   "t": "timeline",
@@ -249,7 +249,7 @@
   ],
   "cur": 1,
   "bg": "anistia",
-  "n": "O disco saiu em maio, no meio da campanha pela volta dos exilados. O apelido veio na hora: hino da anistia. A lei da anistia foi promulgada em agosto. Um dos exilados que o Brasil queria de volta era o sociólogo Betinho. Irmão de Henfil."
+  "n": "O disco saiu em maio, no meio da campanha pela volta dos exilados. E a canção ganhou um apelido: hino da anistia. A lei da anistia foi promulgada em agosto. Um dos exilados que o Brasil queria de volta era o sociólogo Betinho. Irmão de Henfil."
  },
  {
   "t": "quote",
@@ -257,14 +257,14 @@
   "who": "Personagem de Henfil, em cartum de 1979",
   "src": "ArtCultura, UFU, 2025",
   "bg": "elis_1979",
-  "n": "Então Henfil fez outro cartum. Nele, os personagens escutam a canção na voz de Elis. Um deles diz: Elis sabe o que está cantando. Ela viveu a música. O homem que a tinha enterrado fazia as pazes do mesmo jeito: desenhando."
+  "n": "Ainda em 1979, Henfil fez outro cartum. Nele, os personagens escutam a canção na voz de Elis. Um deles diz: Elis sabe o que está cantando. Ela viveu a música. O homem que a tinha enterrado mostrava o perdão do mesmo jeito: desenhando."
  },
  {
   "t": "photo",
   "bg": "vera_cruz",
   "cap": "São Bernardo do Campo",
   "date": "",
-  "n": "Naquele mesmo ano, em São Bernardo do Campo, ela cantou para cinco mil pessoas num show de apoio aos metalúrgicos em greve. Sete anos antes, tinha sido o palco do Exército."
+  "n": "Naquele mesmo ano, em São Bernardo do Campo, ela cantou para milhares de pessoas num show para o fundo de greve dos metalúrgicos. Sete anos antes, tinha sido o palco do Exército."
  },
  {
   "t": "chapter",
@@ -277,7 +277,7 @@
   "t": "fact",
   "kicker": "FESTIVAL DE MONTREUX",
   "big": "11 MINUTOS DE APLAUSOS",
-  "sub": "Suíça, 19 de julho de 1979",
+  "sub": "Suíça, julho de 1979",
   "src": "Dicionário Cravo Albin",
   "bg": "elis_1979",
   "n": "Em julho de 1979, no festival de jazz de Montreux, na Suíça, a plateia aplaudiu Elis de pé por 11 minutos."

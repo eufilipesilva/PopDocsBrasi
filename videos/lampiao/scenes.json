@@ -75,7 +75,7 @@
   "bg": "lampiao_1936",
   "cap": "Lampião",
   "date": "1936",
-  "n": "Um galho feriu o olho direito dele, que foi ficando quase cego. Daí os óculos de lente colorida. Banho era raro, então o bando se encharcava de perfume. Às vezes, perfumava até os cavalos."
+  "n": "Um galho feriu o olho direito dele, que foi ficando quase cego. Daí os óculos de lente colorida. Banho era raro, então o bando se encharcava de perfume. Às vezes, derramava até nos animais."
  },
  {
   "t": "chapter",
@@ -127,7 +127,7 @@
   "bg": "coluna_prestes",
   "cap": "A Coluna Prestes",
   "date": "",
-  "n": "O governo combatia a Coluna Prestes, uma marcha de rebeldes que cruzava o país. E recrutava homens para combatê-la. A oferta era boa: perdão pelos crimes e patente de capitão."
+  "n": "O governo combatia a Coluna Prestes, uma marcha de rebeldes que cruzava o país. E recrutava homens para combatê-la. O convite partiu de um deputado, Floro Bartolomeu, e passou pelo Padre Cícero. A oferta: perdão pelos crimes e patente de capitão."
  },
  {
   "t": "fact",
@@ -159,7 +159,7 @@
   "bg": "mossoro",
   "cap": "Mossoró, no Rio Grande do Norte",
   "date": "",
-  "n": "Junho de 1927. Lampião cerca Mossoró, uma das cidades ricas do Nordeste, e manda a conta: 400 contos de réis, ou ele ataca. Um refém, o coronel Antônio Gurgel, escreveu ao prefeito Rodolfo Fernandes: penso que, para evitar o pânico, o sacrifício compensa. O prefeito não pagou. Aí Lampião pegou a caneta e escreveu ele mesmo."
+  "n": "Junho de 1927. Lampião cerca Mossoró, uma das cidades ricas do Nordeste, e manda a conta: 400 contos de réis, ou ele ataca. Um refém, o coronel Antônio Gurgel, escreveu ao prefeito Rodolfo Fernandes: penso que, para evitar o pânico, o sacrifício compensa. O prefeito não pagou. Aí Lampião escreveu ele mesmo."
  },
  {
   "t": "quote",
@@ -176,7 +176,7 @@
   "sub": "a cidade que disse não",
   "src": "Tribuna do Sertão, 2021",
   "bg": "mossoro",
-  "n": "No dia 13 de junho, Lampião atacou. Foi rechaçado pelos moradores e bateu em retirada. Na fuga, cruzou o rio São Francisco com apenas cinco homens."
+  "n": "No dia 13 de junho, Lampião atacou. Foi rechaçado pelos moradores e bateu em retirada. Perseguido pela polícia de três estados, cruzou o rio São Francisco no ano seguinte, com poucos homens."
  },
  {
   "t": "chapter",
@@ -243,13 +243,13 @@
     "8 de março de 1911"
    ],
    [
-    "No batismo",
+    "No registro de batismo",
     "17 de janeiro de 1910"
    ]
   ],
-  "src": "O Povo, 2025",
+  "src": "Correio (Bahia), no O Povo, 2025",
   "bg": "maria_bonita_1936",
-  "n": "Durante anos, o aniversário dela foi festejado em 8 de março, o Dia da Mulher. Bonito demais para ser verdade. O registro de batismo, achado no interior da Bahia, mostra outra data: 17 de janeiro de 1910."
+  "n": "Durante anos, o aniversário dela foi festejado em 8 de março, o Dia da Mulher. Bonito demais para ser verdade. Um registro de batismo achado no interior da Bahia, que pesquisadores dizem ser o dela, mostra outra data: 17 de janeiro de 1910."
  },
  {
   "t": "photo",
@@ -284,10 +284,10 @@
   "t": "fact",
   "kicker": "O FILME",
   "big": "PROIBIDO",
-  "sub": "pela censura, antes de estrear",
+  "sub": "a exibição foi barrada pela censura",
   "src": "O Povo, 1938",
   "bg": "lampiao_1936",
-  "n": "O filme foi proibido pela censura. E Benjamin Abrahão foi assassinado em 1938, meses antes de Lampião. As imagens sobreviveram aos dois."
+  "n": "O filme foi proibido pela censura. E Benjamin Abrahão foi assassinado em 1938, meses antes de Lampião. Apenas uma parte das imagens sobreviveu."
  },
  {
   "t": "chapter",
@@ -303,7 +303,7 @@
   "sub": "pelo menos, antes da morte de verdade",
   "src": "O POVO+, 2020",
   "bg": "jornal_1931",
-  "n": "Lampião já tinha morrido no jornal pelo menos oito vezes. Em janeiro de 1938, a notícia era de que a tuberculose o tinha matado."
+  "n": "A morte de Lampião já tinha sido anunciada pelo menos oito vezes. Em janeiro de 1938, a notícia era de que a tuberculose o tinha matado."
  },
  {
   "t": "photo",
@@ -319,7 +319,7 @@
   "sub": "de 1938 a 1969",
   "src": "CNN Brasil, 2025",
   "bg": "salvador",
-  "n": "Os soldados cortaram as cabeças dos mortos. As de Lampião e Maria Bonita viraram peça de museu, em Salvador. A família só conseguiu enterrar os restos em 1969. 31 anos depois."
+  "n": "Os soldados cortaram as cabeças dos mortos. As de Lampião e Maria Bonita viraram peça de museu, em Salvador. A família só conseguiu enterrar os restos em 1969. 31 anos depois. Mais tarde, os crânios saíram do cemitério e ficaram com a família."
  },
  {
   "t": "quote",

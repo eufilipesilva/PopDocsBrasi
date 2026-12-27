@@ -10,10 +10,10 @@
    "nome": "segredo",
    "pergunta": "Esses arquivos deveriam ser abertos ou não?",
    "yt": [
-    "O segredo do FBI sobre Martin Luther King tem data para vencer",
+    "As gravações do FBI sobre Martin Luther King, trancadas por 50 anos",
     "O que o FBI guardou sobre Martin Luther King?"
    ],
-   "desc": "Os registros da espionagem do FBI contra Martin Luther King estão sob sigilo judicial desde 1977. O prazo termina em 31 de janeiro de 2027.",
+   "desc": "Em 1977, a Justiça trancou por 50 anos as gravações do FBI sobre Martin Luther King. Em 2025, saíram mais de 240 mil páginas, mas uma parte segue fechada. O prazo vence em 2027.",
    "tags": "FBI, arquivos secretos, sigilo, Bernice King, Arquivo Nacional",
    "voz": [
     [
@@ -26,7 +26,7 @@
     ]
    ],
    "abre": {
-    "diz": "O FBI espionou Martin Luther King, e esse segredo tem data para vencer."
+    "diz": "O FBI gravou Martin Luther King em segredo. E essas gravações continuam trancadas."
    },
    "capa": {
     "foto": "king_1964",
@@ -38,7 +38,7 @@
    "nome": "sonho",
    "pergunta": "Você já improvisou na hora mais importante?",
    "yt": [
-    "\"Eu tenho um sonho\" foi improvisado",
+    "\"Eu tenho um sonho\" não estava no papel",
     "A frase mais famosa de Martin Luther King não estava no papel"
    ],
    "desc": "King terminou o texto às três e meia da madrugada. Diante de 250 mil pessoas, largou o papel.",
@@ -150,10 +150,10 @@
    "nome": "memphis",
    "pergunta": "O caso deveria ser reaberto?",
    "yt": [
-    "Quem matou Martin Luther King?",
+    "O homem que confessou matar Martin Luther King voltou atrás",
     "Por que a família de King duvidou da versão oficial?"
    ],
-   "desc": "James Earl Ray confessou, foi condenado e voltou atrás. A família de Martin Luther King passou a defender a inocência dele.",
+   "desc": "James Earl Ray confessou, foi condenado e voltou atrás. Parentes de King apoiaram um novo julgamento. Em 2000, o Departamento de Justiça não achou provas para reabrir o caso.",
    "tags": "James Earl Ray, Lorraine Motel, Memphis, 1968",
    "voz": [
     [

@@ -1,0 +1,45 @@
+{
+ "slug": "lampiao",
+ "falas_conferidas": 80,
+ "achados": [
+  {
+   "onde": "TELA antes de [59]",
+   "gravidade": "erro",
+   "texto_atual": "PROIBIDO | pela censura, antes de estrear | O Povo, 1938",
+   "problema": "\"Antes de estrear\" não está na fonte citada nem na Revista Fênix. O Povo diz que a exibição foi proibida depois; a Fênix, que o material foi apreendido após a exposição de parte dele na imprensa. (As fontes também não afirmam que houve estreia: o problema é a falta de apoio.)",
+   "prova": "cuja exibição foi proibida depois pela censura",
+   "link": "https://mais.opovo.com.br/colunistas/opovo-e-historia/2025/07/27/decapitados-lampeao-sua-mulher-e-nove-comparsas.html",
+   "sugestao": "sub: \"pela censura do governo Vargas\""
+  },
+  {
+   "onde": "[36]",
+   "gravidade": "ajuste",
+   "texto_atual": "Na fuga, cruzou o rio São Francisco com apenas cinco homens.",
+   "problema": "Soa como a saída de Mossoró. Na fonte, a travessia vem depois de ele passar a ser perseguido pela polícia de três estados, sem data.",
+   "prova": "Depois desta derrota, Lampião passaria a ser perseguido pela polícia de três estados: Paraíba, Pernambuco e Ceará. Em fuga, atravessou o rio São Francisco com apenas 5 cabras",
+   "link": "https://tribunadosertao.com.br/noticias/2021/07/28/243275-a-saga-de-lampiao-e-maria-bonita-83-anos-apos-a-chacina-de-angicos",
+   "sugestao": "Perseguido pela polícia de três estados, acabou cruzando o rio São Francisco com apenas cinco homens."
+  },
+  {
+   "onde": "Short oito: descrição",
+   "gravidade": "ajuste",
+   "texto_atual": "Os jornais deram Lampião como morto pelo menos oito vezes antes de 28 de julho de 1938.",
+   "problema": "A fonte fala em informações falsas em oito ocasiões; só a última é ligada a jornais (O Povo e New York Times). Vale também para a fala [62] (\"morrido no jornal\") e para o título do Short.",
+   "prova": "Em pelo menos oito ocasiões, houve informações falsas sobre a morte do \"rei do Cangaço\"",
+   "link": "https://mais.opovo.com.br/reportagens-especiais/lampiao-e-a-violencia-no-cangaco/2020/07/27/lampiao--como-o-assassino-brutal-construiu-a-imagem-de-heroi.html",
+   "sugestao": "Descrição: \"Pelo menos oito vezes correu a notícia falsa da morte de Lampião, antes de 28 de julho de 1938.\" Fala [62]: \"A morte de Lampião já tinha sido anunciada pelo menos oito vezes. Em janeiro de 1938, a notícia era de que a tuberculose o tinha matado.\""
+  },
+  {
+   "onde": "[13]",
+   "gravidade": "ajuste",
+   "texto_atual": "Às vezes, perfumava até os cavalos.",
+   "problema": "A fonte diz \"animais\", não cavalos, nesse trecho.",
+   "prova": "derramavam até nos animais os perfumes que roubavam",
+   "link": "https://mais.opovo.com.br/reportagens-especiais/lampiao-e-a-violencia-no-cangaco/2020/07/27/lampiao--como-o-assassino-brutal-construiu-a-imagem-de-heroi.html",
+   "sugestao": "Banho era raro, então o bando se encharcava de perfume. Às vezes, derramava até nos animais."
+  }
+ ],
+ "nao_deu_para_conferir": [
+  "Datas e legendas das fotos de tela: as fontes de texto não tratam das fotos, não foram conferidas."
+ ]
+}

@@ -127,7 +127,7 @@
   "conferido": false
  },
  {
-  "frase": "Banho era raro, então o bando se encharcava de perfume. Às vezes, perfumava até os cavalos.",
+  "frase": "Banho era raro, então o bando se encharcava de perfume. Às vezes, derramava até nos animais.",
   "situacao": "Confirmado",
   "fonte": "O POVO+, Lampião: como o assassino brutal construiu a imagem de herói (2020), com base em Billy Jaynes Chandler",
   "links": [
@@ -234,13 +234,14 @@
   "conferido": false
  },
  {
-  "frase": "A oferta era boa: perdão pelos crimes e patente de capitão.",
+  "frase": "O convite partiu de um deputado, Floro Bartolomeu, e passou pelo Padre Cícero. A oferta: perdão pelos crimes e patente de capitão.",
   "situacao": "Confirmado",
-  "fonte": "Tribuna do Sertão, a saga de Lampião e Maria Bonita (2021)",
+  "fonte": "O POVO+, Lampião e o Ceará (2020); Tribuna do Sertão, a saga de Lampião e Maria Bonita (2021)",
   "links": [
-   "https://tribunadosertao.com.br/noticias/2021/07/28/243275-a-saga-de-lampiao-e-maria-bonita-83-anos-apos-a-chacina-de-angicos#:~:text=receberia%20anistia%20e%20a%20patente%20de%20capit%C3%A3o"
+   "https://mais.opovo.com.br/reportagens-especiais/lampiao-e-a-violencia-no-cangaco/2020/07/27/lampiao-e-o-ceara--o-estado-que-ele-poupava-da-violencia.html#:~:text=convite%20do%20deputado%20federal%20cearense%20Floro%20Bartolomeu",
+   "https://tribunadosertao.com.br/noticias/2021/07/28/243275-a-saga-de-lampiao-e-maria-bonita-83-anos-apos-a-chacina-de-angicos"
   ],
-  "trecho": "TS: \"Em troca, Lampião receberia anistia e a patente de capitão dos Batalhões Patrióticos\".",
+  "trecho": "POVOCE: \"convite do deputado federal cearense Floro Bartolomeu\"; \"Foi recebido pelo Padre Cícero\". TS: \"por intermédio do Padre Cícero\"; \"receberia anistia e a patente de capitão dos Batalhões Patrióticos\".",
   "obs": "(cena 15)",
   "conferido": false
  },
@@ -333,7 +334,7 @@
   "conferido": false
  },
  {
-  "frase": "O prefeito não pagou. Aí Lampião pegou a caneta e escreveu ele mesmo.",
+  "frase": "O prefeito não pagou. Aí Lampião escreveu ele mesmo.",
   "situacao": "Confirmado",
   "fonte": "Tribuna do Norte, o bilhete de Lampião a Mossoró",
   "links": [
@@ -377,14 +378,15 @@
   "conferido": false
  },
  {
-  "frase": "Na fuga, cruzou o rio São Francisco com apenas cinco homens.",
+  "frase": "Perseguido pela polícia de três estados, cruzou o rio São Francisco no ano seguinte, com poucos homens.",
   "situacao": "Confirmado",
-  "fonte": "Tribuna do Sertão, a saga de Lampião e Maria Bonita (2021)",
+  "fonte": "Tribuna do Sertão, a saga de Lampião e Maria Bonita (2021); O POVO+, Lampião e o Ceará (2020)",
   "links": [
-   "https://tribunadosertao.com.br/noticias/2021/07/28/243275-a-saga-de-lampiao-e-maria-bonita-83-anos-apos-a-chacina-de-angicos#:~:text=com%20apenas%205%20cabras"
+   "https://tribunadosertao.com.br/noticias/2021/07/28/243275-a-saga-de-lampiao-e-maria-bonita-83-anos-apos-a-chacina-de-angicos#:~:text=perseguido%20pela%20pol%C3%ADcia%20de%20tr%C3%AAs%20estados",
+   "https://mais.opovo.com.br/reportagens-especiais/lampiao-e-a-violencia-no-cangaco/2020/07/27/lampiao-e-o-ceara--o-estado-que-ele-poupava-da-violencia.html"
   ],
-  "trecho": "TS: \"Em fuga, atravessou o rio São Francisco com apenas 5 cabras\".",
-  "obs": "(cena 21)",
+  "trecho": "TS: \"perseguido pela polícia de três estados\"; \"com apenas 5 cabras\". POVOCE: \"Em 21 de agosto de 1928, numa canoa, ele cruzou o São Francisco\".",
+  "obs": "A travessia não fez parte da fuga de Mossoró. O número de homens varia entre as fontes. (cena 21)",
   "conferido": false
  },
  {
@@ -519,7 +521,7 @@
  {
   "frase": "Durante anos, o aniversário dela foi festejado em 8 de março, o Dia da Mulher. Bonito demais para ser verdade.",
   "situacao": "Confirmado",
-  "fonte": "O Povo, a certidão de batismo de Maria Bonita (17/11/2025)",
+  "fonte": "Moyses Suzart, Correio (Bahia), no O Povo, a certidão de batismo de Maria Bonita (17/11/2025)",
   "links": [
    "https://www.opovo.com.br/noticias/brasil/2025/11/17/descoberta-no-interior-da-bahia-muda-a-historia-de-maria-bonita.html#:~:text=em%20pleno%20dia%20da%20mulher"
   ],
@@ -528,9 +530,9 @@
   "conferido": false
  },
  {
-  "frase": "O registro de batismo, achado no interior da Bahia, mostra outra data: 17 de janeiro de 1910.",
+  "frase": "Um registro de batismo achado no interior da Bahia, que pesquisadores dizem ser o dela, mostra outra data: 17 de janeiro de 1910.",
   "situacao": "Confirmado",
-  "fonte": "O Povo, a certidão de batismo de Maria Bonita (17/11/2025)",
+  "fonte": "Moyses Suzart, Correio (Bahia), no O Povo, a certidão de batismo de Maria Bonita (17/11/2025)",
   "links": [
    "https://www.opovo.com.br/noticias/brasil/2025/11/17/descoberta-no-interior-da-bahia-muda-a-historia-de-maria-bonita.html#:~:text=no%20dia%2017%20de%20janeiro%20de%201910"
   ],
@@ -636,11 +638,13 @@
   "conferido": false
  },
  {
-  "frase": "As imagens sobreviveram aos dois.",
-  "situacao": "Texto autoral",
-  "fonte": "Texto do canal",
-  "links": [],
-  "trecho": "",
+  "frase": "Apenas uma parte das imagens sobreviveu.",
+  "situacao": "Confirmado",
+  "fonte": "Fênix, Revista de História e Estudos Culturais, as fotografias do cangaço (2007)",
+  "links": [
+   "https://revistafenix.emnuvens.com.br/revistafenix/article/download/654/624/1274#:~:text=foi%20destru%C3%ADdo%20pela%20a%C3%A7%C3%A3o%20do%20tempo"
+  ],
+  "trecho": "FENIX: \"a maior parte do material foi destruído pela ação do tempo\".",
   "obs": "(cena 33)",
   "conferido": false
  },
@@ -654,7 +658,7 @@
   "conferido": false
  },
  {
-  "frase": "Lampião já tinha morrido no jornal pelo menos oito vezes. Em janeiro de 1938, a notícia era de que a tuberculose o tinha matado.",
+  "frase": "A morte de Lampião já tinha sido anunciada pelo menos oito vezes. Em janeiro de 1938, a notícia era de que a tuberculose o tinha matado.",
   "situacao": "Confirmado",
   "fonte": "O POVO+, Lampião: como o assassino brutal construiu a imagem de herói (2020), com base em Billy Jaynes Chandler",
   "links": [
@@ -699,13 +703,13 @@
   "conferido": false
  },
  {
-  "frase": "A família só conseguiu enterrar os restos em 1969. 31 anos depois.",
+  "frase": "A família só conseguiu enterrar os restos em 1969. 31 anos depois. Mais tarde, os crânios saíram do cemitério e ficaram com a família.",
   "situacao": "Confirmado",
   "fonte": "CNN Brasil, os crânios de Lampião e Maria Bonita (20/8/2025)",
   "links": [
    "https://www.cnnbrasil.com.br/tecnologia/cranios-de-lampiao-e-maria-bonita-seguem-conservados-em-museu-entenda-como/#:~:text=obteve%20o%20direito%20de%20sepultar%20os%20restos%20mortais"
   ],
-  "trecho": "CNN: \"até 1969, ano em que a família finalmente obteve o direito de sepultar os restos mortais no Cemitério Quinta dos Lázaros\".",
+  "trecho": "CNN: \"Ali a ossada foi mantida até 2000\"; \"os crânios ficaram sob os cuidados de Expedita e Vera Ferreira\"; \"até 1969, ano em que a família finalmente obteve o direito de sepultar os restos mortais no Cemitério Quinta dos Lázaros\".",
   "obs": "(cena 37)",
   "conferido": false
  },
@@ -836,7 +840,7 @@
  {
   "frase": "O aniversário de Maria Bonita estava errado.",
   "situacao": "Confirmado",
-  "fonte": "O Povo, a certidão de batismo de Maria Bonita (17/11/2025)",
+  "fonte": "Moyses Suzart, Correio (Bahia), no O Povo, a certidão de batismo de Maria Bonita (17/11/2025)",
   "links": [
    "https://www.opovo.com.br/noticias/brasil/2025/11/17/descoberta-no-interior-da-bahia-muda-a-historia-de-maria-bonita.html#:~:text=mais%20de%20um%20ano%20antes%20do%20que%20se%20pensava"
   ],
@@ -845,7 +849,7 @@
   "conferido": false
  },
  {
-  "frase": "Oito vezes os jornais mataram Lampião. Ele estava vivo.",
+  "frase": "Oito vezes anunciaram a morte de Lampião. Ele estava vivo.",
   "situacao": "Confirmado",
   "fonte": "O POVO+, Lampião: como o assassino brutal construiu a imagem de herói (2020), com base em Billy Jaynes Chandler",
   "links": [

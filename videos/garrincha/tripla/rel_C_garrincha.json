@@ -1,0 +1,130 @@
+{
+ "slug": "garrincha",
+ "falas_conferidas": 77,
+ "achados": [
+  {
+   "onde": "[27]",
+   "gravidade": "duvida",
+   "texto_atual": "Na Suécia, a camisa saiu pela ordem das malas na porta do hotel. A dele foi a 11.",
+   "problema": "A história das malas é só uma das versões, e não a mais aceita. A versão repetida por Jovem Pan, Placar e Gazeta Esportiva é que a CBD esqueceu de mandar os números e um uruguaio do comitê organizador, Lorenzo Villizio, preencheu ao acaso. A fala conta a versão das malas como fato. Que ele usou a 11 está certo.",
+   "prova": "JOVEM PAN: 'a confederação se esqueceu de informar os números das camisas dos atletas. O uruguaio Lorenzo Villizio, representante sul-americano no Comitê Organizador da Copa, preencheu aleatoriamente os números'. LANCE: 'baseada na ordem das malas dos jogadores em arrumação na porta de um hotel'.",
+   "link": "https://jovempan.com.br/colunistas/thiago-uberreich/um-milagre-fez-com-que-pele-ficasse-com-a-camisa-10-na-copa-de-1958/",
+   "sugestao": "E Garrincha nem usava a 7, o número que ele tornou famoso. Na Suécia, os números saíram quase por acaso. A dele foi a 11."
+  },
+  {
+   "onde": "TELA antes de [26]",
+   "gravidade": "duvida",
+   "texto_atual": "CAMISA 11 / pela ordem das malas na porta do hotel",
+   "problema": "Mesmo problema da fala [27]: versão disputada na tela como fato.",
+   "prova": "JOVEM PAN: 'a confederação se esqueceu de informar os números das camisas dos atletas. O uruguaio Lorenzo Villizio, representante sul-americano no Comitê Organizador da Copa, preencheu aleatoriamente os números'. LANCE: 'baseada na ordem das malas dos jogadores em arrumação na porta de um hotel'.",
+   "link": "https://jovempan.com.br/colunistas/thiago-uberreich/um-milagre-fez-com-que-pele-ficasse-com-a-camisa-10-na-copa-de-1958/",
+   "sugestao": "A NUMERAÇÃO DE 1958 / CAMISA 11 / os números saíram quase por acaso"
+  },
+  {
+   "onde": "Short ole: capa",
+   "gravidade": "ajuste",
+   "texto_atual": "O PRIMEIRO|OLÉ",
+   "problema": "A fala diz 'pode ter nascido' e a fonte diz 'frequentemente creditado', mas a capa afirma. A atribuição vem quase toda do relato de João Saldanha, técnico do Botafogo na época.",
+   "prova": "NYT: 'Garrincha é frequentemente creditado por inspirar os primeiros gritos de \"Olé\" no futebol'",
+   "link": "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf",
+   "sugestao": "O PRIMEIRO|OLÉ?"
+  },
+  {
+   "onde": "[21]",
+   "gravidade": "ajuste",
+   "texto_atual": "o técnico pôs em campo dois nomes novos: Garrincha e um garoto de 17 anos, Pelé.",
+   "problema": "Foram três os que entraram naquele jogo: Zito também estreou, na vaga de Dino Sani. O torcedor vai corrigir nos comentários.",
+   "prova": "TRIVELA: 'Foi a estreia de Garrincha naquela Copa do Mundo. E também a de Pelé, no lugar de José Altafini, e a de Zito na vaga de Dino Sani.'",
+   "link": "https://trivela.com.br/copa-do-mundo/as-copas-em-15-de-junho-os-maiores-tres-minutos-da-historia-do-futebol/",
+   "sugestao": "No terceiro jogo, contra a poderosa União Soviética, o técnico mandou a campo Garrincha e um garoto de 17 anos, Pelé."
+  },
+  {
+   "onde": "[30]",
+   "gravidade": "ajuste",
+   "texto_atual": "Fez até o que nunca fazia: gol de cabeça e de pé esquerdo.",
+   "problema": "É frase de efeito do jornalista Sandro Moreyra, dita na voz do canal como fato. A própria Al Jazeera traz um adversário de 1958 dizendo que ele jogava bem com os dois pés.",
+   "prova": "LANCE: 'Fez o que nunca tinha feito. Gols de cabeça, pé esquerdo, folha-seca [...]. O relato do jornalista Sandro Moreyra'. AJ: 'he was as comfortable on his left foot as his right'",
+   "link": "https://www.lance.com.br/copa-do-mundo/caras-das-copas-garrincha-genio-que-chamou-responsa.html",
+   "sugestao": "Garrincha, o brincalhão, ficou sério. O jornalista Sandro Moreyra escreveu que ele fez o que nunca tinha feito: gol de cabeça e de pé esquerdo."
+  },
+  {
+   "onde": "[35]",
+   "gravidade": "ajuste",
+   "texto_atual": "Conta-se que os dirigentes brasileiros pagaram uma viagem para ele. Nunca se provou.",
+   "problema": "'Nunca se provou' não está na fonte citada; ela diz que ex-jogadores não confirmam, mas ouviram falar. Existe acusação pública e nominal: Olten Ayres de Abreu disse que João Etzel levou 10 mil dólares ao bandeirinha a mando dos dirigentes; Etzel negou suborno em 1979. A fala está bem protegida, só falta a base correta.",
+   "prova": "TRIVELA: 'João Etzel, ainda em vida, contestou as denúncias de suborno.' LANCE: 'Ex-jogadores da Seleção não confirmam a história, mas dizem terem ouvido algo do tema no dia da final.'",
+   "link": "https://trivela.com.br/copa-do-mundo/copa-puntero-joao-etzel-filho-o-monarca-dos-empates/",
+   "sugestao": "Conta-se que os dirigentes brasileiros pagaram para ele viajar. Quem foi acusado negou, e os jogadores não confirmam."
+  },
+  {
+   "onde": "[41]",
+   "gravidade": "ajuste",
+   "texto_atual": "Pelé era admirado. Garrincha era amado. Quem escreveu isso foi Alex Bellos",
+   "problema": "A frase curta é do roteiro, não de Bellos. 'Quem escreveu isso' faz parecer citação literal.",
+   "prova": "NYT: 'Enquanto os brasileiros colocam Pelé em um pedestal, eles não o amam da mesma forma que amam Garrincha'",
+   "link": "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf",
+   "sugestao": "Pelé ficava num pedestal, mas não era amado como Garrincha. Quem escreveu isso foi Alex Bellos, num livro sobre o futebol brasileiro."
+  },
+  {
+   "onde": "YT: descrição",
+   "gravidade": "ajuste",
+   "texto_atual": "Recusado pelos grandes clubes",
+   "problema": "O Vasco não o recusou: ele nem chegou a treinar, como diz o próprio roteiro [14]. O mesmo vale para o título do Short bicicleta 'Os clubes que recusaram Garrincha', já que a descrição desse Short inclui o Vasco.",
+   "prova": "JB: 'No Vasco da Gama (1950) nem chegou a treinar, pois deixou a chuteira velha e rasgada em casa, com vergonha.'",
+   "link": "https://www.jb.com.br/esportes/noticias/2013/01/19/amp/ha-30-anos-o-futebol-perdia-garrincha-o-anjo-das-pernas-tortas.html",
+   "sugestao": "Ignorado pelos grandes clubes do Rio, comprado pelo preço de uma bicicleta e bicampeão do mundo. (Short: 'Os clubes que deixaram Garrincha passar')"
+  },
+  {
+   "onde": "Short tresminutos: abertura [71]",
+   "gravidade": "ajuste",
+   "texto_atual": "Três minutos bastaram para Garrincha derrubar a União Soviética.",
+   "problema": "Ouvida sozinha, a frase diz que o jogo se decidiu ali e por obra dele. Aos três minutos estava 1 a 0, com gol de Vavá; o jogo terminou 2 a 0.",
+   "prova": "NYT: 'No terceiro minuto, o atacante Vavá marcou, dando ao Brasil uma vantagem de 1 a 0 em uma vitória por 2 a 0.'",
+   "link": "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf",
+   "sugestao": "Em três minutos, Garrincha deixou a União Soviética tonta."
+  }
+ ],
+ "nao_deu_para_conferir": [],
+ "fontes_avaliadas": [
+  {
+   "chave": "NYT",
+   "confianca": "alta",
+   "motivo": "Jeré Longman, do New York Times, traduzido na Folha (11/7/2026); usa Ruy Castro, Bellos e Galeano. O link leva a uma cópia em PDF no site pessoal de Bresser-Pereira: citar a Folha como veículo está certo, mas o ideal é linkar a Folha ou o NYT."
+  },
+  {
+   "chave": "SESC",
+   "confianca": "alta",
+   "motivo": "Matéria da revista do Sesc com trechos da biografia de Ruy Castro. Erro pontual dela: diz que Pelé se machucou 'em um treino' em 1962 (o roteiro usa a versão certa, em jogo)."
+  },
+  {
+   "chave": "LANCE",
+   "confianca": "media",
+   "motivo": "Texto de redação, sem autor. Bom para placares e jogos; fraco para as anedotas (malas, testemunha que sumiu)."
+  },
+  {
+   "chave": "JB",
+   "confianca": "alta",
+   "motivo": "Reportagem assinada por Henrique Coelho e Igor Mello, com arquivo do próprio jornal. Publicada em 20/1/2013."
+  },
+  {
+   "chave": "AJ",
+   "confianca": "media",
+   "motivo": "Perfil assinado por Sam Pilger; bom resumo, mas sustenta sozinho o empréstimo da casa [2], a cirurgia adiada desde 1959 [46] e as propostas europeias [50]. O Sesc fala em interesse de Milan e Internazionale."
+  },
+  {
+   "chave": "USP",
+   "confianca": "media",
+   "motivo": "Verbete assinado (Pablo Alabarces), mas com erros: diz que morreu 'aos cinquenta anos' e conta 60 jogos pela Seleção. É a única fonte do preço de 500 cruzeiros e da bicicleta."
+  },
+  {
+   "chave": "JP",
+   "confianca": "alta",
+   "motivo": "Coluna de Thiago Uberreich que transcreve a Folha de 21/1/1983. Trocar o link '?p=6305' pelo endereço definitivo: https://jovempan.com.br/colunistas/thiago-uberreich/velado-no-maracana-ha-43-anos-garrincha-sempre-reuniu-multidoes/"
+  },
+  {
+   "chave": "JP2",
+   "confianca": "alta",
+   "motivo": "Mesmo autor, sobre a gravação do jogo de 1973. Fala em 'mais de 150 mil' presentes; os 131.555 são pagantes, e o roteiro diz certo. Link definitivo: https://jovempan.com.br/colunistas/thiago-uberreich/jovem-pan-resgata-integra-da-despedida-de-garrincha-com-fernando-solera-em-1973/"
+  }
+ ]
+}

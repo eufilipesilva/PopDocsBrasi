@@ -8,7 +8,7 @@ SEMPRE = {}
 RECONFERIR = []
 F = {
  'BBC': ('Tom Cardoso, BBC News Brasil, no Correio Braziliense (3/4/2025)', 'https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html'),
- 'ESH': ('ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)', 'https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/'),
+ 'ESH': ('Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)', 'https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/'),
  'BRJ': ('Brazil Journal, o legado e a lacuna de Tim Maia (2024)', 'https://braziljournal.com/o-legado-e-a-lacuna-de-tim-maia-26-anos-depois'),
  'CRAVO': ('Dicionário Cravo Albin da Música Popular Brasileira: Tim Maia', 'https://dicionariompb.com.br/artista/tim-maia/'),
  'NOVA': ('Novabrasil, o último show de Tim Maia', 'https://novabrasilfm.com.br/notas-musicais/brasilidade/o-ultimo-show-de-tim-maia-o-sindico-do-brasil/'),
@@ -45,7 +45,7 @@ R = [
   [f('Em 1959, foi tentar a sorte nos Estados Unidos. Parou em Tarrytown, uma cidadezinha perto de Nova York, e viveu de bicos.', C, 'BRJ EBIO', 'BRJ: "Foi morar em Tarrytown, uma cidadezinha nos arredores de Nova York. Ali viveu de pequenos bicos". EBIO: "Em 1959, foi tentar a sorte nos Estados Unidos".', acha='uma cidadezinha nos arredores de Nova York'),
    f('Ninguém conseguia falar o nome dele. Virou Jim.', C, 'BRJ', 'BRJ: "conhecido na cidade como "Jim" porque ninguém sabia pronunciar Sebastião".', acha='porque ninguém sabia pronunciar Sebastião')]),
  (dict(t='photo', bg='igreja_eua', cap='', date=''),
-  [f('Aos sábados, ele ia a uma igreja da cidade. Foi lá que aprendeu o jeito de cantar dos negros americanos.', A, 'BRJ', 'BRJ: "Jim costumava passar os sábados numa igreja da cidade, onde aprendeu o canto dos negros americanos".', 'Quem conta é Roger Bruno, colega dele no grupo The Ideals.', acha='costumava passar os sábados numa igreja da cidade'),
+  [f('Um colega contou que, aos sábados, ele ia a uma igreja da cidade. Foi lá que aprendeu o jeito de cantar dos negros americanos.', A, 'BRJ', 'BRJ: "Jim costumava passar os sábados numa igreja da cidade, onde aprendeu o canto dos negros americanos".', 'Quem conta é Roger Bruno, colega dele no grupo The Ideals.', acha='costumava passar os sábados numa igreja da cidade'),
    f('Entrou num grupo, os Ideals, e gravou a primeira música.', C, 'BRJ', 'BRJ: "vocalista do grupo The Ideals"; "gravou seu primeiro single".', acha='gravou seu primeiro single'),
    f('Mas também se meteu em confusão. Foi preso e, em 1964, deportado.', C, 'EBIO BRJ', 'EBIO: "Passou seis meses na prisão e em 1964 foi deportado do país". BRJ: "acabou deportado por se envolver num roubo".', acha='em 1964 foi deportado do país')]),
  (dict(t='fact', kicker='NA BAGAGEM', big='SOUL MUSIC', sub='a música negra americana', src='Brazil Journal, 2024', bg='tim_1970'),
@@ -55,26 +55,26 @@ R = [
  cap('03', 'Como ele virou o rei da soul music brasileira?', 'tim_1970'),
  (dict(t='photo', bg='jovem_guarda', cap='', date=''),
   [f('No Brasil, os velhos amigos da Tijuca tinham virado astros da televisão. Tim dizia que foi esnobado por Roberto e Erasmo Carlos. Muita gente contesta.', A, 'BRJ', 'BRJ: "Tim Maia disse ter sido esnobado – versão que muitos contestam – por Roberto e Erasmo Carlos, parceiros dos tempos da Tijuca".', acha='versão que muitos contestam'),
-   f('Aos poucos, as portas abriram. Roberto gravou uma música dele. Elis Regina o chamou para um dueto.', C, 'BRJ CRAVO', 'BRJ: "colaborou em discos de Roberto (a canção Não Vou Ficar )". CRAVO: "foi convidado para gravar, em dueto com Elis Regina".', acha='colaborou em discos de Roberto')]),
+   f('Aos poucos, as portas abriram. Roberto gravou uma música dele. E ele foi convidado para um dueto com Elis Regina.', C, 'BRJ CRAVO', 'BRJ: "colaborou em discos de Roberto (a canção Não Vou Ficar )". CRAVO: "foi convidado para gravar, em dueto com Elis Regina".', acha='colaborou em discos de Roberto')]),
  (dict(t='fact', kicker='O PRIMEIRO LP', big='24 SEMANAS', sub='nas paradas do Rio, em 1970', src='Dicionário Cravo Albin', bg='tim_1970'),
   [f('Em 1970 saiu o primeiro LP. Ficou 24 semanas nas paradas do Rio.', C, 'CRAVO', 'CRAVO: "O disco esteve durante 24 semanas nas paradas de sucesso cariocas".', acha='durante 24 semanas nas paradas de sucesso cariocas'),
    f('Ele misturava soul com samba, forró e baião.', C, 'BRJ', 'BRJ: "havia elementos de samba, forró, baião e bossa nova".', acha='havia elementos de samba, forró, baião e bossa nova')]),
  (dict(t='photo', bg='tim_1972', cap='Tim Maia', date='1972'),
   [f('Até 1974, foi um sucesso atrás do outro. Também era o auge dos excessos: muita bebida e muita droga.', C, 'BBC', 'BBC: "Em 1974, Tim estava no auge da carreira musical"; "Tim também estava bebendo e cheirando cocaína como nunca".', 'Uma frase só, sem nome de substância na voz.', acha='estava no auge da carreira musical')]),
 
- (dict(t='fact', kicker='ANTES DO PRÓPRIO DISCO', big='1968', sub='ele produziu o primeiro disco de soul do Brasil', src='Brazil Journal, 2024', bg='estudio'),
-  [f('Dois anos antes de lançar o próprio LP, ele tinha produzido o disco de outro cantor, Eduardo Araújo. É considerado o primeiro disco de soul brasileiro.', C, 'BRJ', 'BRJ: "que o cantor lançou em 1968 com produção do próprio Tim, é o primeiro disco de soul music brasileira".', acha='é o primeiro disco de soul music brasileira')]),
+ (dict(t='fact', kicker='ANTES DO PRÓPRIO DISCO', big='O DISCO DE OUTRO', sub='considerado o primeiro disco de soul do Brasil', src='Brazil Journal, 2024', bg='estudio'),
+  [f('Antes de lançar o próprio LP, ele tinha produzido o disco de outro cantor, Eduardo Araújo. Há quem o considere o primeiro disco de soul brasileiro.', A, 'BRJ', 'BRJ: "que o cantor lançou em 1968 com produção do próprio Tim, é o primeiro disco de soul music brasileira".', 'A Rolling Stone data o disco de junho de 1969; o ano fica fora da voz.', acha='é o primeiro disco de soul music brasileira')]),
 
  # 4
  cap('04', 'Por que Tim Maia largou tudo?', 'disco_voador'),
  (dict(t='photo', bg='livro', cap='', date=''),
-  [f('No segundo semestre de 1974, Tim foi à casa de um amigo, o compositor Tibério Gaspar. O amigo foi tomar banho. Em cima da mesa, havia um livro.', C, 'ESH', 'ESH: "No segundo semestre de 1974, o compositor Tibério Gaspar recebeu Tim Maia na sua casa"; "pediu que ele o esperasse no quarto enquanto tomava banho"; "em cima da mesa".', acha='pediu que ele o esperasse no quarto'),
+  [f('No segundo semestre de 1974, segundo uma das versões, Tim foi à casa de um amigo, o compositor Tibério Gaspar. O amigo foi tomar banho. Em cima da mesa, havia um livro.', C, 'ESH', 'ESH: "No segundo semestre de 1974, o compositor Tibério Gaspar recebeu Tim Maia na sua casa"; "pediu que ele o esperasse no quarto enquanto tomava banho"; "em cima da mesa".', acha='pediu que ele o esperasse no quarto'),
    f('Era "Universo em Desencanto", o livro da Cultura Racional, um grupo que dizia que os seres humanos vieram de outro planeta.', C, 'ESH', 'ESH: "avistou o livro “Universo em Desencanto”"; "criou o culto baseado na ideia de que os humanos não são deste planeta".', acha='os humanos não são deste planeta')]),
  (dict(t='status', kicker='O QUE MUDOU NA VIDA DELE', rows=[['Bebida e cigarro', 'Largou'], ['Roupa', 'Só branca'], ['Fogão e geladeira', 'Jogou fora']], src='BBC News Brasil, 2025', bg='disco_voador'),
   [f('Tim se converteu. Parou de beber, de fumar e de usar drogas. Só se vestia de branco.', C, 'ESH', 'ESH: "parou de beber, fumar, usar drogas e comer carne vermelha"; "passou a usar somente roupas brancas".', acha='passou a usar somente roupas brancas'),
    f('Desfez-se do fogão, da geladeira e até do carpete da sala.', A, 'BBC', 'BBC: "Jogou fora fogão, geladeira e até o carpete da sala".', 'Relato do músico Serginho Trombone.', acha='Jogou fora fogão, geladeira e até o carpete da sala'),
    f('Só a cama enorme escapou. Dormir no chão já era demais.', C, 'BBC', 'BBC: "Tim só não jogou fora a cama king size . Dormir no chão já seria demais".', acha='Dormir no chão já seria demais')]),
- (dict(t='quote', q='A gente comprava o livro, botava debaixo do braço, mas era só para mostrar a ele.', who='Paulinho Trompete, músico da banda', src='ES Hoje, 2025', bg='banda'),
+ (dict(t='quote', q='A gente comprava o livro, botava debaixo do braço, mas era só para mostrar a ele.', who='Paulinho Trompete, músico da banda', src='Folhapress, no ES Hoje, 2025', bg='banda'),
   [f('A banda foi junto. Ou fingiu que foi.', C, 'ESH', 'ESH: "Uma parte da trupe aderiu à cultura Racional".', acha='Uma parte da trupe aderiu à cultura Racional'),
    f('Um dos músicos contou que carregava o livro debaixo do braço só para Tim ver. Na saída, guardava o livro e tirava o branco.', C, 'ESH', 'ESH: "mas era só para mostrar a ele. Saía de lá e tirava o branco, botava o livro de lado".', acha='Saía de lá e tirava o branco')]),
 
@@ -91,7 +91,7 @@ R = [
  (dict(t='fact', kicker='A GRAVADORA DELE', big='SEROMA', sub='SEbastião ROdrigues MAia', src='BBC News Brasil, 2025', bg='vinil'),
   [f('Tim comprou as fitas e abriu a própria gravadora: Seroma. É o começo de cada nome dele. Sebastião, Rodrigues, Maia.', C, 'BBC ESH', 'BBC: "Tim não desistiu e fundou a própria gravadora, a Seroma — abreviação de seu nome, Sebastião Rodrigues Maia". ESH: "que pagou pelas fitas e fundou seu selo próprio".', acha='abreviação de seu nome'),
    f('Ele e os músicos levavam os discos às lojas com as próprias mãos.', C, 'BBC', 'BBC: "com a ajuda dos músicos de sua banda, passou a entregar pessoalmente os discos nas grandes lojas".', acha='passou a entregar pessoalmente os discos'),
-   f('Quase ninguém comprou. As rádios não tocavam, e os shows sumiram.', C, 'ESH', 'ESH: "a falta de shows, dado o fracasso de vendas dos discos"; "As rádios não tocavam".', acha='dado o fracasso de vendas dos discos')]),
+   f('Quase ninguém comprou. As rádios quase não tocavam, e os shows sumiram.', C, 'ESH', 'ESH: "a falta de shows, dado o fracasso de vendas dos discos"; "As rádios não tocavam".', acha='dado o fracasso de vendas dos discos')]),
 
  (dict(t='photo', bg='estudio', cap='', date=''),
   [f('Teve até truque. Só uma música quase não falava do grupo. Era essa que ele mostrava aos chefes, para continuar usando o estúdio caro.', A, 'ESH', 'ESH: "ele mostrava essa canção como exemplo do que estaria gravando. Assim, poderia continuar usando os estúdios caros sem ter que pagar".', acha='continuar usando os estúdios caros')]),
@@ -99,18 +99,18 @@ R = [
  # 6
  cap('06', 'O que ele fez quando o disco voador não veio?', 'janela'),
  (dict(t='photo', bg='janela', cap='', date=''),
-  [f('No fim de 1976, o disco voador ainda não tinha pousado. A paciência acabou.', C, 'BBC', 'BBC: "pelo fim de 1976, o cantor percebeu que os discos voadores jamais pousariam".', acha='pelo fim de 1976, o cantor percebeu'),
+  [f('O tempo passou, e o disco voador não pousou. A paciência acabou.', C, 'BBC', 'BBC: "o cantor percebeu que os discos voadores jamais pousariam".', 'A data varia: fim de 1976 (BBC) ou 25/9/1975 (biografia de Nelson Motta, citada pelo Observador). Fica fora da voz.', acha='os discos voadores jamais pousariam'),
    f('Segundo o músico Serginho Trombone, Tim foi até a sede do grupo e gritou da janela: cadê o disco voador?', A, 'BBC', 'BBC: "Ele gritava: \'Cadê o disco voador? Cadê o disco voador?\'", recordou Serginho Trombone".', acha='Cadê o disco voador?')]),
- (dict(t='cols', kicker='DUAS VERSÕES DA JANELA', cols=[['Na biografia', 'Ele estava nu'], ['Quem estava lá', 'Estava vestido']], src='ES Hoje, 2025', bg='janela'),
+ (dict(t='cols', kicker='DUAS VERSÕES DA JANELA', cols=[['Na biografia', 'Ele estava nu'], ['Quem estava lá', 'Estava vestido']], src='Folhapress, no ES Hoje, 2025', bg='janela'),
   [f('Existe outra janela famosa. O livro de Nelson Motta conta que Tim apareceu nu, gritando que tudo era uma farsa.', A, 'ESH', 'ESH: "Nelson Motta afirma na biografia sobre Tim Maia, “Vale Tudo”, que o cantor surgiu pelado na janela".', acha='que o cantor surgiu pelado na janela'),
-   f('O guitarrista Paulinho Guitarra estava no apartamento e desmente. Tim gritou, sim. Mas estava vestido. Tinha gente da família na sala.', A, 'ESH', 'ESH: "Mas ele estava vestido. Não estava nu. Até porque tinha gente da família dele lá".', acha='tinha gente da família dele lá')]),
- (dict(t='cols', kicker='E OS INSTRUMENTOS BRANCOS?', cols=[['Serginho Trombone', 'Pintamos todos'], ['Paulinho Guitarra', 'Só alguns amplificadores']], src='BBC News Brasil e ES Hoje, 2025', bg='banda'),
+   f('O guitarrista Paulinho Guitarra estava no apartamento e desmente. Tim gritou, sim. Mas estava vestido. Tinha gente da família dele lá.', A, 'ESH', 'ESH: "Mas ele estava vestido. Não estava nu. Até porque tinha gente da família dele lá".', acha='tinha gente da família dele lá')]),
+ (dict(t='cols', kicker='E OS INSTRUMENTOS BRANCOS?', cols=[['Serginho Trombone', 'Pintamos todos'], ['Paulinho Guitarra', 'Só alguns amplificadores']], src='BBC News Brasil e Folhapress, 2025', bg='banda'),
   [f('Outra lenda: a banda teria pintado todos os instrumentos de branco. Serginho Trombone jurava que sim.', A, 'BBC', 'BBC: "Pintamos todos os instrumentos de branco, até a bateria".', acha='Pintamos todos os instrumentos de branco'),
    f('Paulinho diz que não: ninguém vai pintar um trombone, porque estraga. Foram só uns amplificadores e um órgão.', A, 'ESH', 'ESH: "Ninguém vai pintar um trombone, porque vai estragar o instrumento"; "Só pintamos alguns amplificadores antigos e um órgão Hammond".', acha='Ninguém vai pintar um trombone')]),
 
  (dict(t='photo', bg='jackson_pandeiro', cap='Jackson do Pandeiro', date=''),
   [f('Tim tentou tirar outro famoso de lá: Jackson do Pandeiro, um gigante da música nordestina.', C, 'BBC', 'BBC: "O cantor tentou convencer outro famoso fiel a também pular fora"; "o paraibano Jackson do Pandeiro".', acha='outro famoso fiel a também pular fora'),
-   f('Jackson não quis. Para ele, aquilo fazia sentido. Ainda gravou quatro músicas sobre o grupo.', C, 'BBC', 'BBC: "não quis saber dos apelos de Tim"; "Jackson gravaria quatro músicas em homenagem".', acha='não quis saber dos apelos de Tim')]),
+   f('Jackson não quis. Para ele, aquilo fazia sentido. Ao todo, gravou quatro músicas sobre o grupo.', C, 'BBC', 'BBC: "não quis saber dos apelos de Tim"; "Jackson gravaria quatro músicas em homenagem".', acha='não quis saber dos apelos de Tim')]),
 
  # 7
  cap('07', 'Por que ele quis apagar o disco?', 'vinil'),
@@ -120,8 +120,8 @@ R = [
  (dict(t='photo', bg='vinil', cap='', date=''),
   [f('Quanto mais ele escondia, mais o disco valia. Colecionadores pagavam fortunas pelos poucos que sobraram.', C, 'BBC', 'BBC: "cultuados por colecionadores e fãs de música, no Brasil e no exterior, os LPs chegaram a ser vendidos por fortunas em sebos"; "pagaram caro pelos raríssimos LPs".', acha='pagaram caro pelos raríssimos LPs'),
    f('O disco inspirou até o nome do maior grupo de rap do país: os Racionais.', C, 'ESH', 'ESH: "Inspirou o nome do maior grupo de rap do país, os Racionais MCs".', acha='Inspirou o nome do maior grupo de rap do país')]),
- (dict(t='fact', kicker='O DISCO VOLTA ÀS LOJAS', big='2006', sub='refeito a partir de uma cópia', src='Dicionário Cravo Albin', bg='estudio'),
-  [f('Em 2006, ele voltou às lojas, em CD. Tiveram de restaurar o som a partir de uma cópia: as fitas originais estavam perdidas.', C, 'CRAVO', 'CRAVO: "recebeu edição oficial em CD pela Trama, com tratamentos de restauração em estúdio a partir de uma cópia, uma vez que as fitas máster foram perdidas".', acha='uma vez que as fitas máster foram perdidas')]),
+ (dict(t='fact', kicker='O DISCO VOLTA ÀS LOJAS', big='2006', sub='o volume 1, refeito a partir de uma cópia', src='Dicionário Cravo Albin', bg='estudio'),
+  [f('Em 2006, o primeiro dos dois voltou às lojas, em CD. Tiveram de restaurar o som a partir de uma cópia: as fitas originais estavam perdidas.', C, 'CRAVO', 'CRAVO: "recebeu edição oficial em CD pela Trama, com tratamentos de restauração em estúdio a partir de uma cópia, uma vez que as fitas máster foram perdidas".', acha='uma vez que as fitas máster foram perdidas')]),
 
  # 8
  cap('08', 'Como foi o último show de Tim Maia?', 'teatro_niteroi'),
@@ -166,7 +166,7 @@ SEMANA = dict(comeca='2027-02-23', shorts=[
       abre=f('Antes de ser Tim Maia, ele foi Jim. E foi deportado.', C, 'BRJ EBIO', 'BRJ: "Tim/Jim acabou deportado". EBIO: "em 1964 foi deportado do país".', acha='acabou deportado'),
       capa=dict(foto='tarrytown', titulo='ELE ERA|O JIM', faixa='Tim Maia nos Estados Unidos'),
       yt=['Tim Maia foi deportado e voltou com um som novo', 'Quando Tim Maia se chamava Jim'],
-      desc='Tim Maia viveu perto de Nova York, aprendeu a cantar numa igreja e foi deportado em 1964.', tags='Tarrytown, Nova York, soul music, The Ideals, deportado, 1964'),
+      desc='Tim Maia viveu perto de Nova York, aprendeu numa igreja o canto dos negros americanos e foi deportado em 1964.', tags='Tarrytown, Nova York, soul music, The Ideals, deportado, 1964'),
  dict(nome='amigos', voz=[('01', 2, 2), ('03', 1, 2)], pergunta='Quem está certo nessa história?',
       abre=f('Tim Maia e Roberto Carlos já dividiram o mesmo grupo.', C, 'BRJ', 'BRJ: "que tinha em seus integrantes um certo Roberto Carlos".', acha='um certo Roberto Carlos'),
       capa=dict(foto='roberto_1960', titulo='ANTES|DA FAMA', faixa='Tim Maia e Roberto Carlos'),
@@ -179,8 +179,8 @@ SEMANA = dict(comeca='2027-02-23', shorts=[
       desc='Em 8 de março de 1998, em Niterói, Tim Maia não terminou os primeiros versos e saiu do palco.', tags='Niterói, Teatro Municipal, 1998, síndico do Brasil, Jorge Ben Jor'),
 ])
 
-YT = dict(titulo='Tim Maia: o disco que ele passou a vida tentando apagar',
- descricao='''Ele largou a bebida, jogou fora a geladeira e esperou um disco voador. Gravou dois discos sobre isso e depois tentou sumir com eles. Este dossiê conta o grupo com Roberto Carlos, a deportação dos Estados Unidos, a fase Racional, as lendas que os próprios músicos desmentem e o último show, em 1998. As fontes estão no comentário fixado. Vídeo jornalístico e biográfico, sem uso de músicas do artista.''',
+YT = dict(titulo='Tim Maia: o disco que ele tentou apagar até o fim da vida',
+ descricao='''Ele largou a bebida, jogou fora a geladeira e esperou um disco voador. Gravou dois discos sobre isso e depois tentou sumir com eles. Este dossiê conta o grupo com Roberto Carlos, a deportação dos Estados Unidos, a fase Racional, as lendas que dividem os próprios músicos e o último show, em 1998. As fontes estão no comentário fixado. Vídeo jornalístico e biográfico, sem uso de músicas do artista.''',
  hashtags='#PopDocsBrasil #TimMaia #MúsicaBrasileira', hashtags_shorts='#shorts #timmaia #musicabrasileira',
  tags='Tim Maia, Tim Maia Racional, PopDocsBrasil, soul music, música brasileira, Universo em Desencanto',
  tags_longo='documentário, biografia, Seroma, Roberto Carlos, Marisa Monte, Racionais, Jorge Ben Jor, Nelson Motta, último show')

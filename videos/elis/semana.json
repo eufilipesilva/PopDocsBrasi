@@ -26,7 +26,7 @@
     ]
    ],
    "abre": {
-    "diz": "Enterraram Elis Regina dez anos antes de ela morrer."
+    "diz": "Num desenho, enterraram Elis Regina dez anos antes de ela morrer."
    },
    "capa": {
     "foto": "elis_1972",
@@ -75,7 +75,9 @@
    "voz": [
     [
      "longo",
-     29
+     29,
+     "No Natal",
+     "a equilibrista\"."
     ],
     [
      "longo",
@@ -87,7 +89,7 @@
     ]
    ],
    "abre": {
-    "diz": "Primeiro ele a enterrou. Depois fez as pazes."
+    "diz": "Num desenho, Henfil enterrou Elis Regina. Em outro, mostrou o perdão. Entre os dois, houve uma canção."
    },
    "capa": {
     "foto": "elis_1979",
@@ -115,7 +117,7 @@
     ]
    ],
    "abre": {
-    "diz": "Teve gente na rua contra a guitarra elétrica. Elis Regina ia na frente."
+    "diz": "Teve gente na rua contra a guitarra elétrica. Elis Regina era uma das líderes."
    },
    "capa": {
     "foto": "passeata_1967",
@@ -147,7 +149,7 @@
     ]
    ],
    "abre": {
-    "diz": "Na primeira vez diante do microfone, Elis Regina se recusou a cantar."
+    "diz": "Na primeira chance de cantar no rádio, Elis Regina se recusou."
    },
    "capa": {
     "foto": "elis_1965",
@@ -190,7 +192,7 @@
     "A camiseta que Elis Regina não pôde usar",
     "O nome de Elis no lugar de Ordem e Progresso"
    ],
-   "desc": "No velório, Elis vestia a bandeira do Brasil com o nome dela no lugar de \"Ordem e Progresso\".",
+   "desc": "No velório, Elis vestia uma camiseta com a bandeira do Brasil e o nome dela no lugar de \"Ordem e Progresso\".",
    "tags": "Saudade do Brasil, Teatro Bandeirantes, 1982, bandeira do Brasil",
    "voz": [
     [
@@ -203,7 +205,7 @@
     ]
    ],
    "abre": {
-    "diz": "Elis Regina foi enterrada com uma camiseta que não pôde usar no palco."
+    "diz": "Elis Regina foi velada com uma camiseta que não pôde usar no palco."
    },
    "capa": {
     "foto": "bandeira",

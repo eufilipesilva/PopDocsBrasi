@@ -92,7 +92,7 @@
   "kicker": "NO RÁDIO, ANOS 30",
   "big": "O MESMO CACHÊ DOS HOMENS",
   "sub": "e contrato de exclusividade",
-  "src": "O Povo, 2025",
+  "src": "DW, no O Povo, 2025",
   "bg": "carmen_1935",
   "n": "Assinou contrato de exclusividade com uma rádio e ganhava o mesmo que os homens. Falava palavrão, contava piada e usava maiô. Na época, chamavam isso de mulher avançada."
  },
@@ -108,7 +108,7 @@
   "bg": "baianas",
   "cap": "Baianas",
   "date": "",
-  "n": "A roupa mais famosa de Carmen não era dela. Era das mulheres negras da Bahia. E entrou no filme que a deixou famosa por causa de um preço."
+  "n": "A roupa mais famosa de Carmen não era dela. Era das mulheres negras da Bahia. E a canção que ela cantou vestida assim entrou no filme por causa de um preço."
  },
  {
   "t": "photo",
@@ -122,7 +122,7 @@
   "kicker": "O FIGURINO",
   "big": "SALTOS DE 20 CENTÍMETROS",
   "sub": "e turbantes de quase 3 quilos",
-  "src": "O Povo, 2025",
+  "src": "DW, no O Povo, 2025",
   "bg": "carmen_1938",
   "n": "Turbante de quase três quilos e salto de vinte centímetros. A Pequena Notável ficava enorme."
  },
@@ -137,7 +137,7 @@
   "t": "quote",
   "q": "Sem eles, não vou!",
   "who": "Carmen ao empresário Lee Shubert",
-  "src": "O Povo, 2025",
+  "src": "DW, no O Povo, 2025",
   "bg": "bando_da_lua",
   "n": "Em fevereiro de 1939, um empresário da Broadway, Lee Shubert, viu Carmen no Cassino da Urca e fez um convite. Só para ela. E os meus rapazes, ela perguntou. Era o Bando da Lua, o grupo que a acompanhava. Não posso levar, ele disse. E ela: sem eles, não vou!"
  },
@@ -145,9 +145,9 @@
   "t": "quote",
   "q": "Não entendem patavinas do que canto.",
   "who": "Carmen, em carta ao amigo Almirante",
-  "src": "O Povo, 2025",
+  "src": "DW, no O Povo, 2025",
   "bg": "broadway",
-  "n": "Em maio, ela embarcou com os músicos para Nova York. Cantava em português, por poucos minutos, e virou a sensação do espetáculo. Escreveu a um amigo: não entendem patavinas do que canto, mas dizem que sou a artista estrangeira mais sensacional que apareceu aqui."
+  "n": "Em maio, ela embarcou para Nova York com quatro músicos do grupo. Cantava em português, por poucos minutos, e virou a sensação do espetáculo. Escreveu a um amigo: não entendem patavinas do que canto, mas dizem que sou a artista estrangeira mais sensacional que apareceu aqui."
  },
  {
   "t": "photo",
@@ -159,9 +159,9 @@
  {
   "t": "chapter",
   "num": "05",
-  "name": "Por que o Brasil virou a cara para ela?",
+  "name": "Por que a elite virou a cara para ela?",
   "bg": "cassino_urca",
-  "n": "Por que o Brasil virou a cara para ela?"
+  "n": "Por que a elite virou a cara para ela?"
  },
  {
   "t": "photo",
@@ -176,7 +176,7 @@
   "who": "Título do samba que ela levou ao mesmo palco",
   "src": "Dicionário Cravo Albin",
   "bg": "cassino_urca",
-  "n": "Carmen saiu do palco chorando e cancelou os outros shows. A resposta veio no mesmo cassino, com um samba novo. O título já dizia tudo: \"Disseram que eu voltei americanizada\". Foi um sucesso. Mas doeu. Ela só voltaria ao Brasil 14 anos depois."
+  "n": "Uma biografia conta que Carmen saiu do palco chorando e cancelou os outros shows. A resposta veio no mesmo cassino, com um samba novo. O título já dizia tudo: \"Disseram que eu voltei americanizada\". Foi um sucesso. Mas doeu. Ela só voltaria ao Brasil 14 anos depois."
  },
  {
   "t": "chapter",
@@ -194,20 +194,20 @@
  },
  {
   "t": "cols",
-  "kicker": "QUEM GANHOU MAIS EM 1945?",
+  "kicker": "NAS LISTAS DA ÉPOCA",
   "cols": [
    [
-    "Ginger Rogers",
-    "292 mil dólares"
+    "Renda de 1944",
+    "Carmen Miranda, 201 mil dólares"
    ],
    [
-    "Carmen Miranda",
-    "201 mil dólares"
+    "Salários de 1945",
+    "Ginger Rogers, 292 mil dólares"
    ]
   ],
-  "src": "TIME; Encyclopedia.com",
+  "src": "Motion Picture Herald, 1946; TIME",
   "bg": "hollywood",
-  "n": "Quase todo mundo repete que, em 1945, ela foi a mulher mais bem paga dos Estados Unidos, com 201 mil dólares. Só que a revista Time publicou a lista oficial do Tesouro. No topo das mulheres estava a atriz Ginger Rogers, com 292 mil. A lista só contava salário pago por empresa. Então o certo é dizer: uma das mais bem pagas."
+  "n": "Quase todo mundo repete que ela foi a mulher mais bem paga dos Estados Unidos, com 201 mil dólares num ano. E uma revista de cinema da época diz isso mesmo, sobre 1944. Só que, na lista oficial de 1945, publicada pela revista Time, o topo das mulheres era da atriz Ginger Rogers, com 292 mil. A lista só contava salário pago por empresa. Então o certo é dizer: uma das mais bem pagas."
  },
  {
   "t": "fact",
@@ -216,7 +216,7 @@
   "sub": "era a parte do empresário",
   "src": "Encyclopedia.com",
   "bg": "carmen_1943",
-  "n": "E nem todo esse dinheiro ficava com ela. No começo, metade ia para o empresário Lee Shubert. Em 1942, ela pagou para se livrar do contrato."
+  "n": "E nem sempre o dinheiro ficou com ela. No começo da carreira americana, metade ia para o empresário Lee Shubert. Em 1942, ela pagou para se livrar do contrato."
  },
  {
   "t": "photo",
@@ -232,7 +232,7 @@
   "sub": "para a censura do governo Vargas",
   "src": "Encyclopedia.com",
   "bg": "carmen_1943",
-  "n": "Em 1943, um diretor pôs bananas e morangos na cabeça dela e cercou a cena de bananas gigantes. Os americanos amaram. No Brasil, o filme irritou a censura de Getúlio Vargas."
+  "n": "Em 1943, um diretor pôs bananas e morangos na cabeça dela e a cercou de dançarinas com bananas enormes. Os americanos amaram. No Brasil, o filme irritou a censura de Getúlio Vargas."
  },
  {
   "t": "chapter",
@@ -253,7 +253,7 @@
   "bg": "londres_1948",
   "cap": "Carmen Miranda em Londres",
   "date": "1948",
-  "n": "Carmen não parou. Fez shows na Inglaterra, no Havaí e pela Europa, da Itália à Escandinávia. Tomava remédio para acordar e remédio para dormir. Em 1953, a depressão a levou a uma clínica, onde recebeu choques elétricos."
+  "n": "Carmen não parou. Fez shows na Inglaterra, no Havaí e pela Europa, da Itália à Escandinávia. Tomava remédio para acordar e remédio para dormir. A depressão a levou a uma clínica, onde recebeu choques elétricos."
  },
  {
   "t": "photo",
@@ -278,12 +278,12 @@
  },
  {
   "t": "fact",
-  "kicker": "RIO, 12 DE AGOSTO DE 1955",
+  "kicker": "RIO, AGOSTO DE 1955",
   "big": "MEIO MILHÃO",
   "sub": "de pessoas no cortejo, na estimativa mais repetida",
   "src": "Dicionário Cravo Albin",
   "bg": "cortejo",
-  "n": "Uma semana depois, ela voltou ao Rio num caminhão dos bombeiros, coberta pela bandeira do Brasil. Fala-se em meio milhão de pessoas na rua. O velho amigo Almirante tentou ler o adeus e não conseguiu. Quem o amparou foi Dorival Caymmi, o rapaz da canção da baiana."
+  "n": "Uma semana depois, o corpo dela chegou ao Rio de avião. Cruzou a cidade num caminhão dos bombeiros, coberto pela bandeira do Brasil. Fala-se em meio milhão de pessoas na rua. O velho amigo Almirante tentou ler o adeus e não conseguiu. Quem o amparou foi Dorival Caymmi, o rapaz da canção da baiana."
  },
  {
   "t": "photo",

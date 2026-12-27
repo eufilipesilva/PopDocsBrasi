@@ -1,6 +1,6 @@
-# Roteiro: Elis Regina: enterrada viva num desenho, ela virou o hino da anistia
+# Roteiro: Elis Regina: enterrada viva num desenho, ela gravou o hino da anistia
 
-Longo: 40 cenas, 6138 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de voz nova.
+Longo: 40 cenas, 6279 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de voz nova.
 
 **1.** Em 1972, Elis Regina foi enterrada viva. Num desenho. O autor era o cartunista Henfil. O motivo: ela tinha cantado para o Exército, em plena ditadura.  
 **2.** Sete anos depois, a mesma Elis gravou a canção que virou o hino da anistia. E o mesmo Henfil pegou a caneta outra vez.  
@@ -10,7 +10,7 @@ Longo: 40 cenas, 6138 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de
 ## 01. Quem foi Elis Regina?
 
 **6.** Elis Regina Carvalho Costa nasceu em Porto Alegre, em 17 de março de 1945. Aos sete anos, ela foi a um programa infantil de rádio, o Clube do Guri. Na hora de cantar, se recusou. Voltou em 1956, cantou, e ficou no elenco fixo. Recebia um pequeno cachê e presentes dos patrocinadores.  
-**7.** Em 1959 veio o primeiro contrato profissional. A mãe só deixou com uma condição: boas notas no colégio.  
+**7.** Ainda no colégio, veio o primeiro contrato profissional. A mãe só deixou com uma condição: boas notas no colégio.  
 **8.** Naquele programa, ela virou até secretária: lia recados e nomes de aniversariantes, e apresentava os candidatos. E em 1961 já lançava o primeiro LP: "Viva a Brotolândia".  
 
 ## 02. Como ela virou estrela?
@@ -23,18 +23,18 @@ Longo: 40 cenas, 6138 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de
 
 **14.** Em 1967, Elis foi uma das líderes de um protesto que hoje parece piada: a marcha contra a guitarra elétrica, em São Paulo. A guitarra era o símbolo. A briga era contra a americanização da música brasileira. Ao lado dela marcharam Gilberto Gil e Edu Lobo.  
 **15.** No ano seguinte, foi a vez de Paris. Em março de 1968, Elis estreou no Olympia.  
-**16.** Na Europa, ela falou demais para os padrões da época. Numa entrevista de 1969, disse que o Brasil era governado por gorilas. A frase não ficou na Europa. No fim de 1971, o Exército chamou Elis para depor.  
+**16.** Na Europa, ela falou demais para os padrões da época. Atribuíram a ela, numa entrevista de 1969, a frase de que o Brasil era governado por gorilas. A entrevista não ficou na Europa. No fim de 1971, o Exército chamou Elis para depor. Ela negou tudo, por escrito.  
 
 ## 04. Por que Elis cantou para o Exército?
 
-**18.** Meses depois, em maio de 1972, ela subiu ao palco da Olimpíada do Exército, em Porto Alegre, sua cidade. Também tinha aparecido na TV, chamando o povo para cantar o hino nacional numa festa do governo.  
-**19.** A resposta veio no jornal O Pasquim. Henfil tinha um personagem, o Cabôco Mamadô, dono de um cemitério. Era lá que ele enterrava os famosos que se aproximavam da ditadura. Primeiro, Elis apareceu regendo um coral de mortos-vivos. Na edição seguinte, já estava dentro do túmulo.  
+**18.** Em maio de 1972, ela subiu ao palco da Olimpíada do Exército, em Porto Alegre, sua cidade. Também tinha aparecido na TV, chamando o povo para cantar o hino nacional numa festa do governo.  
+**19.** A resposta veio no jornal O Pasquim. Henfil tinha um personagem, o Cabôco Mamadô, dono de um cemitério. Era lá que ele enterrava os famosos que se aproximavam da ditadura. Primeiro, por causa da aparição na TV, Elis surgiu regendo um coral de mortos-vivos. Na edição seguinte, depois do show, já estava dentro do túmulo.  
 **20.** Por que ela aceitou? Há duas versões. Em 1978, Elis disse à revista Veja que foi por medo. Conhecia gente que tinha dito não e se deu mal. Marcos Lázaro, ex-empresário dela, contou outra história em 1993: Elis nunca reclamou, e foi pelo dinheiro.  
 
 ## 05. Quem defendeu Elis da vaia?
 
 **22.** O túmulo era de papel, mas o público não esqueceu. Em maio de 1973, num festival da gravadora em São Paulo, o Phono 73, Elis foi recebida com vaias. Alguém gritou da plateia: vai cantar na Olimpíada do Exército!  
-**23.** Então outra voz cortou o barulho. Era Caetano Veloso: respeitem a maior cantora desta terra! Foi no mesmo dia em que cortaram os microfones de Chico Buarque e Gilberto Gil, que cantavam "Cálice".  
+**23.** Então outra voz cortou o barulho. Era Caetano Veloso, pedindo respeito à maior cantora do Brasil. Foi no mesmo dia em que cortaram os microfones de Chico Buarque e Gilberto Gil, que cantavam "Cálice".  
 **24.** Três meses depois da vaia, Elis pegou a estrada: 36 dias de shows em universidades de São Paulo, Santa Catarina e Paraná. Na volta, trocou de empresário. O novo, Roberto de Oliveira, resumiu o problema: ela tinha talento e sucesso, mas não tinha prestígio.  
 
 ## 06. Como ela deu a volta por cima?
@@ -45,10 +45,10 @@ Longo: 40 cenas, 6138 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de
 
 ## 07. Como nasceu o hino da anistia?
 
-**30.** No Natal de 1977, morreu Charlie Chaplin. Em Minas, João Bosco sentou para tocar uma música dele, "Smile". Dali saiu outra melodia. Aldir Blanc escreveu a letra: "O bêbado e a equilibrista". Em janeiro de 1979, Bosco mostrou a música a Elis num camarim. Ela quis gravar imediatamente.  
-**31.** O disco saiu em maio, no meio da campanha pela volta dos exilados. O apelido veio na hora: hino da anistia. A lei da anistia foi promulgada em agosto. Um dos exilados que o Brasil queria de volta era o sociólogo Betinho. Irmão de Henfil.  
-**32.** Então Henfil fez outro cartum. Nele, os personagens escutam a canção na voz de Elis. Um deles diz: Elis sabe o que está cantando. Ela viveu a música. O homem que a tinha enterrado fazia as pazes do mesmo jeito: desenhando.  
-**33.** Naquele mesmo ano, em São Bernardo do Campo, ela cantou para cinco mil pessoas num show de apoio aos metalúrgicos em greve. Sete anos antes, tinha sido o palco do Exército.  
+**30.** No Natal de 1977, morreu Charlie Chaplin. Em Minas, na casa dos pais, João Bosco começou a tocar uma música dele, "Smile". Dali saiu outra melodia. Aldir Blanc escreveu a letra: "O bêbado e a equilibrista". Em janeiro de 1979, Bosco mostrou a música a Elis num camarim. Ela quis gravar imediatamente.  
+**31.** O disco saiu em maio, no meio da campanha pela volta dos exilados. E a canção ganhou um apelido: hino da anistia. A lei da anistia foi promulgada em agosto. Um dos exilados que o Brasil queria de volta era o sociólogo Betinho. Irmão de Henfil.  
+**32.** Ainda em 1979, Henfil fez outro cartum. Nele, os personagens escutam a canção na voz de Elis. Um deles diz: Elis sabe o que está cantando. Ela viveu a música. O homem que a tinha enterrado mostrava o perdão do mesmo jeito: desenhando.  
+**33.** Naquele mesmo ano, em São Bernardo do Campo, ela cantou para milhares de pessoas num show para o fundo de greve dos metalúrgicos. Sete anos antes, tinha sido o palco do Exército.  
 
 ## 08. Como Elis se despediu?
 
@@ -63,10 +63,10 @@ Longo: 40 cenas, 6138 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de
 
 Abertura nova de cada um; o resto usa a voz do vídeo longo.
 
-- **tumulo**: Enterraram Elis Regina dez anos antes de ela morrer.
+- **tumulo**: Num desenho, enterraram Elis Regina dez anos antes de ela morrer.
 - **vaia**: A maior cantora do Brasil foi vaiada. Um homem gritou por ela.
-- **hino**: Primeiro ele a enterrou. Depois fez as pazes.
-- **guitarra**: Teve gente na rua contra a guitarra elétrica. Elis Regina ia na frente.
-- **guri**: Na primeira vez diante do microfone, Elis Regina se recusou a cantar.
+- **hino**: Num desenho, Henfil enterrou Elis Regina. Em outro, mostrou o perdão. Entre os dois, houve uma canção.
+- **guitarra**: Teve gente na rua contra a guitarra elétrica. Elis Regina era uma das líderes.
+- **guri**: Na primeira chance de cantar no rádio, Elis Regina se recusou.
 - **brilhante**: Podia pedir um carro. Pediu um disco com Tom Jobim.
-- **camiseta**: Elis Regina foi enterrada com uma camiseta que não pôde usar no palco.
+- **camiseta**: Elis Regina foi velada com uma camiseta que não pôde usar no palco.

@@ -11,8 +11,9 @@ F = {
  'FENIX': ('Fênix, Revista de História e Estudos Culturais, as fotografias do cangaço (2007)', 'https://revistafenix.emnuvens.com.br/revistafenix/article/download/654/624/1274'),
  'TN': ('Tribuna do Norte, o bilhete de Lampião a Mossoró', 'https://tribunadonorte.com.br/?p=230003'),
  'TS': ('Tribuna do Sertão, a saga de Lampião e Maria Bonita (2021)', 'https://tribunadosertao.com.br/noticias/2021/07/28/243275-a-saga-de-lampiao-e-maria-bonita-83-anos-apos-a-chacina-de-angicos'),
+ 'POVOCE': ('O POVO+, Lampião e o Ceará (2020)', 'https://mais.opovo.com.br/reportagens-especiais/lampiao-e-a-violencia-no-cangaco/2020/07/27/lampiao-e-o-ceara--o-estado-que-ele-poupava-da-violencia.html'),
  'CNN': ('CNN Brasil, os crânios de Lampião e Maria Bonita (20/8/2025)', 'https://www.cnnbrasil.com.br/tecnologia/cranios-de-lampiao-e-maria-bonita-seguem-conservados-em-museu-entenda-como/'),
- 'POVO25': ('O Povo, a certidão de batismo de Maria Bonita (17/11/2025)', 'https://www.opovo.com.br/noticias/brasil/2025/11/17/descoberta-no-interior-da-bahia-muda-a-historia-de-maria-bonita.html'),
+ 'POVO25': ('Moyses Suzart, Correio (Bahia), no O Povo, a certidão de batismo de Maria Bonita (17/11/2025)', 'https://www.opovo.com.br/noticias/brasil/2025/11/17/descoberta-no-interior-da-bahia-muda-a-historia-de-maria-bonita.html'),
 }
 
 # ---------------------------------------------------------------- roteiro do longo
@@ -41,7 +42,7 @@ R = [
 
  (dict(t='photo', bg='lampiao_1936', cap='Lampião', date='1936'),
   [f('Um galho feriu o olho direito dele, que foi ficando quase cego. Daí os óculos de lente colorida.', C, 'POVO20', 'POVO20: "Lampião feriu gravemente o olho direito, em um galho ou espinho de árvore"; "levando-o quase à cegueira total daquele olho"; "Usava frequentemente óculos com lentes coloridas".', acha='feriu gravemente o olho direito'),
-   f('Banho era raro, então o bando se encharcava de perfume. Às vezes, perfumava até os cavalos.', C, 'POVO20', 'POVO20: "Os banhos eram escassos, sobretudo em épocas de seca. Por isso, usavam perfumes de forma abundante"; "derramavam até nos animais os perfumes que roubavam".', acha='usavam perfumes de forma abundante')]),
+   f('Banho era raro, então o bando se encharcava de perfume. Às vezes, derramava até nos animais.', C, 'POVO20', 'POVO20: "Os banhos eram escassos, sobretudo em épocas de seca. Por isso, usavam perfumes de forma abundante"; "derramavam até nos animais os perfumes que roubavam".', acha='usavam perfumes de forma abundante')]),
 
  # 2
  cap('02', 'Ele entrou no crime para vingar o pai?', 'bando_1922'),
@@ -59,7 +60,7 @@ R = [
    f('Quatro mil pessoas foram ver o bandido de perto. Muitas queriam esmola.', A, 'FENIX', 'FENIX: "Quatro mil pessoas acorreram ao seu encontro. Para conhecê-lo, admirá-lo de perto. E muitos para receber esmolas de suas mãos".', 'Número do escritor Nertan Macedo, citado no artigo.', acha='Quatro mil pessoas acorreram ao seu encontro')]),
  (dict(t='photo', bg='coluna_prestes', cap='A Coluna Prestes', date=''),
   [f('O governo combatia a Coluna Prestes, uma marcha de rebeldes que cruzava o país. E recrutava homens para combatê-la.', C, 'TS', 'TS: "a proposta de combater a Coluna Prestes que, naquela época, se encontrava pelo Nordeste"; "tropas recrutadas para combater os revolucionários".', acha='a proposta de combater a Coluna Prestes'),
-   f('A oferta era boa: perdão pelos crimes e patente de capitão.', C, 'TS', 'TS: "Em troca, Lampião receberia anistia e a patente de capitão dos Batalhões Patrióticos".', acha='receberia anistia e a patente de capitão')]),
+   f('O convite partiu de um deputado, Floro Bartolomeu, e passou pelo Padre Cícero. A oferta: perdão pelos crimes e patente de capitão.', C, 'POVOCE TS', 'POVOCE: "convite do deputado federal cearense Floro Bartolomeu"; "Foi recebido pelo Padre Cícero". TS: "por intermédio do Padre Cícero"; "receberia anistia e a patente de capitão dos Batalhões Patrióticos".', acha='convite do deputado federal cearense Floro Bartolomeu')]),
  (dict(t='fact', kicker='A PATENTE DE CAPITÃO', big='SEM VALOR', sub='nem a anistia, nem o posto', src='Tribuna do Sertão, 2021', bg='lampiao_1927'),
   [f('Bastou chegar a Pernambuco para a polícia ir atrás dele. O perdão e a patente não valiam nada.', C, 'TS', 'TS: "ao chegar a Pernambuco, foi perseguido pela polícia e descobriu que nem a anistia nem a patente tinham valor oficial".', acha='nem a anistia nem a patente tinham valor oficial'),
    f('Lampião voltou ao crime. Mas guardou o título: dez anos depois, ainda assinava capitão.', C, 'TS FENIX', 'TS: "Voltou, então, ao banditismo". FENIX: "Capm. Virgulino Ferreira da".', acha='Voltou, então, ao banditismo')]),
@@ -74,13 +75,13 @@ R = [
  (dict(t='photo', bg='mossoro', cap='Mossoró, no Rio Grande do Norte', date=''),
   [f('Junho de 1927. Lampião cerca Mossoró, uma das cidades ricas do Nordeste, e manda a conta: 400 contos de réis, ou ele ataca.', C, 'TS TN', 'TS: "resolveu atacar Mossoró, naquela época considerada uma das cidades ricas do Nordeste"; "a quantia de 400 contos de Réis estipulada por Lampião". TN: "não atacar mediante a soma de 400 contos de reis".', acha='uma das cidades ricas do Nordeste'),
    f('Um refém, o coronel Antônio Gurgel, escreveu ao prefeito Rodolfo Fernandes: penso que, para evitar o pânico, o sacrifício compensa.', C, 'TN', 'TN: "Penso que para evitar o pânico, o sacrifício compensa"; "Manda, porém, um acordo para não atacar".', acha='o sacrifício compensa'),
-   f('O prefeito não pagou. Aí Lampião pegou a caneta e escreveu ele mesmo.', C, 'TN', 'TN: "O prefeito Rodolfo não atendeu ao pedido do coronel Gurgel".', acha='não atendeu ao pedido do coronel Gurgel')]),
+   f('O prefeito não pagou. Aí Lampião escreveu ele mesmo.', C, 'TN', 'TN: "O prefeito Rodolfo não atendeu ao pedido do coronel Gurgel".', acha='não atendeu ao pedido do coronel Gurgel')]),
  (dict(t='quote', q='Não vindo esta importância, eu entrarei até aí.', who='Bilhete de Lampião ao prefeito de Mossoró', src='Tribuna do Norte (grafia atualizada)', bg='lampiao_1927'),
   [f('Se o dinheiro não viesse, ele entraria, e ia haver muito estrago.', C, 'TN', 'TN: "não vindo esta importança eu entrarei"; "vai aver muito estrago".', 'Grafia original mantida só na fonte.', acha='vai aver muito estrago'),
    f('Em vez de dinheiro, a cidade juntou homens e armas. Pôs atirador na torre das igrejas, no mercado, na cadeia e na casa do prefeito.', C, 'TS', 'TS: "preparando homens munidos com armas e munição"; "em pontos estratégicos como as torres das igrejas, casa do prefeito, mercado, cadeia".', acha='em pontos estratégicos como as torres das igrejas')]),
  (dict(t='fact', kicker='MOSSORÓ', big='13 DE JUNHO DE 1927', sub='a cidade que disse não', src='Tribuna do Sertão, 2021', bg='mossoro'),
   [f('No dia 13 de junho, Lampião atacou. Foi rechaçado pelos moradores e bateu em retirada.', C, 'TS', 'TS: "o bando de cangaceiros foi derrotado, batendo em retirada"; "sendo rechaçado pela população armada".', acha='foi derrotado, batendo em retirada'),
-   f('Na fuga, cruzou o rio São Francisco com apenas cinco homens.', C, 'TS', 'TS: "Em fuga, atravessou o rio São Francisco com apenas 5 cabras".', acha='com apenas 5 cabras')]),
+   f('Perseguido pela polícia de três estados, cruzou o rio São Francisco no ano seguinte, com poucos homens.', C, 'TS POVOCE', 'TS: "perseguido pela polícia de três estados"; "com apenas 5 cabras". POVOCE: "Em 21 de agosto de 1928, numa canoa, ele cruzou o São Francisco".', 'A travessia não fez parte da fuga de Mossoró. O número de homens varia entre as fontes.', acha='perseguido pela polícia de três estados')]),
 
  # 5
  cap('05', 'Lampião roubava dos ricos para dar aos pobres?', 'lampiao_1936'),
@@ -101,9 +102,9 @@ R = [
  (dict(t='photo', bg='maria_bonita_1936', cap='Maria Bonita', date='1936'),
   [f('Maria Gomes de Oliveira, a Maria Bonita, era baiana. Por volta de 1930, largou o marido e entrou no bando.', C, 'TS POVO38', 'TS: "Em 1930, Lampião conheceu Maria Bonita, que abandonou o marido para acompanhar o cangaceiro". POVO38: "Nasceu na Bahia"; "em 1929, por sua livre e espontanea vontade".', 'As fontes variam entre 1929 e 1930.', acha='que abandonou o marido'),
    f('Em 1932, os dois tiveram uma filha, Expedita. A menina foi entregue a um aliado, em segredo.', C, 'POVO20', 'POVO20: "Em 1932, nasceu Expedita, filha de Lampião e Maria Bonita. A menina foi entregue a um aliado de confiança de Lampião, em Sergipe"; "segredo de Estado".', acha='Em 1932, nasceu Expedita')]),
- (dict(t='cols', kicker='O ANIVERSÁRIO DE MARIA BONITA', cols=[['Na lenda', '8 de março de 1911'], ['No batismo', '17 de janeiro de 1910']], src='O Povo, 2025', bg='maria_bonita_1936'),
+ (dict(t='cols', kicker='O ANIVERSÁRIO DE MARIA BONITA', cols=[['Na lenda', '8 de março de 1911'], ['No registro de batismo', '17 de janeiro de 1910']], src='Correio (Bahia), no O Povo, 2025', bg='maria_bonita_1936'),
   [f('Durante anos, o aniversário dela foi festejado em 8 de março, o Dia da Mulher. Bonito demais para ser verdade.', C, 'POVO25', 'POVO25: "8 de março, em pleno dia da mulher"; "resolveram dar uma data, sem nenhuma comprovação".', acha='em pleno dia da mulher'),
-   f('O registro de batismo, achado no interior da Bahia, mostra outra data: 17 de janeiro de 1910.', C, 'POVO25', 'POVO25: "no dia 17 de janeiro de 1910 - e não em 1911"; "o registro batismal original de Maria Bonita".', acha='no dia 17 de janeiro de 1910')]),
+   f('Um registro de batismo achado no interior da Bahia, que pesquisadores dizem ser o dela, mostra outra data: 17 de janeiro de 1910.', C, 'POVO25', 'POVO25: "no dia 17 de janeiro de 1910 - e não em 1911"; "o registro batismal original de Maria Bonita".', acha='no dia 17 de janeiro de 1910')]),
 
  (dict(t='photo', bg='maria_bonita_1936', cap='Maria Bonita', date='1936'),
   [f('No bando, ela não era Maria Bonita. Era dona Maria, ou a mulher do capitão.', C, 'POVO38', 'POVO38: "sendo tratada pelos companheiros por “dona Maria” ou “a mulher do capitão”".', 'Informação de Benjamin Abrahão a O Povo, em 1937.', acha='ou “a mulher do capitão”'),
@@ -118,20 +119,20 @@ R = [
  (dict(t='quote', q='Foi a primeira pessoa que conseguiu filmar eu com todo o meu pessoal.', who='Bilhete de Lampião a Benjamin Abrahão', src='Revista Fênix, 2007 (grafia atualizada)', bg='lampiao_abrahao_1936'),
   [f('Deu certo. O bando rezou, leu e posou com armas para a câmera.', C, 'FENIX', 'FENIX: "As fotografias mostram os cangaceiros em cenas da vida cotidiana, em poses de guerra, rezando, lendo".', acha='em poses de guerra, rezando, lendo'),
    f('E Lampião assinou o bilhete: outra pessoa não conseguiu, nem conseguirá, nem mesmo eu consentirei mais.', C, 'FENIX', 'FENIX: "Outra peçoa não consiguiu nem consiguirá nem mesmo eu consintirei mais".', 'Grafia atualizada na fala.', acha='nem mesmo eu consintirei mais')]),
- (dict(t='fact', kicker='O FILME', big='PROIBIDO', sub='pela censura, antes de estrear', src='O Povo, 1938', bg='lampiao_1936'),
+ (dict(t='fact', kicker='O FILME', big='PROIBIDO', sub='a exibição foi barrada pela censura', src='O Povo, 1938', bg='lampiao_1936'),
   [f('O filme foi proibido pela censura. E Benjamin Abrahão foi assassinado em 1938, meses antes de Lampião.', C, 'POVO38', 'POVO38: "cuja exibição foi proibida depois pela censura"; "assassinado que foi ha poucos mêses no Estado de Pernambuco".', acha='cuja exibição foi proibida depois pela censura'),
-   f('As imagens sobreviveram aos dois.', T)]),
+   f('Apenas uma parte das imagens sobreviveu.', C, 'FENIX', 'FENIX: "a maior parte do material foi destruído pela ação do tempo".', acha='foi destruído pela ação do tempo')]),
 
  # 8
  cap('08', 'Como acabou o rei do cangaço?', 'angico'),
  (dict(t='fact', kicker='NOTÍCIAS FALSAS', big='MORTO 8 VEZES', sub='pelo menos, antes da morte de verdade', src='O POVO+, 2020', bg='jornal_1931'),
-  [f('Lampião já tinha morrido no jornal pelo menos oito vezes. Em janeiro de 1938, a notícia era de que a tuberculose o tinha matado.', C, 'POVO20', 'POVO20: "Em pelo menos oito ocasiões, houve informações falsas sobre a morte do "rei do Cangaço""; "divulgada em 12 de janeiro no O POVO"; "teria sido vitimado por tuberculose".', acha='Em pelo menos oito ocasiões')]),
+  [f('A morte de Lampião já tinha sido anunciada pelo menos oito vezes. Em janeiro de 1938, a notícia era de que a tuberculose o tinha matado.', C, 'POVO20', 'POVO20: "Em pelo menos oito ocasiões, houve informações falsas sobre a morte do "rei do Cangaço""; "divulgada em 12 de janeiro no O POVO"; "teria sido vitimado por tuberculose".', acha='Em pelo menos oito ocasiões')]),
  (dict(t='photo', bg='angico', cap='Grota do Angico, em Sergipe', date=''),
   [f('A verdadeira veio em 28 de julho de 1938. Ao amanhecer, a polícia de Alagoas cercou o bando na Grota do Angico, em Sergipe.', C, 'TS', 'TS: "Madrugada de 28 de julho de 1938"; "na Grota do Angico, na margem do Rio São Francisco"; "soldados da polícia de Alagoas avançaram".', acha='Madrugada de 28 de julho de 1938'),
    f('Morreram Lampião, Maria Bonita e mais nove. E um soldado.', C, 'POVO38', 'POVO38: "terem sido mortos Lampeão, sua companheira Maria bonita e mais 9 bandidos"; "estavam mortos onze bandidos e um soldado".', acha='estavam mortos onze bandidos e um soldado')]),
  (dict(t='fact', kicker='SEM ENTERRO', big='31 ANOS', sub='de 1938 a 1969', src='CNN Brasil, 2025', bg='salvador'),
   [f('Os soldados cortaram as cabeças dos mortos. As de Lampião e Maria Bonita viraram peça de museu, em Salvador.', C, 'POVO38 CNN', 'POVO38: "As cabeças dos bandidos foram cortadas pelos soldados". CNN: "no Museu do IML Nina Rodrigues até 1969".', 'Nunca mostrar a foto.', acha='As cabeças dos bandidos foram cortadas'),
-   f('A família só conseguiu enterrar os restos em 1969. 31 anos depois.', C, 'CNN', 'CNN: "até 1969, ano em que a família finalmente obteve o direito de sepultar os restos mortais no Cemitério Quinta dos Lázaros".', acha='obteve o direito de sepultar os restos mortais')]),
+   f('A família só conseguiu enterrar os restos em 1969. 31 anos depois. Mais tarde, os crânios saíram do cemitério e ficaram com a família.', C, 'CNN', 'CNN: "Ali a ossada foi mantida até 2000"; "os crânios ficaram sob os cuidados de Expedita e Vera Ferreira"; "até 1969, ano em que a família finalmente obteve o direito de sepultar os restos mortais no Cemitério Quinta dos Lázaros".', acha='obteve o direito de sepultar os restos mortais')]),
  (dict(t='quote', q='Não desaparece a malária pelo fato de morrerem alguns mosquitos.', who='Lourenço Filho, educador, em agosto de 1938', src='O Povo, 1938', bg='sertao'),
   [f('Dias depois da morte, o educador Lourenço Filho avisou que o cangaço não tinha acabado ali.', C, 'POVO38', 'POVO38: "A morte de Lampeão não representa a morte do cangaço".', acha='não representa a morte do cangaço'),
    f('A malária não some quando morrem alguns mosquitos, ele disse. Faltavam escola, trabalho e justiça.', C, 'POVO38', 'POVO38: "Não desaparece a malaria pelo fato de morrerem alguns mosquitos"; "sertanejos carecidos de escola e de justiça, sem trabalho certo".', acha='Não desaparece a malaria')]),
@@ -158,7 +159,7 @@ SEMANA = dict(comeca='2027-02-02', shorts=[
  dict(nome='capitao', voz=[('03', 1, 3)], pergunta='Quem enganou quem?',
       abre=f('Lampião foi convidado a lutar do lado do governo.', C, 'TS', 'TS: "Lampião foi convidado a colaborar com o governo por intermédio do Padre Cícero".', acha='Lampião foi convidado a colaborar com o governo'),
       capa=dict(foto='padre_cicero_1924', titulo='LAMPIÃO,|CAPITÃO', faixa='Juazeiro do Norte, 1926'),
-      yt=['A patente de capitão de Lampião não valia nada', 'Quando o governo chamou Lampião'],
+      yt=['A patente de capitão de Lampião não valia nada', 'O dia em que chamaram Lampião para lutar pelo governo'],
       desc='Em 1926, Lampião foi chamado a combater a Coluna Prestes em troca de perdão e de uma patente que não valia nada.', tags='Padre Cícero, Juazeiro do Norte, Coluna Prestes, cangaço, 1926'),
  dict(nome='robinhood', voz=[('05', 1, 1), ('05', 3, 3)], pergunta='Por que a lenda venceu?',
       abre=f('Lampião não era Robin Hood.', C, 'POVO20', 'POVO20: "os registros históricos não fornecem elementos para justificar essa versão".', acha='não fornecem elementos para justificar essa versão'),
@@ -174,12 +175,12 @@ SEMANA = dict(comeca='2027-02-02', shorts=[
       abre=f('O aniversário de Maria Bonita estava errado.', C, 'POVO25', 'POVO25: "pois ela nasceu mais de um ano antes do que se pensava".', acha='mais de um ano antes do que se pensava'),
       capa=dict(foto='maria_bonita_1936', titulo='A DATA|ERRADA', faixa='o batismo de Maria Bonita'),
       yt=['O aniversário de Maria Bonita estava errado', 'Maria Bonita não nasceu no Dia da Mulher'],
-      desc='O registro de batismo de Maria Bonita mostra que ela nasceu em 17 de janeiro de 1910, e não em 8 de março de 1911.', tags='Maria Bonita, Dia da Mulher, Jeremoabo, Bahia, cangaço'),
+      desc='Pesquisadores acharam um registro de batismo que dizem ser o de Maria Bonita. Nele, ela nasceu em 17 de janeiro de 1910, e não em 8 de março de 1911.', tags='Maria Bonita, Dia da Mulher, Jeremoabo, Bahia, cangaço'),
  dict(nome='oito', voz=[('08', 1, 3)], pergunta='A que notícia falsa você já deu crédito?',
-      abre=f('Oito vezes os jornais mataram Lampião. Ele estava vivo.', C, 'POVO20', 'POVO20: "Em pelo menos oito ocasiões, houve informações falsas sobre a morte".', acha='Em pelo menos oito ocasiões'),
+      abre=f('Oito vezes anunciaram a morte de Lampião. Ele estava vivo.', C, 'POVO20', 'POVO20: "Em pelo menos oito ocasiões, houve informações falsas sobre a morte".', acha='Em pelo menos oito ocasiões'),
       capa=dict(foto='lampiao_1927', titulo='MORTO|8 VEZES', faixa='as notícias falsas de Lampião'),
       yt=['Lampião morreu 8 vezes antes de morrer', 'O fim de Lampião e os 31 anos sem enterro'],
-      desc='Os jornais deram Lampião como morto pelo menos oito vezes antes de 28 de julho de 1938.', tags='Angico, Sergipe, 1938, cangaço, notícias falsas'),
+      desc='Pelo menos oito vezes correu a notícia falsa da morte de Lampião, antes de 28 de julho de 1938.', tags='Angico, Sergipe, 1938, cangaço, notícias falsas'),
 ])
 
 YT = dict(titulo='Lampião: o bandido que deu exclusividade a um cineasta',

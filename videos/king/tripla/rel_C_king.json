@@ -1,0 +1,192 @@
+{
+ "slug": "king",
+ "falas_conferidas": 82,
+ "achados": [
+  {
+   "onde": "[2]",
+   "gravidade": "duvida",
+   "texto_atual": "O prazo termina em 31 de janeiro de 2027.",
+   "problema": "A data é disputada dentro do próprio processo. O governo (e a AP, que o repete) conta de 31/1/1977, dia da ordem. A organização de King conta da entrega do material ao Arquivo Nacional, em 26/10/1977, e dá 26 de outubro de 2027. O texto da ordem fala em entregar e então guardar por cinquenta anos, o que favorece a segunda conta. O roteiro inteiro (gancho, [71], TELA '31 DE JANEIRO DE 2027', linha do tempo, descrição do longo e do Short segredo) dá janeiro como certo.",
+   "prova": "Petição da SCLC (organização de King, autora do processo), 3/4/2025: 'Based on this Court's order, the MLK Files are to remain under seal until October 26, 2027'. A ordem de 31/1/1977 manda o FBI juntar tudo em 90 dias e 'deliver said tapes and documents to the custody of the National Archives [...] to be maintained by the Archivist of the United States under seal for a period of fifty (50) years'. AP: 'until Jan. 31, 2027'.",
+   "link": "https://www.lawyerscommittee.org/wp-content/uploads/2025/04/Doc.-8-Resp.-in-Opp.-to-Mot.-to-Seal.pdf",
+   "sugestao": "Pelas contas do governo, o prazo termina em 31 de janeiro de 2027. A organização que King liderava diz que é só em outubro."
+  },
+  {
+   "onde": "Título do longo",
+   "gravidade": "duvida",
+   "texto_atual": "Martin Luther King: o segredo do FBI que vence em janeiro",
+   "problema": "Promete uma data que uma das partes do processo contesta e um desfecho que o próprio vídeo diz não conhecer ([71]). Se em 1 de fevereiro nada abrir, o título vira desinformação.",
+   "prova": "Petição da SCLC (organização de King, autora do processo), 3/4/2025: 'Based on this Court's order, the MLK Files are to remain under seal until October 26, 2027'. A ordem de 31/1/1977 manda o FBI juntar tudo em 90 dias e 'deliver said tapes and documents to the custody of the National Archives [...] to be maintained by the Archivist of the United States under seal for a period of fifty (50) years'.",
+   "link": "https://www.lawyerscommittee.org/wp-content/uploads/2025/04/Doc.-8-Resp.-in-Opp.-to-Mot.-to-Seal.pdf",
+   "sugestao": "Martin Luther King: o segredo do FBI trancado por 50 anos"
+  },
+  {
+   "onde": "[68]",
+   "gravidade": "erro",
+   "texto_atual": "Em 2025, o governo americano pediu para abrir antes da hora. A família foi contra, e o juiz negou.",
+   "problema": "Omissão que inverte a impressão do público. Em 21 de julho de 2025 o governo publicou mais de 240 mil páginas de registros do FBI sobre King, apesar da família; a imprensa toda noticiou isso como a abertura dos arquivos. O que o juiz manteve fechado, segundo notícia de 4/12/2025, foram as gravações e transcrições dos grampos. Sem essa frase, qualquer espectador informado vai dizer que o vídeo está errado. Atinge também o Short segredo e a linha do tempo.",
+   "prova": "AP, 21/7/2025: 'The Trump administration on Monday released records of the FBI’s surveillance of Martin Luther King Jr., despite opposition from the slain Nobel laureate’s family [...] The digital document dump includes more than 240,000 pages of records'. USA Today, no Yahoo: 'FBI wiretap recordings of King and other materials that are sealed until 2027'.",
+   "link": "https://whyy.org/articles/mlk-fbi-records-trump/",
+   "sugestao": "Em julho de 2025, o governo americano publicou mais de 240 mil páginas do FBI sobre King, contra a vontade da família. Mas as gravações dos grampos continuaram trancadas: o juiz negou o pedido para abrir antes da hora."
+  },
+  {
+   "onde": "[1]",
+   "gravidade": "ajuste",
+   "texto_atual": "Há cinquenta anos, a Justiça americana trancou os registros que o FBI fez espionando este homem.",
+   "problema": "'Os registros' dá a entender tudo. A ordem cobre fitas, transcrições e anotações de escutas entre 1963 e 1968; muito papel do FBI sobre King já é público, e mais 240 mil páginas saíram em 2025.",
+   "prova": "Ordem de 31/1/1977: 'all known copies of the tapes, transcripts and logs resulting from the FBI's telephone wiretapping, between 1963 and 1968'.",
+   "link": "https://www.archives.gov/files/foia/lee-sclc-v.-kelley-1977-sealing-order-re-fbi-tapes-of-martin-luther-king-mlk.pdf",
+   "sugestao": "Há cinquenta anos, a Justiça americana trancou as gravações que o FBI fez espionando este homem."
+  },
+  {
+   "onde": "[67]",
+   "gravidade": "ajuste",
+   "texto_atual": "Em 1977, a Justiça mandou o FBI entregar tudo ao Arquivo Nacional e fechou o material por cinquenta anos.",
+   "problema": "'Tudo' é mais do que a ordem diz: são as escutas de 1963 a 1968.",
+   "prova": "YAHOO: 'The 1977 court order required the FBI to compile records of its telephone wiretapping operations, between 1963 and 1968, at King's home and at the SCLC offices in Atlanta and New York.'",
+   "link": "https://www.yahoo.com/news/judge-weighs-government-request-unseal-003338566.html",
+   "sugestao": "Em 1977, a Justiça mandou o FBI entregar as gravações e transcrições das escutas ao Arquivo Nacional, e fechou o material por cinquenta anos."
+  },
+  {
+   "onde": "Short segredo [76]",
+   "gravidade": "ajuste",
+   "texto_atual": "O FBI espionou Martin Luther King, e esse segredo tem data para vencer.",
+   "problema": "Sozinho, o Short faz crer que nada veio a público e que a data é certa. Também os títulos: 'tem data para vencer'.",
+   "prova": "Petição da SCLC (organização de King, autora do processo), 3/4/2025: 'Based on this Court's order, the MLK Files are to remain under seal until October 26, 2027'. A ordem de 31/1/1977 manda o FBI juntar tudo em 90 dias e 'deliver said tapes and documents to the custody of the National Archives [...] to be maintained by the Archivist of the United States under seal for a period of fifty (50) years'.",
+   "link": "https://www.lawyerscommittee.org/wp-content/uploads/2025/04/Doc.-8-Resp.-in-Opp.-to-Mot.-to-Seal.pdf",
+   "sugestao": "O FBI gravou Martin Luther King em segredo. Essas gravações estão trancadas há cinquenta anos, e o prazo acaba em 2027."
+  },
+  {
+   "onde": "[63]",
+   "gravidade": "ajuste",
+   "texto_atual": "A própria família de King passou a defender que Ray era inocente.",
+   "problema": "A fonte separa: membros da família apoiaram um novo julgamento; quem apoiou a inocência em público foi o filho Dexter. Falar pela família inteira, sobre um homicídio, pede cuidado.",
+   "prova": "MOR: 'In 1997 members of King’s family publicly supported Ray’s appeal for a new trial, and King’s son Dexter Scott King supported Ray’s claims of innocence during a televised prison encounter.'",
+   "link": "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr",
+   "sugestao": "A família de King apoiou um novo julgamento, e o filho Dexter disse acreditar que Ray era inocente. Em 2000, o Departamento de Justiça disse que não havia provas para reabrir o caso."
+  },
+  {
+   "onde": "Short memphis: título e descrição",
+   "gravidade": "ajuste",
+   "texto_atual": "Quem matou Martin Luther King? / A família de Martin Luther King passou a defender a inocência dele.",
+   "problema": "O título faz uma pergunta que o Short não responde e, sozinho, põe em dúvida uma condenação sem dizer que o Departamento de Justiça não achou base para reabrir. Conferir se a [63] inteira está dentro das cenas 3 e 4; a descrição repete a generalização sobre a família.",
+   "prova": "MOR: 'the Justice Department announced in 2000 that its own internal investigation [...] had failed to find sufficient evidence to warrant a further investigation.'",
+   "link": "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr",
+   "sugestao": "James Earl Ray confessou, foi condenado e voltou atrás. A família de King pediu um novo julgamento; em 2000, o Departamento de Justiça não achou provas para reabrir o caso."
+  },
+  {
+   "onde": "[49]",
+   "gravidade": "ajuste",
+   "texto_atual": "Duas semanas depois, King voltou com a marcha.",
+   "problema": "'Voltou' sugere que ele estava no dia do ataque. Não estava.",
+   "prova": "SEL: 'While King was in Atlanta, his SCLC colleague Hosea Williams and SNCC leader John Lewis led the march.'",
+   "link": "https://kinginstitute.stanford.edu/selma-montgomery-march",
+   "sugestao": "King não estava lá naquele dia. Duas semanas depois, ele liderou uma nova marcha. No último dia, eram 25 mil pessoas."
+  },
+  {
+   "onde": "Short sonho: título",
+   "gravidade": "ajuste",
+   "texto_atual": "\"Eu tenho um sonho\" foi improvisado",
+   "problema": "Ele decidiu na hora usar o trecho, mas o trecho já era conhecido: dois meses antes dissera 'I have a dream this afternoon' em Detroit. O próprio vídeo conta isso na [34]. Improvisada foi a decisão, não a frase.",
+   "prova": "SON: 'King repeatedly exclaimed, “I have a dream this afternoon”'; 'this thing came to me that … I’d used many times before'.",
+   "link": "https://kinginstitute.stanford.edu/i-have-dream",
+   "sugestao": "\"Eu tenho um sonho\" não estava no papel"
+  },
+  {
+   "onde": "TELA antes de [44]",
+   "gravidade": "ajuste",
+   "texto_atual": "UMA FITA E UMA CARTA | fonte: Comissão do Senado dos EUA, 1976",
+   "problema": "O dossiê não tem o relatório do Senado; a informação veio do Instituto King, que o cita. Creditar o que foi lido.",
+   "prova": "FBI: '(Senate Select Committee, 167)' aparece só como nota no texto do Instituto King.",
+   "link": "https://kinginstitute.stanford.edu/federal-bureau-investigation-fbi",
+   "sugestao": "Fonte na tela: Instituto King, Universidade Stanford (citando a Comissão do Senado, 1976)"
+  }
+ ],
+ "nao_deu_para_conferir": [
+  "[2] e [71] Não achei notícia de 2026 sobre nova decisão, pedido de prorrogação ou plano do Arquivo Nacional. O andamento oficial do processo (CourtListener) recusou acesso automático. Reconferir na véspera.",
+  "[68] A negativa do juiz só tem uma fonte: o Amsterdam News, baseado em nota da própria SCLC e de seus advogados. Não achei o texto da decisão.",
+  "[67] Washington Post de 1977: o link não respondeu ao acesso automático (403); conferido só no texto guardado, que é apenas o começo da matéria."
+ ],
+ "fontes_avaliadas": [
+  {
+   "chave": "YAHOO",
+   "confianca": "alta",
+   "motivo": "Texto da Associated Press (Michael Kunzelman, 5/6/2025); creditar a AP. É anterior à publicação de julho e à decisão do juiz: ficou velho para o capítulo 08. A data de 31 de janeiro repete a conta do governo."
+  },
+  {
+   "chave": "WAPO",
+   "confianca": "media",
+   "motivo": "Notícia do dia (Timothy S. Robinson), mas o texto guardado tem só duas frases. Link recusou acesso automático."
+  },
+  {
+   "chave": "AMST",
+   "confianca": "media",
+   "motivo": "Reportagem de Emma Delahanty feita a partir de nota conjunta da SCLC e de seus advogados, ou seja, de uma das partes. Único apoio da negativa do juiz. Fala em abertura 'em 2027', sem dia."
+  },
+  {
+   "chave": "GEO",
+   "confianca": "alta",
+   "motivo": "Enciclopédia estadual assinada por especialistas."
+  },
+  {
+   "chave": "NOBEL",
+   "confianca": "alta",
+   "motivo": "Biografia oficial; texto de 1964, linguagem da época."
+  },
+  {
+   "chave": "BOI",
+   "confianca": "alta",
+   "motivo": "Instituto King, Stanford: referência, com documentos citados."
+  },
+  {
+   "chave": "IZO",
+   "confianca": "alta",
+   "motivo": "Instituto King, Stanford; cita os papéis de King."
+  },
+  {
+   "chave": "BIR",
+   "confianca": "alta",
+   "motivo": "Instituto King, Stanford."
+  },
+  {
+   "chave": "SON",
+   "confianca": "alta",
+   "motivo": "Instituto King, Stanford; traz a entrevista de King de 29/11/1963."
+  },
+  {
+   "chave": "FBI",
+   "confianca": "alta",
+   "motivo": "Instituto King, Stanford; apoiado no relatório do Senado de 1976. A interpretação da carta está bem atribuída na [45]."
+  },
+  {
+   "chave": "SEL",
+   "confianca": "alta",
+   "motivo": "Instituto King, Stanford."
+  },
+  {
+   "chave": "VIE",
+   "confianca": "alta",
+   "motivo": "Instituto King, Stanford."
+  },
+  {
+   "chave": "GRE",
+   "confianca": "alta",
+   "motivo": "Instituto King, Stanford."
+  },
+  {
+   "chave": "MOR",
+   "confianca": "alta",
+   "motivo": "Instituto King, Stanford. Equilibrado sobre as dúvidas; o roteiro generalizou a parte da família."
+  },
+  {
+   "chave": "MAH",
+   "confianca": "alta",
+   "motivo": "Instituto King, Stanford."
+  },
+  {
+   "chave": "FER",
+   "confianca": "alta",
+   "motivo": "Instituto King, Stanford."
+  }
+ ]
+}

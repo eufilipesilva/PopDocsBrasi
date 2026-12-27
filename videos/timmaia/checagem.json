@@ -139,7 +139,7 @@
   "conferido": false
  },
  {
-  "frase": "Aos sábados, ele ia a uma igreja da cidade. Foi lá que aprendeu o jeito de cantar dos negros americanos.",
+  "frase": "Um colega contou que, aos sábados, ele ia a uma igreja da cidade. Foi lá que aprendeu o jeito de cantar dos negros americanos.",
   "situacao": "Atribuído à fonte",
   "fonte": "Brazil Journal, o legado e a lacuna de Tim Maia (2024)",
   "links": [
@@ -204,7 +204,7 @@
   "conferido": false
  },
  {
-  "frase": "Aos poucos, as portas abriram. Roberto gravou uma música dele. Elis Regina o chamou para um dueto.",
+  "frase": "Aos poucos, as portas abriram. Roberto gravou uma música dele. E ele foi convidado para um dueto com Elis Regina.",
   "situacao": "Confirmado",
   "fonte": "Brazil Journal, o legado e a lacuna de Tim Maia (2024); Dicionário Cravo Albin da Música Popular Brasileira: Tim Maia",
   "links": [
@@ -249,14 +249,14 @@
   "conferido": false
  },
  {
-  "frase": "Dois anos antes de lançar o próprio LP, ele tinha produzido o disco de outro cantor, Eduardo Araújo. É considerado o primeiro disco de soul brasileiro.",
-  "situacao": "Confirmado",
+  "frase": "Antes de lançar o próprio LP, ele tinha produzido o disco de outro cantor, Eduardo Araújo. Há quem o considere o primeiro disco de soul brasileiro.",
+  "situacao": "Atribuído à fonte",
   "fonte": "Brazil Journal, o legado e a lacuna de Tim Maia (2024)",
   "links": [
    "https://braziljournal.com/o-legado-e-a-lacuna-de-tim-maia-26-anos-depois#:~:text=%C3%A9%20o%20primeiro%20disco%20de%20soul%20music%20brasileira"
   ],
   "trecho": "BRJ: \"que o cantor lançou em 1968 com produção do próprio Tim, é o primeiro disco de soul music brasileira\".",
-  "obs": "(cena 17)",
+  "obs": "A Rolling Stone data o disco de junho de 1969; o ano fica fora da voz. (cena 17)",
   "conferido": false
  },
  {
@@ -269,9 +269,9 @@
   "conferido": false
  },
  {
-  "frase": "No segundo semestre de 1974, Tim foi à casa de um amigo, o compositor Tibério Gaspar. O amigo foi tomar banho. Em cima da mesa, havia um livro.",
+  "frase": "No segundo semestre de 1974, segundo uma das versões, Tim foi à casa de um amigo, o compositor Tibério Gaspar. O amigo foi tomar banho. Em cima da mesa, havia um livro.",
   "situacao": "Confirmado",
-  "fonte": "ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
   "links": [
    "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=pediu%20que%20ele%20o%20esperasse%20no%20quarto"
   ],
@@ -282,7 +282,7 @@
  {
   "frase": "Era \"Universo em Desencanto\", o livro da Cultura Racional, um grupo que dizia que os seres humanos vieram de outro planeta.",
   "situacao": "Confirmado",
-  "fonte": "ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
   "links": [
    "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=os%20humanos%20n%C3%A3o%20s%C3%A3o%20deste%20planeta"
   ],
@@ -293,7 +293,7 @@
  {
   "frase": "Tim se converteu. Parou de beber, de fumar e de usar drogas. Só se vestia de branco.",
   "situacao": "Confirmado",
-  "fonte": "ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
   "links": [
    "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=passou%20a%20usar%20somente%20roupas%20brancas"
   ],
@@ -326,7 +326,7 @@
  {
   "frase": "A banda foi junto. Ou fingiu que foi.",
   "situacao": "Confirmado",
-  "fonte": "ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
   "links": [
    "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=Uma%20parte%20da%20trupe%20aderiu%20%C3%A0%20cultura%20Racional"
   ],
@@ -337,7 +337,7 @@
  {
   "frase": "Um dos músicos contou que carregava o livro debaixo do braço só para Tim ver. Na saída, guardava o livro e tirava o branco.",
   "situacao": "Confirmado",
-  "fonte": "ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
   "links": [
    "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=Sa%C3%ADa%20de%20l%C3%A1%20e%20tirava%20o%20branco"
   ],
@@ -348,7 +348,7 @@
  {
   "frase": "Salvação? O guitarrista Paulinho Guitarra diz que não. Para ele, foi por causa dos extraterrestres. Os dois adoravam o assunto.",
   "situacao": "Atribuído à fonte",
-  "fonte": "ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
   "links": [
    "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=por%20causa%20dos%20extraterrestres"
   ],
@@ -359,7 +359,7 @@
  {
   "frase": "Foram conhecer o líder do grupo, Manoel Jacintho Coelho, e saíram quase às seis da manhã, carregados de livros, camisetas e adesivos.",
   "situacao": "Atribuído à fonte",
-  "fonte": "ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
   "links": [
    "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=sa%C3%ADmos%20quase%206h%20da%20manh%C3%A3"
   ],
@@ -379,7 +379,7 @@
  {
   "frase": "Tim estava gravando um disco novo. O instrumental já estava pronto. Ele apagou as letras e cantou outras, sobre o livro.",
   "situacao": "Confirmado",
-  "fonte": "ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
   "links": [
    "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=foi%20gravada%20meses%20antes%20de%20Tim%20Maia%20aderir%20%C3%A0%20seita"
   ],
@@ -390,7 +390,7 @@
  {
   "frase": "Sem cigarro e sem noitada, a voz nunca tinha soado tão limpa.",
   "situacao": "Confirmado",
-  "fonte": "ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
   "links": [
    "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=soam%20l%C3%ADmpidas%20como%20nunca"
   ],
@@ -401,7 +401,7 @@
  {
   "frase": "A gravadora ouviu aquilo e dispensou o cantor.",
   "situacao": "Confirmado",
-  "fonte": "ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
   "links": [
    "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=os%20executivos%20dispensaram%20o%20cantor"
   ],
@@ -412,7 +412,7 @@
  {
   "frase": "Tim comprou as fitas e abriu a própria gravadora: Seroma. É o começo de cada nome dele. Sebastião, Rodrigues, Maia.",
   "situacao": "Confirmado",
-  "fonte": "Tom Cardoso, BBC News Brasil, no Correio Braziliense (3/4/2025); ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "fonte": "Tom Cardoso, BBC News Brasil, no Correio Braziliense (3/4/2025); Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
   "links": [
    "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html#:~:text=abrevia%C3%A7%C3%A3o%20de%20seu%20nome",
    "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/"
@@ -433,9 +433,9 @@
   "conferido": false
  },
  {
-  "frase": "Quase ninguém comprou. As rádios não tocavam, e os shows sumiram.",
+  "frase": "Quase ninguém comprou. As rádios quase não tocavam, e os shows sumiram.",
   "situacao": "Confirmado",
-  "fonte": "ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
   "links": [
    "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=dado%20o%20fracasso%20de%20vendas%20dos%20discos"
   ],
@@ -446,7 +446,7 @@
  {
   "frase": "Teve até truque. Só uma música quase não falava do grupo. Era essa que ele mostrava aos chefes, para continuar usando o estúdio caro.",
   "situacao": "Atribuído à fonte",
-  "fonte": "ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
   "links": [
    "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=continuar%20usando%20os%20est%C3%BAdios%20caros"
   ],
@@ -464,14 +464,14 @@
   "conferido": false
  },
  {
-  "frase": "No fim de 1976, o disco voador ainda não tinha pousado. A paciência acabou.",
+  "frase": "O tempo passou, e o disco voador não pousou. A paciência acabou.",
   "situacao": "Confirmado",
   "fonte": "Tom Cardoso, BBC News Brasil, no Correio Braziliense (3/4/2025)",
   "links": [
-   "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html#:~:text=pelo%20fim%20de%201976%2C%20o%20cantor%20percebeu"
+   "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html#:~:text=os%20discos%20voadores%20jamais%20pousariam"
   ],
-  "trecho": "BBC: \"pelo fim de 1976, o cantor percebeu que os discos voadores jamais pousariam\".",
-  "obs": "(cena 28)",
+  "trecho": "BBC: \"o cantor percebeu que os discos voadores jamais pousariam\".",
+  "obs": "A data varia: fim de 1976 (BBC) ou 25/9/1975 (biografia de Nelson Motta, citada pelo Observador). Fica fora da voz. (cena 28)",
   "conferido": false
  },
  {
@@ -488,7 +488,7 @@
  {
   "frase": "Existe outra janela famosa. O livro de Nelson Motta conta que Tim apareceu nu, gritando que tudo era uma farsa.",
   "situacao": "Atribuído à fonte",
-  "fonte": "ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
   "links": [
    "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=que%20o%20cantor%20surgiu%20pelado%20na%20janela"
   ],
@@ -497,9 +497,9 @@
   "conferido": false
  },
  {
-  "frase": "O guitarrista Paulinho Guitarra estava no apartamento e desmente. Tim gritou, sim. Mas estava vestido. Tinha gente da família na sala.",
+  "frase": "O guitarrista Paulinho Guitarra estava no apartamento e desmente. Tim gritou, sim. Mas estava vestido. Tinha gente da família dele lá.",
   "situacao": "Atribuído à fonte",
-  "fonte": "ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
   "links": [
    "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=tinha%20gente%20da%20fam%C3%ADlia%20dele%20l%C3%A1"
   ],
@@ -521,7 +521,7 @@
  {
   "frase": "Paulinho diz que não: ninguém vai pintar um trombone, porque estraga. Foram só uns amplificadores e um órgão.",
   "situacao": "Atribuído à fonte",
-  "fonte": "ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
   "links": [
    "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=Ningu%C3%A9m%20vai%20pintar%20um%20trombone"
   ],
@@ -541,7 +541,7 @@
   "conferido": false
  },
  {
-  "frase": "Jackson não quis. Para ele, aquilo fazia sentido. Ainda gravou quatro músicas sobre o grupo.",
+  "frase": "Jackson não quis. Para ele, aquilo fazia sentido. Ao todo, gravou quatro músicas sobre o grupo.",
   "situacao": "Confirmado",
   "fonte": "Tom Cardoso, BBC News Brasil, no Correio Braziliense (3/4/2025)",
   "links": [
@@ -563,7 +563,7 @@
  {
   "frase": "Tim não quis mais ouvir falar daqueles discos. Desfez-se de tudo que lembrasse a fase.",
   "situacao": "Confirmado",
-  "fonte": "ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
   "links": [
    "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=desfazer%20de%20todos%20os%20vest%C3%ADgios%20desse%20per%C3%ADodo"
   ],
@@ -596,7 +596,7 @@
  {
   "frase": "O disco inspirou até o nome do maior grupo de rap do país: os Racionais.",
   "situacao": "Confirmado",
-  "fonte": "ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
   "links": [
    "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=Inspirou%20o%20nome%20do%20maior%20grupo%20de%20rap%20do%20pa%C3%ADs"
   ],
@@ -605,7 +605,7 @@
   "conferido": false
  },
  {
-  "frase": "Em 2006, ele voltou às lojas, em CD. Tiveram de restaurar o som a partir de uma cópia: as fitas originais estavam perdidas.",
+  "frase": "Em 2006, o primeiro dos dois voltou às lojas, em CD. Tiveram de restaurar o som a partir de uma cópia: as fitas originais estavam perdidas.",
   "situacao": "Confirmado",
   "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Tim Maia",
   "links": [
@@ -741,7 +741,7 @@
  {
   "frase": "Um livro em cima da mesa fez Tim Maia esperar um disco voador.",
   "situacao": "Confirmado",
-  "fonte": "ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025); Tom Cardoso, BBC News Brasil, no Correio Braziliense (3/4/2025)",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025); Tom Cardoso, BBC News Brasil, no Correio Braziliense (3/4/2025)",
   "links": [
    "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=avistou%20o%20livro",
    "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html"
@@ -753,7 +753,7 @@
  {
   "frase": "Tim Maia apareceu nu na janela? Depende de quem conta.",
   "situacao": "Atribuído à fonte",
-  "fonte": "ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
   "links": [
    "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=Mas%20ele%20estava%20vestido"
   ],

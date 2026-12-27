@@ -1,0 +1,72 @@
+{
+ "slug": "elis",
+ "falas_conferidas": 83,
+ "achados": [
+  {
+   "onde": "[31]",
+   "gravidade": "ajuste",
+   "texto_atual": "Primeiro, Elis apareceu regendo um coral de mortos-vivos. Na edição seguinte, já estava dentro do túmulo.",
+   "problema": "O roteiro põe os dois cartuns como resposta ao show de 2 de maio. O primeiro é da edição de 25 de abril a 1º de maio, anterior ao show, e criticava a aparição dela na TV.",
+   "prova": "No nº 147 de O Pasquim, referente a 25 de abril-1º de maio",
+   "link": "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640",
+   "sugestao": "Primeiro, por causa de uma aparição na TV, Elis surgiu regendo um coral de mortos-vivos. Na edição seguinte, depois do show, já estava dentro do túmulo."
+  },
+  {
+   "onde": "[25]",
+   "gravidade": "ajuste",
+   "texto_atual": "A frase não ficou na Europa. No fim de 1971, o Exército chamou Elis para depor.",
+   "problema": "A convocação vem de relato de Ronaldo Bôscoli, não de documento. Falta dizer quem conta; a situação deveria ser \"Atribuído à fonte\".",
+   "prova": "ele afirmou que Elis fora coagida a participar da Olimpíada",
+   "link": "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640",
+   "sugestao": "A frase não ficou na Europa. Segundo Ronaldo Bôscoli, então marido dela, no fim de 1971 o Exército chamou Elis para depor."
+  },
+  {
+   "onde": "[57]",
+   "gravidade": "duvida",
+   "texto_atual": "O disco saiu em maio, no meio da campanha pela volta dos exilados. O apelido veio na hora: hino da anistia.",
+   "problema": "O Cravo Albin diz \"imediatamente\"; João Bosco, autor da música, diz o contrário.",
+   "prova": "não foi da noite para o dia, foi um processo, algo que ganhou corpo e presença com o tempo",
+   "link": "https://outraspalavras.net/outrasmidias/o-feitico-de-elis-que-hoje-chegaria-aos-80/",
+   "sugestao": "O disco saiu em maio, no meio da campanha pela volta dos exilados. E a música ganhou um apelido: hino da anistia."
+  },
+  {
+   "onde": "[83]",
+   "gravidade": "ajuste",
+   "texto_atual": "Elis Regina foi enterrada com uma camiseta que não pôde usar no palco.",
+   "problema": "A fonte fala da roupa no velório, não no enterro.",
+   "prova": "foi velado até o dia seguinte. Estava vestida com a camiseta que não pôde ser usada no show “Saudade do Brasil”",
+   "link": "https://dicionariompb.com.br/artista/elis-regina/",
+   "sugestao": "Elis Regina foi velada com uma camiseta que não pôde usar no palco."
+  },
+  {
+   "onde": "[80]",
+   "gravidade": "ajuste",
+   "texto_atual": "Teve gente na rua contra a guitarra elétrica. Elis Regina ia na frente.",
+   "problema": "A fonte diz que ela era uma das lideranças, não que ia à frente da marcha.",
+   "prova": "como uma das lideranças da emblemática marcha contra a guitarra elétrica ocorrida em São Paulo",
+   "link": "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640",
+   "sugestao": "Teve gente na rua contra a guitarra elétrica. Elis Regina era uma das líderes."
+  },
+  {
+   "onde": "YT: título",
+   "gravidade": "ajuste",
+   "texto_atual": "Elis Regina: enterrada viva num desenho, ela virou o hino da anistia",
+   "problema": "Quem virou hino foi a canção, não a cantora.",
+   "prova": "“O bêbado e o equilibrista” foi imediatamente apelidado de “Hino da Anistia”",
+   "link": "https://dicionariompb.com.br/artista/elis-regina/",
+   "sugestao": "Elis Regina: enterrada viva num desenho, ela gravou o hino da anistia"
+  },
+  {
+   "onde": "[54]",
+   "gravidade": "ajuste",
+   "texto_atual": "Em Minas, João Bosco sentou para tocar uma música dele, \"Smile\".",
+   "problema": "O gesto de sentar não está na fonte.",
+   "prova": "comecei a tocar uma música dele, em Minas Gerais, na casa dos meus pais",
+   "link": "https://outraspalavras.net/outrasmidias/o-feitico-de-elis-que-hoje-chegaria-aos-80/",
+   "sugestao": "No Natal de 1977, morreu Charlie Chaplin. Em Minas, na casa dos pais, João Bosco começou a tocar uma música dele, \"Smile\"."
+  }
+ ],
+ "nao_deu_para_conferir": [
+  "Datas e legendas das fotos de tela: as fontes de texto não tratam das fotos, não foram conferidas."
+ ]
+}

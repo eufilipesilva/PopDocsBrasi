@@ -1,25 +1,27 @@
 [
  {
-  "frase": "Há cinquenta anos, a Justiça americana trancou os registros que o FBI fez espionando este homem.",
+  "frase": "Há cinquenta anos, a Justiça americana trancou as gravações que o FBI fez espionando este homem.",
   "situacao": "Confirmado",
-  "fonte": "Yahoo News, juiz avalia pedido para abrir os registros do FBI (2025); The Washington Post, 1/2/1977",
+  "fonte": "Associated Press, no Yahoo News, juiz avalia pedido para abrir os registros do FBI (2025); The Washington Post, 1/2/1977; Arquivo Nacional dos EUA, a ordem judicial de 31/1/1977",
   "links": [
    "https://www.yahoo.com/news/judge-weighs-government-request-unseal-003338566.html#:~:text=remain%20under%20seal%20for%2050%20years",
-   "https://www.washingtonpost.com/archive/politics/1977/02/01/fbi-tap-data-on-king-to-go-to-archives/c9b33a16-3730-40f1-9585-f7b05a56aefa/"
+   "https://www.washingtonpost.com/archive/politics/1977/02/01/fbi-tap-data-on-king-to-go-to-archives/c9b33a16-3730-40f1-9585-f7b05a56aefa/",
+   "https://www.archives.gov/files/foia/lee-sclc-v.-kelley-1977-sealing-order-re-fbi-tapes-of-martin-luther-king-mlk.pdf"
   ],
-  "trecho": "YAHOO: \"The order required the records to remain under seal for 50 years — until Jan. 31, 2027\". WAPO: \"The materials cannot be made public for at least 50 years, except by court order\".",
-  "obs": "A ordem é de 31 de janeiro de 1977. (cena 1)",
+  "trecho": "YAHOO: \"The order required the records to remain under seal for 50 years\". WAPO: \"The materials cannot be made public for at least 50 years, except by court order\". ORDEM: \"under seal for a period of fifty (50) years\".",
+  "obs": "A ordem é de 31 de janeiro de 1977 e cobre fitas, transcrições e anotações das escutas de 1963 a 1968. (cena 1)",
   "conferido": false
  },
  {
-  "frase": "O prazo termina em 31 de janeiro de 2027.",
+  "frase": "O prazo vence em 2027. O governo diz que é em janeiro. A organização que King liderava diz que é em outubro.",
   "situacao": "Confirmado",
-  "fonte": "Yahoo News, juiz avalia pedido para abrir os registros do FBI (2025)",
+  "fonte": "Associated Press, no Yahoo News, juiz avalia pedido para abrir os registros do FBI (2025); Petição da SCLC, a organização de King, à Justiça americana (3/4/2025)",
   "links": [
-   "https://www.yahoo.com/news/judge-weighs-government-request-unseal-003338566.html#:~:text=until%20Jan.%2031%2C%202027"
+   "https://www.yahoo.com/news/judge-weighs-government-request-unseal-003338566.html#:~:text=until%20Jan.%2031%2C%202027",
+   "https://www.lawyerscommittee.org/wp-content/uploads/2025/04/Doc.-8-Resp.-in-Opp.-to-Mot.-to-Seal.pdf"
   ],
-  "trecho": "YAHOO: \"until Jan. 31, 2027\".",
-  "obs": "O prazo termina. Nenhuma fonte garante que o material será publicado nesse dia. (cena 1)",
+  "trecho": "YAHOO: \"until Jan. 31, 2027\". SCLC: \"the MLK Files are to remain under seal until October 26, 2027\".",
+  "obs": "O governo conta da data da ordem; a SCLC conta da entrega do material ao Arquivo Nacional. Nenhuma fonte garante que o material será publicado no fim do prazo. (cena 1)",
   "conferido": false
  },
  {
@@ -151,7 +153,7 @@
   "conferido": false
  },
  {
-  "frase": "Outras duas passageiras já tinham sido presas naquele ano pelo mesmo motivo. Desta vez, a cidade reagiu.",
+  "frase": "Outras passageiras já tinham sido presas naquele ano pelo mesmo motivo. Desta vez, a cidade reagiu.",
   "situacao": "Confirmado",
   "fonte": "Instituto King, Universidade Stanford: boicote aos ônibus",
   "links": [
@@ -518,7 +520,7 @@
   "conferido": false
  },
  {
-  "frase": "Duas semanas depois, King voltou com a marcha. No último dia, eram 25 mil pessoas.",
+  "frase": "Duas semanas depois, King liderou uma nova marcha. No último dia, eram 25 mil pessoas.",
   "situacao": "Confirmado",
   "fonte": "Instituto King, Universidade Stanford: de Selma a Montgomery",
   "links": [
@@ -626,14 +628,14 @@
   "conferido": false
  },
  {
-  "frase": "Em 4 de abril de 1968, às seis e cinco da tarde, ele saiu na sacada do quarto 306 do Lorraine Motel e foi atingido por um único tiro.",
+  "frase": "Em 4 de abril de 1968, pouco depois das seis da tarde, ele saiu na sacada do quarto 306 do Lorraine Motel e foi atingido por um único tiro.",
   "situacao": "Confirmado",
   "fonte": "Instituto King, Universidade Stanford: assassinato",
   "links": [
    "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr#:~:text=stepped%20out%20onto%20the%20balcony%20of%20room%20306"
   ],
   "trecho": "MOR: \"At 6:05 P.M. on Thursday, 4 April 1968\"; \"stepped out onto the balcony of room 306\"; \"An assassin fired a single shot\".",
-  "obs": "(cena 28)",
+  "obs": "A comissão da Câmara dos EUA registra 18h01; o Instituto King, 18h05. (cena 28)",
   "conferido": false
  },
  {
@@ -671,13 +673,13 @@
   "conferido": false
  },
  {
-  "frase": "A própria família de King passou a defender que Ray era inocente. Em 2000, o Departamento de Justiça disse que não havia provas para reabrir o caso.",
+  "frase": "Parentes de King apoiaram um novo julgamento, e o filho Dexter defendeu que Ray era inocente. Em 2000, o Departamento de Justiça disse que não havia provas para reabrir o caso.",
   "situacao": "Confirmado",
   "fonte": "Instituto King, Universidade Stanford: assassinato",
   "links": [
    "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr#:~:text=supported%20Ray%E2%80%99s%20claims%20of%20innocence"
   ],
-  "trecho": "MOR: \"King’s son Dexter Scott King supported Ray’s claims of innocence\"; \"had failed to find sufficient evidence to warrant a further investigation\".",
+  "trecho": "MOR: \"In 1997 members of King’s family publicly supported Ray’s appeal for a new trial\"; \"King’s son Dexter Scott King supported Ray’s claims of innocence\"; \"had failed to find sufficient evidence to warrant a further investigation\".",
   "obs": "A página cita membros da família e o filho Dexter. (cena 29)",
   "conferido": false
  },
@@ -713,9 +715,9 @@
   "conferido": false
  },
  {
-  "frase": "Em 1977, a Justiça mandou o FBI entregar tudo ao Arquivo Nacional e fechou o material por cinquenta anos.",
+  "frase": "Em 1977, a Justiça mandou o FBI entregar as gravações e as transcrições ao Arquivo Nacional e fechou o material por cinquenta anos.",
   "situacao": "Confirmado",
-  "fonte": "Yahoo News, juiz avalia pedido para abrir os registros do FBI (2025); The Washington Post, 1/2/1977",
+  "fonte": "Associated Press, no Yahoo News, juiz avalia pedido para abrir os registros do FBI (2025); The Washington Post, 1/2/1977",
   "links": [
    "https://www.yahoo.com/news/judge-weighs-government-request-unseal-003338566.html#:~:text=In%201977%2C%20a%20court%20order%20directed%20the%20FBI",
    "https://www.washingtonpost.com/archive/politics/1977/02/01/fbi-tap-data-on-king-to-go-to-archives/c9b33a16-3730-40f1-9585-f7b05a56aefa/"
@@ -725,20 +727,32 @@
   "conferido": false
  },
  {
-  "frase": "Em 2025, o governo americano pediu para abrir antes da hora. A família foi contra, e o juiz negou.",
+  "frase": "Em julho de 2025, o governo americano publicou mais de 240 mil páginas do FBI sobre King, contra a vontade da família.",
   "situacao": "Confirmado",
-  "fonte": "New York Amsterdam News, 4/12/2025",
+  "fonte": "Associated Press, no WHYY, a publicação dos registros do FBI (21/7/2025)",
   "links": [
-   "https://amsterdamnews.com/news/2025/12/04/judge-blocks-early-release-fbi-surveillance-files-martin-luther-king-jr/#:~:text=A%20federal%20judge%20has%20denied%20the%20early%20unsealing"
+   "https://whyy.org/articles/mlk-fbi-records-trump/#:~:text=more%20than%20240%2C000%20pages%20of%20records"
   ],
-  "trecho": "AMST: \"A federal judge has denied the early unsealing\"; \"the King family joined the effort to prevent the documents from being released\".",
+  "trecho": "WHYY: \"despite opposition from the slain Nobel laureate’s family\"; \"more than 240,000 pages of records that had been under a court-imposed seal since 1977\".",
+  "obs": "(cena 32)",
+  "conferido": false
+ },
+ {
+  "frase": "Mas uma parte continuou trancada. O governo quis abrir antes da hora, e o juiz negou.",
+  "situacao": "Confirmado",
+  "fonte": "Universidade Stanford, o que há nos registros publicados (27/8/2025); New York Amsterdam News, 4/12/2025",
+  "links": [
+   "https://humsci.stanford.edu/feature/three-things-know-about-recently-released-mlk-records#:~:text=some%20records%20will%20remain%20sealed",
+   "https://amsterdamnews.com/news/2025/12/04/judge-blocks-early-release-fbi-surveillance-files-martin-luther-king-jr/"
+  ],
+  "trecho": "STAN: \"Even after this early release, some records will remain sealed for two more years\". AMST: \"A federal judge has denied the early unsealing\".",
   "obs": "(cena 32)",
   "conferido": false
  },
  {
   "frase": "A filha Bernice King quer que os arquivos fiquem fechados para sempre, ou que sejam destruídos.",
   "situacao": "Confirmado",
-  "fonte": "Yahoo News, juiz avalia pedido para abrir os registros do FBI (2025)",
+  "fonte": "Associated Press, no Yahoo News, juiz avalia pedido para abrir os registros do FBI (2025)",
   "links": [
    "https://www.yahoo.com/news/judge-weighs-government-request-unseal-003338566.html#:~:text=permanently%20sealed%20or%20destroyed"
   ],
@@ -749,7 +763,7 @@
  {
   "frase": "Em 2025, ninguém envolvido no processo sabia dizer o que há ali dentro.",
   "situacao": "Confirmado",
-  "fonte": "Yahoo News, juiz avalia pedido para abrir os registros do FBI (2025)",
+  "fonte": "Associated Press, no Yahoo News, juiz avalia pedido para abrir os registros do FBI (2025)",
   "links": [
    "https://www.yahoo.com/news/judge-weighs-government-request-unseal-003338566.html#:~:text=knows%20what%27s%20in%20the%20archives"
   ],
@@ -758,9 +772,9 @@
   "conferido": false
  },
  {
-  "frase": "O prazo termina em 31 de janeiro. Mas prazo vencido não quer dizer arquivo aberto no dia seguinte.",
+  "frase": "E prazo vencido não quer dizer arquivo aberto no dia seguinte.",
   "situacao": "Interpretação",
-  "fonte": "Yahoo News, juiz avalia pedido para abrir os registros do FBI (2025)",
+  "fonte": "Associated Press, no Yahoo News, juiz avalia pedido para abrir os registros do FBI (2025)",
   "links": [
    "https://www.yahoo.com/news/judge-weighs-government-request-unseal-003338566.html"
   ],
@@ -807,13 +821,14 @@
   "conferido": false
  },
  {
-  "frase": "O FBI espionou Martin Luther King, e esse segredo tem data para vencer.",
+  "frase": "O FBI gravou Martin Luther King em segredo. E essas gravações continuam trancadas.",
   "situacao": "Confirmado",
-  "fonte": "Yahoo News, juiz avalia pedido para abrir os registros do FBI (2025)",
+  "fonte": "Associated Press, no Yahoo News, juiz avalia pedido para abrir os registros do FBI (2025); Universidade Stanford, o que há nos registros publicados (27/8/2025)",
   "links": [
-   "https://www.yahoo.com/news/judge-weighs-government-request-unseal-003338566.html#:~:text=until%20Jan.%2031%2C%202027"
+   "https://www.yahoo.com/news/judge-weighs-government-request-unseal-003338566.html#:~:text=remain%20under%20seal%20for%2050%20years",
+   "https://humsci.stanford.edu/feature/three-things-know-about-recently-released-mlk-records"
   ],
-  "trecho": "YAHOO: \"until Jan. 31, 2027\".",
+  "trecho": "YAHOO: \"The order required the records to remain under seal for 50 years\". STAN: \"some records will remain sealed for two more years\".",
   "obs": "Reconferir na véspera. (Short segredo)",
   "conferido": false
  },

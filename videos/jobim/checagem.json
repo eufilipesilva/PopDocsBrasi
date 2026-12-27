@@ -2,7 +2,7 @@
  {
   "frase": "Ele ganhou o festival e levou uma vaia do ginásio lotado.",
   "situacao": "Confirmado",
-  "fonte": "Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
   "links": [
    "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=mas%20o%20p%C3%BAblico%20vaiou"
   ],
@@ -13,7 +13,7 @@
  {
   "frase": "Depois, sozinho no carro, chorou.",
   "situacao": "Confirmado",
-  "fonte": "Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
   "links": [
    "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=pegou%20seu%20fusca%20e%20seguiu%2C%20sozinho"
   ],
@@ -34,8 +34,8 @@
   "conferido": false
  },
  {
-  "frase": "E, mais de trinta anos depois da morte dele, ainda havia música sua que o público nunca tinha ouvido.",
-  "situacao": "Confirmado",
+  "frase": "E, mais de trinta anos depois da morte dele, um pesquisador diz ter achado 12 músicas suas que ficaram inéditas.",
+  "situacao": "Atribuído à fonte",
   "fonte": "Diário do Rio, 12 músicas inéditas de Tom Jobim (20/11/2026)",
   "links": [
    "https://diariodorio.com/cultura/2026/11/20/pesquisador-encontra-12-musicas-ineditas-de-tom-jobim-guardadas-desde-1950-e-ja-tem-data-para-apresenta-las.html#:~:text=12%20can%C3%A7%C3%B5es%20descobertas%20pelo%20pesquisador"
@@ -218,14 +218,14 @@
   "conferido": false
  },
  {
-  "frase": "Quem cantava era Elizeth Cardoso. No violão estava um baiano que gravava pela primeira vez: João Gilberto.",
+  "frase": "Quem cantava era Elizeth Cardoso. No violão, um baiano mostrava em disco, pela primeira vez, uma batida nova: João Gilberto.",
   "situacao": "Confirmado",
   "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim",
   "links": [
    "https://dicionariompb.com.br/artista/tom-jobim/#:~:text=Jo%C3%A3o%20Gilberto%20aparece%20pela%20primeira%20vez%20em%20grava%C3%A7%C3%A3o"
   ],
   "trecho": "CRAVO: \"Nesse disco, João Gilberto aparece pela primeira vez em gravação, tocando, no violão, a batida que caracterizaria a bossa nova\".",
-  "obs": "João Gilberto nasceu em Juazeiro, na Bahia. (cena 12)",
+  "obs": "João Gilberto nasceu em Juazeiro, na Bahia. Ele já tinha gravado em 1951 e 1952; nova era a batida. (cena 12)",
   "conferido": false
  },
  {
@@ -262,7 +262,7 @@
  {
   "frase": "Tom e Vinicius eram clientes do bar Veloso, em Ipanema.",
   "situacao": "Confirmado",
-  "fonte": "O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
   "links": [
    "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=Clientes%20ass%C3%ADduos%20do%20bar%20Veloso"
   ],
@@ -273,7 +273,7 @@
  {
   "frase": "Dali viam passar Heloísa Pinheiro, uma moradora do bairro. Ela inspirou a música mais famosa dos dois.",
   "situacao": "Confirmado",
-  "fonte": "O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
   "links": [
    "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=viam%20passar%20diariamente%20a%20jovem%20Helo%C3%ADsa%20Pinheiro"
   ],
@@ -284,7 +284,7 @@
  {
   "frase": "Só que ela não se chamava \"Garota de Ipanema\". O primeiro título era \"Menina que Passa\".",
   "situacao": "Confirmado",
-  "fonte": "O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
   "links": [
    "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=Menina%20que%20Passa"
   ],
@@ -295,7 +295,7 @@
  {
   "frase": "O público ouviu pela primeira vez em agosto de 1962, num restaurante de Copacabana, o Au Bon Gourmet.",
   "situacao": "Confirmado",
-  "fonte": "O Povo, \"Garota de Ipanema\", um hino mundial (2023); Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023); Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim",
   "links": [
    "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=em%20agosto%20de%201962",
    "https://dicionariompb.com.br/artista/tom-jobim/"
@@ -307,7 +307,7 @@
  {
   "frase": "No palco estavam Tom, Vinicius, João Gilberto e o grupo Os Cariocas.",
   "situacao": "Confirmado",
-  "fonte": "O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
   "links": [
    "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=Os%20Cariocas"
   ],
@@ -318,7 +318,7 @@
  {
   "frase": "Em 2023, o Ecad, que cuida dos direitos autorais, contava 442 gravações.",
   "situacao": "Atribuído à fonte",
-  "fonte": "O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
   "links": [
    "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=a%20can%C3%A7%C3%A3o%20foi%20gravada%20442%20vezes"
   ],
@@ -327,14 +327,14 @@
   "conferido": false
  },
  {
-  "frase": "É a música brasileira mais gravada de todos os tempos.",
+  "frase": "Naquele ano, era a música brasileira mais gravada de todos os tempos.",
   "situacao": "Atribuído à fonte",
-  "fonte": "O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
   "links": [
    "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=a%20mais%20gravada%20de%20todos%20os%20tempos"
   ],
   "trecho": "POVO23: \"superando qualquer outra música brasileira como a mais gravada de todos os tempos\".",
-  "obs": "(cena 17)",
+  "obs": "A liderança do Ecad muda: em outubro de 2021 era Aquarela do Brasil. (cena 17)",
   "conferido": false
  },
  {
@@ -371,20 +371,20 @@
   "conferido": false
  },
  {
-  "frase": "Durante o ensaio veio um pedido inesperado: que Astrud, a mulher de João, cantasse em inglês \"Garota de Ipanema\".",
-  "situacao": "Confirmado",
-  "fonte": "O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "frase": "Astrud, a mulher de João, contava que o pedido veio de surpresa, no ensaio: que ela cantasse em inglês \"Garota de Ipanema\".",
+  "situacao": "Atribuído à fonte",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
   "links": [
    "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=um%20pedido%20inesperado%20de%20Gilberto"
   ],
   "trecho": "POVO23: \"um pedido inesperado de Gilberto, durante um ensaio com Getz, para que cantasse em inglês\".",
-  "obs": "(cena 20)",
+  "obs": "É o relato da própria Astrud. (cena 20)",
   "conferido": false
  },
  {
   "frase": "Segundo Astrud, Getz avisou: esta canção vai te deixar famosa.",
   "situacao": "Atribuído à fonte",
-  "fonte": "O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
   "links": [
    "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=Esta%20can%C3%A7%C3%A3o%20te%20tornar%C3%A1%20famosa"
   ],
@@ -395,7 +395,7 @@
  {
   "frase": "Ele acertou. O disco vendeu milhões de cópias.",
   "situacao": "Confirmado",
-  "fonte": "O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
   "links": [
    "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=vendeu%20cinco%20milh%C3%B5es%20de%20c%C3%B3pias"
   ],
@@ -406,7 +406,7 @@
  {
   "frase": "Mas, segundo o escritor Ruy Castro, Astrud recebeu só 120 dólares, o que se pagava a um músico por uma noite de trabalho.",
   "situacao": "Atribuído à fonte",
-  "fonte": "O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
   "links": [
    "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=recebeu%20apenas%20120%20d%C3%B3lares"
   ],
@@ -417,7 +417,7 @@
  {
   "frase": "E o nome dela nem apareceu nos créditos da primeira versão do disco.",
   "situacao": "Confirmado",
-  "fonte": "O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
   "links": [
    "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=n%C3%A3o%20foi%20inclu%C3%ADda%20nos%20cr%C3%A9ditos"
   ],
@@ -557,7 +557,7 @@
  {
   "frase": "Em setembro de 1968, Tom Jobim foi à final do Festival Internacional da Canção com \"Sabiá\", letra de Chico Buarque.",
   "situacao": "Confirmado",
-  "fonte": "Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
   "links": [
    "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=Tom%20Jobim%20n%C3%A3o%20acreditava%20que"
   ],
@@ -568,7 +568,7 @@
  {
   "frase": "Ele tinha tanta certeza da derrota que fez uma aposta com Vinicius: se ganhasse, pagava uma caixa de uísque.",
   "situacao": "Confirmado",
-  "fonte": "Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
   "links": [
    "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=dias%20antes%20da%20final%2C%20apostou%20com"
   ],
@@ -579,7 +579,7 @@
  {
   "frase": "O público queria Geraldo Vandré, com \"Pra não dizer que não falei de flores\", uma música que incomodava os generais da ditadura.",
   "situacao": "Confirmado",
-  "fonte": "Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
   "links": [
    "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=mas%20o%20p%C3%BAblico%20preferia"
   ],
@@ -590,7 +590,7 @@
  {
   "frase": "O júri deu a vitória a \"Sabiá\" por três pontos. E o Maracanãzinho veio abaixo em vaias.",
   "situacao": "Confirmado",
-  "fonte": "Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
   "links": [
    "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=foi%20de%20apenas%20tr%C3%AAs%20pontos"
   ],
@@ -601,7 +601,7 @@
  {
   "frase": "Vandré pegou o microfone e pediu respeito a Tom e a Chico. Disse que a vida não se resume a festivais. Não adiantou.",
   "situacao": "Confirmado",
-  "fonte": "Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
   "links": [
    "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=A%20vida%20n%C3%A3o%20se%20resume%20a%20festivais"
   ],
@@ -612,7 +612,7 @@
  {
   "frase": "Tom foi embora sozinho, no seu fusca. Dentro do túnel Rebouças, chorou.",
   "situacao": "Confirmado",
-  "fonte": "Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
   "links": [
    "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=Quando%20entrou%20no%20Rebou%C3%A7as"
   ],
@@ -623,7 +623,7 @@
  {
   "frase": "Faltava a fase internacional, uma semana depois. Com medo de outra vaia, ele mandou um telegrama a Chico, que estava na Itália.",
   "situacao": "Confirmado",
-  "fonte": "Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
   "links": [
    "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=Com%20medo%20de%20levar%20outra%20vaia"
   ],
@@ -634,7 +634,7 @@
  {
   "frase": "Venha urgente, presença imprescindível.",
   "situacao": "Confirmado",
-  "fonte": "Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
   "links": [
    "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=VENHA%20URGENTE"
   ],
@@ -643,14 +643,14 @@
   "conferido": false
  },
  {
-  "frase": "Chico pegou o primeiro avião para dividir as vaias. Dessa vez, só houve aplausos, e \"Sabiá\" ganhou de novo.",
+  "frase": "Chico pegou o primeiro avião para dividir as vaias. E \"Sabiá\" ganhou de novo.",
   "situacao": "Confirmado",
-  "fonte": "Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
   "links": [
    "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=pegou%20o%20primeiro%20avi%C3%A3o%20para%20o%20Rio"
   ],
-  "trecho": "CORREIO: \"pegou o primeiro avião para o Rio. \"Vamos dividir as vaias\", pensou, resignado\"; \"Dessa vez, não houve vaias – só aplausos. Além de ganhar a etapa nacional, Sabiá ganhou, também, a internacional\".",
-  "obs": "(cena 31)",
+  "trecho": "CORREIO: \"pegou o primeiro avião para o Rio. \"Vamos dividir as vaias\", pensou, resignado\"; \"Além de ganhar a etapa nacional, Sabiá ganhou, também, a internacional\".",
+  "obs": "O Correio diz que só houve aplausos; o Cravo Albin fala em vaias também na final internacional. O texto não entra nisso. (cena 31)",
   "conferido": false
  },
  {
@@ -784,7 +784,7 @@
   "conferido": false
  },
  {
-  "frase": "Dois anos depois, em 8 de dezembro de 1994, Tom Jobim morreu em Nova York, aos 67 anos. Estava internado para tratar as artérias, e o coração parou.",
+  "frase": "Dois anos depois, em 8 de dezembro de 1994, Tom Jobim morreu em Nova York, aos 67 anos. Estava internado, e o coração parou.",
   "situacao": "Confirmado",
   "fonte": "The New York Times, obituário de 9/12/1994, reproduzido por Art Music Theatre; O Povo, edição de dezembro de 1994, reproduzida em 2024",
   "links": [
@@ -792,7 +792,7 @@
    "https://mais.opovo.com.br/colunistas/opovo-e-historia/2024/12/08/o-mundo-perde-tom-jobim.html"
   ],
   "trecho": "NYT: \"The cause was heart failure\"; \"entered the hospital on Monday for treatment of blocked arteries\". POVO94: \"de parada cardíaca, após ter sido submetido a uma angioplastia, no Hospital Monte Sinai, em Nova York\".",
-  "obs": "(cena 37)",
+  "obs": "O motivo da internação varia: artérias (NYT) ou recuperação de cirurgia na bexiga (Rolling Stone). Fica fora da voz. (cena 37)",
   "conferido": false
  },
  {
@@ -818,8 +818,8 @@
   "conferido": false
  },
  {
-  "frase": "E a obra ainda não acabou. Nos papéis guardados pelo Instituto Antonio Carlos Jobim, o pesquisador Gabriel Gonzaga achou 12 músicas inéditas.",
-  "situacao": "Confirmado",
+  "frase": "E a obra ainda não acabou. Nos papéis guardados pelo Instituto Antonio Carlos Jobim, o pesquisador Gabriel Gonzaga diz ter achado 12 músicas inéditas.",
+  "situacao": "Atribuído à fonte",
   "fonte": "Diário do Rio, 12 músicas inéditas de Tom Jobim (20/11/2026)",
   "links": [
    "https://diariodorio.com/cultura/2026/11/20/pesquisador-encontra-12-musicas-ineditas-de-tom-jobim-guardadas-desde-1950-e-ja-tem-data-para-apresenta-las.html#:~:text=12%20can%C3%A7%C3%B5es%20descobertas%20pelo%20pesquisador"
@@ -829,7 +829,7 @@
   "conferido": false
  },
  {
-  "frase": "Estima-se que sejam dos anos 50, de antes da bossa nova.",
+  "frase": "Estima-se que sejam dos anos 50, de antes de a bossa nova se firmar.",
   "situacao": "Atribuído à fonte",
   "fonte": "Diário do Rio, 12 músicas inéditas de Tom Jobim (20/11/2026)",
   "links": [
@@ -900,9 +900,9 @@
   "conferido": false
  },
  {
-  "frase": "Ganhou o primeiro lugar e saiu de lá chorando.",
+  "frase": "Ganhou o primeiro lugar e chorou sozinho no carro.",
   "situacao": "Confirmado",
-  "fonte": "Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
   "links": [
    "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=Quando%20entrou%20no%20Rebou%C3%A7as"
   ],
@@ -911,7 +911,7 @@
   "conferido": false
  },
  {
-  "frase": "Um telefone tocou num bar do Rio. Era Frank Sinatra.",
+  "frase": "Dizem que o telefone tocou num bar do Rio, e era Frank Sinatra.",
   "situacao": "Atribuído à fonte",
   "fonte": "Ernest Barteldes, revista Brazzil, sobre o disco com Sinatra",
   "links": [
@@ -924,7 +924,7 @@
  {
   "frase": "Ela cantou o maior sucesso do Brasil no mundo e recebeu 120 dólares.",
   "situacao": "Atribuído à fonte",
-  "fonte": "O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
   "links": [
    "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=recebeu%20apenas%20120%20d%C3%B3lares"
   ],
@@ -935,7 +935,7 @@
  {
   "frase": "Garota de Ipanema tinha outro nome.",
   "situacao": "Confirmado",
-  "fonte": "O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
   "links": [
    "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=Menina%20que%20Passa"
   ],
@@ -966,14 +966,15 @@
   "conferido": false
  },
  {
-  "frase": "Existem 12 músicas de Tom Jobim que o público nunca ouviu.",
-  "situacao": "Confirmado",
-  "fonte": "Diário do Rio, 12 músicas inéditas de Tom Jobim (20/11/2026)",
+  "frase": "Um pesquisador diz ter achado 12 músicas de Tom Jobim que nunca foram gravadas.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Folhapress, no Bem Paraná, 12 músicas inéditas em acervo (8/11/2026); Diário do Rio, 12 músicas inéditas de Tom Jobim (20/11/2026)",
   "links": [
-   "https://diariodorio.com/cultura/2026/11/20/pesquisador-encontra-12-musicas-ineditas-de-tom-jobim-guardadas-desde-1950-e-ja-tem-data-para-apresenta-las.html#:~:text=12%20m%C3%BAsicas%20in%C3%A9ditas%20de%20Tom%20Jobim"
+   "https://www.bemparana.com.br/cultura/pesquisador-descobre-12-musicas-ineditas-ineditas-em-acervo/#:~:text=mas%20nunca%20gravadas",
+   "https://diariodorio.com/cultura/2026/11/20/pesquisador-encontra-12-musicas-ineditas-de-tom-jobim-guardadas-desde-1950-e-ja-tem-data-para-apresenta-las.html"
   ],
-  "trecho": "RIO: \"Pesquisador encontra 12 músicas inéditas de Tom Jobim\".",
-  "obs": "Reconferir antes de gravar: o livro sai em janeiro de 2027. (Short ineditas)",
+  "trecho": "BEMP: \"diz ter encontrado 12 músicas inéditas\"; \"mas nunca gravadas, afirma o estudioso paulista\". RIO: \"Pesquisador encontra 12 músicas inéditas de Tom Jobim\".",
+  "obs": "Reconferir antes de gravar: o livro sai em janeiro de 2027. Em novembro de 2026, a família ainda não tinha sido procurada. (Short ineditas)",
   "conferido": false
  }
 ]

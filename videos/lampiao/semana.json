@@ -75,7 +75,7 @@
    "pergunta": "Quem enganou quem?",
    "yt": [
     "A patente de capitão de Lampião não valia nada",
-    "Quando o governo chamou Lampião"
+    "O dia em que chamaram Lampião para lutar pelo governo"
    ],
    "desc": "Em 1926, Lampião foi chamado a combater a Coluna Prestes em troca de perdão e de uma patente que não valia nada.",
    "tags": "Padre Cícero, Juazeiro do Norte, Coluna Prestes, cangaço, 1926",
@@ -165,7 +165,7 @@
     "O aniversário de Maria Bonita estava errado",
     "Maria Bonita não nasceu no Dia da Mulher"
    ],
-   "desc": "O registro de batismo de Maria Bonita mostra que ela nasceu em 17 de janeiro de 1910, e não em 8 de março de 1911.",
+   "desc": "Pesquisadores acharam um registro de batismo que dizem ser o de Maria Bonita. Nele, ela nasceu em 17 de janeiro de 1910, e não em 8 de março de 1911.",
    "tags": "Maria Bonita, Dia da Mulher, Jeremoabo, Bahia, cangaço",
    "voz": [
     [
@@ -193,7 +193,7 @@
     "Lampião morreu 8 vezes antes de morrer",
     "O fim de Lampião e os 31 anos sem enterro"
    ],
-   "desc": "Os jornais deram Lampião como morto pelo menos oito vezes antes de 28 de julho de 1938.",
+   "desc": "Pelo menos oito vezes correu a notícia falsa da morte de Lampião, antes de 28 de julho de 1938.",
    "tags": "Angico, Sergipe, 1938, cangaço, notícias falsas",
    "voz": [
     [
@@ -210,7 +210,7 @@
     ]
    ],
    "abre": {
-    "diz": "Oito vezes os jornais mataram Lampião. Ele estava vivo."
+    "diz": "Oito vezes anunciaram a morte de Lampião. Ele estava vivo."
    },
    "capa": {
     "foto": "lampiao_1927",

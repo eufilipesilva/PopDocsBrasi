@@ -48,7 +48,7 @@ R = [
    f('No Vasco, ele nem treinou: tinha deixado a chuteira em casa, com vergonha, porque ela estava velha e rasgada.', C, 'JB', 'JB: "No Vasco da Gama (1950) nem chegou a treinar, pois deixou a chuteira velha e rasgada em casa, com vergonha".', acha='deixou a chuteira velha e rasgada em casa'),
    f('São Cristóvão e Fluminense não quiseram.', C, 'JB', 'JB: "Em 1951, não foi aproveitado pelo São Cristóvão e desprezado pelo Fluminense".', acha='desprezado pelo Fluminense')]),
  (dict(t='fact', kicker='O PREÇO DE GARRINCHA', big='500 CRUZEIROS', sub='na época, uma bicicleta', src='USP, Portal da América Latina', bg='garrincha_1957'),
-  [f('Um jogador do Botafogo apitou uma pelada em Pau Grande e viu o ponta marcar cinco gols. Mandou ele aparecer no clube. Ele não foi.', C, 'JB', 'JB: "foi convidado para apitar uma partida entre o Pau Grande"; "marcara nada menos que cinco gols"; "prometeu ir, mas jamais cumpriu o combinado".', acha='prometeu ir, mas jamais cumpriu o combinado'),
+  [f('Um jogador do Botafogo apitou uma pelada do time de Pau Grande e viu o ponta marcar cinco gols. Mandou ele aparecer no clube. Ele não foi.', C, 'JB', 'JB: "foi convidado para apitar uma partida entre o Pau Grande"; "marcara nada menos que cinco gols"; "prometeu ir, mas jamais cumpriu o combinado".', acha='prometeu ir, mas jamais cumpriu o combinado'),
    f('Só chegou lá em 1953, levado por um sócio. Custou 500 cruzeiros. O preço de uma bicicleta.', C, 'USP JB', 'USP: "foi vendido ao Botafogo, aos vinte anos, por quinhentos cruzeiros (o equivalente a 27 dólares ou, na época, o preço de uma bicicleta)". JB: "levou Garrincha consigo ao clube".', acha='o preço de uma bicicleta'),
    f('Na estreia, fez três gols.', C, 'AJ', 'AJ: "on his debut for Botafogo in 1953, he scored three times against Bonsucesso".', acha='he scored three times against Bonsucesso')]),
 
@@ -56,7 +56,7 @@ R = [
  cap('03', 'O que ele fez em três minutos?', 'suecia_1958'),
  (dict(t='photo', bg='suecia_1958', cap='Seleção Brasileira na Copa da Suécia', date='1958'),
   [f('Copa de 1958, na Suécia. Garrincha começou no banco.', C, 'NYT', 'NYT: "o Brasil manteve Garrincha no banco nas duas primeiras partidas".', acha='manteve Garrincha no banco'),
-   f('No terceiro jogo, contra a poderosa União Soviética, o técnico pôs em campo dois nomes novos: Garrincha e um garoto de 17 anos, Pelé.', C, 'LANCE NYT', 'NYT: "Ele começou a terceira como titular, com Pelé, então com 17 anos, contra a União Soviética". LANCE: "O duelo com a União Soviética também seria a estreia de Pelé".', acha='também seria a estreia de Pelé')]),
+   f('No terceiro jogo, contra a poderosa União Soviética, o técnico mandou a campo Garrincha e um garoto de 17 anos, Pelé.', C, 'LANCE NYT', 'NYT: "Ele começou a terceira como titular, com Pelé, então com 17 anos, contra a União Soviética". LANCE: "O duelo com a União Soviética também seria a estreia de Pelé".', acha='também seria a estreia de Pelé')]),
  (dict(t='timeline', kicker='15 DE JUNHO DE 1958', ev=[['Primeiro', 'Os dribles'], ['Depois', 'Trave e travessão'], ['Minuto 3', 'Gol de Vavá']], cur=2, bg='suecia_1958'),
   [f('A bola rolou. O drible de Garrincha deixou três soviéticos no chão, e o estádio riu.', C, 'NYT', 'NYT: "o drible audacioso de Garrincha deixou três jogadores soviéticos no chão, e o estádio se encheu de risos".', acha='deixou três jogadores soviéticos no chão'),
    f('Ele chutou na trave. Passou para Pelé, que acertou o travessão. No terceiro minuto, gol de Vavá.', C, 'NYT', 'NYT: "Ele acertou um chute na trave, depois passou para Pelé em um chute que desviou no travessão. No terceiro minuto, o atacante Vavá marcou".', acha='No terceiro minuto, o atacante Vavá marcou')]),
@@ -64,32 +64,32 @@ R = [
   [f('Um jornalista francês chamou aquilo de os três maiores minutos da história do futebol.', C, 'NYT', 'NYT: "Gabriel Hanot, um jornalista francês, chamou de "os três maiores minutos da história do futebol"".', acha='os três maiores minutos da história do futebol'),
    f('Duas semanas depois, o Brasil era campeão do mundo pela primeira vez.', C, 'AJ', 'AJ: "On June 29, 1958"; "Brazil won their first World Cup with a 5-2 win over Sweden".', acha='Brazil won their first World Cup')]),
 
- (dict(t='fact', kicker='A NUMERAÇÃO DE 1958', big='CAMISA 11', sub='pela ordem das malas na porta do hotel', src='Lance!', bg='suecia_1958'),
+ (dict(t='fact', kicker='A NUMERAÇÃO DE 1958', big='CAMISA 11', sub='os números saíram quase por acaso', src='Lance!', bg='suecia_1958'),
   [f('O técnico soviético disse que nunca tinha visto um jogador igual.', C, 'LANCE', 'LANCE: "Garrincha é um verdadeiro assombro. É um jogador como jamais vi igual".', acha='É um jogador como jamais vi igual'),
-   f('E Garrincha nem usava a 7, o número que ele tornou famoso. Na Suécia, a camisa saiu pela ordem das malas na porta do hotel. A dele foi a 11.', C, 'LANCE', 'LANCE: "Em 58, ele havia vestido a 11 - na Suécia, a numeração tinha sido definida de forma curiosa, baseada na ordem das malas dos jogadores em arrumação na porta de um hotel".', acha='baseada na ordem das malas dos jogadores')]),
+   f('E Garrincha nem usava a 7, o número que ele tornou famoso. Na Suécia, os números saíram quase por acaso. A dele foi a 11.', C, 'LANCE', 'LANCE: "Em 58, ele havia vestido a 11 - na Suécia, a numeração tinha sido definida de forma curiosa, baseada na ordem das malas dos jogadores em arrumação na porta de um hotel".', 'A história das malas é uma versão. Outra, da Jovem Pan, diz que um dirigente uruguaio preencheu os números ao acaso.', acha='baseada na ordem das malas dos jogadores')]),
 
  # 4
  cap('04', 'Como ele ganhou uma Copa sem Pelé?', 'garrincha_1962'),
  (dict(t='photo', bg='chile_1962', cap='Seleção Brasileira na Copa do Chile', date='1962'),
   [f('Copa de 1962, no Chile. No segundo jogo, Pelé se machucou e não voltou mais.', C, 'LANCE', 'LANCE: "Pelé sofreu um estiramento muscular e ali a Copa terminou para ele".', acha='ali a Copa terminou para ele'),
-   f('Garrincha, o brincalhão, ficou sério. Fez até o que nunca fazia: gol de cabeça e de pé esquerdo.', C, 'LANCE', 'LANCE: "De repente parou de brincar, virou sério"; "Fez o que nunca tinha feito. Gols de cabeça, pé esquerdo".', 'Relato do jornalista Sandro Moreyra.', acha='De repente parou de brincar, virou sério'),
+   f('Garrincha, o brincalhão, ficou sério. O jornalista Sandro Moreyra contou que ele fez o que nunca tinha feito: gol de cabeça e de pé esquerdo.', A, 'LANCE', 'LANCE: "De repente parou de brincar, virou sério"; "Fez o que nunca tinha feito. Gols de cabeça, pé esquerdo".', 'Relato do jornalista Sandro Moreyra.', acha='De repente parou de brincar, virou sério'),
    f('Foram dois gols na Inglaterra e dois no Chile, o dono da casa.', C, 'LANCE', 'LANCE: "marcou dois em vitória por 3 a 1"; "Mané fez os dois primeiros de triunfo brasileiro por 4 a 2".', acha='marcou dois em vitória por 3 a 1')]),
  (dict(t='quote', q='Garrincha, de que planeta você veio?', who='Manchete do jornal chileno El Mercurio, 1962', src='The New York Times, na Folha, 2026', bg='garrincha_1962'),
   [f('Um jornal chileno perguntou na manchete: Garrincha, de que planeta você veio?', C, 'NYT', 'NYT: "Um jornal chileno, El Mercurio, perguntou em uma manchete: "Garrincha, de Que Planeta Você Veio?"".', acha='de Que Planeta Você Veio')]),
  (dict(t='photo', bg='chile_1962', cap='Copa do Chile', date='1962'),
   [f('Só que, na semifinal, cansado de apanhar, ele deu um chute no traseiro de um chileno. Foi expulso.', C, 'LANCE', 'LANCE: "cansado de apanhar do marcador Rojas, revidou uma entrada desleal com um pontapé no traseiro do lateral. O árbitro peruano Arturo Yamasaki expulsou Garrincha".', acha='cansado de apanhar do marcador Rojas'),
    f('Estava fora da final. Mas, no julgamento, a única testemunha, um bandeirinha uruguaio, não apareceu.', C, 'LANCE', 'LANCE: "o assistente uruguaio Esteban Marino não apareceu para depor no julgamento"; "teria bancado sua viagem para fora do país".', acha='não apareceu para depor no julgamento'),
-   f('Conta-se que os dirigentes brasileiros pagaram uma viagem para ele. Nunca se provou.', A, 'LANCE', 'LANCE: "a CBD teria bancado sua viagem para fora do país. Ex-jogadores da Seleção não confirmam a história".', acha='não confirmam a história'),
+   f('Conta-se que os dirigentes brasileiros pagaram uma viagem para ele. Ex-jogadores ouviram falar disso, mas não confirmam.', A, 'LANCE', 'LANCE: "a CBD teria bancado sua viagem para fora do país. Ex-jogadores da Seleção não confirmam a história".', acha='não confirmam a história'),
    f('Garrincha jogou a final com febre. O Brasil foi bicampeão, e ele, o melhor da Copa.', C, 'NYT', 'NYT: "depois jogou com febre na final"; "eleito o melhor jogador da Copa do Mundo".', acha='jogou com febre na final')]),
 
  # 5
  cap('05', 'Por que o povo o amava mais que Pelé?', 'garrincha_povo'),
  (dict(t='quote', q='Em toda a história do futebol, ninguém fez mais gente feliz.', who='Eduardo Galeano, escritor uruguaio', src='Futebol ao Sol e à Sombra, 1995', bg='garrincha_povo'),
-  [f('Garrincha driblava o marcador, esperava ele voltar e driblava de novo.', C, 'NYT', 'NYT: "Driblava um marcador, depois deixava que ele o alcançasse".', acha='depois deixava que ele o alcançasse'),
+  [f('Garrincha driblava o marcador, deixava ele chegar perto outra vez e só então chutava para o gol.', C, 'NYT', 'NYT: "Driblava um marcador, depois deixava que ele o alcançasse antes de chutar zombeteiramente para o gol".', acha='depois deixava que ele o alcançasse'),
    f('Num jogo no México, em 1958, a torcida começou a gritar olé, como numa tourada. Dizem que o olé do futebol nasceu ali.', A, 'NYT', 'NYT: "Garrincha é frequentemente creditado por inspirar os primeiros gritos de "Olé" no futebol, durante uma partida pelo clube na Cidade do México em fevereiro de 1958".', acha='inspirar os primeiros gritos de'),
    f('O escritor Eduardo Galeano resumiu: ninguém fez mais gente feliz.', C, 'NYT', 'NYT: ""Em toda a história do futebol", acrescentou Galeano, "ninguém fez mais gente feliz."".', acha='ninguém fez mais gente feliz')]),
  (dict(t='cols', kicker='DOIS GÊNIOS', cols=[['Pelé', 'Simboliza vencer'], ['Garrincha', 'Simboliza jogar por prazer']], src='Alex Bellos, Futebol: O Brasil em Campo, 2002', bg='garrincha_pele'),
-  [f('Pelé era admirado. Garrincha era amado. Quem escreveu isso foi Alex Bellos, num livro sobre o futebol brasileiro.', A, 'NYT', 'NYT: "Enquanto os brasileiros colocam Pelé em um pedestal, eles não o amam da mesma forma que amam Garrincha".', acha='eles não o amam da mesma forma que amam Garrincha'),
+  [f('O escritor Alex Bellos resumiu assim: o brasileiro põe Pelé num pedestal, mas não o ama como ama Garrincha.', A, 'NYT', 'NYT: "Enquanto os brasileiros colocam Pelé em um pedestal, eles não o amam da mesma forma que amam Garrincha".', acha='eles não o amam da mesma forma que amam Garrincha'),
    f('Um simboliza vencer. O outro, jogar pelo prazer de jogar.', A, 'NYT', 'NYT: "Pelé, acima de tudo, simboliza vencer. Garrincha simboliza jogar pelo prazer de jogar".', acha='Garrincha simboliza jogar pelo prazer de jogar')]),
 
  (dict(t='quote', q='Se há um deus que regula o futebol, esse deus é sobretudo irônico e farsante.', who='Carlos Drummond de Andrade, sobre Garrincha, em 1983', src='Jornal do Brasil', bg='garrincha_povo'),
@@ -102,9 +102,9 @@ R = [
    f('Os médicos queriam operar desde 1959. Ele fugiu da cirurgia até 1964. Já era tarde.', C, 'AJ', 'AJ: "He had been advised to have an operation to correct his legs as far back as 1959 but had refused until he was finally forced to in 1964. By then it was too late".', acha='By then it was too late')]),
  (dict(t='cols', kicker='O SALÁRIO', cols=[['O que ele queria', 'Ganhar como Pelé'], ['O que recebia', 'Menos que Amarildo']], src='Jornal do Brasil, 2013', bg='garrincha_1964'),
   [f('No Botafogo, o herói de duas Copas ganhava menos que um companheiro mais novo, Amarildo.', C, 'JB', 'JB: "recebia um salário menor até mesmo que o jovem companheiro de time Amarildo".', acha='recebia um salário menor até mesmo'),
-   f('Não guardou dinheiro. Parte ele gastou, parte outros levaram.', C, 'AJ', 'AJ: "He had not saved any of his earnings from his career, either because he had spent them or been taken advantage of by others".', acha='been taken advantage of by others')]),
+   f('Não guardou dinheiro. Ou gastou, ou se aproveitaram dele.', C, 'AJ', 'AJ: "He had not saved any of his earnings from his career, either because he had spent them or been taken advantage of by others".', acha='been taken advantage of by others')]),
  (dict(t='photo', bg='garrincha_1966', cap='Copa da Inglaterra', date='1966'),
-  [f('Na Copa de 1966, contra a Hungria, ele fez a última partida pela Seleção. Em 50 jogos, foi a única que perdeu.', C, 'AJ NYT', 'NYT: "não perdeu nenhuma partida em que Garrincha jogou até seu 50º e último jogo oficial". AJ: "his 50th and final appearance for Brazil".', 'A USP conta 60 partidas; a conta de jogos oficiais é 50.', acha='his 50th and final appearance for Brazil')]),
+  [f('Na Copa de 1966, contra a Hungria, ele fez a última partida pela Seleção. Foi a única que perdeu com aquela camisa.', C, 'AJ NYT', 'NYT: "não perdeu nenhuma partida em que Garrincha jogou até seu 50º e último jogo oficial". AJ: "his 50th and final appearance for Brazil".', 'O total de jogos varia: 50 (NYT e Al Jazeera), 55 (CBF), 60 (USP). Fica fora da voz.', acha='his 50th and final appearance for Brazil')]),
 
  (dict(t='photo', bg='botafogo_1964', cap='Botafogo', date='1964'),
   [f('Podia ter ido embora. Juventus, Inter de Milão e Real Madrid ofereceram muito dinheiro. Ele preferiu ficar no Brasil.', C, 'AJ', 'AJ: "despite lucrative approaches from Juventus, Inter Milan and Real Madrid, Garrincha was content to remain in Brazil".', acha='was content to remain in Brazil')]),
@@ -121,7 +121,7 @@ R = [
 
  (dict(t='photo', bg='carnaval_1980', cap='Carnaval no Rio', date='1980'),
   [f('Vieram as internações: quinze em quatro anos.', C, 'SESC', 'SESC: "Internações eram frequentes e, como descrito em sua biografia, chegaram a quinze num período de quatro anos".', acha='chegaram a quinze num período de quatro anos'),
-   f('Em 1980, a Mangueira o homenageou na avenida. Ele desfilou sob efeito de calmantes, três dias depois de sair de uma clínica.', C, 'SESC', 'SESC: "Em 1980, foi homenageado pela escola de samba Estação Primeira de Mangueira"; "sob efeito de tranquilizantes, apenas três dias depois de receber alta de uma clínica".', acha='apenas três dias depois de receber alta')]),
+   f('Em 1980, a Mangueira o homenageou na avenida. Ele desfilou sob efeito de calmantes, pouco depois de sair de uma clínica.', C, 'SESC', 'SESC: "Em 1980, foi homenageado pela escola de samba Estação Primeira de Mangueira"; "sob efeito de tranquilizantes, apenas três dias depois de receber alta de uma clínica".', 'Um artigo acadêmico fala em alta no mês anterior; por isso "pouco depois".', acha='apenas três dias depois de receber alta')]),
 
  # 8
  cap('08', 'Como o Brasil se despediu de Garrincha?', 'maracana'),
@@ -144,14 +144,14 @@ R = [
 ANO = dict(garrincha_1957=1957, suecia_1958=1958, garrincha_1962=1962, chile_1962=1962, pernas=1962, garrincha_1964=1964, garrincha_1966=1966, elza_1967=1967, funeral_1983=1983)
 SEMANA = dict(comeca='2027-02-16', shorts=[
  dict(nome='tresminutos', voz=[('03', 1, 3)], pergunta='Qual foi o maior drible que você já viu?',
-      abre=f('Três minutos bastaram para Garrincha derrubar a União Soviética.', C, 'NYT', 'NYT: "deixou três jogadores soviéticos no chão"; "No terceiro minuto, o atacante Vavá marcou".', acha='deixou três jogadores soviéticos no chão'),
+      abre=f('Em três minutos, Garrincha deixou três soviéticos no chão, e o Brasil já vencia.', C, 'NYT', 'NYT: "deixou três jogadores soviéticos no chão"; "No terceiro minuto, o atacante Vavá marcou".', acha='deixou três jogadores soviéticos no chão'),
       capa=dict(foto='suecia_1958', titulo='3 MINUTOS', faixa='Garrincha, Copa de 1958'),
       yt=['Os três maiores minutos da história do futebol', 'Garrincha contra a União Soviética em 3 minutos'],
       desc='Em 15 de junho de 1958, Garrincha estreou em Copas e o Brasil fez 1 a 0 no terceiro minuto.', tags='Copa de 1958, Pelé, Vavá, União Soviética, Suécia, futebol'),
  dict(nome='bicicleta', voz=[('02', 1, 2)], pergunta='Quem mais foi recusado antes de virar gênio?',
       abre=f('Um gênio do futebol custou o preço de uma bicicleta.', C, 'USP', 'USP: "por quinhentos cruzeiros (o equivalente a 27 dólares ou, na época, o preço de uma bicicleta)".', acha='o preço de uma bicicleta'),
       capa=dict(foto='garrincha_1957', titulo='O PREÇO DE|UMA BICICLETA', faixa='Garrincha no Botafogo'),
-      yt=['O Botafogo pagou por Garrincha o preço de uma bicicleta', 'Os clubes que recusaram Garrincha'],
+      yt=['O Botafogo pagou por Garrincha o preço de uma bicicleta', 'Os clubes que deixaram Garrincha passar'],
       desc='Vasco, São Cristóvão e Fluminense deixaram Garrincha passar. O Botafogo pagou 500 cruzeiros.', tags='Botafogo, Vasco, Fluminense, São Cristóvão, Pau Grande, 1953'),
  dict(nome='expulso', voz=[('04', 3, 3)], pergunta='Você deixaria ele jogar a final?',
       abre=f('Garrincha foi expulso na semifinal. E jogou a final da Copa.', C, 'LANCE', 'LANCE: "Mané ficaria fora da final"; "pôde disputar a decisão".', acha='pôde disputar a decisão'),
@@ -165,7 +165,7 @@ SEMANA = dict(comeca='2027-02-16', shorts=[
       desc='Sem Pelé, Garrincha fez dois gols na Inglaterra, dois no Chile e virou manchete.', tags='Copa de 1962, Pelé, El Mercurio, Inglaterra, Chile, futebol'),
  dict(nome='ole', voz=[('05', 1, 2)], pergunta='Pelé ou Garrincha?',
       abre=f('O grito de olé no futebol pode ter nascido por causa de Garrincha.', A, 'NYT', 'NYT: "frequentemente creditado por inspirar os primeiros gritos de "Olé" no futebol".', acha='inspirar os primeiros gritos de'),
-      capa=dict(foto='garrincha_povo', titulo='O PRIMEIRO|OLÉ', faixa='México, 1958'),
+      capa=dict(foto='garrincha_povo', titulo='O PRIMEIRO|OLÉ?', faixa='México, 1958'),
       yt=['O olé do futebol nasceu com Garrincha?', 'Pelé ou Garrincha: quem o povo amava mais?'],
       desc='Num jogo do Botafogo no México, em 1958, a torcida gritou olé como numa tourada.', tags='olé, Botafogo, México, Pelé, Eduardo Galeano, 1958'),
  dict(nome='gratidao', voz=[('08', 1, 1)], pergunta='Quem merece um jogo assim hoje?',
@@ -181,7 +181,7 @@ SEMANA = dict(comeca='2027-02-16', shorts=[
 ])
 
 YT = dict(titulo='Garrincha: 40 jogos com Pelé, nenhuma derrota',
- descricao='''Recusado pelos grandes clubes, comprado pelo preço de uma bicicleta e bicampeão do mundo. Este dossiê conta os três minutos contra a União Soviética, a Copa ganha sem Pelé, a expulsão que não valeu, a dor, a bebida, a violência contra Elza Soares e a despedida de 1983. As fontes estão no comentário fixado.''',
+ descricao='''Ignorado pelos grandes clubes do Rio, comprado pelo preço de uma bicicleta e bicampeão do mundo. Este dossiê conta os três minutos contra a União Soviética, a Copa ganha sem Pelé, a expulsão que não valeu, a dor, a bebida, a violência contra Elza Soares e a despedida de 1983. As fontes estão no comentário fixado.''',
  hashtags='#PopDocsBrasil #Garrincha #Futebol', hashtags_shorts='#shorts #garrincha #futebol',
  tags='Garrincha, Mané Garrincha, PopDocsBrasil, futebol, Seleção Brasileira, Botafogo',
  tags_longo='documentário, biografia, Pelé, Copa de 1958, Copa de 1962, Elza Soares, Maracanã, Pau Grande, Jogo da Gratidão')

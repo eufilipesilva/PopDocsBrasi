@@ -1,0 +1,103 @@
+{
+ "slug": "elis",
+ "falas_conferidas": 52,
+ "achados": [
+  {
+   "onde": "[63]",
+   "gravidade": "ajuste",
+   "texto_atual": "Naquele mesmo ano, em São Bernardo do Campo, ela cantou para cinco mil pessoas num show de apoio aos metalúrgicos em greve.",
+   "problema": "O show foi para o fundo de greve; a própria fonte do dossiê não diz que havia greve naquele dia. O Diário do Grande ABC fala em ao menos 6 mil pessoas, não 5 mil.",
+   "prova": "evento beneficente que teve como objetivo arrecadar dinheiro para o fundo de greve dos metalúrgicos do Grande ABC. Ao menos 6.000 trabalhadores acompanharam a programação do dia",
+   "link": "https://www.dgabc.com.br/Noticia/4271919/shows-agitam-cena-musical-e-arrastam-moradores-locais",
+   "sugestao": "Naquele mesmo ano, em São Bernardo do Campo, ela cantou para milhares de pessoas num show para o fundo de greve dos metalúrgicos."
+  },
+  {
+   "onde": "TELA antes de [66]",
+   "gravidade": "duvida",
+   "texto_atual": "11 MINUTOS DE APLAUSOS / Suíça, 19 de julho de 1979",
+   "problema": "Outra fonte põe os shows de Elis em Montreux no dia 20.",
+   "prova": "a íntegra dos dois shows que a Pimentinha faria naquele 20 de julho de 1979",
+   "link": "https://www.auniao.pb.gov.br/noticias/colunistas/andre-cananea/djavan-em-montreux",
+   "sugestao": "11 MINUTOS DE APLAUSOS / Suíça, julho de 1979"
+  },
+  {
+   "onde": "[39]",
+   "gravidade": "duvida",
+   "texto_atual": "Então outra voz cortou o barulho. Era Caetano Veloso: respeitem a maior cantora desta terra!",
+   "problema": "As palavras variam: o artigo da UFU, que também é fonte do dossiê, traz 'do Brasil', e diz que ele gritou de trás das cortinas. A tela usa aspas.",
+   "prova": "gritou, em tom enérgico, de trás das cortinas do palco: \"Respeitem a maior cantora do Brasil!\"",
+   "link": "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640",
+   "sugestao": "Então outra voz cortou o barulho. Era Caetano Veloso, pedindo respeito à maior cantora do Brasil."
+  },
+  {
+   "onde": "TELA antes de [10]",
+   "gravidade": "duvida",
+   "texto_atual": "1959",
+   "problema": "Outra fonte data o contrato com a Rádio Gaúcha em dezembro de 1958.",
+   "prova": "em dezembro de 1958, acaba sendo contratada profissionalmente pelo então proprietário da Rádio Gaúcha",
+   "link": "https://www.jornaldocomercio.com/especiais/reportagem_cultural/2019/11/713782-elis-regina-a-porto-alegrense-que-conquistou-o-brasil.html",
+   "sugestao": "AINDA NO COLÉGIO (sem ano) e, na fala [10]: Ainda adolescente, veio o primeiro contrato profissional. A mãe só deixou com uma condição: boas notas no colégio."
+  },
+  {
+   "onde": "[81]",
+   "gravidade": "duvida",
+   "texto_atual": "Na primeira vez diante do microfone, Elis Regina se recusou a cantar.",
+   "problema": "Há versão de que ela nem chegou ao microfone: desistiu antes do ensaio.",
+   "prova": "a menina, com 7 anos na época, desistiu sem sequer aparecer no ensaio",
+   "link": "https://portal.sescsp.org.br/online/artigo/compartilhar/10645_UMA+ESTRELA+BRILHA",
+   "sugestao": "Na primeira chance de cantar no rádio, Elis Regina não cantou."
+  },
+  {
+   "onde": "YT",
+   "gravidade": "ajuste",
+   "texto_atual": "Elis Regina: enterrada viva num desenho, ela virou o hino da anistia",
+   "problema": "Quem virou hino foi a canção, não a cantora. A própria fala [3] e a descrição dizem certo.",
+   "prova": "foi imediatamente apelidado de “Hino da Anistia”",
+   "link": "https://dicionariompb.com.br/artista/elis-regina/",
+   "sugestao": "Elis Regina: enterrada viva num desenho, ela gravou o hino da anistia"
+  }
+ ],
+ "nao_deu_para_conferir": [
+  "[4] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[11] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[14] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[16] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[17] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[18] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[23] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[24] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[25] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[28] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[31] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[32] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[33] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[34] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[37] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[38] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[41] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[42] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[48] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[50] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[51] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[52] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[56] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[58] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[59] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[60] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[61] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[64] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[66] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[70] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[82] sem segunda fonte aberta que diga o mesmo; só a do dossiê"
+ ],
+ "fontes_independentes": [
+  "https://www.jornaldocomercio.com/especiais/reportagem_cultural/2019/11/713782-elis-regina-a-porto-alegrense-que-conquistou-o-brasil.html",
+  "https://portal.sescsp.org.br/online/artigo/compartilhar/10645_UMA+ESTRELA+BRILHA",
+  "https://www.cartacapital.com.br/?p=36240",
+  "https://www.dgabc.com.br/Noticia/4271919/shows-agitam-cena-musical-e-arrastam-moradores-locais",
+  "https://www.band.com.br/entretenimento/relembre-quando-elis-regina-emocionou-teatro-bandeirantes-com-travessia-202607171133",
+  "https://www.pagina12.com.ar/diario/espectaculos/6-928-2002-01-18.html?mobile=1",
+  "https://www.auniao.pb.gov.br/noticias/colunistas/andre-cananea/djavan-em-montreux",
+  "https://mjf-database.epfl.ch/public/persons/15397"
+ ]
+}

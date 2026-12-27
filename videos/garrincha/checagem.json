@@ -162,7 +162,7 @@
   "conferido": false
  },
  {
-  "frase": "Um jogador do Botafogo apitou uma pelada em Pau Grande e viu o ponta marcar cinco gols. Mandou ele aparecer no clube. Ele não foi.",
+  "frase": "Um jogador do Botafogo apitou uma pelada do time de Pau Grande e viu o ponta marcar cinco gols. Mandou ele aparecer no clube. Ele não foi.",
   "situacao": "Confirmado",
   "fonte": "Jornal do Brasil, 30 anos sem Garrincha (19/1/2013)",
   "links": [
@@ -216,7 +216,7 @@
   "conferido": false
  },
  {
-  "frase": "No terceiro jogo, contra a poderosa União Soviética, o técnico pôs em campo dois nomes novos: Garrincha e um garoto de 17 anos, Pelé.",
+  "frase": "No terceiro jogo, contra a poderosa União Soviética, o técnico mandou a campo Garrincha e um garoto de 17 anos, Pelé.",
   "situacao": "Confirmado",
   "fonte": "Lance!, os caras das Copas: Garrincha; Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
   "links": [
@@ -283,14 +283,14 @@
   "conferido": false
  },
  {
-  "frase": "E Garrincha nem usava a 7, o número que ele tornou famoso. Na Suécia, a camisa saiu pela ordem das malas na porta do hotel. A dele foi a 11.",
+  "frase": "E Garrincha nem usava a 7, o número que ele tornou famoso. Na Suécia, os números saíram quase por acaso. A dele foi a 11.",
   "situacao": "Confirmado",
   "fonte": "Lance!, os caras das Copas: Garrincha",
   "links": [
    "https://www.lance.com.br/copa-do-mundo/caras-das-copas-garrincha-genio-que-chamou-responsa.html#:~:text=baseada%20na%20ordem%20das%20malas%20dos%20jogadores"
   ],
   "trecho": "LANCE: \"Em 58, ele havia vestido a 11 - na Suécia, a numeração tinha sido definida de forma curiosa, baseada na ordem das malas dos jogadores em arrumação na porta de um hotel\".",
-  "obs": "(cena 16)",
+  "obs": "A história das malas é uma versão. Outra, da Jovem Pan, diz que um dirigente uruguaio preencheu os números ao acaso. (cena 16)",
   "conferido": false
  },
  {
@@ -314,8 +314,8 @@
   "conferido": false
  },
  {
-  "frase": "Garrincha, o brincalhão, ficou sério. Fez até o que nunca fazia: gol de cabeça e de pé esquerdo.",
-  "situacao": "Confirmado",
+  "frase": "Garrincha, o brincalhão, ficou sério. O jornalista Sandro Moreyra contou que ele fez o que nunca tinha feito: gol de cabeça e de pé esquerdo.",
+  "situacao": "Atribuído à fonte",
   "fonte": "Lance!, os caras das Copas: Garrincha",
   "links": [
    "https://www.lance.com.br/copa-do-mundo/caras-das-copas-garrincha-genio-que-chamou-responsa.html#:~:text=De%20repente%20parou%20de%20brincar%2C%20virou%20s%C3%A9rio"
@@ -369,7 +369,7 @@
   "conferido": false
  },
  {
-  "frase": "Conta-se que os dirigentes brasileiros pagaram uma viagem para ele. Nunca se provou.",
+  "frase": "Conta-se que os dirigentes brasileiros pagaram uma viagem para ele. Ex-jogadores ouviram falar disso, mas não confirmam.",
   "situacao": "Atribuído à fonte",
   "fonte": "Lance!, os caras das Copas: Garrincha",
   "links": [
@@ -400,13 +400,13 @@
   "conferido": false
  },
  {
-  "frase": "Garrincha driblava o marcador, esperava ele voltar e driblava de novo.",
+  "frase": "Garrincha driblava o marcador, deixava ele chegar perto outra vez e só então chutava para o gol.",
   "situacao": "Confirmado",
   "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
   "links": [
    "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
   ],
-  "trecho": "NYT: \"Driblava um marcador, depois deixava que ele o alcançasse\".",
+  "trecho": "NYT: \"Driblava um marcador, depois deixava que ele o alcançasse antes de chutar zombeteiramente para o gol\".",
   "obs": "(cena 22)",
   "conferido": false
  },
@@ -433,7 +433,7 @@
   "conferido": false
  },
  {
-  "frase": "Pelé era admirado. Garrincha era amado. Quem escreveu isso foi Alex Bellos, num livro sobre o futebol brasileiro.",
+  "frase": "O escritor Alex Bellos resumiu assim: o brasileiro põe Pelé num pedestal, mas não o ama como ama Garrincha.",
   "situacao": "Atribuído à fonte",
   "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
   "links": [
@@ -508,7 +508,7 @@
   "conferido": false
  },
  {
-  "frase": "Não guardou dinheiro. Parte ele gastou, parte outros levaram.",
+  "frase": "Não guardou dinheiro. Ou gastou, ou se aproveitaram dele.",
   "situacao": "Confirmado",
   "fonte": "Al Jazeera, Garrincha: Brazil’s Joy of the People (13/12/2022)",
   "links": [
@@ -519,7 +519,7 @@
   "conferido": false
  },
  {
-  "frase": "Na Copa de 1966, contra a Hungria, ele fez a última partida pela Seleção. Em 50 jogos, foi a única que perdeu.",
+  "frase": "Na Copa de 1966, contra a Hungria, ele fez a última partida pela Seleção. Foi a única que perdeu com aquela camisa.",
   "situacao": "Confirmado",
   "fonte": "Al Jazeera, Garrincha: Brazil’s Joy of the People (13/12/2022); Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
   "links": [
@@ -527,7 +527,7 @@
    "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
   ],
   "trecho": "NYT: \"não perdeu nenhuma partida em que Garrincha jogou até seu 50º e último jogo oficial\". AJ: \"his 50th and final appearance for Brazil\".",
-  "obs": "A USP conta 60 partidas; a conta de jogos oficiais é 50. (cena 28)",
+  "obs": "O total de jogos varia: 50 (NYT e Al Jazeera), 55 (CBF), 60 (USP). Fica fora da voz. (cena 28)",
   "conferido": false
  },
  {
@@ -617,14 +617,14 @@
   "conferido": false
  },
  {
-  "frase": "Em 1980, a Mangueira o homenageou na avenida. Ele desfilou sob efeito de calmantes, três dias depois de sair de uma clínica.",
+  "frase": "Em 1980, a Mangueira o homenageou na avenida. Ele desfilou sob efeito de calmantes, pouco depois de sair de uma clínica.",
   "situacao": "Confirmado",
   "fonte": "Sesc São Paulo, com trechos da biografia de Ruy Castro",
   "links": [
    "https://portal.sescsp.org.br/online/artigo/compartilhar/9946_ANJO+EXTRAORDINARIO#:~:text=apenas%20tr%C3%AAs%20dias%20depois%20de%20receber%20alta"
   ],
   "trecho": "SESC: \"Em 1980, foi homenageado pela escola de samba Estação Primeira de Mangueira\"; \"sob efeito de tranquilizantes, apenas três dias depois de receber alta de uma clínica\".",
-  "obs": "(cena 33)",
+  "obs": "Um artigo acadêmico fala em alta no mês anterior; por isso \"pouco depois\". (cena 33)",
   "conferido": false
  },
  {
@@ -756,7 +756,7 @@
   "conferido": false
  },
  {
-  "frase": "Três minutos bastaram para Garrincha derrubar a União Soviética.",
+  "frase": "Em três minutos, Garrincha deixou três soviéticos no chão, e o Brasil já vencia.",
   "situacao": "Confirmado",
   "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
   "links": [

@@ -1,0 +1,62 @@
+{
+ "slug": "lampiao",
+ "falas_conferidas": 55,
+ "achados": [
+  {
+   "onde": "[36]",
+   "gravidade": "erro",
+   "texto_atual": "Na fuga, cruzou o rio São Francisco com apenas cinco homens.",
+   "problema": "A fuga de Mossoró, em junho de 1927, foi para o Ceará. A travessia do São Francisco só veio 14 meses depois. O número de homens também varia: artigo da UFS fala em meia dúzia (https://ufs.emnuvens.com.br/pontadelanca/article/download/14377/11450/44169).",
+   "prova": "Na fuga, dirigiram-se ao Ceará. [...] Em 21 de agosto de 1928, numa canoa, ele cruzou o São Francisco",
+   "link": "https://www.opovo.com.br/noticias/brasil/2018/07/ceara-foi-o-refugio-seguro-de-lampiao.html",
+   "sugestao": "Fugiu para o Ceará. No ano seguinte, perseguido, cruzou o rio São Francisco com poucos homens."
+  },
+  {
+   "onde": "TELA antes de [59]",
+   "gravidade": "ajuste",
+   "texto_atual": "PROIBIDO / pela censura, antes de estrear",
+   "problema": "O filme chegou a ter uma sessão especial para autoridades e jornalistas em Fortaleza antes da apreensão. A tela pode ficar, mas convém dizer que não houve estreia pública.",
+   "prova": "Las imágenes tomadas por el libanés se han mostrado en una sesión especial a determinados funcionarios y periodistas en el Cine Moderno, en Fortaleza",
+   "link": "https://www.redalyc.org/pdf/1995/199519981047.pdf",
+   "sugestao": "PROIBIDO / pela censura, antes da estreia pública"
+  }
+ ],
+ "nao_deu_para_conferir": [
+  "[1] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[3] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[7] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[8] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[9] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[11] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[12] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[13] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[21] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[26] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[27] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[28] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[40] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[51] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[52] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[55] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[56] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[57] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[58] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[62] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[67] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[68] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[69] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[74] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[80] sem segunda fonte aberta que diga o mesmo; só a do dossiê"
+ ],
+ "fontes_independentes": [
+  "https://www.opovo.com.br/noticias/brasil/2018/07/heroi-ou-vilao-a-polemica-80-anos-apos-a-morte-de-lampiao.html",
+  "https://www.opovo.com.br/noticias/brasil/2018/07/ceara-foi-o-refugio-seguro-de-lampiao.html",
+  "https://revistapesquisa.fapesp.br/en/the-color-that-invaded-the-backcountry/",
+  "https://diariodonordeste.verdesmares.com.br/regiao/lampiao-e-pe-cicero-80-anos-depois-1.729417",
+  "https://www.correio24horas.com.br/asteriscao/descoberta-em-jeremoabo-muda-a-historia-da-cangaceira-maria-bonita-1125",
+  "https://revistaoeste.com/revista/edicao-279/imagem-da-semana-fim-do-cangaco/",
+  "https://www.redalyc.org/journal/703/70357646010/70357646010.pdf",
+  "https://www.redalyc.org/pdf/1995/199519981047.pdf",
+  "https://ufs.emnuvens.com.br/pontadelanca/article/download/14377/11450/44169"
+ ]
+}

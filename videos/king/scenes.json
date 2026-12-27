@@ -4,7 +4,7 @@
   "bg": "king_1964",
   "cap": "Martin Luther King",
   "date": "1964",
-  "n": "Há cinquenta anos, a Justiça americana trancou os registros que o FBI fez espionando este homem. O prazo termina em 31 de janeiro de 2027."
+  "n": "Há cinquenta anos, a Justiça americana trancou as gravações que o FBI fez espionando este homem. O prazo vence em 2027. O governo diz que é em janeiro. A organização que King liderava diz que é em outubro."
  },
  {
   "t": "photo",
@@ -62,7 +62,7 @@
   "bg": "rosa_parks",
   "cap": "Rosa Parks",
   "date": "",
-  "n": "Em primeiro de dezembro de 1955, Rosa Parks foi presa em Montgomery por não ceder o lugar no ônibus a um passageiro branco. Outras duas passageiras já tinham sido presas naquele ano pelo mesmo motivo. Desta vez, a cidade reagiu. Quatro dias depois, nove em cada dez moradores negros da cidade não pegaram ônibus. Para liderar o protesto, escolheram um pastor recém-chegado, de 26 anos: Martin Luther King."
+  "n": "Em primeiro de dezembro de 1955, Rosa Parks foi presa em Montgomery por não ceder o lugar no ônibus a um passageiro branco. Outras passageiras já tinham sido presas naquele ano pelo mesmo motivo. Desta vez, a cidade reagiu. Quatro dias depois, nove em cada dez moradores negros da cidade não pegaram ônibus. Para liderar o protesto, escolheram um pastor recém-chegado, de 26 anos: Martin Luther King."
  },
  {
   "t": "quote",
@@ -168,7 +168,7 @@
   "kicker": "SEM ASSINATURA",
   "big": "UMA FITA E UMA CARTA",
   "sub": "enviadas pelo FBI em 1964",
-  "src": "Comissão do Senado dos EUA, 1976",
+  "src": "Instituto King, Universidade Stanford",
   "bg": "maquina_escrever",
   "n": "Por volta dessa época, o FBI mandou a King, sem se identificar, uma gravação comprometedora da vida particular dele. E uma carta. A equipe dele entendeu a carta como uma pressão para que King tirasse a própria vida."
  },
@@ -184,7 +184,7 @@
   "bg": "selma_1965",
   "cap": "Marcha de Selma a Montgomery",
   "date": "1965",
-  "n": "Em Selma, no Alabama, só dois por cento dos moradores negros estavam na lista de eleitores. Em 7 de março de 1965, manifestantes tentaram marchar até a capital do estado. A polícia os atacou com cassetetes e gás, diante das câmeras. Duas semanas depois, King voltou com a marcha. No último dia, eram 25 mil pessoas."
+  "n": "Em Selma, no Alabama, só dois por cento dos moradores negros estavam na lista de eleitores. Em 7 de março de 1965, manifestantes tentaram marchar até a capital do estado. A polícia os atacou com cassetetes e gás, diante das câmeras. Duas semanas depois, King liderou uma nova marcha. No último dia, eram 25 mil pessoas."
  },
  {
   "t": "photo",
@@ -218,11 +218,11 @@
  {
   "t": "fact",
   "kicker": "LORRAINE MOTEL, QUARTO 306",
-  "big": "18H05",
-  "sub": "4 de abril de 1968",
+  "big": "4 DE ABRIL DE 1968",
+  "sub": "pouco depois das seis da tarde",
   "src": "Instituto King, Universidade Stanford",
   "bg": "lorraine",
-  "n": "Em 4 de abril de 1968, às seis e cinco da tarde, ele saiu na sacada do quarto 306 do Lorraine Motel e foi atingido por um único tiro. Uma hora depois, estava morto. Tinha 39 anos."
+  "n": "Em 4 de abril de 1968, pouco depois das seis da tarde, ele saiu na sacada do quarto 306 do Lorraine Motel e foi atingido por um único tiro. Uma hora depois, estava morto. Tinha 39 anos."
  },
  {
   "t": "status",
@@ -247,7 +247,7 @@
   ],
   "src": "Instituto King, Universidade Stanford",
   "bg": "fbi_cartaz",
-  "n": "James Earl Ray, um foragido da prisão, confessou o crime e foi condenado a 99 anos. Pouco depois, voltou atrás. Um comitê da Câmara disse que ele podia ter tido cúmplices, mas não achou prova convincente de participação do governo. A própria família de King passou a defender que Ray era inocente. Em 2000, o Departamento de Justiça disse que não havia provas para reabrir o caso."
+  "n": "James Earl Ray, um foragido da prisão, confessou o crime e foi condenado a 99 anos. Pouco depois, voltou atrás. Um comitê da Câmara disse que ele podia ter tido cúmplices, mas não achou prova convincente de participação do governo. Parentes de King apoiaram um novo julgamento, e o filho Dexter defendeu que Ray era inocente. Em 2000, o Departamento de Justiça disse que não havia provas para reabrir o caso."
  },
  {
   "t": "chapter",
@@ -272,12 +272,12 @@
     "Sigilo de 50 anos"
    ],
    [
-    "2025",
-    "Governo pede para abrir antes"
+    "Julho de 2025",
+    "240 mil páginas publicadas"
    ],
    [
-    "2025",
-    "Juiz nega"
+    "Fim de 2025",
+    "Juiz mantém o resto fechado"
    ],
    [
     "2027",
@@ -286,16 +286,16 @@
   ],
   "cur": 3,
   "bg": "arquivo_nacional",
-  "n": "Em 1977, a Justiça mandou o FBI entregar tudo ao Arquivo Nacional e fechou o material por cinquenta anos. Em 2025, o governo americano pediu para abrir antes da hora. A família foi contra, e o juiz negou. A filha Bernice King quer que os arquivos fiquem fechados para sempre, ou que sejam destruídos."
+  "n": "Em 1977, a Justiça mandou o FBI entregar as gravações e as transcrições ao Arquivo Nacional e fechou o material por cinquenta anos. Em julho de 2025, o governo americano publicou mais de 240 mil páginas do FBI sobre King, contra a vontade da família. Mas uma parte continuou trancada. O governo quis abrir antes da hora, e o juiz negou. A filha Bernice King quer que os arquivos fiquem fechados para sempre, ou que sejam destruídos."
  },
  {
   "t": "fact",
-  "kicker": "31 DE JANEIRO DE 2027",
+  "kicker": "2027",
   "big": "O PRAZO TERMINA",
-  "sub": "o que vem depois ainda não foi anunciado",
-  "src": "Yahoo News, 2025",
+  "sub": "em janeiro, para o governo; em outubro, para a organização de King",
+  "src": "Associated Press e petição da SCLC, 2025",
   "bg": "arquivo_nacional",
-  "n": "Em 2025, ninguém envolvido no processo sabia dizer o que há ali dentro. O prazo termina em 31 de janeiro. Mas prazo vencido não quer dizer arquivo aberto no dia seguinte."
+  "n": "Em 2025, ninguém envolvido no processo sabia dizer o que há ali dentro. E prazo vencido não quer dizer arquivo aberto no dia seguinte."
  },
  {
   "t": "quote",
