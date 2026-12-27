@@ -1,0 +1,318 @@
+[
+ {
+  "t": "photo",
+  "bg": "elis_1972",
+  "cap": "Elis Regina",
+  "date": "1972",
+  "n": "Em 1972, Elis Regina foi enterrada viva. Num desenho. O autor era o cartunista Henfil. O motivo: ela tinha cantado para o Exército, em plena ditadura."
+ },
+ {
+  "t": "photo",
+  "bg": "elis_1979",
+  "cap": "Elis Regina",
+  "date": "1979",
+  "n": "Sete anos depois, a mesma Elis gravou a canção que virou o hino da anistia. E o mesmo Henfil pegou a caneta outra vez."
+ },
+ {
+  "t": "name",
+  "name": "ELIS REGINA",
+  "role": "Cantora · 1945-1982",
+  "src": "ECO",
+  "bg": "elis_1965",
+  "n": "Este é o dossiê de Elis Regina."
+ },
+ {
+  "t": "title",
+  "dur": 6,
+  "bg": "elis_1965",
+  "n": ""
+ },
+ {
+  "t": "chapter",
+  "num": "01",
+  "name": "Quem foi Elis Regina?",
+  "bg": "porto_alegre",
+  "n": "Quem foi Elis Regina?"
+ },
+ {
+  "t": "photo",
+  "bg": "porto_alegre",
+  "cap": "Porto Alegre",
+  "date": "",
+  "n": "Elis Regina Carvalho Costa nasceu em Porto Alegre, em 17 de março de 1945. Aos sete anos, ela foi a um programa infantil de rádio, o Clube do Guri. Na hora de cantar, se recusou. Voltou em 1956, cantou, e ficou no elenco fixo. Recebia um pequeno cachê e presentes dos patrocinadores."
+ },
+ {
+  "t": "fact",
+  "kicker": "O PRIMEIRO CONTRATO",
+  "big": "1959",
+  "sub": "Rádio Gaúcha, com uma condição da mãe",
+  "src": "Dicionário Cravo Albin",
+  "bg": "radio",
+  "n": "Em 1959 veio o primeiro contrato profissional. A mãe só deixou com uma condição: boas notas no colégio."
+ },
+ {
+  "t": "photo",
+  "bg": "radio",
+  "cap": "",
+  "date": "",
+  "n": "Naquele programa, ela virou até secretária: lia recados e nomes de aniversariantes, e apresentava os candidatos. E em 1961 já lançava o primeiro LP: \"Viva a Brotolândia\"."
+ },
+ {
+  "t": "chapter",
+  "num": "02",
+  "name": "Como ela virou estrela?",
+  "bg": "elis_1965",
+  "n": "Como ela virou estrela?"
+ },
+ {
+  "t": "photo",
+  "bg": "rio_1960",
+  "cap": "Rio de Janeiro",
+  "date": "",
+  "n": "Em março de 1964, Elis se mudou para o Rio de Janeiro. Um ano depois, o Brasil inteiro sabia quem ela era."
+ },
+ {
+  "t": "photo",
+  "bg": "elis_1965",
+  "cap": "Elis Regina",
+  "date": "1965",
+  "n": "Em 1965, ela venceu o festival da TV Excelsior com \"Arrastão\", de Edu Lobo e Vinicius de Moraes. Foi Vinicius quem lhe deu o apelido que pegou: Pimentinha."
+ },
+ {
+  "t": "photo",
+  "bg": "elis_jair",
+  "cap": "Elis Regina e Jair Rodrigues",
+  "date": "",
+  "n": "Dois dias após o festival, estreou um show com Jair Rodrigues. O show virou disco, e o disco virou programa de TV. Era \"O Fino da Bossa\", na TV Record. Elis tinha 20 anos e comandava um programa semanal de música brasileira."
+ },
+ {
+  "t": "chapter",
+  "num": "03",
+  "name": "Por que ela marchou contra a guitarra?",
+  "bg": "passeata_1967",
+  "n": "Por que ela marchou contra a guitarra?"
+ },
+ {
+  "t": "photo",
+  "bg": "passeata_1967",
+  "cap": "Passeata da MPB, em São Paulo",
+  "date": "1967",
+  "n": "Em 1967, Elis foi uma das líderes de um protesto que hoje parece piada: a marcha contra a guitarra elétrica, em São Paulo. A guitarra era o símbolo. A briga era contra a americanização da música brasileira. Ao lado dela marcharam Gilberto Gil e Edu Lobo."
+ },
+ {
+  "t": "photo",
+  "bg": "olympia_1968",
+  "cap": "Cartaz do Olympia, em Paris",
+  "date": "1968",
+  "n": "No ano seguinte, foi a vez de Paris. Em março de 1968, Elis estreou no Olympia."
+ },
+ {
+  "t": "quote",
+  "q": "Governado por gorilas.",
+  "who": "Elis Regina sobre o Brasil, em entrevista de 1969",
+  "src": "ECO",
+  "bg": "elis_1972",
+  "n": "Na Europa, ela falou demais para os padrões da época. Numa entrevista de 1969, disse que o Brasil era governado por gorilas. A frase não ficou na Europa. No fim de 1971, o Exército chamou Elis para depor."
+ },
+ {
+  "t": "chapter",
+  "num": "04",
+  "name": "Por que Elis cantou para o Exército?",
+  "bg": "elis_1972",
+  "n": "Por que Elis cantou para o Exército?"
+ },
+ {
+  "t": "fact",
+  "kicker": "OLIMPÍADA DO EXÉRCITO",
+  "big": "2 DE MAIO DE 1972",
+  "sub": "ginásio do Grêmio, em Porto Alegre",
+  "src": "ArtCultura, UFU, 2025",
+  "bg": "porto_alegre",
+  "n": "Meses depois, em maio de 1972, ela subiu ao palco da Olimpíada do Exército, em Porto Alegre, sua cidade. Também tinha aparecido na TV, chamando o povo para cantar o hino nacional numa festa do governo."
+ },
+ {
+  "t": "fact",
+  "kicker": "NO PASQUIM",
+  "big": "O CEMITÉRIO DO CABÔCO MAMADÔ",
+  "sub": "onde Henfil enterrava quem se aproximava da ditadura",
+  "src": "ArtCultura, UFU, 2025",
+  "bg": "elis_1972",
+  "n": "A resposta veio no jornal O Pasquim. Henfil tinha um personagem, o Cabôco Mamadô, dono de um cemitério. Era lá que ele enterrava os famosos que se aproximavam da ditadura. Primeiro, Elis apareceu regendo um coral de mortos-vivos. Na edição seguinte, já estava dentro do túmulo."
+ },
+ {
+  "t": "cols",
+  "kicker": "POR QUE ELA ACEITOU?",
+  "cols": [
+   [
+    "Elis, em 1978",
+    "Por medo"
+   ],
+   [
+    "O ex-empresário, em 1993",
+    "Pelo cachê"
+   ]
+  ],
+  "src": "ArtCultura, UFU, 2025",
+  "bg": "elis_1972",
+  "n": "Por que ela aceitou? Há duas versões. Em 1978, Elis disse à revista Veja que foi por medo. Conhecia gente que tinha dito não e se deu mal. Marcos Lázaro, ex-empresário dela, contou outra história em 1993: Elis nunca reclamou, e foi pelo dinheiro."
+ },
+ {
+  "t": "chapter",
+  "num": "05",
+  "name": "Quem defendeu Elis da vaia?",
+  "bg": "elis_1972",
+  "n": "Quem defendeu Elis da vaia?"
+ },
+ {
+  "t": "photo",
+  "bg": "anhembi",
+  "cap": "Anhembi, em São Paulo",
+  "date": "",
+  "n": "O túmulo era de papel, mas o público não esqueceu. Em maio de 1973, num festival da gravadora em São Paulo, o Phono 73, Elis foi recebida com vaias. Alguém gritou da plateia: vai cantar na Olimpíada do Exército!"
+ },
+ {
+  "t": "quote",
+  "q": "Respeitem a maior cantora desta terra!",
+  "who": "Caetano Veloso, no Phono 73",
+  "src": "Dicionário Cravo Albin",
+  "bg": "elis_1972",
+  "n": "Então outra voz cortou o barulho. Era Caetano Veloso: respeitem a maior cantora desta terra! Foi no mesmo dia em que cortaram os microfones de Chico Buarque e Gilberto Gil, que cantavam \"Cálice\"."
+ },
+ {
+  "t": "quote",
+  "q": "Ela tinha talento, sucesso, mas não tinha prestígio.",
+  "who": "Roberto de Oliveira, empresário de Elis",
+  "src": "ArtCultura, UFU, 2025",
+  "bg": "estrada",
+  "n": "Três meses depois da vaia, Elis pegou a estrada: 36 dias de shows em universidades de São Paulo, Santa Catarina e Paraná. Na volta, trocou de empresário. O novo, Roberto de Oliveira, resumiu o problema: ela tinha talento e sucesso, mas não tinha prestígio."
+ },
+ {
+  "t": "chapter",
+  "num": "06",
+  "name": "Como ela deu a volta por cima?",
+  "bg": "los_angeles",
+  "n": "Como ela deu a volta por cima?"
+ },
+ {
+  "t": "photo",
+  "bg": "los_angeles",
+  "cap": "Los Angeles",
+  "date": "",
+  "n": "Quando completou dez anos de gravadora, Elis podia pedir um presente. Outros artistas pediam carro ou dinheiro. Ela pediu um disco com Tom Jobim. \"Elis e Tom\" foi gravado em Los Angeles, em 1974. Houve conflitos no estúdio, e ela chegou a querer fazer as malas."
+ },
+ {
+  "t": "fact",
+  "kicker": "FALSO BRILHANTE",
+  "big": "257 APRESENTAÇÕES",
+  "sub": "280 mil pessoas em 14 meses",
+  "src": "Dicionário Cravo Albin",
+  "bg": "teatro",
+  "n": "Em dezembro de 1975, ela estreou em São Paulo um espetáculo que juntava música e teatro: \"Falso Brilhante\". Ela e os músicos tiveram aulas de expressão corporal e exercícios de teatro. Foram 257 apresentações em 14 meses. 280 mil pessoas assistiram. No repertório estavam músicas de um compositor ainda desconhecido: Belchior."
+ },
+ {
+  "t": "photo",
+  "bg": "buenos_aires",
+  "cap": "Buenos Aires",
+  "date": "",
+  "n": "A Elis de agora também sabia dizer não. A censura argentina proibiu o disco de \"Falso Brilhante\" por causa de uma música de Violeta Parra. Convidada a cantar em Buenos Aires, ela recusou: enquanto o disco continuar proibido, não me apresento lá."
+ },
+ {
+  "t": "chapter",
+  "num": "07",
+  "name": "Como nasceu o hino da anistia?",
+  "bg": "anistia",
+  "n": "Como nasceu o hino da anistia?"
+ },
+ {
+  "t": "photo",
+  "bg": "chaplin",
+  "cap": "Charlie Chaplin",
+  "date": "",
+  "n": "No Natal de 1977, morreu Charlie Chaplin. Em Minas, João Bosco sentou para tocar uma música dele, \"Smile\". Dali saiu outra melodia. Aldir Blanc escreveu a letra: \"O bêbado e a equilibrista\". Em janeiro de 1979, Bosco mostrou a música a Elis num camarim. Ela quis gravar imediatamente."
+ },
+ {
+  "t": "timeline",
+  "kicker": "1979",
+  "ev": [
+   [
+    "Maio",
+    "Sai o compacto"
+   ],
+   [
+    "Agosto",
+    "Lei da Anistia"
+   ],
+   [
+    "Depois",
+    "Voltam os exilados"
+   ]
+  ],
+  "cur": 1,
+  "bg": "anistia",
+  "n": "O disco saiu em maio, no meio da campanha pela volta dos exilados. O apelido veio na hora: hino da anistia. A lei da anistia foi promulgada em agosto. Um dos exilados que o Brasil queria de volta era o sociólogo Betinho. Irmão de Henfil."
+ },
+ {
+  "t": "quote",
+  "q": "Elis sabe o que está cantando. Ela viveu a música.",
+  "who": "Personagem de Henfil, em cartum de 1979",
+  "src": "ArtCultura, UFU, 2025",
+  "bg": "elis_1979",
+  "n": "Então Henfil fez outro cartum. Nele, os personagens escutam a canção na voz de Elis. Um deles diz: Elis sabe o que está cantando. Ela viveu a música. O homem que a tinha enterrado fazia as pazes do mesmo jeito: desenhando."
+ },
+ {
+  "t": "photo",
+  "bg": "vera_cruz",
+  "cap": "São Bernardo do Campo",
+  "date": "",
+  "n": "Naquele mesmo ano, em São Bernardo do Campo, ela cantou para cinco mil pessoas num show de apoio aos metalúrgicos em greve. Sete anos antes, tinha sido o palco do Exército."
+ },
+ {
+  "t": "chapter",
+  "num": "08",
+  "name": "Como Elis se despediu?",
+  "bg": "elis_1979",
+  "n": "Como Elis se despediu?"
+ },
+ {
+  "t": "fact",
+  "kicker": "FESTIVAL DE MONTREUX",
+  "big": "11 MINUTOS DE APLAUSOS",
+  "sub": "Suíça, 19 de julho de 1979",
+  "src": "Dicionário Cravo Albin",
+  "bg": "elis_1979",
+  "n": "Em julho de 1979, no festival de jazz de Montreux, na Suíça, a plateia aplaudiu Elis de pé por 11 minutos."
+ },
+ {
+  "t": "photo",
+  "bg": "jornal_1982",
+  "cap": "",
+  "date": "",
+  "n": "Dois anos e meio depois, em 19 de janeiro de 1982, Elis Regina morreu em São Paulo. Tinha 36 anos. O laudo oficial apontou uma intoxicação por álcool e cocaína. A cantora Rita Lee escreveu que desconfiava dessa versão."
+ },
+ {
+  "t": "photo",
+  "bg": "sp_1980",
+  "cap": "São Paulo",
+  "date": "",
+  "n": "O velório foi no Teatro Bandeirantes, o mesmo palco de \"Falso Brilhante\". Milhares de pessoas seguiram o carro dos bombeiros até o cemitério, a pé, de carro ou de moto."
+ },
+ {
+  "t": "fact",
+  "kicker": "A CAMISETA",
+  "big": "\"ELIS REGINA\"",
+  "sub": "no lugar de \"Ordem e Progresso\"",
+  "src": "Dicionário Cravo Albin",
+  "bg": "bandeira",
+  "n": "Ela vestia uma camiseta que, dois anos antes, não pôde usar num show. Era a bandeira do Brasil. No lugar de \"Ordem e Progresso\", estava escrito o nome dela. Em 1972, um desenho enterrou Elis. Em 1982, o Brasil se despediu dela com a bandeira no peito."
+ },
+ {
+  "t": "end",
+  "n": "Este dossiê foi feito só com fontes públicas, listadas no comentário fixado."
+ },
+ {
+  "t": "end",
+  "credits": true,
+  "bg": "elis_1965",
+  "n": "Se esta história te fez pensar, inscreva-se no canal. Toda semana, um novo dossiê."
+ }
+]

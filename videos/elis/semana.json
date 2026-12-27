@@ -1,0 +1,215 @@
+{
+ "assunto": "Elis Regina",
+ "comeca": "2027-01-26",
+ "chamada": [
+  "diz",
+  "O dossiê completo está no canal PopDocsBrasil. Te vejo lá!"
+ ],
+ "shorts": [
+  {
+   "nome": "tumulo",
+   "pergunta": "Henfil foi justo ou cruel?",
+   "yt": [
+    "Elis Regina foi enterrada viva num desenho",
+    "O cartum que enterrou Elis Regina"
+   ],
+   "desc": "Em 1972, Elis Regina cantou na Olimpíada do Exército. Henfil respondeu no Pasquim com um túmulo desenhado.",
+   "tags": "Henfil, O Pasquim, ditadura militar, Olimpíada do Exército, 1972",
+   "voz": [
+    [
+     "longo",
+     17
+    ],
+    [
+     "longo",
+     18
+    ]
+   ],
+   "abre": {
+    "diz": "Enterraram Elis Regina dez anos antes de ela morrer."
+   },
+   "capa": {
+    "foto": "elis_1972",
+    "titulo": "ENTERRADA|VIVA",
+    "faixa": "num desenho, em 1972"
+   }
+  },
+  {
+   "nome": "vaia",
+   "pergunta": "Quem é a maior cantora do Brasil?",
+   "yt": [
+    "Vaiaram Elis Regina, e Caetano Veloso gritou",
+    "O dia em que Caetano defendeu Elis Regina"
+   ],
+   "desc": "No Phono 73, em São Paulo, Elis Regina foi vaiada. Caetano Veloso saiu em defesa dela.",
+   "tags": "Caetano Veloso, Phono 73, Cálice, Chico Buarque, Gilberto Gil, 1973",
+   "voz": [
+    [
+     "longo",
+     21,
+     "Em maio de 1973"
+    ],
+    [
+     "longo",
+     22
+    ]
+   ],
+   "abre": {
+    "diz": "A maior cantora do Brasil foi vaiada. Um homem gritou por ela."
+   },
+   "capa": {
+    "foto": "elis_1972",
+    "titulo": "VAIARAM|ELIS REGINA",
+    "faixa": "e Caetano respondeu"
+   }
+  },
+  {
+   "nome": "hino",
+   "pergunta": "Você perdoaria?",
+   "yt": [
+    "Como nasceu o hino da anistia na voz de Elis Regina",
+    "A música de Elis que virou hino da anistia"
+   ],
+   "desc": "\"O bêbado e a equilibrista\" nasceu no dia da morte de Chaplin e virou o hino da anistia em 1979.",
+   "tags": "O bêbado e a equilibrista, João Bosco, Aldir Blanc, Betinho, Henfil, anistia",
+   "voz": [
+    [
+     "longo",
+     29
+    ],
+    [
+     "longo",
+     30
+    ],
+    [
+     "longo",
+     31
+    ]
+   ],
+   "abre": {
+    "diz": "Primeiro ele a enterrou. Depois fez as pazes."
+   },
+   "capa": {
+    "foto": "elis_1979",
+    "titulo": "O HINO|DA ANISTIA",
+    "faixa": "Elis Regina, 1979"
+   }
+  },
+  {
+   "nome": "guitarra",
+   "pergunta": "Você marcharia com ela?",
+   "yt": [
+    "Elis Regina marchou contra a guitarra elétrica",
+    "A passeata contra a guitarra elétrica existiu"
+   ],
+   "desc": "Em 1967, Elis Regina, Gilberto Gil e Edu Lobo marcharam em São Paulo contra a americanização da música brasileira.",
+   "tags": "guitarra elétrica, passeata, Gilberto Gil, Edu Lobo, MPB, 1967",
+   "voz": [
+    [
+     "longo",
+     13
+    ],
+    [
+     "longo",
+     15
+    ]
+   ],
+   "abre": {
+    "diz": "Teve gente na rua contra a guitarra elétrica. Elis Regina ia na frente."
+   },
+   "capa": {
+    "foto": "passeata_1967",
+    "titulo": "CONTRA A|GUITARRA",
+    "faixa": "a marcha de 1967"
+   }
+  },
+  {
+   "nome": "guri",
+   "pergunta": "Você já travou na hora H?",
+   "yt": [
+    "Elis Regina se recusou a cantar aos 7 anos",
+    "O começo de Elis Regina no rádio"
+   ],
+   "desc": "Aos sete anos, Elis foi ao Clube do Guri e se recusou a cantar. Voltou em 1956 e não parou mais.",
+   "tags": "Clube do Guri, Porto Alegre, Arrastão, Pimentinha, rádio",
+   "voz": [
+    [
+     "longo",
+     5
+    ],
+    [
+     "longo",
+     6
+    ],
+    [
+     "longo",
+     10
+    ]
+   ],
+   "abre": {
+    "diz": "Na primeira vez diante do microfone, Elis Regina se recusou a cantar."
+   },
+   "capa": {
+    "foto": "elis_1965",
+    "titulo": "ELA SE RECUSOU|A CANTAR",
+    "faixa": "Elis Regina, aos 7 anos"
+   }
+  },
+  {
+   "nome": "brilhante",
+   "pergunta": "Qual presente você pediria?",
+   "yt": [
+    "O presente que Elis Regina pediu à gravadora",
+    "Elis Regina podia pedir um carro e pediu Tom Jobim"
+   ],
+   "desc": "De \"Elis e Tom\" a \"Falso Brilhante\": 257 apresentações e 280 mil pessoas.",
+   "tags": "Elis e Tom, Falso Brilhante, Belchior, Tom Jobim, 1974",
+   "voz": [
+    [
+     "longo",
+     25
+    ],
+    [
+     "longo",
+     26
+    ]
+   ],
+   "abre": {
+    "diz": "Podia pedir um carro. Pediu um disco com Tom Jobim."
+   },
+   "capa": {
+    "foto": "elis_1972",
+    "titulo": "O PRESENTE|DE ELIS",
+    "faixa": "um disco com Tom Jobim"
+   }
+  },
+  {
+   "nome": "camiseta",
+   "pergunta": "O que você escreveria na sua bandeira?",
+   "yt": [
+    "A camiseta que Elis Regina não pôde usar",
+    "O nome de Elis no lugar de Ordem e Progresso"
+   ],
+   "desc": "No velório, Elis vestia a bandeira do Brasil com o nome dela no lugar de \"Ordem e Progresso\".",
+   "tags": "Saudade do Brasil, Teatro Bandeirantes, 1982, bandeira do Brasil",
+   "voz": [
+    [
+     "longo",
+     36
+    ],
+    [
+     "longo",
+     37
+    ]
+   ],
+   "abre": {
+    "diz": "Elis Regina foi enterrada com uma camiseta que não pôde usar no palco."
+   },
+   "capa": {
+    "foto": "bandeira",
+    "titulo": "A CAMISETA|DE ELIS",
+    "faixa": "a despedida, em 1982"
+   }
+  }
+ ]
+}
