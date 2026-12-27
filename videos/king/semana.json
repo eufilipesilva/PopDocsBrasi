@@ -22,7 +22,14 @@
     ]
    ],
    "abre": {
-    "diz": "Existem gravações de Martin Luther King que ninguém pode ouvir."
+    "diz": "Existem gravações de Martin Luther King que ninguém pode ouvir.",
+    "socos": [
+     {
+      "em": "que ninguém",
+      "texto": "NINGUÉM|PODE OUVIR",
+      "foto": "king_1964b"
+     }
+    ]
    },
    "capa": {
     "foto": "king_1964",
@@ -37,7 +44,18 @@
     "STAN",
     "AMST",
     "SCLC"
-   ]
+   ],
+   "fotos": {
+    "Quem gravou foi": "hoover",
+    "Em 1977,": "#1977|TRANCADO 50 ANOS",
+    "Em 2025,": "#240 MIL|PÁGINAS",
+    "Só que uma parte": "arquivo_nacional",
+    "O que tem lá": "hoover_1953",
+    "A filha dele": "king_nyw",
+    "Ou que seja": "#FECHADO OU|DESTRUÍDO",
+    "E o prazo": "#2027|O PRAZO VENCE",
+    "Se dependesse": "king_ahmann"
+   }
   },
   {
    "nome": "sonho",
@@ -55,17 +73,34 @@
     ]
    ],
    "abre": {
-    "diz": "A frase mais famosa de Martin Luther King não estava no papel."
+    "diz": "A frase mais famosa de Martin Luther King não estava no papel.",
+    "socos": [
+     {
+      "em": "não estava",
+      "texto": "NÃO ESTAVA|NO PAPEL",
+      "foto": "king_discurso"
+     }
+    ]
    },
    "capa": {
-    "foto": "king_washington",
+    "foto": "king_ahmann",
     "titulo": "NÃO ESTAVA|NO PAPEL",
     "faixa": "o discurso do sonho, 1963"
    },
    "fontes_fala": [
     "SON",
     "NOBEL"
-   ]
+   ],
+   "fotos": {
+    "Ele só terminou": "#3H30|DA MADRUGADA",
+    "Horas depois,": "marcha_espelho",
+    "A multidão respondia": "marcha_multidao",
+    "E aí ele fez": "king_washington",
+    "O que saiu": "king_discurso",
+    "Eu tenho um sonho": "#EU TENHO|UM SONHO",
+    "Naquele dia,": "marcha_washington",
+    "E o texto": "king_ahmann"
+   }
   },
   {
    "nome": "espirro",
@@ -83,16 +118,32 @@
     ]
    ],
    "abre": {
-    "diz": "Bastava um espirro, e Martin Luther King teria morrido ali mesmo."
+    "diz": "Bastava um espirro, e Martin Luther King teria morrido ali mesmo.",
+    "socos": [
+     {
+      "em": "e Martin",
+      "texto": "TERIA MORRIDO|ALI MESMO",
+      "foto": "king_1964"
+     }
+    ]
    },
    "capa": {
-    "foto": "king_1958",
+    "foto": "king_nyw",
     "titulo": "A UM ESPIRRO|DA MORTE",
     "faixa": "Martin Luther King, 1958"
    },
    "fontes_fala": [
     "IZO"
-   ]
+   ],
+   "fotos": {
+    "Nova York, 1958": "#1958|NOVA YORK",
+    "Ela tem um": "#ABRIDOR|DE CARTAS",
+    "A lâmina para": "king_1964b",
+    "São mais de": "#2 HORAS|DE CIRURGIA",
+    "O discurso do sonho": "king_discurso",
+    "Quase não existiu": "marcha_espelho",
+    "E o que ele": "king_nyw"
+   }
   },
   {
    "nome": "carta",
@@ -110,17 +161,33 @@
     ]
    ],
    "abre": {
-    "diz": "Martin Luther King recebeu uma carta anônima. Olha só quem mandou."
+    "diz": "Martin Luther King recebeu uma carta anônima. Olha só quem mandou.",
+    "socos": [
+     {
+      "em": "Olha só",
+      "texto": "OLHA QUEM|MANDOU",
+      "foto": "hoover"
+     }
+    ]
    },
    "capa": {
-    "foto": "king_nobel",
+    "foto": "king_1964b",
     "titulo": "A CARTA|DO FBI",
     "faixa": "para um Nobel da Paz"
    },
    "fontes_fala": [
     "FBI",
     "NOBEL"
-   ]
+   ],
+   "fotos": {
+    "O ano é": "#1964|NOBEL DA PAZ",
+    "Nessa época": "king_1964",
+    "Junto,": "#SEM|ASSINATURA",
+    "Quem leu,": "king_nyw",
+    "O FBI.": "hoover",
+    "Fazia anos": "hoover_1953",
+    "Prova,": "#PROVA?|NUNCA ACHARAM"
+   }
   },
   {
    "nome": "onibus",
@@ -138,17 +205,36 @@
     ]
    ],
    "abre": {
-    "diz": "Uma mulher não levantou do banco. E milhares de pessoas pararam de pegar ônibus."
+    "diz": "Uma mulher não levantou do banco. E milhares de pessoas pararam de pegar ônibus.",
+    "socos": [
+     {
+      "em": "E milhares",
+      "texto": "MILHARES|PARARAM",
+      "foto": "rosa_parks"
+     }
+    ]
    },
    "capa": {
-    "foto": "rosa_parks",
+    "foto": "rosa_parks2",
     "titulo": "UM ANO SEM|PEGAR ÔNIBUS",
     "faixa": "Montgomery, 1955"
    },
    "fontes_fala": [
     "GEO",
     "BOI"
-   ]
+   ],
+   "fotos": {
+    "O nome dela": "rosa_parks2",
+    "Queriam o lugar": "segregacao",
+    "Ela não deu,": "rosa_ficha",
+    "Quatro dias depois,": "#9 EM|CADA 10",
+    "Faltava alguém": "rosa_parks",
+    "Escolheram um": "#26 ANOS|UM PASTOR",
+    "E o povo": "#A PÉ|TODO DIA",
+    "Eles aguentaram": "#MAIS DE|UM ANO",
+    "Até a Suprema": "rosa_onibus",
+    "E o tal pastor": "king_nyw"
+   }
   },
   {
    "nome": "memphis",
@@ -166,16 +252,36 @@
     ]
    ],
    "abre": {
-    "diz": "Um homem foi condenado por matar Martin Luther King. E o filho de King disse: não foi ele."
+    "diz": "Um homem foi condenado por matar Martin Luther King. E o filho de King disse: não foi ele.",
+    "socos": [
+     {
+      "em": "E o filho",
+      "texto": "NÃO FOI|ELE?",
+      "foto": "king_1964"
+     }
+    ]
    },
    "capa": {
-    "foto": "lorraine",
+    "foto": "ray_1968",
     "titulo": "ELE CONFESSOU|E VOLTOU ATRÁS",
     "faixa": "o assassinato de King"
    },
    "fontes_fala": [
     "MOR"
-   ]
+   ],
+   "fotos": {
+    "Memphis, 1968": "#1968|MEMPHIS",
+    "King sai": "lorraine",
+    "Um único tiro": "#UM ÚNICO|TIRO",
+    "James Earl Ray,": "ray_1968",
+    "Pega 99": "#99 ANOS|DE PRISÃO",
+    "Pouco depois,": "fbi_cartaz",
+    "Um comitê": "#PODIA TER|CÚMPLICES",
+    "Mas não acha": "king_nyw",
+    "Parentes dele": "lorraine",
+    "E, em 2000,": "#2000|SEM PROVAS",
+    "E você,": "king_1964"
+   }
   },
   {
    "nome": "nome",
@@ -193,10 +299,17 @@
     ]
    ],
    "abre": {
-    "diz": "Martin Luther King não nasceu Martin Luther King."
+    "diz": "Martin Luther King não nasceu Martin Luther King.",
+    "socos": [
+     {
+      "em": "não nasceu",
+      "texto": "NÃO NASCEU|COM ESSE NOME",
+      "foto": "king_1964b"
+     }
+    ]
    },
    "capa": {
-    "foto": "king_1964b",
+    "foto": "king_1964",
     "titulo": "O NOME DELE|ERA OUTRO",
     "faixa": "Martin Luther King"
    },
@@ -204,9 +317,25 @@
     "GEO",
     "NOBEL",
     "SON"
-   ]
+   ],
+   "fotos": {
+    "Quando ele nasceu": "#1929|MICHAEL",
+    "Aí o pai": "ebenezer",
+    "Era o de": "lutero",
+    "O pai trocou": "#MICHAEL|VIRA MARTIN",
+    "O menino cresceu": "segregacao",
+    "E, anos depois,": "marcha_espelho"
+   }
   }
  ],
  "ritmo": 1.06,
- "legenda": "faixa"
+ "legenda": "faixa",
+ "reserva": [
+  "king_1964",
+  "king_1964b",
+  "king_washington",
+  "king_ahmann",
+  "king_nyw",
+  "king_discurso"
+ ]
 }

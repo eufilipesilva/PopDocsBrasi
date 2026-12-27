@@ -19,13 +19,13 @@ def quadro(c, q, kick="", faixas=(), data=None, gente=None, itens=(), trans="cor
     p = {"q": _q(c, q), "peca": {"quadro": [*I, *itens], "c": c, "semente": 20 + c, **FUNDO}, "cam": [[None, .5, .5, 1.]], "parado": True, "cards": [], "placas": [], "pq": "quadro do canal", "trans": trans}
     if trans == "fusao": p["dur"] = .8
     if gente:
-        n, ouro, qd, col = gente; passo = min(150, 1500 / col); h = int(passo * 1.05 if n > 20 else passo * 1.6); x = 960 - (col - 1) * passo / 2; lin = -(-n // col); y = (390 if lin > 1 else 430) - (lin - 1) * passo * .56 + (40 if lin > 1 else 0)
+        n, ouro, qd, col = gente; passo = min(150, 1500 / col); h = int(passo * 1.05 if n > 20 else passo * 1.6); x = 960 - (col - 1) * passo / 2; lin = -(-n // col); y = (390 if lin > 1 else 430) - (lin - 1) * passo * .56 + (10 if lin > 1 else 0)
         p["peca"]["quadro"] += [["gente", x, y, passo, col, ouro, n, "pessoa", h, {"c": c, "cor": "apagado"}], ["gente", x, y, passo, col, 0, ouro, "pessoa", h, {"c": c, "q": qd, "dur": 1.0, "cor": "ouro"}]]
     if data: p["sobre"] = [{"data": data, "x": 960 if not faixas else 560, "y": 450, "q": [c, q if isinstance(q, str) else .2]}]
     n = len(faixas); larg = 760 if data and n == 1 else {1: 980, 2: 780, 3: 520, 4: 385}.get(n, 385)
     for i, (fx, tx, qd) in enumerate(faixas):
         x = 1290 if data and n == 1 else 960 if n == 1 else 960 + (i - (n - 1) / 2) * (1920 - 200) / n * (1 if n > 2 else .92)
-        p["placas"].append({"faixa": fx, "tx": tx, "x": x, "topo": topo or (360 if not gente else 630), "alt": 124 if gente else {1: 150 if data else 176, 2: 136, 3: 92, 4: 80}[n], "tam": 44 if n < 3 and not gente else 34, "larg": larg, "q": [c, qd]})
+        p["placas"].append({"faixa": fx, "tx": tx, "x": x, "topo": topo or (360 if not gente else 580 if gente[0] > 20 else 630), "alt": (100 if gente[0] > 20 else 124) if gente else {1: 150 if data else 176, 2: 136, 3: 92, 4: 80}[n], "tam": 44 if n < 3 and not gente else 34, "larg": larg, "q": [c, qd]})
     return p
 
 
