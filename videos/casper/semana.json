@@ -1,23 +1,49 @@
 {
  "assunto": "São Silvestre",
  "comeca": "2026-12-27",
- "chamada": ["diz", "O dossiê completo está no canal PopDocsBrasil. Te vejo lá!"],
- "reserva": ["ss_multidao", "ss_mar", "ss_largada", "ss_paulista", "ss12", "ss18_c", "ss_pelotao", "ss_elite", "ss_atleta"],
- "desce": {"jorge_ben72": 210},
+ "chamada": [
+  "diz",
+  "O dossiê completo está no canal PopDocsBrasil. Te vejo lá!"
+ ],
+ "reserva": [
+  "ss_multidao",
+  "ss_mar",
+  "ss_largada",
+  "ss_paulista",
+  "ss12",
+  "ss18_c",
+  "ss_pelotao",
+  "ss_elite",
+  "ss_atleta"
+ ],
+ "desce": {
+  "jorge_ben72": 210
+ },
  "shorts": [
   {
    "nome": "tochas",
    "voz": [
-    ["tochas", 0],
-    ["tochas", 1],
-    ["tochas", 2]
+    [
+     "tochas",
+     0
+    ],
+    [
+     "tochas",
+     1
+    ],
+    [
+     "tochas",
+     2
+    ]
    ],
    "pergunta": "Você correria à noite, com uma tocha na mão?",
    "fotos": {
     "o jornalista Cásper": "casper",
     "viu, em Paris,": "paris_noite1",
     "atletas correndo à noite": "jo_desfile",
-    "noite em Paris": "paris_torre"
+    "noite em Paris": "paris_torre",
+    "perto da": "badaro_1920",
+    "E o nome": "papa_1"
    },
    "abre": {
     "diz": "O nome da São Silvestre não tem nada a ver com corrida.",
@@ -31,15 +57,30 @@
    },
    "capa": {
     "titulo": "POR QUE|SILVESTRE?"
+   },
+   "epocas": {
+    "E o nome": 0
    }
   },
   {
    "nome": "alfredo",
    "voz": [
-    ["alfredo", 0],
-    ["alfredo", 1],
-    ["alfredo", 2],
-    ["longo", 19]
+    [
+     "alfredo",
+     0
+    ],
+    [
+     "alfredo",
+     1
+    ],
+    [
+     "alfredo",
+     2
+    ],
+    [
+     "longo",
+     19
+    ]
    ],
    "pergunta": "Você já conhecia o Alfredo Gomes?",
    "abre": {
@@ -48,7 +89,7 @@
      {
       "em": "E virou",
       "texto": "O PRIMEIRO|CAMPEÃO",
-      "foto": "ss_noite"
+      "foto": "paulista_1928"
      }
     ]
    },
@@ -59,9 +100,18 @@
   {
    "nome": "entregador",
    "voz": [
-    ["entregador", 1],
-    ["entregador", 2],
-    ["entregador", 3]
+    [
+     "entregador",
+     1
+    ],
+    [
+     "entregador",
+     2
+    ],
+    [
+     "entregador",
+     3
+    ]
    ],
    "pergunta": "Quem é o maior corredor brasileiro da São Silvestre para você?",
    "abre": {
@@ -70,77 +120,169 @@
      {
       "em": "Sete anos",
       "texto": "7 ANOS|DEPOIS",
-      "foto": "ss_elite"
+      "foto": "paulista_70a"
      },
      {
       "em": "ele venceu",
       "texto": "ELE|VENCEU",
-      "foto": "ss_mar"
+      "foto": "paulista_1988"
      }
     ]
    },
    "capa": {
     "titulo": "BARRADO|NA RUA",
     "faixa": "o entregador da São Silvestre"
+   },
+   "fotos": {
+    "Na última noite": "paulista_70b",
+    "uma entrega": "paulista_70a",
+    "Um policial": "#1973|PASSAGEM FECHADA",
+    "por ali": "sp_aerea71",
+    "Ele não sabia": "paulista_1968",
+    "Em 1980": "paulista_1988",
+    "Fazia 34": "#1946 A 1980|34 ANOS",
+    "Nas palavras": "sp_1971",
+    "Foi como": "sp_bento70"
+   },
+   "epocas": {
+    "Sete anos": 1980
    }
   },
   {
    "nome": "mulheres",
    "voz": [
-    ["mulheres", 1],
-    ["mulheres", 2],
-    ["mulheres", 3]
+    [
+     "mulheres",
+     1
+    ],
+    [
+     "mulheres",
+     2
+    ],
+    [
+     "mulheres",
+     3
+    ]
    ],
    "pergunta": "Por que você acha que demorou tanto?",
-   "reserva": ["ss_mulheres", "ss_tatiele", "ss_multidao", "ss_largada", "ss_mar"],
+   "reserva": [
+    "ss_mulheres",
+    "ss_tatiele",
+    "ss_multidao",
+    "ss_largada",
+    "ss_mar"
+   ],
    "abre": {
     "diz": "Na São Silvestre, não tinha prova para mulher. Por cinquenta anos.",
     "socos": [
      {
       "em": "Por cinquenta",
       "texto": "50|ANOS",
-      "foto": "ss_tatiele"
+      "foto": "paulista_1928"
      }
     ]
    },
    "capa": {
     "titulo": "SEM PROVA|PARA MULHER"
+   },
+   "fotos": {
+    "A corrida começou": "trianon_1923",
+    "A prova feminina": "#1975|PROVA FEMININA",
+    "no Ano Internacional": "sp_bento70",
+    "E uma brasileira": "paulista_94b",
+    "Carmem de": "#4 VEZES|VICE",
+    "Em 1995": "paulista_94a",
+    "Em 2025": "ss_mulheres"
+   },
+   "epocas": {
+    "Por cinquenta": 1925,
+    "A portuguesa Rosa": 1984,
+    "E uma brasileira": 1993
    }
   },
   {
    "nome": "virada",
    "voz": [
-    ["virada", 0, "Assim"],
-    ["virada", 1],
-    ["virada", 2],
-    ["virada", 3],
-    ["longo", 39, "Em mais", "pandemia."]
+    [
+     "virada",
+     0,
+     "Assim"
+    ],
+    [
+     "virada",
+     1
+    ],
+    [
+     "virada",
+     2
+    ],
+    [
+     "virada",
+     3
+    ],
+    [
+     "longo",
+     39,
+     "Em mais",
+     "pandemia."
+    ]
    ],
    "pergunta": "Você preferia a corrida à noite ou de manhã?",
-   "reserva": ["paulista_noite", "ss_multidao", "paulista_gazeta", "ss_largada", "ss18_c", "ss_mar"],
+   "reserva": [
+    "paulista_noite",
+    "ss_multidao",
+    "paulista_gazeta",
+    "ss_largada",
+    "ss18_c",
+    "ss_mar"
+   ],
    "fotos": {
-    "A corrida era à noite": "paulista_1988"
+    "A corrida era à noite": "paulista_1988",
+    "Assim era": "paulista_1968",
+    "A corrida era": "paulista_1988",
+    "A largada era": "#23:30|A LARGADA",
+    "Foi assim": "paulista_88b",
+    "Em 1989": "paulista_94a",
+    "E a corrida de manhã": "ss_multidao"
    },
    "abre": {
-    "voz": ["virada", 0, "Dava", "outro."],
+    "voz": [
+     "virada",
+     0,
+     "Dava",
+     "outro."
+    ],
     "socos": [
      {
       "em": "e chegar",
       "texto": "CHEGAR|NO OUTRO",
-      "foto": "ss_mar"
+      "foto": "paulista_70b"
      }
     ]
    },
    "capa": {
     "titulo": "LARGAR|NUM ANO"
+   },
+   "epocas": {
+    "Dava para": 1980,
+    "E a corrida de manhã": 2012
    }
   },
   {
    "nome": "jorgeben",
    "voz": [
-    ["jorgeben", 1],
-    ["jorgeben", 2],
-    ["jorgeben", 3]
+    [
+     "jorgeben",
+     1
+    ],
+    [
+     "jorgeben",
+     2
+    ],
+    [
+     "jorgeben",
+     3
+    ]
    ],
    "pergunta": "Quem mais você queria ver na São Silvestre?",
    "abre": {
@@ -149,28 +291,59 @@
      {
       "em": "conseguiu",
       "texto": "FICOU|DE FORA",
-      "foto": "jorge_ben72"
+      "foto": "paulista_1968"
      }
     ]
    },
    "capa": {
-    "titulo": "NEM O|JORGE BEN"
+    "titulo": "NEM O|JORGE BEN",
+    "foto": "jorge_ben72"
+   },
+   "fotos": {
+    "Naquele tempo": "sp_bento70",
+    "Quem não": "roelants_2",
+    "Conta a": "paulista_70b",
+    "foram 700": "#700 ATLETAS|250 VAGAS",
+    "O cantor": "jorge_ben71",
+    "O percurso": "paulista_70a",
+    "E no dia 31": "roelants_3",
+    "Roelants pela": "roelants_1"
+   },
+   "epocas": {
+    "conseguiu": 1968
    }
   },
   {
    "nome": "mundo",
    "voz": [
-    ["longo", 33],
-    ["longo", 14],
-    ["longo", 34],
-    ["longo", 35, "Em 1964,", "correr."]
+    [
+     "longo",
+     33
+    ],
+    [
+     "longo",
+     14
+    ],
+    [
+     "longo",
+     34
+    ],
+    [
+     "longo",
+     35,
+     "Em 1964,",
+     "correr."
+    ]
    ],
    "capa": {
     "foto": "zatopek",
     "titulo": "A LOCOMOTIVA|HUMANA",
     "faixa": "em São Paulo, 1953"
    },
-   "yt": ["A Locomotiva Humana correu a São Silvestre", "Como a São Silvestre ganhou o mundo"],
+   "yt": [
+    "A Locomotiva Humana correu a São Silvestre",
+    "Como a São Silvestre ganhou o mundo"
+   ],
    "desc": "No começo, só brasileiros podiam correr a São Silvestre. Em 1945 vieram os corredores de fora e, em 1953, quem ganhou foi Emil Zátopek, campeão olímpico, a Locomotiva Humana.",
    "tags": "Emil Zátopek, Heitor Blasi, corrida de rua, atletismo",
    "pergunta": "Qual corredor estrangeiro marcou a São Silvestre para você?",
@@ -183,7 +356,17 @@
       "foto": "zatopek_16"
      }
     ]
+   },
+   "fotos": {
+    "Em 1964": "#1964|5 ATLETAS INDÍGENAS",
+    "formaram uma": "paulista_1968"
    }
   }
- ]
+ ],
+ "focos": {
+  "paulista_70a": [
+   0.24,
+   0.42
+  ]
+ }
 }

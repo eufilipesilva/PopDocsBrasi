@@ -1,23 +1,57 @@
 {
  "assunto": "Machado de Assis",
  "comeca": "2027-01-03",
- "chamada": ["diz", "O dossiê completo está no canal PopDocsBrasil. Te vejo lá!"],
- "reserva": ["machado_1904", "machado_1896", "machado_1874"],
+ "chamada": [
+  "diz",
+  "O dossiê completo está no canal PopDocsBrasil. Te vejo lá!"
+ ],
+ "reserva": [
+  "machado_1904",
+  "machado_1896",
+  "machado_1874"
+ ],
  "focos": {
-  "moca_livro": [0.43, 0.34]
+  "moca_livro": [
+   0.43,
+   0.34
+  ]
  },
  "shorts": [
   {
    "nome": "capitu",
    "voz": [
-    ["capitu", 0, "Capitu", "não traiu?"],
-    ["capitu", 1],
-    ["capitu", 2],
-    ["capitu", 3],
-    ["capitu", 4]
+    [
+     "capitu",
+     0,
+     "Capitu",
+     "não traiu?"
+    ],
+    [
+     "capitu",
+     1
+    ],
+    [
+     "capitu",
+     2
+    ],
+    [
+     "capitu",
+     3
+    ],
+    [
+     "capitu",
+     4
+    ]
    ],
    "pergunta": "Para você, Capitu traiu ou não traiu?",
-   "reserva": ["dc_titulo", "moca_livro", "ressaca_1", "machado_1904", "leitura", "otelo_3"],
+   "reserva": [
+    "dc_titulo",
+    "moca_livro",
+    "ressaca_1",
+    "machado_1904",
+    "leitura",
+    "otelo_3"
+   ],
    "fotos": {
     "Capitu.": "moca_livro",
     "Helen Caldwell": "leitura",
@@ -40,13 +74,32 @@
   {
    "nome": "batatas",
    "voz": [
-    ["batatas", 0, "Você"],
-    ["batatas", 1],
-    ["batatas", 2],
-    ["batatas", 3]
+    [
+     "batatas",
+     0,
+     "Você"
+    ],
+    [
+     "batatas",
+     1
+    ],
+    [
+     "batatas",
+     2
+    ],
+    [
+     "batatas",
+     3
+    ]
    ],
    "pergunta": "Você já usou essa frase sem saber de onde ela vinha?",
-   "reserva": ["qb_titulo", "filosofo", "napoleao", "machado_1896", "rio_1889b"],
+   "reserva": [
+    "qb_titulo",
+    "filosofo",
+    "napoleao",
+    "machado_1896",
+    "rio_1889b"
+   ],
    "fotos": {
     "Rubião enlouquece": "napoleao",
     "O personagem": "filosofo",
@@ -66,14 +119,31 @@
   {
    "nome": "alienista",
    "voz": [
-    
-    ["alienista", 1],
-    ["alienista", 2],
-    ["alienista", 3],
-    ["alienista", 4]
+    [
+     "alienista",
+     1
+    ],
+    [
+     "alienista",
+     2
+    ],
+    [
+     "alienista",
+     3
+    ],
+    [
+     "alienista",
+     4
+    ]
    ],
    "pergunta": "Quem é o louco: o doutor ou a cidade?",
-   "reserva": ["hospicio_a", "hospicio_1856", "pa_inicio", "hospicio_b", "itaguai_graham"],
+   "reserva": [
+    "hospicio_a",
+    "hospicio_1856",
+    "pa_inicio",
+    "hospicio_b",
+    "itaguai_graham"
+   ],
    "fotos": {},
    "abre": {
     "diz": "Ele internou quatro em cada cinco moradores da cidade. Quem era o louco?",
@@ -92,19 +162,36 @@
   {
    "nome": "esgotou",
    "voz": [
-    ["longo", 19, "Em 2020,", "Amazon."],
-    ["defunto", 1]
+    [
+     "longo",
+     19,
+     "Em 2020,",
+     "Amazon."
+    ],
+    [
+     "defunto",
+     1
+    ]
    ],
    "capa": {
     "foto": "machado_1904",
     "titulo": "ESGOTOU|EM UM DIA",
     "faixa": "um brasileiro de 1881 nos EUA"
    },
-   "yt": ["O livro brasileiro de 1881 que esgotou nos Estados Unidos", "Por que os americanos descobriram Machado de Assis?"],
+   "yt": [
+    "O livro brasileiro de 1881 que esgotou nos Estados Unidos",
+    "Por que os americanos descobriram Machado de Assis?"
+   ],
    "desc": "Em 2020, uma tradução nova de Memórias Póstumas de Brás Cubas esgotou em um dia nos Estados Unidos. Em 2024, o vídeo de uma leitora levou o livro ao segundo lugar dos mais vendidos da Amazon.",
    "tags": "Memórias Póstumas de Brás Cubas, Flora Thomson-DeVeaux, Amazon, livros brasileiros no exterior",
    "pergunta": "Qual livro brasileiro o mundo precisa ler agora?",
-   "reserva": ["strand_1", "bc_titulo", "strand_2", "machado_1896", "bras_frances"],
+   "reserva": [
+    "strand_1",
+    "bc_titulo",
+    "strand_2",
+    "machado_1896",
+    "bras_frances"
+   ],
    "abre": {
     "diz": "Um livro brasileiro de 1881 virou febre nos Estados Unidos.",
     "socos": [
@@ -114,18 +201,38 @@
       "foto": "strand_2"
      }
     ]
+   },
+   "epocas": {
+    "virou febre": 2020
    }
   },
   {
    "nome": "branco",
    "voz": [
-    ["branco", 0],
-    ["branco", 1, "O pai,"],
-    ["branco", 2],
-    ["branco", 3]
+    [
+     "branco",
+     0
+    ],
+    [
+     "branco",
+     1,
+     "O pai,"
+    ],
+    [
+     "branco",
+     2
+    ],
+    [
+     "branco",
+     3
+    ]
    ],
    "pergunta": "Como Machado aparecia nos seus livros da escola?",
-   "reserva": ["machado_1904", "machado_1896", "machado_1890"],
+   "reserva": [
+    "machado_1904",
+    "machado_1896",
+    "machado_1890"
+   ],
    "fotos": {
     "uma revista infantil": "ticotico"
    },
@@ -146,12 +253,27 @@
   {
    "nome": "defunto",
    "voz": [
-    ["defunto", 1],
-    ["defunto", 2],
-    ["defunto", 3]
+    [
+     "defunto",
+     1
+    ],
+    [
+     "defunto",
+     2
+    ],
+    [
+     "defunto",
+     3
+    ]
    ],
    "pergunta": "Que livro do Machado você leu primeiro?",
-   "reserva": ["vanitas", "bc_titulo", "machado_1890", "rio_1874", "sao_joao_batista"],
+   "reserva": [
+    "vanitas",
+    "bc_titulo",
+    "machado_1890",
+    "rio_1874",
+    "sao_joao_batista"
+   ],
    "fotos": {
     "não teve filhos": "bc_miseria",
     "No último capítulo": "machado_1890"
@@ -170,17 +292,34 @@
   {
    "nome": "tipografo",
    "voz": [
-    ["tipografo", 1],
-    ["tipografo", 2],
-    ["tipografo", 3]
+    [
+     "tipografo",
+     1
+    ],
+    [
+     "tipografo",
+     2
+    ],
+    [
+     "tipografo",
+     3
+    ]
    ],
    "pergunta": "Você sabia que ele foi aprendiz de tipógrafo?",
-   "reserva": ["machado_1896", "jovem", "rio_1874", "real_gabinete"],
+   "reserva": [
+    "machado_1896",
+    "jovem",
+    "rio_1874",
+    "real_gabinete"
+   ],
    "fotos": {
     "Neto de escravizados": "machado_1890"
    },
    "abre": {
-    "voz": ["tipografo", 0],
+    "voz": [
+     "tipografo",
+     0
+    ],
     "socos": [
      {
       "em": "E virou",
