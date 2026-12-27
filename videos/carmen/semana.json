@@ -1,0 +1,206 @@
+{
+ "assunto": "Carmen Miranda",
+ "comeca": "2027-02-09",
+ "chamada": [
+  "diz",
+  "O dossiê completo está no canal PopDocsBrasil. Te vejo lá!"
+ ],
+ "shorts": [
+  {
+   "nome": "ultima",
+   "pergunta": "Quem hoje teria uma despedida assim?",
+   "yt": [
+    "A última noite de Carmen Miranda",
+    "Carmen Miranda passou mal na gravação e foi até o fim"
+   ],
+   "desc": "Em 4 de agosto de 1955, Carmen Miranda sentiu falta de ar numa gravação de TV e seguiu até o fim. Morreu horas depois, em casa.",
+   "tags": "Jimmy Durante, 1955, Almirante, Dorival Caymmi, velório",
+   "voz": [
+    [
+     "longo",
+     35
+    ],
+    [
+     "longo",
+     36
+    ]
+   ],
+   "abre": {
+    "diz": "Carmen Miranda perdeu o ar no meio da gravação. E não parou."
+   },
+   "capa": {
+    "foto": "carmen_1943",
+    "titulo": "A ÚLTIMA|NOITE",
+    "faixa": "Carmen Miranda, 1955"
+   }
+  },
+  {
+   "nome": "baiana",
+   "pergunta": "O que mais o Brasil deve às baianas?",
+   "yt": [
+    "De onde veio a roupa de baiana de Carmen Miranda",
+    "A música cara que levou a baiana ao cinema"
+   ],
+   "desc": "Ary Barroso cobrou caro, Dorival Caymmi entrou no filme e Carmen Miranda se vestiu de baiana.",
+   "tags": "Dorival Caymmi, Ary Barroso, O que é que a baiana tem, Banana da Terra, Carnaval, Bahia",
+   "voz": [
+    [
+     "longo",
+     14
+    ],
+    [
+     "longo",
+     15
+    ]
+   ],
+   "abre": {
+    "diz": "A fantasia mais famosa do Brasil chegou ao cinema porque uma música saiu cara."
+   },
+   "capa": {
+    "foto": "carmen_1938",
+    "titulo": "A ROUPA|DE BAIANA",
+    "faixa": "de onde ela veio"
+   }
+  },
+  {
+   "nome": "gelo",
+   "pergunta": "O público foi injusto com ela?",
+   "yt": [
+    "O dia em que o Brasil virou a cara para Carmen Miranda",
+    "Disseram que ela voltou americanizada"
+   ],
+   "desc": "Em 1940, Carmen Miranda foi recebida com festa na rua e com frieza no Cassino da Urca. A resposta veio em samba.",
+   "tags": "Cassino da Urca, Disseram que eu voltei americanizada, samba, 1940, Rio de Janeiro",
+   "voz": [
+    [
+     "longo",
+     22
+    ],
+    [
+     "longo",
+     23
+    ]
+   ],
+   "abre": {
+    "diz": "O povo a carregou nos braços. A elite virou a cara."
+   },
+   "capa": {
+    "foto": "cassino_urca",
+    "titulo": "AMERICANIZADA?",
+    "faixa": "o gelo no Cassino da Urca"
+   }
+  },
+  {
+   "nome": "paga",
+   "pergunta": "Qual outra frase todo mundo repete sem conferir?",
+   "yt": [
+    "Carmen Miranda foi a mulher mais bem paga dos EUA?",
+    "A lista oficial que desmente uma lenda de Carmen Miranda"
+   ],
+   "desc": "A lista do Tesouro americano, publicada pela Time, traz Ginger Rogers no topo das mulheres em 1945.",
+   "tags": "Ginger Rogers, Hollywood, Time, 1945, salário",
+   "voz": [
+    [
+     "longo",
+     26
+    ],
+    [
+     "longo",
+     27
+    ]
+   ],
+   "abre": {
+    "diz": "Todo mundo repete isto sobre Carmen Miranda. Fomos conferir."
+   },
+   "capa": {
+    "foto": "carmen_1941",
+    "titulo": "A MAIS BEM|PAGA?",
+    "faixa": "a lista oficial de 1945"
+   }
+  },
+  {
+   "nome": "rapazes",
+   "pergunta": "Você recusaria a Broadway pelos amigos?",
+   "yt": [
+    "Carmen Miranda quase recusou a Broadway",
+    "Sem eles, não vou: Carmen Miranda e o Bando da Lua"
+   ],
+   "desc": "O convite de Lee Shubert era só para Carmen Miranda. Ela exigiu levar os músicos.",
+   "tags": "Bando da Lua, Broadway, Lee Shubert, Nova York, 1939",
+   "voz": [
+    [
+     "longo",
+     18
+    ],
+    [
+     "longo",
+     19
+    ]
+   ],
+   "abre": {
+    "diz": "A Broadway chamou Carmen Miranda. Ela respondeu: sem eles, não vou."
+   },
+   "capa": {
+    "foto": "bando_da_lua",
+    "titulo": "SEM ELES,|NÃO VOU",
+    "faixa": "Carmen e o Bando da Lua"
+   }
+  },
+  {
+   "nome": "pai",
+   "pergunta": "O que você já escondeu dos seus pais?",
+   "yt": [
+    "Por que Carmen Miranda mudou de nome",
+    "O símbolo do Brasil nasceu em Portugal"
+   ],
+   "desc": "Maria do Carmo nasceu em Portugal e cantou como Carmen Miranda para o pai não descobrir.",
+   "tags": "Portugal, Marco de Canaveses, rádio, 1929, nome artístico",
+   "voz": [
+    [
+     "longo",
+     5
+    ],
+    [
+     "longo",
+     7
+    ]
+   ],
+   "abre": {
+    "diz": "Carmen Miranda inventou um nome para enganar o pai."
+   },
+   "capa": {
+    "foto": "carmen_1930",
+    "titulo": "O NOME|SECRETO",
+    "faixa": "antes de ser Carmen"
+   }
+  },
+  {
+   "nome": "tai",
+   "pergunta": "Qual marchinha não pode faltar no Carnaval?",
+   "yt": [
+    "A marchinha que fez Carmen Miranda estourar",
+    "Carmen Miranda e os 35 mil discos de Taí"
+   ],
+   "desc": "\"Taí\" vendeu 35 mil cópias em 1930 e fez de Carmen Miranda a cantora de rádio mais cara do Brasil.",
+   "tags": "Taí, marchinha, Carnaval, César Ladeira, rádio, 1930",
+   "voz": [
+    [
+     "longo",
+     9
+    ],
+    [
+     "longo",
+     10
+    ]
+   ],
+   "abre": {
+    "diz": "Um disco de 1930 fez o Brasil inteiro cantar."
+   },
+   "capa": {
+    "foto": "carmen_1930",
+    "titulo": "35 MIL|DISCOS",
+    "faixa": "o estouro de Taí"
+   }
+  }
+ ]
+}
