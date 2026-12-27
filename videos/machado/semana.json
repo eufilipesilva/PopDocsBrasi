@@ -1,7 +1,7 @@
 {
  "assunto": "Machado de Assis",
  "comeca": "2027-01-03",
- "chamada": ["diz", "O dossiê completo está no canal."],
+ "chamada": ["diz", "O dossiê completo está no canal PopDocsBrasil. Te vejo lá!"],
  "reserva": ["machado_1904", "machado_1896", "machado_1874"],
  "focos": {
   "moca_livro": [0.43, 0.34]
@@ -10,7 +10,7 @@
   {
    "nome": "capitu",
    "voz": [
-    ["capitu", 0],
+    ["capitu", 0, "Capitu", "não traiu?"],
     ["capitu", 1],
     ["capitu", 2],
     ["capitu", 3],

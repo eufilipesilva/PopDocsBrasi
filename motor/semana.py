@@ -415,7 +415,7 @@ class Pintor:
     def fecho(self, p, t):
         """a miniatura do dossiê, para a pessoa reconhecer o vídeo no canal"""
         if self.fim_ is None:
-            fs = [f"{self.X.V}/saidas/{self.X.slug}-thumb.jpg", *[os.path.join(self.X.V, "saidas", f) for f in sorted(os.listdir(f"{self.X.V}/saidas")) if "thumb" in f or "capa" in f]]; f = next((f for f in fs if os.path.isfile(f) and f.endswith((".jpg", ".png"))), None)
+            fs = [f"{self.X.V}/saidas/{self.X.slug}-thumbnail.jpg", *[os.path.join(self.X.V, "saidas", f) for f in sorted(os.listdir(f"{self.X.V}/saidas")) if "thumb" in f or "capa" in f]]; f = next((f for f in fs if os.path.isfile(f) and f.endswith((".jpg", ".png"))), None)
             if not f: raise SystemExit("falta a miniatura do vídeo longo em saidas/")
             m = cv2.cvtColor(cv2.imdecode(np.fromfile(f, np.uint8), 1), cv2.COLOR_BGR2RGB); q = cv2.resize(cv2.GaussianBlur(cv2.resize(m[:, m.shape[1] // 2 - m.shape[0] // 4:m.shape[1] // 2 + m.shape[0] // 4], (60, 106), interpolation=cv2.INTER_AREA), (0, 0), 4), (W, H), interpolation=cv2.INTER_CUBIC); q = (q * .30).astype(np.uint8); m = cv2.resize(m, (940, 529), interpolation=cv2.INTER_AREA).astype(np.float32); self.mini = FM.solto(cv2.copyMakeBorder(m, 8, 8, 8, 8, cv2.BORDER_CONSTANT, value=TIP.CREME), -1.)
             pl = FM.Placa(self.F, types.SimpleNamespace(ini=0, d={}), {"faixa": "DOSSIÊ COMPLETO", "tx": "no canal PopDocsBrasil", "alt": 104, "tam": 40, "larg": 860}); self.fx = pl.rgba; self.fim_ = q
