@@ -84,7 +84,7 @@ def semana(M, cenas, V):
     for i, s in enumerate(cenas):
         if s['t'] == 'chapter': n, c = s['num'], 0
         elif s['n']: c += 1; onde[n, c] = i
-    velho = jload(p := os.path.join(V, 'semana.json'), {}); ja = {x['nome']: x for x in velho.get('shorts', [])}; L = []; ch = velho.get('chamada') or ['diz', 'O dossiê completo está no canal PopDocsBrasil. Te vejo lá!']
+    velho = jload(p := os.path.join(V, 'semana.json'), {'ritmo': 1.06, 'legenda': 'faixa'}); ja = {x['nome']: x for x in velho.get('shorts', [])}; L = []; ch = velho.get('chamada') or ['diz', 'O dossiê completo está no canal PopDocsBrasil. Te vejo lá!']
     for d in M.SEMANA['shorts']:
         a = d['abre']['frase']; voz = []; tx = a
         for num, de, ate, *q in d['voz']:   # ('03', 1, 4) = cenas faladas 1 a 4 do capítulo 03; com 'início' e 'fim', só o pedaço da cena

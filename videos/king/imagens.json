@@ -1,0 +1,460 @@
+{
+ "king_1964": {
+  "cap": "Martin Luther King",
+  "cenas": [
+   0,
+   33
+  ],
+  "chama": [
+   "Há cinquenta anos",
+   "No funeral"
+  ],
+  "arquivo": "Martin Luther King press conference 01269u edit.jpg"
+ },
+ "king_1964b": {
+  "cap": "Martin Luther King",
+  "cenas": [
+   2,
+   12
+  ],
+  "chama": [
+   "Este é",
+   "Ele tinha 29"
+  ],
+  "arquivo": "Martin-Luther-King-1964-leaning-on-a-lectern.jpg"
+ },
+ "king_nyw": {
+  "cap": "Martin Luther King dá entrevista",
+  "cenas": [
+   0,
+   1,
+   18
+  ],
+  "chama": [
+   "A organização",
+   "cinco anos antes",
+   "Prova de influência"
+  ],
+  "arquivo": "Martin Luther King Jr NYWTS 2.jpg"
+ },
+ "king_ahmann": {
+  "cap": "King na Marcha sobre Washington",
+  "cenas": [
+   1,
+   16
+  ],
+  "chama": [
+   "E ele quase",
+   "E, de repente"
+  ],
+  "arquivo": "Civil Rights March on Washington, D.C. (Dr. Martin Luther King, Jr. and Mathew Ahmann in a crowd.) - NARA - 542015 - Restoration.jpg"
+ },
+ "king_washington": {
+  "cap": "King na Marcha sobre Washington",
+  "cenas": [
+   1,
+   15,
+   16
+  ],
+  "chama": [
+   "O mundo o",
+   "King escreveu",
+   "Eu tenho um"
+  ],
+  "arquivo": "Dr. Martin Luther King Jr. at a civil rights march on Washington D.C. in 1963.jpg"
+ },
+ "king_discurso": {
+  "cap": "King discursa em Washington",
+  "cenas": [
+   1,
+   16
+  ],
+  "chama": [
+   "Só que a",
+   "Ele começou lendo"
+  ],
+  "jeito": "cheia",
+  "arquivo": "Civil Rights March on Washington, D.C. (Dr. Martin Luther King, Jr. speaking.) - NARA - 542069.tif"
+ },
+ "marcha_washington": {
+  "cap": "A multidão vista do alto, em Washington",
+  "cenas": [
+   3,
+   13,
+   16
+  ],
+  "chama": [
+   "A multidão respondia"
+  ],
+  "arquivo": "Aerial view crowd stage march on washington 37248u.tif"
+ },
+ "marcha_espelho": {
+  "cap": "Marcha sobre Washington, 28 de agosto",
+  "cenas": [
+   15,
+   35
+  ],
+  "chama": [
+   "cerca de 250",
+   "Se esta história"
+  ],
+  "recorte": [
+   0.02,
+   0.02,
+   0.98,
+   0.98
+  ],
+  "arquivo": "Civil Rights March on Washington, D.C. (A wide-angle view of marchers along the mall, showing the Reflecting Pool and... - NARA - 542045.tif"
+ },
+ "marcha_multidao": {
+  "cap": "O público da Marcha sobre Washington",
+  "cenas": [
+   15,
+   16
+  ],
+  "chama": [
+   "Ele tinha terminado",
+   "King contou depois"
+  ],
+  "recorte": [
+   0.02,
+   0.02,
+   0.98,
+   0.97
+  ],
+  "arquivo": "Civil Rights March on Washington, D.C. (Crowd of marchers at the Lincoln Memorial.) - NARA - 542055.tif"
+ },
+ "ebenezer": {
+  "cap": "Igreja Batista Ebenezer, em Atlanta, hoje",
+  "cenas": [
+   4,
+   5
+  ],
+  "chama": [],
+  "arquivo": "Historic Ebenezer Baptist Church in Atlanta, June 2015.jpg"
+ },
+ "lutero": {
+  "cap": "Martinho Lutero, por Lucas Cranach",
+  "cenas": [
+   5
+  ],
+  "chama": [
+   "em homenagem ao"
+  ],
+  "date": "1528",
+  "placa": [
+   "MARTINHO LUTERO",
+   "reformador alemão"
+  ],
+  "arquivo": "Lucas Cranach d.Ä. - Martin Luther, 1528 (Veste Coburg).jpg"
+ },
+ "segregacao": {
+  "cap": "Sala de espera “para pessoas de cor”, Carolina do Norte",
+  "cenas": [
+   6
+  ],
+  "chama": [
+   "Estudou em escolas"
+  ],
+  "date": "1940",
+  "arquivo": "JimCrowInDurhamNC.jpg"
+ },
+ "dexter": {
+  "cap": "Igreja Batista da avenida Dexter, em Montgomery",
+  "cenas": [
+   6
+  ],
+  "chama": [
+   "Em 1954, assumiu"
+  ],
+  "arquivo": "Dexter Avenue Baptist Church where Martin Luther King served as pastor, Montgomery, Alabama LCCN2011631499.tif",
+  "date": "1980–2006"
+ },
+ "rosa_parks": {
+  "cap": "Rosa Parks em Montgomery",
+  "cenas": [
+   7,
+   8
+  ],
+  "chama": [],
+  "arquivo": "Rosa Parks 1955.jpg"
+ },
+ "rosa_parks2": {
+  "cap": "Rosa Parks em Montgomery",
+  "cenas": [
+   8
+  ],
+  "chama": [
+   "Desta vez, a"
+  ],
+  "arquivo": "Rosa Parks 1955 3.jpg"
+ },
+ "rosa_ficha": {
+  "cap": "Rosa Parks é fichada pela polícia",
+  "cenas": [
+   8
+  ],
+  "chama": [
+   "Rosa Parks foi"
+  ],
+  "arquivo": "Rosa Parks being fingerprinted by Deputy Sheriff D.H. Lackey after being arrested on February 22, 1956, during the Montgomery bus boycott.jpg"
+ },
+ "rosa_onibus": {
+  "cap": "Rosa Parks num ônibus, depois do fim da separação",
+  "cenas": [
+   9
+  ],
+  "chama": [
+   "a separação nos"
+  ],
+  "arquivo": "Rosa Parks 1956.jpg"
+ },
+ "onibus_2857": {
+  "cap": "O ônibus de Rosa Parks, hoje num museu",
+  "cenas": [
+   8
+  ],
+  "chama": [
+   "Quatro dias depois"
+  ],
+  "arquivo": "Bus Number 2857 - Rosa Parks - The Henry Ford.JPG"
+ },
+ "mia_panfleto": {
+  "cap": "Panfleto: “Os negros agora podem sentar em qualquer lugar”",
+  "cenas": [
+   9
+  ],
+  "chama": [
+   "por ordem da"
+  ],
+  "jeito": "pagina",
+  "arquivo": "Montgomery Improvement Association, flyer on bus desegregation, c. 1956 (NYPL).jpg"
+ },
+ "birmingham_1963": {
+  "cap": "A polícia ataca com cães, em Birmingham",
+  "cenas": [
+   14
+  ],
+  "chama": [
+   "a polícia atacando"
+  ],
+  "arquivo": "Walter Gadsden attacked by dogs.jpg"
+ },
+ "birmingham_jovens": {
+  "cap": "Jovens na cruzada de Birmingham",
+  "cenas": [
+   14
+  ],
+  "chama": [
+   "Semanas depois"
+  ],
+  "arquivo": "Chlidren's Crusade 1963.jpg"
+ },
+ "mahalia": {
+  "cap": "Mahalia Jackson",
+  "cenas": [
+   15
+  ],
+  "chama": [
+   "cantou Mahalia"
+  ],
+  "placa": [
+   "MAHALIA JACKSON",
+   "rainha do gospel"
+  ],
+  "arquivo": "MahaliaJackson.jpg"
+ },
+ "hoover": {
+  "cap": "J. Edgar Hoover, diretor do FBI",
+  "cenas": [
+   17,
+   18
+  ],
+  "chama": [
+   "O diretor"
+  ],
+  "placa": [
+   "J. EDGAR HOOVER",
+   "diretor do FBI"
+  ],
+  "arquivo": "Hoover-JEdgar-LOC.jpg"
+ },
+ "hoover_1953": {
+  "cap": "J. Edgar Hoover, diretor do FBI",
+  "cenas": [
+   17
+  ],
+  "chama": [],
+  "recorte": [
+   0.05,
+   0.04,
+   0.95,
+   0.95
+  ],
+  "arquivo": "Portrait of FBI Director J. Edgar Hoover. (no original caption) - NARA - 518187.jpg"
+ },
+ "king_nobel": {
+  "cap": "King é recebido em Baltimore depois de ganhar o Nobel",
+  "cenas": [
+   19
+  ],
+  "chama": [
+   "Em 1964, aos"
+  ],
+  "arquivo": "The Rev. Dr. Martin Luther King greets thousands of admirers on North Gay Street after winning the Nobel Peace Prize.jpg"
+ },
+ "medalha": {
+  "cap": "A medalha do Nobel de King",
+  "cenas": [
+   19
+  ],
+  "chama": [
+   "Prometeu doar"
+  ],
+  "arquivo": "MLK Jr - Nobel Peace Prize Medal.jpg"
+ },
+ "selma_1965": {
+  "cap": "Manifestantes na marcha de Selma a Montgomery",
+  "cenas": [
+   21,
+   22
+  ],
+  "chama": [
+   "Duas semanas depois"
+  ],
+  "arquivo": "Selma to Montgomery Marches protesters.jpg"
+ },
+ "selma_apoio": {
+  "cap": "“Marchamos com Selma”: ato de apoio em Nova York",
+  "cenas": [
+   22
+  ],
+  "chama": [
+   "No último dia"
+  ],
+  "arquivo": "We March With Selma cph.3c35695.jpg"
+ },
+ "king_johnson": {
+  "cap": "Johnson e King na assinatura da lei do voto",
+  "cenas": [
+   23
+  ],
+  "chama": [
+   "Naquele mesmo mês"
+  ],
+  "arquivo": "Lyndon Johnson and Martin Luther King, Jr. - Voting Rights Act.jpg"
+ },
+ "king_johnson66": {
+  "cap": "Johnson e King na Casa Branca",
+  "cenas": [
+   23
+  ],
+  "chama": [
+   "condenou a guerra"
+  ],
+  "arquivo": "Martin Luther King, Jr. and Lyndon Johnson 2.jpg"
+ },
+ "lorraine": {
+  "cap": "Lorraine Motel, em Memphis, hoje museu",
+  "cenas": [
+   24,
+   27
+  ],
+  "chama": [],
+  "arquivo": "Lorraine Motel Memphis.jpg"
+ },
+ "sou_homem": {
+  "cap": "Monumento “Eu sou um homem”, em Memphis",
+  "cenas": [
+   26
+  ],
+  "chama": [
+   "eu sou um"
+  ],
+  "arquivo": "I Am A Man monument Memphis, TN.jpg"
+ },
+ "ray_1968": {
+  "cap": "James Earl Ray",
+  "cenas": [
+   28
+  ],
+  "chama": [
+   "James Earl Ray"
+  ],
+  "placa": [
+   "JAMES EARL RAY",
+   "condenado pelo crime"
+  ],
+  "arquivo": "James Earl Ray 1968 Photograph.jpg"
+ },
+ "fbi_cartaz": {
+  "cap": "Cartaz de procurado do FBI",
+  "cenas": [
+   28
+  ],
+  "chama": [
+   "um foragido da"
+  ],
+  "date": "1968",
+  "jeito": "pagina",
+  "arquivo": "James Earl Ray-F.B.I. wanted poster-.jpg"
+ },
+ "feriado_reagan": {
+  "cap": "Reagan assina a lei do feriado",
+  "cenas": [
+   30
+  ],
+  "chama": [
+   "A lei só"
+  ],
+  "arquivo": "Reagan signs Martin Luther King bill.jpg"
+ },
+ "coretta": {
+  "cap": "Coretta Scott King, viúva de King, na cerimônia",
+  "cenas": [
+   30
+  ],
+  "chama": [
+   "Quatro dias depois"
+  ],
+  "arquivo": "President Ronald Reagan Listening to Coretta Scott King During The Signing Ceremony for H.R. 3706, Making The Birthday of Martin Luther King Jr. a National Holiday in The Rose Garde - DPLA - a0a2fafdf06821e267fa7bf8070651a3.jpg"
+ },
+ "arquivo_nacional": {
+  "cap": "Arquivo Nacional dos Estados Unidos, em Washington",
+  "cenas": [
+   0,
+   29,
+   31,
+   32
+  ],
+  "chama": [
+   "O prazo vence",
+   "ao Arquivo Nacional"
+  ],
+  "arquivo": "US National Archives Building.jpg"
+ },
+ "lei_1964": {
+  "arquivo": "Lyndon Johnson signing Civil Rights Act, July 2, 1964.jpg",
+  "cap": "Johnson assina a lei contra a segregação",
+  "cenas": [
+   19
+  ],
+  "chama": [
+   "Ainda em 1964"
+  ]
+ },
+ "_epocas": {
+  "0": 0,
+  "32": 0,
+  "6": [
+   "segregacao",
+   "dexter"
+  ],
+  "8": [
+   "onibus_2857"
+  ],
+  "27": [
+   "lorraine"
+  ]
+ }
+}

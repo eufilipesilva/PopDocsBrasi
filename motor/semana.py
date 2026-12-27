@@ -15,6 +15,7 @@ semana.json: {"assunto", "comeca": "2026-12-27", "chamada": [...], "shorts": [..
   focos     (para a semana toda) {chave: [x, y]}: onde está o assunto da imagem, de 0 a 1, quando o motor não acerta sozinho
             "#1973|ÚLTIMA NOITE" no lugar da imagem = cartão com o número ou a data, para quando não há foto da época
   epocas    (por Short, só para corrigir) {"Naquele tempo": 1968}: de que ano a voz fala daí em diante; 0 = de nenhum. Sem isto, valem os anos que ela diz
+  legenda   (para a semana toda) "acesa" = chapa preta e a palavra dita em dourado; "faixa" = letra solta e a palavra dita na faixa dourada
   ritmo     (para a semana toda) 1.06 = voz 6% mais rápida, sem mudar o tom      corta (por Short) ["frase inteira", ...] que sai do áudio já gravado
   desce     (para a semana toda) {chave: 240}: na abertura, baixa a imagem tantos pixels para a tarja não cobrir o rosto
   fotos     (só para corrigir) {"chegou a correr": "paulista_1920"}: a imagem que entra quando a voz diz estas palavras; duas chaves separadas por + dividem a tela
@@ -264,12 +265,12 @@ class Curta:
         if g: G.append(g)
         for k in range(len(G) - 1, 0, -1):                          # palavra sozinha volta para o grupo de antes
             if len(" ".join(self.ws[i][2] for i in G[k])) < 7 and self.ws[G[k][0]][3] == self.ws[G[k - 1][0]][3] and not re.search(r"[.!?:]$", self.ws[G[k - 1][-1]][2]): G[k - 1] += G.pop(k)
-        L = []
+        L = []; self.horas = []
         for k, g in enumerate(G):
             t0 = self.ws[g[0]][0] - .05; t1 = self.ws[G[k + 1][0]][0] - .05 if k + 1 < len(G) else self.ws[g[-1]][1] + .25; t1 = min(t1, self.ws[g[-1]][1] + .6); ps = [self.ws[i][2] for i in g]; s = " ".join(ps)
             if len(s) > 19: c = min(range(1, len(ps)), key=lambda j: abs(len(" ".join(ps[:j])) - len(" ".join(ps[j:]))) + 5 * (len(norm(ps[j - 1])) < 4)) if len(ps) > 1 else 1; ls = [ps[:c], ps[c:]]
             else: ls = [ps]
-            if t1 - max(t0, self.t_capa) > .5: L.append((max(t0, self.t_capa), t1, [x for x in ls if x]))
+            if t1 - max(t0, self.t_capa) > .5: L.append((max(t0, self.t_capa), t1, [x for x in ls if x])); self.horas.append([self.ws[i][0] - .04 for i in g])
         return L
 
 
@@ -284,6 +285,25 @@ def texto_img(L, tam=78, gold=(), larg=LARG):
         x = CX - f.getlength(" ".join(l)) / 2
         for p in l: D.text((x, n * e + e * .5), p, font=f, fill=(*(TIP.OURO if norm(p) in gold or re.search(r"\d", p) else TIP.CREME), 255), anchor="lm"); x += f.getlength(p + " ")
     return np.asarray(im).astype(np.float32)
+
+
+def viva_img(L, n, modo):
+    """legenda grande, em maiúsculas, com a frase toda na tela. "acesa": chapa preta e a palavra n, que está sendo dita, em dourado;
+    "faixa": letra solta com contorno preto e a palavra n na faixa dourada do canal"""
+    g = 2; tam = 104 * g; L = [[p.upper() for p in l] for l in L]; f = TIP.tipo("titulo", tam); esp = lambda: f.getlength(" ") * (1.35 if modo == "faixa" else 1); larg = lambda l: sum(f.getlength(p) for p in l) + esp() * (len(l) - 1)
+    while max(map(larg, L)) > (LARG - 50) * g: tam -= 4; f = TIP.tipo("titulo", tam)
+    e = int(tam * (1.34 if modo == "acesa" else 1.30)); im = Image.new("RGBA", (W * g, e * len(L) + 60 * g), (0, 0, 0, 0)); D = ImageDraw.Draw(im); k = 0; bb = f.getbbox("HÁÇ"); meio = (f.getbbox("H")[1] + f.getbbox("H")[3]) / 2
+    if modo == "acesa":
+        for j, l in enumerate(L): w = larg(l) / 2 + 26 * g; D.rectangle([CX * g - w, 30 * g + j * e, CX * g + w, 30 * g + j * e + e], fill=(*TIP.PRETO, 235))
+    for j, l in enumerate(L):
+        x = CX * g - larg(l) / 2; y = 30 * g + j * e + e / 2
+        for p in l:
+            w = f.getlength(p); sim = k == n
+            if modo == "faixa" and sim: a = tam * .57; i = w * .012; m = 13 * g; D.polygon([(x - m, y - a + i), (x + w + m, y - a - i), (x + w + m, y + a - i), (x - m, y + a + i)], fill=(*TIP.OURO, 255)); D.text((x, y - meio), p, font=f, fill=(*TIP.PRETO, 255))
+            elif modo == "faixa": D.text((x, y - meio), p, font=f, fill=(*TIP.CREME, 255), stroke_width=9 * g, stroke_fill=(*TIP.PRETO, 255))
+            else: D.text((x, y - meio), p, font=f, fill=(*(TIP.OURO if sim else TIP.CREME), 255))
+            x += w + esp(); k += 1
+    return np.asarray(im.resize((W, im.height // g), Image.LANCZOS)).astype(np.float32)
 
 
 def tarja_img(c, larg=W - 44 - 48 - 108 - 22):
@@ -321,7 +341,7 @@ def cola(q, rgba, x, y, al=1.):
 class Pintor:
     """desenha qualquer instante de um Short"""
     def __init__(self, X, c):
-        self.X, self.c, self.tx, self.cards = X, c, {}, {}; self.leg = [(a, b, texto_img(l, gold=c.gold)) for a, b, l in c.legendas()]; self.fim_ = self.capa_ = None; s = Image.new("RGBA", (108, 84), (*TIP.PRETO, 205)); D = ImageDraw.Draw(s); D.rectangle([0, 0, 107, 83], outline=(*TIP.CREME, 255), width=5); D.text((54, 41), "PD", font=TIP.tipo("titulo", 50), fill=(*TIP.CREME, 255), anchor="mm"); self.selo = np.asarray(s).astype(np.float32)
+        self.X, self.c, self.tx, self.cards = X, c, {}, {}; LS = c.legendas(); self.ls = [l for *_, l in LS]; self.leg = [(a, b, texto_img(l, gold=c.gold)) for a, b, l in LS]; self.fim_ = self.capa_ = None; s = Image.new("RGBA", (108, 84), (*TIP.PRETO, 205)); D = ImageDraw.Draw(s); D.rectangle([0, 0, 107, 83], outline=(*TIP.CREME, 255), width=5); D.text((54, 41), "PD", font=TIP.tipo("titulo", 50), fill=(*TIP.CREME, 255), anchor="mm"); self.selo = np.asarray(s).astype(np.float32)
         y = np.arange(H, dtype=np.float32); g = 1 - .42 * np.clip((330 - y) / 330, 0, 1) - .50 * np.clip((y - 1130) / 420, 0, 1); self.luz = np.repeat((g * 255).astype(np.uint8)[:, None, None], W, 1).repeat(3, 2); self.F = types.SimpleNamespace(pecas=X.pc, quando=lambda q, d: q)
 
     def textura(self, k):
@@ -484,9 +504,14 @@ class Pintor:
             s = c.partes[c.ws[p["i"][0]][3]]["src"]
             if s:
                 if ("s", s) not in self.tx: self.tx["s", s] = fonte_img(s)
-                r = self.tx["s", s]; cola(q, r, CX - r.shape[1] / 2, LEG + 128)
-        for a, b, r in self.leg:
-            if a <= t < b: cola(q, r, 0, LEG - r.shape[0] / 2, min(1, (t - a) / .07 + .4))
+                r = self.tx["s", s]; cola(q, r, CX - r.shape[1] / 2, LEG + (150 if self.X.E.get("legenda") else 128))
+        modo = self.X.E.get("legenda")
+        for k, (a, b, r) in enumerate(self.leg):
+            if modo and a <= t < b:
+                n_ = max(0, sum(h <= t for h in c.horas[k]) - 1)
+                if ("lg", k, n_) not in self.tx: self.tx["lg", k, n_] = viva_img(self.ls[k], n_, modo)
+                r = self.tx["lg", k, n_]; cola(q, r, 0, LEG - 14 - r.shape[0] / 2, min(1, (t - a) / .07 + .4))
+            elif a <= t < b: cola(q, r, 0, LEG - r.shape[0] / 2, min(1, (t - a) / .07 + .4))
         cola(q, self.selo, W - 48 - 108, TOPO + 10); return q
 
 
