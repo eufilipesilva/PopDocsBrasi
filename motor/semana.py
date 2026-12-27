@@ -2,6 +2,7 @@
 
 uso:  python motor/semana.py videos/<slug> --propor       escreve o rascunho videos/<slug>/semana.json: os Shorts do roteiro.py e, até completar 7, os melhores capítulos do vídeo longo
       python motor/semana.py videos/<slug>                 confere tudo e monta uma folha com os quadros de cada Short (previas/semana-<nome>.jpg)
+      python motor/semana.py videos/<slug> --voz           grava as frases novas de abertura (gasta crédito, uma vez cada)
       python motor/semana.py videos/<slug> --final         os vídeos, as capas, os textos para publicar e o calendário (saidas/semana/)
       ... tochas virada                                    só estes            --quadros 0,2.5   estes instantes, em tamanho maior
 
@@ -78,6 +79,7 @@ class Dossie:
     # ---------- voz
     def texto(self, v):
         """(texto gravado, fonte do fato, chaves das fontes, cena do longo ou None)"""
+        if v[0] == "diz": return v[1], "", [], None                 # frase escrita só para o Short (gravada com --voz)
         if v[0] == "longo": s = self.S[v[1]]; L = list(self.M.R)[v[1]][1] if v[1] < len(self.M.R) else []; return s.get("n", ""), s.get("src", ""), [k for x in L for k in x["fontes"]], v[1]
         if v[0] not in self.cur: raise SystemExit(f'semana.json: não há Short "{v[0]}" no roteiro.py (existem {", ".join(self.cur)} e "longo")')
         return self.cur[v[0]]["cenas"][v[1]]["n"], "", [k for x in self.rot[v[0]]["partes"][v[1]][0] for k in x["fontes"]], None
@@ -86,7 +88,11 @@ class Dossie:
         """(som, [(início, fim, palavra)]) de um texto já gravado"""
         import tempos
         k = chave_narracao(n, self.cfg); f = achar_narracao(k, (self.V, *[f"{self.V}/shorts/{s}" for s in self.cur]), self.V)
-        if not f: raise SystemExit(f'esta frase ainda não tem voz gravada (rode o motor.py): "{n[:70]}"')
+        if not f and "--teste" in sys.argv:                          # voz gratuita, só para ver a montagem; fica em audio-teste/ e o vídeo leva TESTE no nome
+            from comum import voz_gratis, VOZ_TESTE
+            f = f"{self.V}/audio-teste/semana-{k}.mp3"; k = "teste-" + k
+            if not os.path.exists(f): voz_gratis(n, VOZ_TESTE, f)
+        if not f: raise SystemExit(f'esta frase ainda não tem voz gravada (rode com --voz): "{n[:70]}"')
         if k not in self.som: self.som[k] = le_som(f)
         s = self.som[k]
         if k not in self.tempo:
@@ -109,7 +115,7 @@ class Curta:
 
     def voz(self):
         """junta os trechos, encurta as pausas e guarda a hora nova de cada palavra"""
-        pcs, self.ws, self.partes, t = [], [], [], .0; V = [*self.d["voz"], *([self.X.E["chamada"]] if self.X.E.get("chamada") else [])]
+        pcs, self.ws, self.partes, t = [], [], [], .0; ab = self.d.get("abre"); V = [*([ab.get("voz") or ["diz", ab["diz"]]] if ab else []), *self.d["voz"], *([self.X.E["chamada"]] if self.X.E.get("chamada") else [])]
         for n, v in enumerate(V):
             tx, src, fs, cena = self.X.texto(v); s, ws = self.X.ouve(tx); a = 0; b = len(ws)
             acha = lambda q, de=0: next((i for i in range(de, len(ws)) if [norm(w[2]) for w in ws[i:i + len(q.split())]] == [norm(x) for x in q.split()]), None)
@@ -119,8 +125,8 @@ class Curta:
             chama = n == len(V) - 1 and bool(self.X.E.get("chamada")); t0 = t; gr = [[a]]
             for i in range(a + 1, b): gr.append([i]) if ws[i][0] - ws[i - 1][1] > .42 else gr[-1].append(i)
             for g in gr:                                              # cada bloco sem pausa longa é um pedaço de som; entre eles fica só um respiro
-                x0 = max(0, ws[g[0]][0] - .07, ws[g[0] - 1][1] + .02 if g[0] else 0); x1 = min(len(s) / 48000, ws[g[-1]][1] + .16, ws[g[-1] + 1][0] - .02 if g[-1] + 1 < len(ws) else 9e9); som = s[int(x0 * 48000):int(x1 * 48000)].copy(); f = min(480, len(som) // 3); som[:f] *= np.linspace(0, 1, f); som[-f:] *= np.linspace(1, 0, f); pcs.append(som); self.ws += [(t + ws[i][0] - x0, t + ws[i][1] - x0, ws[i][2], len(self.partes)) for i in g]; t += len(som) / 48000; p = .24 if re.search(r"[.!?:…]$", ws[g[-1]][2]) else .10; pcs.append(np.zeros(int(p * 48000), np.float32)); t += len(pcs[-1]) / 48000
-            self.partes.append(dict(v=v, t0=t0, t1=t, src=src, cena=cena, chama=chama, a=a, tx=" ".join(w[2] for w in ws[a:b]))); self.fontes += [k for k in fs if k not in self.fontes]
+                x0 = max(0, ws[g[0]][0] - .07, ws[g[0] - 1][1] + .02 if g[0] else 0); x1 = min(len(s) / 48000, ws[g[-1]][1] + .16, ws[g[-1] + 1][0] - .02 if g[-1] + 1 < len(ws) else 9e9); som = s[int(x0 * 48000):int(x1 * 48000)].copy(); f = min(480, len(som) // 3); som[:f] *= np.linspace(0, 1, f); som[-f:] *= np.linspace(1, 0, f); pcs.append(som); self.ws += [(t + ws[i][0] - x0, t + ws[i][1] - x0, ws[i][2], len(self.partes)) for i in g]; t += len(som) / 48000; p = .24 if re.search(r"[.!?:…]$", ws[g[-1]][2]) else .10; p += .34 if ab and not n and g is gr[-1] else 0; pcs.append(np.zeros(int(p * 48000), np.float32)); t += len(pcs[-1]) / 48000      # depois do soco, um respiro
+            self.partes.append(dict(v=v, t0=t0, t1=t, src=src, cena=cena, chama=chama, abre=bool(ab) and not n, a=a, tx=" ".join(w[2] for w in ws[a:b]))); self.fontes += [k for k in [*fs, *(ab.get("fontes", []) if ab and not n else [])] if k not in self.fontes]
         self.som = np.concatenate([*pcs, np.zeros(int(.5 * 48000), np.float32)]); self.dur = len(self.som) / 48000
 
     def frases(self):
@@ -146,7 +152,7 @@ class Curta:
         falado = f' {" ".join(norm(w[2]) for w in self.ws[i0:i1])} '
         n += max([min(7, 9 * sum(peso(norm(w)) for w in x.split() if forte(w))) for x, _ in b["chama"] if f' {" ".join(map(norm, x.split()))} ' in falado], default=0); n += 4 * sum(peso(w) for w in tx & {norm(w) for w in X.pc.credito(k)["cap"].split() if forte(w)})
         if n < 2.2 and k in self.res: n = 2.2 - .05 * self.res.index(k)
-        if p["v"][0] != "longo" and any(k == chave(f) for f in X.cur[p["v"][0]]["cenas"][p["v"][1]].get("fotos") or []): n += 1.5
+        if p["v"][0] in X.cur and any(k == chave(f) for f in X.cur[p["v"][0]]["cenas"][p["v"][1]].get("fotos") or []): n += 1.5
         if n < 1.4 and k not in self.res: n -= 9                      # sem ligação com a frase, só entra o que está na reserva
         return n - (9 if b.get("pontos") or b["jeito"] == "mapa" else 0) - (1. if b["util"] < 700 else 0)
 
@@ -156,15 +162,15 @@ class Curta:
         return k not in self.res and (b.get("placa") or b["jeito"] == "cartao" or grande) and not nomes & {norm(w) for w in p["tx"].split()}
 
     def imagens(self):
-        X, F = self.X, self.frases(); usos, self.planos = {}, []; man = [([norm(x) for x in q.split()], v.split("+")) for q, v in self.d.get("fotos", {}).items()]; ns = [norm(w[2]) for w in self.ws]; fx = {}; duplas = 0; ult = None
+        X, F = self.X, self.frases(); usos, self.planos = {}, []; man = [([norm(x) for x in q.split()], v.split("+")) for q, v in self.d.get("fotos", {}).items()]; ns = [norm(w[2]) for w in self.ws]; fx = {}; duplas = 0; ult = None; n0 = sum(self.partes[w[3]]["abre"] for w in self.ws); F = [f for f in F if f[0] >= n0]; corte = self.socos(n0, usos) if n0 else None
         for q, v in man:
-            i = next((i for i in range(len(ns)) if ns[i:i + len(q)] == q), None)
+            i = next((i for i in range(n0, len(ns)) if ns[i:i + len(q)] == q), None)
             if i is None: raise SystemExit(f'{self.nome}: a voz não diz "{" ".join(q)}" (fotos do semana.json)')
             fx[i] = v
             if not any(a == i for a, _ in F): j = next(j for j, (a, b) in enumerate(F) if a < i < b); F[j:j + 1] = [(F[j][0], i), (i, F[j][1])]
         self.vazio = []
         for j, (i0, i1) in enumerate(F):
-            p = self.partes[self.ws[i0][3]]; t0 = 0 if not j else self.ws[i0][0] - .06; t1 = self.ws[F[j + 1][0]][0] - .06 if j + 1 < len(F) else self.dur
+            p = self.partes[self.ws[i0][3]]; t0 = 0 if not i0 else self.ws[i0][0] - .06; t1 = self.ws[F[j + 1][0]][0] - .06 if j + 1 < len(F) else self.dur
             if p["chama"]:
                 if self.planos and self.planos[-1]["tipo"] == "fim": self.planos[-1]["t1"] = t1
                 else: self.planos.append(dict(tipo="fim", t0=t0, t1=t1, ks=[]))
@@ -172,9 +178,22 @@ class Curta:
             R = sorted(((self.nota(k, i0, i1, p) - (2.4 if k in self.res else 7) * usos.get(k, 0) - (12 if k == ult else 0) - (5 if j < 2 and k == self.capa["foto"] else 0), k) for k in X.B), reverse=True); man_ = fx.get(i0); ks = list(man_ or [R[0][1]])
             if not man_ and R[0][0] < 1.4: self.vazio.append(" ".join(w[2] for w in self.ws[i0:i1]))
             if not man_ and duplas < 2 and t1 - t0 > 3.5 and R[1][0] > 2.8 and all(X.B[k]["a"] > .8 and X.B[k]["jeito"] != "pagina" for k in (R[0][1], R[1][1])): ks.append(R[1][1])
-            duplas += len(ks) > 1; b = X.B[ks[0]]; nova = j > 0 and self.ws[i0][3] != self.ws[i0 - 1][3]; self.planos.append(dict(tipo="dupla" if len(ks) > 1 else self.tipo(b), t0=t0, t1=t1, ks=ks, i=(i0, i1), passa=nova)); ult = ks[-1]
+            duplas += len(ks) > 1; b = X.B[ks[0]]; nova = i0 > n0 and self.ws[i0][3] != self.ws[i0 - 1][3]; self.planos.append(dict(tipo="dupla" if len(ks) > 1 else self.tipo(b), t0=t0, t1=t1, ks=ks, i=(i0, i1), passa=nova)); ult = ks[-1]
             for k in ks: usos[k] = usos.get(k, 0) + 1
-        c = next((w[1] for w in self.ws if w[1] > 1.5 and re.search(r"[,.!?:]$", w[2]) or w[1] > 2.4), 2.); self.t_capa = min(c + .12, self.planos[0]["t1"]); self.usadas = list(dict.fromkeys([self.capa["foto"]] + [k for p in self.planos for k in p["ks"]]))
+        c = next((w[1] for w in self.ws if w[1] > 1.5 and re.search(r"[,.!?:]$", w[2]) or w[1] > 2.4), 2.); self.t_capa = corte or min(c + .12, self.planos[0]["t1"]); self.usadas = list(dict.fromkeys([self.capa["foto"]] + [k for p in self.planos for k in p["ks"]]))
+
+    def socos(self, n0, usos):
+        """a abertura: a capa segura a primeira batida e, na palavra marcada, a tela corta seco para outra imagem com letras enormes"""
+        ns = [norm(w[2]) for w in self.ws[:n0]]; L = []; fim = next(w[0] for w in self.ws[n0:]) - .06
+        for s in self.d["abre"]["socos"]:
+            q = [norm(x) for x in s["em"].split()]; i = next((i for i in range(len(ns)) if ns[i:i + len(q)] == q), None)
+            if not i: raise SystemExit(f'{self.nome}: a abertura não diz "{s["em"]}" depois da primeira palavra')
+            L.append((i, s))
+        for j, (i, s) in enumerate(L):
+            i1 = L[j + 1][0] if j + 1 < len(L) else n0; self.planos.append(dict(tipo="soco", t0=self.ws[i][0] - .05 if j else 0, t1=self.ws[i1][0] - .05 if i1 < n0 else fim, ks=[s["foto"]], i=(i, i1), passa=False, texto=s["texto"], bate=self.ws[i][0] - .05)); usos[s["foto"]] = 1
+        for t, v in [(0, .30), *[(p["bate"], .42) for p in self.planos]]:      # uma batida grave e seca em cada corte
+            x = np.arange(int(.34 * 48000)) / 48000; b = np.sin(2 * np.pi * (48 * x + 3.2 * (1 - np.exp(-x * 28)))) * np.exp(-x * 13) * np.minimum(1, x / .003); a = int(max(0, t) * 48000); z = self.som[a:a + len(b)]; z += (b[:len(z)] * v * .55).astype(np.float32)
+        return self.planos[0]["bate"]
 
     @staticmethod
     def tipo(b):
@@ -188,6 +207,7 @@ class Curta:
         G, g = [], []
         for i, w in enumerate(self.ws):
             if self.partes[w[3]]["chama"]: break
+            if self.partes[w[3]]["abre"]: continue                      # na abertura quem fala na tela é a letra grande
             if g and self.ws[g[-1]][3] != w[3]: G.append(g); g = []
             g.append(i); n = len(" ".join(self.ws[k][2] for k in g)); px = len(self.ws[i + 1][2]) if i + 1 < len(self.ws) else 99
             if re.search(r"[.!?:;…][”\"]?$", w[2]) or w[2].endswith(",") and n > 11 or n + px > 35 or n > 21 and len(norm(w[2])) > 3 and not re.search(r"\d$", w[2]): G.append(g); g = []
@@ -331,10 +351,26 @@ class Pintor:
         if p["tipo"] == "fim": return self.fecho(p, t)
         if p["tipo"] == "papel": q = self.papel(n, p, t)
         elif p["tipo"] == "dupla": q = self.dupla(n, p, t)
+        elif p["tipo"] == "soco": return self.soco(n, p, t)
         else:
             if ("k", n) not in self.tx: self.tx["k", n] = self.camera(b, W, H, n, p["t1"] - p["t0"])
             q = self.janela(p["ks"][0], self.tx["k", n], (t - p["t0"]) / (p["t1"] - p["t0"]), W, H)
         q = cv2.multiply(q, self.luz, scale=1 / 255); self.enfeites(q, n, p, t); return q
+
+    def soco(self, n, p, t):
+        """imagem escurecida e o texto enorme, a última linha na faixa dourada; tudo assenta em 0,14 s"""
+        k = p["ks"][0]; d = t - p["bate"]; u = 1 - (1 - min(1, max(0, d / .14))) ** 3
+        if ("so", n) not in self.tx:
+            L = p["texto"].upper().split("|"); g = 2; tam = 330 * g; ft = TIP.tipo("titulo", tam)
+            while max(ft.getlength(l) for l in L) > 850 * g: tam *= .97; ft = TIP.tipo("titulo", tam)
+            th = ft.getbbox("H"); a = th[3] - th[1]; e = int(a * 1.46); im = Image.new("RGBA", (W * g, e * len(L) + 160 * g), (0, 0, 0, 0)); y = 80 * g
+            for j, l in enumerate(L):
+                w = ft.getlength(l); z = Image.new("RGBA", im.size, (0, 0, 0, 0)); D = ImageDraw.Draw(z); fx = j == len(L) - 1
+                if fx: D.rectangle([W * g / 2 - w / 2 - 34 * g, y, W * g / 2 + w / 2 + 34 * g, y + a * 1.42], fill=(*TIP.OURO, 255))
+                D.text((W * g / 2 - w / 2, y + a * .21 - th[1]), l, font=ft, fill=(*(TIP.PRETO if fx else TIP.CREME), 255)); im.alpha_composite(z.rotate(1.6, center=(W * g / 2, y + a * .7), resample=Image.BICUBIC) if fx else z); y += e
+            c = np.asarray(im.resize((W, im.height // g), Image.LANCZOS)).astype(np.float32); self.tx["so", n] = c, self.camera(self.X.B[k], W, H, n, p["t1"] - p["bate"], self.X.E.get("focos", {}).get(k), alvo=.30)
+        c, K = self.tx["so", n]; q = self.janela(k, K, min(1, max(0, d) / (p["t1"] - p["bate"])), W, H); z = 1.10 - .10 * u; q = cv2.warpAffine(q, np.float32([[z, 0, W / 2 * (1 - z)], [0, z, H * .4 * (1 - z)]]), (W, H)); y = np.arange(H, dtype=np.float32); q = (q * (.80 - .42 * np.clip((y - 560) / 420, 0, 1))[:, None, None]).astype(np.uint8)
+        z = 1.26 - .26 * u; h = c.shape[0]; m = np.float32([[z, 0, W / 2 * (1 - z)], [0, z, h / 2 * (1 - z)]]); cola(q, cv2.warpAffine(c, m, (W, h)) if u < 1 else c, 0, 1130 - h / 2); cola(q, self.credito(k), 40, TOPO); return q
 
     def enfeites(self, q, n, p, t):
         """tarja de cada imagem, folhinha de data e nome de quem aparece"""
@@ -381,7 +417,7 @@ class Pintor:
     def quadro(self, t):
         c = self.c; tc = c.t_capa; n = max(0, sum(p["t0"] <= t + 1e-6 for p in c.planos) - 1); p = c.planos[n]
         if t < tc: z = 1 + .012 * t; q = cv2.warpAffine(self.capa(), np.float32([[z, 0, W / 2 * (1 - z)], [0, z, H * .42 * (1 - z)]]), (W, H), flags=cv2.INTER_LINEAR); cola(q, self.selo, W - 48 - 108, TOPO + 10); return q
-        q = self.cena(n, t); x0 = tc if t - tc < .5 else p["t0"] if p.get("passa") or p["tipo"] == "fim" else -9; u = (t - x0) / .42
+        q = self.cena(n, t); x0 = tc if t - tc < .5 and p["tipo"] != "soco" else p["t0"] if p.get("passa") or p["tipo"] == "fim" else -9; u = (t - x0) / .42
         if u < 1:                                                  # a faixa dourada sobe e descobre a parte nova
             a = self.capa().copy() if x0 == tc else self.cena(n - 1, p["t0"] - 1e-3); y = int(H + 60 - (H + 140) * suave(u)); q = self.faixa(a, q[max(0, y - INC // 2):] if y - INC // 2 > 0 else q, y) if y - INC // 2 > 0 else q
         if p["tipo"] != "fim":
@@ -474,7 +510,7 @@ def propor(X):
 
 def um(pasta, nome):
     """grava um Short (roda num processo só dele)"""
-    X = Dossie(pasta); c = Curta(X, next(d for d in X.E["shorts"] if d["nome"] == nome)); os.makedirs(f"{X.V}/saidas/semana", exist_ok=True); grava(X, Pintor(X, c), f"{X.V}/saidas/semana/{X.slug}-{nome}.mp4"); print(f"   {nome}: {c.dur:.0f} s", flush=True)
+    X = Dossie(pasta); c = Curta(X, next(d for d in X.E["shorts"] if d["nome"] == nome)); os.makedirs(f"{X.V}/saidas/semana", exist_ok=True); grava(X, Pintor(X, c), f"{X.V}/saidas/semana/{X.slug}-{nome}{'-TESTE' if '--teste' in sys.argv else ''}.mp4"); print(f"   {nome}: {c.dur:.0f} s", flush=True)
 
 
 if __name__ == "__main__":
@@ -482,6 +518,7 @@ if __name__ == "__main__":
     a = sys.argv[1:]; pasta = a[0]
     if "--um" in a: um(pasta, a[2]); sys.exit()
     X = Dossie(pasta); arq = f"{X.V}/semana.json"
+    if "--voz" in a: import voz_semana; voz_semana.grava(X.V); sys.exit()
     if "--propor" in a:
         if os.path.exists(arq): raise SystemExit("semana.json já existe: apague ou edite")
         json.dump(propor(X), open(arq, "w", encoding="utf-8"), ensure_ascii=False, indent=1); print("rascunho em", arq); sys.exit()
@@ -496,8 +533,8 @@ if __name__ == "__main__":
         if mal and "--assim" not in a: raise SystemExit("há defeito para corrigir antes de gravar")
         fila = [d["nome"] for d in D]; rod = []
         while fila or rod:
-            while fila and len(rod) < 3: n = fila.pop(0); rod.append((n, subprocess.Popen([sys.executable, "-X", "utf8", os.path.abspath(__file__), pasta, "--um", n])))
+            while fila and len(rod) < 3: n = fila.pop(0); rod.append((n, subprocess.Popen([sys.executable, "-X", "utf8", os.path.abspath(__file__), pasta, "--um", n, *(["--teste"] if "--teste" in a else [])])))
             n, p = rod.pop(0)
             if p.wait(): raise SystemExit(f"{n} falhou")
-        open(f"{X.V}/saidas/semana/publicar.txt", "w", encoding="utf-8").write(textos(X, C if not so else [Curta(X, d) for d in X.E["shorts"]]))
+        if "--teste" not in a: open(f"{X.V}/saidas/semana/publicar.txt", "w", encoding="utf-8").write(textos(X, C if not so else [Curta(X, d) for d in X.E["shorts"]]))
         print("prontos em", f"{X.V}/saidas/semana")

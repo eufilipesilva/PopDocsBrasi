@@ -85,3 +85,11 @@ As fotos de `img/acervo/` e a prancha não vão para o Git: o passo 3 baixa e es
 - Um vídeo por vez: a montagem já usa a placa inteira.
 
 As letras que vêm em `motor/fontes/` são livres (SIL OFL) e o detector de rostos é o YuNet, da OpenCV (MIT).
+
+## Abertura dos Shorts (`abre`)
+
+Todo Short da semana abre com o fato mais forte nos 3 primeiros segundos: corte seco e palavra gigante.
+
+- No `semana.json`: `"abre": {"diz": "frase nova"}` ou `{"voz": [...]}` (trecho já gravado), com `"socos": [{"em": "palavras na voz", "texto": "LINHA|LINHA", "foto": "chave"}]`.
+- `python motor/voz_semana.py videos/<slug>` mostra as frases sem voz e o custo; com `--gravar`, grava. Roda na nuvem, onde está a chave.
+- `python motor/semana.py videos/<slug> --final --teste` monta no PC com voz grátis, sem tocar nos arquivos finais.
