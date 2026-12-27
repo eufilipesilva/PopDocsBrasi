@@ -1,0 +1,230 @@
+{
+ "assunto": "Xica da Silva",
+ "comeca": "2027-02-16",
+ "chamada": [
+  "diz",
+  "O dossiê completo está no canal PopDocsBrasil. Te vejo lá!"
+ ],
+ "shorts": [
+  {
+   "nome": "testamento",
+   "pergunta": "O que você deixaria escrito para os seus filhos?",
+   "yt": [
+    "O testamento de Xica da Silva desmente a lenda",
+    "O que Xica da Silva deixou para os 14 filhos?"
+   ],
+   "desc": "Em 12 de novembro de 1770, Francisca da Silva de Oliveira, a Xica da Silva, ditou o que deixaria para os catorze filhos e para a mãe.",
+   "tags": "testamento, Macaúbas, 1770, Francisca da Silva de Oliveira",
+   "voz": [
+    [
+     "longo",
+     19,
+     "Declarou que",
+     "uma casa."
+    ],
+    [
+     "longo",
+     20,
+     "E cuidou da mãe"
+    ]
+   ],
+   "abre": {
+    "diz": "Em 1770, Xica da Silva ditou um testamento. Foi fechado com linha vermelha e lacre."
+   },
+   "capa": {
+    "foto": "papel_antigo",
+    "titulo": "O TESTAMENTO|DE XICA",
+    "faixa": "o que ela deixou escrito"
+   }
+  },
+  {
+   "nome": "dentes",
+   "pergunta": "Você já tinha ouvido essa história?",
+   "yt": [
+    "A história mais cruel sobre Xica da Silva é inventada",
+    "Quem inventou a Xica da Silva cruel?"
+   ],
+   "desc": "A cena dos dentes na bandeja vem de um romance de 1966. O livro fez tanto sucesso que a ficção virou memória.",
+   "tags": "Chica que manda, Agripa Vasconcelos, lenda, mito",
+   "voz": [
+    [
+     "longo",
+     26,
+     "Em 1966"
+    ],
+    [
+     "longo",
+     27
+    ],
+    [
+     "longo",
+     32
+    ]
+   ],
+   "abre": {
+    "diz": "A história mais cruel sobre Xica da Silva nunca aconteceu. Foi inventada num livro."
+   },
+   "capa": {
+    "foto": "livro_antigo",
+    "titulo": "ISSO NUNCA|ACONTECEU",
+    "faixa": "a lenda da Xica cruel"
+   }
+  },
+  {
+   "nome": "alforria",
+   "pergunta": "Você conhecia essa parte da história?",
+   "yt": [
+    "Como Xica da Silva ficou livre",
+    "Ele comprou Xica da Silva e a libertou poucos meses depois"
+   ],
+   "desc": "A carta de alforria de Francisca da Silva foi registrada em 25 de dezembro de 1753. Libertar a companheira ainda em vida não era comum.",
+   "tags": "alforria, João Fernandes de Oliveira, Tejuco, 1753",
+   "voz": [
+    [
+     "longo",
+     9,
+     "Em agosto",
+     "dos diamantes."
+    ],
+    [
+     "longo",
+     10,
+     "Naquele tempo"
+    ],
+    [
+     "longo",
+     12,
+     "Os dois",
+     "17 anos."
+    ]
+   ],
+   "abre": {
+    "diz": "Um homem comprou Xica da Silva. Poucos meses depois, deu a ela a liberdade."
+   },
+   "capa": {
+    "foto": "tejuco",
+    "titulo": "COMPRADA|E LIBERTADA",
+    "faixa": "Xica da Silva, 1753"
+   }
+  },
+  {
+   "nome": "filhas",
+   "pergunta": "Quem lutou pelos seus estudos?",
+   "yt": [
+    "Xica da Silva e as nove filhas alfabetizadas no século 18",
+    "O que Xica da Silva quis para os filhos?"
+   ],
+   "desc": "As nove filhas de Xica da Silva foram alfabetizadas no Recolhimento de Macaúbas, o principal educandário da época em Minas.",
+   "tags": "Macaúbas, educação, século 18, mulheres na história",
+   "voz": [
+    [
+     "longo",
+     16,
+     "As nove",
+     "para moças."
+    ],
+    [
+     "longo",
+     17,
+     "Em setembro",
+     "melhor educação."
+    ]
+   ],
+   "abre": {
+    "diz": "Xica da Silva nasceu escravizada. E todos os filhos dela tiveram a melhor educação que ela podia dar."
+   },
+   "capa": {
+    "foto": "macaubas",
+    "titulo": "NOVE FILHAS|ALFABETIZADAS",
+    "faixa": "no século 18"
+   }
+  },
+  {
+   "nome": "cofre",
+   "pergunta": "Você teria guardado em casa?",
+   "yt": [
+    "O homem que guardou o testamento de Xica da Silva num cofre",
+    "Como o testamento de Xica da Silva foi encontrado?"
+   ],
+   "desc": "Um tabelião do Serro, com a ajuda de uma professora, achou o testamento de Xica da Silva nos anos 1980. O Tribunal de Justiça de Minas anunciou a descoberta em 2023.",
+   "tags": "Serro, cartório, João Bosco de Moura e Silva, Maria Eremita de Souza",
+   "voz": [
+    [
+     "longo",
+     30,
+     "Quem achou"
+    ]
+   ],
+   "abre": {
+    "diz": "O testamento de Xica da Silva já ficou guardado num cofre, dentro de uma casa."
+   },
+   "capa": {
+    "foto": "serro",
+    "titulo": "GUARDADO|NUM COFRE",
+    "faixa": "o testamento de Xica"
+   }
+  },
+  {
+   "nome": "escravizados",
+   "pergunta": "Você sabia disso?",
+   "yt": [
+    "Xica da Silva também teve pessoas escravizadas",
+    "A parte difícil da história de Xica da Silva"
+   ],
+   "desc": "Pelo menos 104 pessoas ao longo da vida, segundo os registros estudados pela historiadora Júnia Furtado, que explica o contexto da época.",
+   "tags": "escravidão, Júnia Furtado, libertos, Minas Gerais",
+   "voz": [
+    [
+     "longo",
+     22,
+     "Ao longo"
+    ],
+    [
+     "longo",
+     23
+    ]
+   ],
+   "abre": {
+    "diz": "Xica da Silva foi escravizada. Depois de livre, também foi dona de pessoas escravizadas."
+   },
+   "capa": {
+    "foto": "mineracao",
+    "titulo": "A PARTE|DIFÍCIL",
+    "faixa": "a história de Xica da Silva"
+   }
+  },
+  {
+   "nome": "salgueiro",
+   "pergunta": "Qual desfile você nunca esqueceu?",
+   "yt": [
+    "O desfile de Xica da Silva que deu o título ao Salgueiro",
+    "Xica da Silva no Carnaval: de 1963 a 2027"
+   ],
+   "desc": "Em 1963, o Salgueiro ganhou o primeiro título só seu com Xica da Silva. Em 2027, a escola voltou ao enredo, com o testamento como base.",
+   "tags": "Salgueiro, Carnaval, Isabel Valença, samba-enredo",
+   "voz": [
+    [
+     "longo",
+     29,
+     "Isabel Valença"
+    ],
+    [
+     "longo",
+     31
+    ],
+    [
+     "longo",
+     32
+    ]
+   ],
+   "abre": {
+    "diz": "Em 1963, Xica da Silva fez o Salgueiro campeão do Carnaval."
+   },
+   "capa": {
+    "foto": "carnaval",
+    "titulo": "XICA CAMPEÃ|DO CARNAVAL",
+    "faixa": "Salgueiro, 1963"
+   }
+  }
+ ]
+}
