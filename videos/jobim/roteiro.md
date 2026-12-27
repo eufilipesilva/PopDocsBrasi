@@ -1,0 +1,74 @@
+# Roteiro: Tom Jobim: o brasileiro que Sinatra procurou num bar
+
+Longo: 42 cenas, 6603 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de voz nova.
+
+**1.** Ele ganhou o festival e levou uma vaia do ginásio lotado. Depois, sozinho no carro, chorou.  
+**2.** Um ano antes, esse mesmo homem tinha gravado um disco inteiro com Frank Sinatra. E, mais de trinta anos depois da morte dele, ainda havia música sua que o público nunca tinha ouvido.  
+**3.** Este é o dossiê de Tom Jobim, que faria cem anos em 25 de janeiro de 2027.  
+**4.** (abertura: título, sem voz)  
+
+## 01. Quem foi Tom Jobim?
+
+**6.** Antonio Carlos Brasileiro de Almeida Jobim nasceu na Tijuca, no Rio, e foi morar em Ipanema ainda criança. O pai morreu cedo. O padrasto, Celso Frota Pessoa, incentivou o menino na música e lhe deu um piano.  
+**7.** Ele ainda tentou ser arquiteto. Mas largou a faculdade, casou aos 22 anos e foi tocar piano nos bares e boates do Rio para sustentar a casa.  
+**8.** Em 1952, cansou da noite. Disse que queria virar bicho diurno e arrumou emprego numa gravadora. O trabalho era curioso: alguém cantava batendo numa caixa de fósforo, e ele passava a melodia para o papel.  
+**9.** O primeiro sucesso veio em 1954: "Tereza da Praia", parceria com Billy Blanco.  
+
+## 02. Como nasceu a bossa nova?
+
+**11.** Em 1956, num bar em frente à Academia Brasileira de Letras, um amigo apresentou Tom ao poeta Vinicius de Moraes. Vinicius procurava alguém para musicar uma peça de teatro, "Orfeu da Conceição". Tom aceitou. Em setembro daquele ano, a peça estreava no Teatro Municipal do Rio.  
+**12.** Dois anos depois, uma música dos dois abriu um caminho novo: "Chega de Saudade". Quem cantava era Elizeth Cardoso. No violão estava um baiano que gravava pela primeira vez: João Gilberto. Aquela batida de violão ia virar a marca da bossa nova.  
+**13.** O New York Times chamou a bossa nova de revolução quieta: o samba da multidão, cantado quase num sussurro.  
+
+## 03. Quem era a garota de Ipanema?
+
+**15.** Tom e Vinicius eram clientes do bar Veloso, em Ipanema. Dali viam passar Heloísa Pinheiro, uma moradora do bairro. Ela inspirou a música mais famosa dos dois.  
+**16.** Só que ela não se chamava "Garota de Ipanema". O primeiro título era "Menina que Passa". O público ouviu pela primeira vez em agosto de 1962, num restaurante de Copacabana, o Au Bon Gourmet. No palco estavam Tom, Vinicius, João Gilberto e o grupo Os Cariocas.  
+**17.** Em 2023, o Ecad, que cuida dos direitos autorais, contava 442 gravações. É a música brasileira mais gravada de todos os tempos.  
+
+## 04. Quem ganhou com a Garota de Ipanema?
+
+**19.** Em novembro de 1962, Tom Jobim fez a primeira viagem aos Estados Unidos, para tocar numa noite de bossa nova no Carnegie Hall. No ano seguinte, em Nova York, ele tocou piano num disco do saxofonista Stan Getz com João Gilberto.  
+**20.** Durante o ensaio veio um pedido inesperado: que Astrud, a mulher de João, cantasse em inglês "Garota de Ipanema". Segundo Astrud, Getz avisou: esta canção vai te deixar famosa.  
+**21.** Ele acertou. O disco vendeu milhões de cópias. Mas, segundo o escritor Ruy Castro, Astrud recebeu só 120 dólares, o que se pagava a um músico por uma noite de trabalho. E o nome dela nem apareceu nos créditos da primeira versão do disco.  
+**22.** Em 1965, a gravação de Astrud ganhou o Grammy de Gravação do Ano, e o disco foi o Álbum do Ano. Tom, o autor da música, concorreu a Artista Revelação. Perdeu para um grupo inglês chamado The Beatles.  
+
+## 05. Por que Sinatra ligou para um bar?
+
+**24.** A história é contada como lenda, e pode ter sido enfeitada com os anos. Tom Jobim estava no bar Veloso quando o telefone tocou. Era uma ligação internacional. Do outro lado da linha, Frank Sinatra queria fazer um disco de bossa nova com ele.  
+**25.** Tom aceitou na hora, mas com um incômodo: ele era pianista, e Sinatra queria que tocasse violão. O pessoal da bossa nova tinha outro medo. Sinatra cantava com orquestras grandes e barulhentas. Podia estragar tudo.  
+**26.** Aconteceu o contrário. O disco foi gravado em três dias, no começo de 1967, e Sinatra cantou quase sussurrando. Na primeira noite, ele brincou: não canto tão baixinho desde que tive laringite. O disco ficou 28 semanas na parada americana.  
+
+## 06. Por que Tom Jobim foi vaiado?
+
+**28.** Em setembro de 1968, Tom Jobim foi à final do Festival Internacional da Canção com "Sabiá", letra de Chico Buarque. Ele tinha tanta certeza da derrota que fez uma aposta com Vinicius: se ganhasse, pagava uma caixa de uísque.  
+**29.** O público queria Geraldo Vandré, com "Pra não dizer que não falei de flores", uma música que incomodava os generais da ditadura. O júri deu a vitória a "Sabiá" por três pontos. E o Maracanãzinho veio abaixo em vaias.  
+**30.** Vandré pegou o microfone e pediu respeito a Tom e a Chico. Disse que a vida não se resume a festivais. Não adiantou. Tom foi embora sozinho, no seu fusca. Dentro do túnel Rebouças, chorou.  
+**31.** Faltava a fase internacional, uma semana depois. Com medo de outra vaia, ele mandou um telegrama a Chico, que estava na Itália. Venha urgente, presença imprescindível. Chico pegou o primeiro avião para dividir as vaias. Dessa vez, só houve aplausos, e "Sabiá" ganhou de novo.  
+
+## 07. Como nasceu Águas de Março?
+
+**33.** No verão de 1972, Tom Jobim estava num sítio no interior do Rio, num barraco provisório, enquanto a casa dele era construída no alto do morro. No fim de um dia de trabalho, uma ideia veio pronta, com melodia e palavras. Ele escreveu os versos em papel de embrulhar pão. Era "Águas de Março".  
+**34.** A primeira gravação saiu num lugar curioso: encartada no jornal O Pasquim. Chico Buarque chegou a dizer que é o samba mais bonito do mundo.  
+**35.** A versão que ficou na memória é de 1974, em dueto com Elis Regina. E quase não aconteceu. Em Los Angeles, Tom implicou com o piano elétrico e com a guitarra. Também fez pouco do arranjador, César Camargo Mariano, marido de Elis. Elis pensou em fazer as malas e voltar para o Brasil. Os dois se entenderam no estúdio. No fim da gravação, dá para ouvir a risada dela.  
+
+## 08. O que Tom Jobim deixou?
+
+**37.** Em 1992, Tom foi homenageado pela Mangueira no carnaval do Rio. Dois anos depois, em 8 de dezembro de 1994, Tom Jobim morreu em Nova York, aos 67 anos. Estava internado para tratar as artérias, e o coração parou.  
+**38.** Em 1999, uma lei deu o nome dele ao aeroporto internacional do Rio. Quem chega à cidade pelo Galeão chega pelo aeroporto Tom Jobim.  
+**39.** E a obra ainda não acabou. Nos papéis guardados pelo Instituto Antonio Carlos Jobim, o pesquisador Gabriel Gonzaga achou 12 músicas inéditas. Estima-se que sejam dos anos 50, de antes da bossa nova. Ele comparou cada uma com os discos e com as partituras já publicadas. Nenhuma aparecia. O livro com as 12 está previsto para janeiro de 2027, o mês do centenário.  
+**40.** Numa entrevista de 1991, Tom disse que foi um menino de praia, e que acreditava ter aprendido suas canções com os pássaros da floresta brasileira.  
+**41.** Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.  
+**42.** Se esta história te fez pensar, inscreva-se no canal. Toda semana, um novo dossiê.  
+
+# Shorts
+
+Abertura nova de cada um; o resto usa a voz do vídeo longo.
+
+- **vaia**: Ganhou o primeiro lugar e saiu de lá chorando.
+- **sinatra**: Um telefone tocou num bar do Rio. Era Frank Sinatra.
+- **astrud**: Ela cantou o maior sucesso do Brasil no mundo e recebeu 120 dólares.
+- **garota**: Garota de Ipanema tinha outro nome.
+- **aguas**: Um clássico do Brasil foi escrito em papel de pão.
+- **elis**: No meio do disco com Tom Jobim, Elis Regina quis largar tudo.
+- **ineditas**: Existem 12 músicas de Tom Jobim que o público nunca ouviu.

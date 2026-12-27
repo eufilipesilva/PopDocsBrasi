@@ -1,0 +1,357 @@
+[
+ {
+  "t": "photo",
+  "bg": "jobim_chico_fic",
+  "cap": "Tom Jobim e Chico Buarque no Festival Internacional da Canção",
+  "date": "1968",
+  "n": "Ele ganhou o festival e levou uma vaia do ginásio lotado. Depois, sozinho no carro, chorou."
+ },
+ {
+  "t": "photo",
+  "bg": "jobim_1967",
+  "cap": "Tom Jobim",
+  "date": "1967",
+  "n": "Um ano antes, esse mesmo homem tinha gravado um disco inteiro com Frank Sinatra. E, mais de trinta anos depois da morte dele, ainda havia música sua que o público nunca tinha ouvido."
+ },
+ {
+  "t": "name",
+  "name": "TOM JOBIM",
+  "role": "Compositor, pianista e arranjador · 1927-1994",
+  "src": "Dicionário Cravo Albin",
+  "bg": "jobim_1965",
+  "n": "Este é o dossiê de Tom Jobim, que faria cem anos em 25 de janeiro de 2027."
+ },
+ {
+  "t": "title",
+  "dur": 6,
+  "bg": "ipanema_antiga",
+  "n": ""
+ },
+ {
+  "t": "chapter",
+  "num": "01",
+  "name": "Quem foi Tom Jobim?",
+  "bg": "ipanema_antiga",
+  "n": "Quem foi Tom Jobim?"
+ },
+ {
+  "t": "photo",
+  "bg": "tijuca_antiga",
+  "cap": "Rio de Janeiro",
+  "date": "",
+  "n": "Antonio Carlos Brasileiro de Almeida Jobim nasceu na Tijuca, no Rio, e foi morar em Ipanema ainda criança. O pai morreu cedo. O padrasto, Celso Frota Pessoa, incentivou o menino na música e lhe deu um piano."
+ },
+ {
+  "t": "photo",
+  "bg": "piano",
+  "cap": "",
+  "date": "",
+  "n": "Ele ainda tentou ser arquiteto. Mas largou a faculdade, casou aos 22 anos e foi tocar piano nos bares e boates do Rio para sustentar a casa."
+ },
+ {
+  "t": "quote",
+  "q": "Resolvi mudar de vida, de repente. Para ser bicho diurno, arranjei emprego.",
+  "who": "Tom Jobim, sobre 1952",
+  "src": "Helena Jobim, no Dicionário Cravo Albin",
+  "bg": "jobim_1965",
+  "n": "Em 1952, cansou da noite. Disse que queria virar bicho diurno e arrumou emprego numa gravadora. O trabalho era curioso: alguém cantava batendo numa caixa de fósforo, e ele passava a melodia para o papel."
+ },
+ {
+  "t": "fact",
+  "kicker": "O PRIMEIRO SUCESSO",
+  "big": "1954",
+  "sub": "\"Tereza da Praia\", com Billy Blanco",
+  "src": "Dicionário Cravo Albin",
+  "bg": "ipanema_antiga",
+  "n": "O primeiro sucesso veio em 1954: \"Tereza da Praia\", parceria com Billy Blanco."
+ },
+ {
+  "t": "chapter",
+  "num": "02",
+  "name": "Como nasceu a bossa nova?",
+  "bg": "vinicius",
+  "n": "Como nasceu a bossa nova?"
+ },
+ {
+  "t": "photo",
+  "bg": "vinicius",
+  "cap": "Vinicius de Moraes",
+  "date": "",
+  "n": "Em 1956, num bar em frente à Academia Brasileira de Letras, um amigo apresentou Tom ao poeta Vinicius de Moraes. Vinicius procurava alguém para musicar uma peça de teatro, \"Orfeu da Conceição\". Tom aceitou. Em setembro daquele ano, a peça estreava no Teatro Municipal do Rio."
+ },
+ {
+  "t": "timeline",
+  "kicker": "DO BAR AO DISCO",
+  "ev": [
+   [
+    "1956",
+    "Conhece Vinicius"
+   ],
+   [
+    "1956",
+    "Orfeu da Conceição"
+   ],
+   [
+    "1958",
+    "Chega de Saudade"
+   ]
+  ],
+  "cur": 2,
+  "bg": "vinicius",
+  "n": "Dois anos depois, uma música dos dois abriu um caminho novo: \"Chega de Saudade\". Quem cantava era Elizeth Cardoso. No violão estava um baiano que gravava pela primeira vez: João Gilberto. Aquela batida de violão ia virar a marca da bossa nova."
+ },
+ {
+  "t": "fact",
+  "kicker": "A BOSSA NOVA",
+  "big": "UMA REVOLUÇÃO QUIETA",
+  "sub": "samba em escala íntima",
+  "src": "The New York Times, 1994",
+  "bg": "rio_1960",
+  "n": "O New York Times chamou a bossa nova de revolução quieta: o samba da multidão, cantado quase num sussurro."
+ },
+ {
+  "t": "chapter",
+  "num": "03",
+  "name": "Quem era a garota de Ipanema?",
+  "bg": "ipanema_antiga",
+  "n": "Quem era a garota de Ipanema?"
+ },
+ {
+  "t": "photo",
+  "bg": "bar_veloso",
+  "cap": "O antigo bar Veloso, em Ipanema",
+  "date": "",
+  "n": "Tom e Vinicius eram clientes do bar Veloso, em Ipanema. Dali viam passar Heloísa Pinheiro, uma moradora do bairro. Ela inspirou a música mais famosa dos dois."
+ },
+ {
+  "t": "cols",
+  "kicker": "O NOME DA MÚSICA",
+  "cols": [
+   [
+    "Primeiro",
+    "Menina que Passa"
+   ],
+   [
+    "Depois",
+    "Garota de Ipanema"
+   ]
+  ],
+  "src": "O Povo, 2023",
+  "bg": "ipanema_antiga",
+  "n": "Só que ela não se chamava \"Garota de Ipanema\". O primeiro título era \"Menina que Passa\". O público ouviu pela primeira vez em agosto de 1962, num restaurante de Copacabana, o Au Bon Gourmet. No palco estavam Tom, Vinicius, João Gilberto e o grupo Os Cariocas."
+ },
+ {
+  "t": "fact",
+  "kicker": "A BRASILEIRA MAIS GRAVADA",
+  "big": "442 GRAVAÇÕES",
+  "sub": "segundo o Ecad",
+  "src": "O Povo, 2023",
+  "bg": "rio_1960",
+  "n": "Em 2023, o Ecad, que cuida dos direitos autorais, contava 442 gravações. É a música brasileira mais gravada de todos os tempos."
+ },
+ {
+  "t": "chapter",
+  "num": "04",
+  "name": "Quem ganhou com a Garota de Ipanema?",
+  "bg": "carnegie_hall",
+  "n": "Quem ganhou com a Garota de Ipanema?"
+ },
+ {
+  "t": "photo",
+  "bg": "carnegie_hall",
+  "cap": "Carnegie Hall, em Nova York",
+  "date": "",
+  "n": "Em novembro de 1962, Tom Jobim fez a primeira viagem aos Estados Unidos, para tocar numa noite de bossa nova no Carnegie Hall. No ano seguinte, em Nova York, ele tocou piano num disco do saxofonista Stan Getz com João Gilberto."
+ },
+ {
+  "t": "photo",
+  "bg": "estudio",
+  "cap": "",
+  "date": "",
+  "n": "Durante o ensaio veio um pedido inesperado: que Astrud, a mulher de João, cantasse em inglês \"Garota de Ipanema\". Segundo Astrud, Getz avisou: esta canção vai te deixar famosa."
+ },
+ {
+  "t": "fact",
+  "kicker": "A PARTE DE ASTRUD",
+  "big": "120 DÓLARES",
+  "sub": "o preço de uma noite de trabalho",
+  "src": "Ruy Castro, citado por O Povo",
+  "bg": "estudio",
+  "n": "Ele acertou. O disco vendeu milhões de cópias. Mas, segundo o escritor Ruy Castro, Astrud recebeu só 120 dólares, o que se pagava a um músico por uma noite de trabalho. E o nome dela nem apareceu nos créditos da primeira versão do disco."
+ },
+ {
+  "t": "status",
+  "kicker": "GRAMMY DE 1965",
+  "rows": [
+   [
+    "Gravação do Ano",
+    "Stan Getz e Astrud Gilberto"
+   ],
+   [
+    "Álbum do Ano",
+    "Stan Getz e João Gilberto"
+   ],
+   [
+    "Artista Revelação",
+    "The Beatles"
+   ]
+  ],
+  "src": "Recording Academy",
+  "bg": "carnegie_hall",
+  "n": "Em 1965, a gravação de Astrud ganhou o Grammy de Gravação do Ano, e o disco foi o Álbum do Ano. Tom, o autor da música, concorreu a Artista Revelação. Perdeu para um grupo inglês chamado The Beatles."
+ },
+ {
+  "t": "chapter",
+  "num": "05",
+  "name": "Por que Sinatra ligou para um bar?",
+  "bg": "bar_veloso",
+  "n": "Por que Sinatra ligou para um bar?"
+ },
+ {
+  "t": "photo",
+  "bg": "bar_veloso",
+  "cap": "O antigo bar Veloso, em Ipanema",
+  "date": "",
+  "n": "A história é contada como lenda, e pode ter sido enfeitada com os anos. Tom Jobim estava no bar Veloso quando o telefone tocou. Era uma ligação internacional. Do outro lado da linha, Frank Sinatra queria fazer um disco de bossa nova com ele."
+ },
+ {
+  "t": "photo",
+  "bg": "sinatra",
+  "cap": "Frank Sinatra",
+  "date": "",
+  "n": "Tom aceitou na hora, mas com um incômodo: ele era pianista, e Sinatra queria que tocasse violão. O pessoal da bossa nova tinha outro medo. Sinatra cantava com orquestras grandes e barulhentas. Podia estragar tudo."
+ },
+ {
+  "t": "quote",
+  "q": "Não canto tão baixinho desde que tive laringite.",
+  "who": "Frank Sinatra, na gravação",
+  "src": "uDiscover Music, 2017",
+  "bg": "sinatra",
+  "n": "Aconteceu o contrário. O disco foi gravado em três dias, no começo de 1967, e Sinatra cantou quase sussurrando. Na primeira noite, ele brincou: não canto tão baixinho desde que tive laringite. O disco ficou 28 semanas na parada americana."
+ },
+ {
+  "t": "chapter",
+  "num": "06",
+  "name": "Por que Tom Jobim foi vaiado?",
+  "bg": "jobim_chico_fic",
+  "n": "Por que Tom Jobim foi vaiado?"
+ },
+ {
+  "t": "photo",
+  "bg": "maracanazinho",
+  "cap": "Maracanãzinho, no Rio de Janeiro",
+  "date": "",
+  "n": "Em setembro de 1968, Tom Jobim foi à final do Festival Internacional da Canção com \"Sabiá\", letra de Chico Buarque. Ele tinha tanta certeza da derrota que fez uma aposta com Vinicius: se ganhasse, pagava uma caixa de uísque."
+ },
+ {
+  "t": "cols",
+  "kicker": "O PLACAR DO JÚRI",
+  "cols": [
+   [
+    "Sabiá",
+    "109 pontos"
+   ],
+   [
+    "Pra não dizer que não falei de flores",
+    "106 pontos"
+   ]
+  ],
+  "src": "Zuza Homem de Mello, no Correio Braziliense",
+  "bg": "jobim_chico_fic",
+  "n": "O público queria Geraldo Vandré, com \"Pra não dizer que não falei de flores\", uma música que incomodava os generais da ditadura. O júri deu a vitória a \"Sabiá\" por três pontos. E o Maracanãzinho veio abaixo em vaias."
+ },
+ {
+  "t": "quote",
+  "q": "A vida não se resume a festivais.",
+  "who": "Geraldo Vandré, ao público",
+  "src": "Correio Braziliense, 2024",
+  "bg": "maracanazinho",
+  "n": "Vandré pegou o microfone e pediu respeito a Tom e a Chico. Disse que a vida não se resume a festivais. Não adiantou. Tom foi embora sozinho, no seu fusca. Dentro do túnel Rebouças, chorou."
+ },
+ {
+  "t": "quote",
+  "q": "Venha urgente. Presença imprescindível. Temos que estar juntos.",
+  "who": "Telegrama de Tom a Chico Buarque",
+  "src": "Correio Braziliense, 2024",
+  "bg": "jobim_chico_fic",
+  "n": "Faltava a fase internacional, uma semana depois. Com medo de outra vaia, ele mandou um telegrama a Chico, que estava na Itália. Venha urgente, presença imprescindível. Chico pegou o primeiro avião para dividir as vaias. Dessa vez, só houve aplausos, e \"Sabiá\" ganhou de novo."
+ },
+ {
+  "t": "chapter",
+  "num": "07",
+  "name": "Como nasceu Águas de Março?",
+  "bg": "jobim_1972",
+  "n": "Como nasceu Águas de Março?"
+ },
+ {
+  "t": "photo",
+  "bg": "mata_serra",
+  "cap": "Região serrana do Rio de Janeiro",
+  "date": "",
+  "n": "No verão de 1972, Tom Jobim estava num sítio no interior do Rio, num barraco provisório, enquanto a casa dele era construída no alto do morro. No fim de um dia de trabalho, uma ideia veio pronta, com melodia e palavras. Ele escreveu os versos em papel de embrulhar pão. Era \"Águas de Março\"."
+ },
+ {
+  "t": "fact",
+  "kicker": "A PRIMEIRA GRAVAÇÃO",
+  "big": "ENCARTADA NUM JORNAL",
+  "sub": "compacto do Pasquim, 1972",
+  "src": "Dicionário Cravo Albin",
+  "bg": "jobim_1972",
+  "n": "A primeira gravação saiu num lugar curioso: encartada no jornal O Pasquim. Chico Buarque chegou a dizer que é o samba mais bonito do mundo."
+ },
+ {
+  "t": "photo",
+  "bg": "elis_1972",
+  "cap": "Elis Regina",
+  "date": "1972",
+  "n": "A versão que ficou na memória é de 1974, em dueto com Elis Regina. E quase não aconteceu. Em Los Angeles, Tom implicou com o piano elétrico e com a guitarra. Também fez pouco do arranjador, César Camargo Mariano, marido de Elis. Elis pensou em fazer as malas e voltar para o Brasil. Os dois se entenderam no estúdio. No fim da gravação, dá para ouvir a risada dela."
+ },
+ {
+  "t": "chapter",
+  "num": "08",
+  "name": "O que Tom Jobim deixou?",
+  "bg": "galeao",
+  "n": "O que Tom Jobim deixou?"
+ },
+ {
+  "t": "photo",
+  "bg": "mangueira_1992",
+  "cap": "Desfile da Mangueira em homenagem a Tom Jobim",
+  "date": "1992",
+  "n": "Em 1992, Tom foi homenageado pela Mangueira no carnaval do Rio. Dois anos depois, em 8 de dezembro de 1994, Tom Jobim morreu em Nova York, aos 67 anos. Estava internado para tratar as artérias, e o coração parou."
+ },
+ {
+  "t": "photo",
+  "bg": "galeao",
+  "cap": "Homenagem a Tom Jobim no aeroporto do Galeão",
+  "date": "2012",
+  "n": "Em 1999, uma lei deu o nome dele ao aeroporto internacional do Rio. Quem chega à cidade pelo Galeão chega pelo aeroporto Tom Jobim."
+ },
+ {
+  "t": "fact",
+  "kicker": "NO ACERVO",
+  "big": "12 MÚSICAS INÉDITAS",
+  "sub": "estimadas entre 1952 e 1959",
+  "src": "Diário do Rio, 20/11/2026",
+  "bg": "partitura",
+  "n": "E a obra ainda não acabou. Nos papéis guardados pelo Instituto Antonio Carlos Jobim, o pesquisador Gabriel Gonzaga achou 12 músicas inéditas. Estima-se que sejam dos anos 50, de antes da bossa nova. Ele comparou cada uma com os discos e com as partituras já publicadas. Nenhuma aparecia. O livro com as 12 está previsto para janeiro de 2027, o mês do centenário."
+ },
+ {
+  "t": "quote",
+  "q": "Acredito que aprendi minhas canções com os pássaros da floresta brasileira.",
+  "who": "Tom Jobim, 1991",
+  "src": "Associated Press, no New York Times",
+  "bg": "jobim_1972",
+  "n": "Numa entrevista de 1991, Tom disse que foi um menino de praia, e que acreditava ter aprendido suas canções com os pássaros da floresta brasileira."
+ },
+ {
+  "t": "end",
+  "n": "Este dossiê foi feito só com fontes públicas, listadas no comentário fixado."
+ },
+ {
+  "t": "end",
+  "credits": true,
+  "bg": "ipanema_antiga",
+  "n": "Se esta história te fez pensar, inscreva-se no canal. Toda semana, um novo dossiê."
+ }
+]

@@ -1,0 +1,886 @@
+[
+ {
+  "frase": "Há cinquenta anos, a Justiça americana trancou os registros que o FBI fez espionando este homem.",
+  "situacao": "Confirmado",
+  "fonte": "Yahoo News, juiz avalia pedido para abrir os registros do FBI (2025); The Washington Post, 1/2/1977",
+  "links": [
+   "https://www.yahoo.com/news/judge-weighs-government-request-unseal-003338566.html#:~:text=remain%20under%20seal%20for%2050%20years",
+   "https://www.washingtonpost.com/archive/politics/1977/02/01/fbi-tap-data-on-king-to-go-to-archives/c9b33a16-3730-40f1-9585-f7b05a56aefa/"
+  ],
+  "trecho": "YAHOO: \"The order required the records to remain under seal for 50 years — until Jan. 31, 2027\". WAPO: \"The materials cannot be made public for at least 50 years, except by court order\".",
+  "obs": "A ordem é de 31 de janeiro de 1977. (cena 1)",
+  "conferido": false
+ },
+ {
+  "frase": "O prazo termina em 31 de janeiro de 2027.",
+  "situacao": "Confirmado",
+  "fonte": "Yahoo News, juiz avalia pedido para abrir os registros do FBI (2025)",
+  "links": [
+   "https://www.yahoo.com/news/judge-weighs-government-request-unseal-003338566.html#:~:text=until%20Jan.%2031%2C%202027"
+  ],
+  "trecho": "YAHOO: \"until Jan. 31, 2027\".",
+  "obs": "O prazo termina. Nenhuma fonte garante que o material será publicado nesse dia. (cena 1)",
+  "conferido": false
+ },
+ {
+  "frase": "O mundo o conhece por um discurso. Só que a frase mais famosa não estava no papel.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: o discurso do sonho",
+  "links": [
+   "https://kinginstitute.stanford.edu/i-have-dream#:~:text=turned%20aside%20from%20the%20manuscript"
+  ],
+  "trecho": "SON: \"I just turned aside from the manuscript altogether. I didn’t come back to it\".",
+  "obs": "(cena 2)",
+  "conferido": false
+ },
+ {
+  "frase": "E ele quase não chegou vivo até lá: cinco anos antes, um espirro teria bastado para matá-lo.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: Izola Curry",
+  "links": [
+   "https://kinginstitute.stanford.edu/curry-izola-ware#:~:text=just%20a%20sneeze%20away%20from%20death"
+  ],
+  "trecho": "IZO: \"Had Dr. King sneezed or coughed, the weapon would have penetrated the aorta\"; \"He was just a sneeze away from death\".",
+  "obs": "O atentado foi em setembro de 1958; o discurso, em agosto de 1963. (cena 2)",
+  "conferido": false
+ },
+ {
+  "frase": "Este é o dossiê de Martin Luther King: o sonho que todo mundo ouviu e o segredo que ficou trancado.",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 3)",
+  "conferido": false
+ },
+ {
+  "frase": "Quem foi Martin Luther King?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 5)",
+  "conferido": false
+ },
+ {
+  "frase": "Ele nasceu em Atlanta, no sul dos Estados Unidos, em 15 de janeiro de 1929. E não se chamava Martin.",
+  "situacao": "Confirmado",
+  "fonte": "New Georgia Encyclopedia, Martin Luther King Jr.",
+  "links": [
+   "https://www.georgiaencyclopedia.org/articles/history-archaeology/martin-luther-king-jr-1929-1968/#:~:text=born%20Michael%20Luther%20King%20Jr.%20in%20Atlanta"
+  ],
+  "trecho": "GEO: \"He was born Michael Luther King Jr. in Atlanta on January 15, 1929\".",
+  "obs": "(cena 6)",
+  "conferido": false
+ },
+ {
+  "frase": "O nome era Michael, igual ao do pai.",
+  "situacao": "Confirmado",
+  "fonte": "New Georgia Encyclopedia, Martin Luther King Jr.",
+  "links": [
+   "https://www.georgiaencyclopedia.org/articles/history-archaeology/martin-luther-king-jr-1929-1968/#:~:text=Michael%20Luther%20King%20Sr"
+  ],
+  "trecho": "GEO: \"to Alberta Williams and Michael Luther King Sr\".",
+  "obs": "(cena 6)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 1934, depois de uma viagem à Europa, o pai trocou o nome dos dois, em homenagem ao reformador alemão Martinho Lutero.",
+  "situacao": "Confirmado",
+  "fonte": "New Georgia Encyclopedia, Martin Luther King Jr.",
+  "links": [
+   "https://www.georgiaencyclopedia.org/articles/history-archaeology/martin-luther-king-jr-1929-1968/#:~:text=In%201934%2C%20after%20visiting%20Europe"
+  ],
+  "trecho": "GEO: \"In 1934, after visiting Europe, Michael King Sr. changed his and his son’s name in honor of the sixteenth-century German church reformer Martin Luther\".",
+  "obs": "(cena 6)",
+  "conferido": false
+ },
+ {
+  "frase": "Estudou em escolas só para negros, porque a lei separava as pessoas pela cor.",
+  "situacao": "Confirmado",
+  "fonte": "Prêmio Nobel, biografia oficial",
+  "links": [
+   "https://www.nobelprize.org/prizes/peace/1964/king/biographical/#:~:text=attended%20segregated%20public%20schools"
+  ],
+  "trecho": "NOBEL: \"Martin Luther attended segregated public schools in Georgia\".",
+  "obs": "(cena 7)",
+  "conferido": false
+ },
+ {
+  "frase": "Terminou o colégio aos quinze anos e virou pastor, como o pai e o avô materno.",
+  "situacao": "Confirmado",
+  "fonte": "Prêmio Nobel, biografia oficial; New Georgia Encyclopedia, Martin Luther King Jr.",
+  "links": [
+   "https://www.nobelprize.org/prizes/peace/1964/king/biographical/#:~:text=graduating%20from%20high%20school%20at%20the%20age%20of%20fifteen",
+   "https://www.georgiaencyclopedia.org/articles/history-archaeology/martin-luther-king-jr-1929-1968/"
+  ],
+  "trecho": "NOBEL: \"graduating from high school at the age of fifteen\"; \"His grandfather began the family’s long tenure as pastors of the Ebenezer Baptist Church in Atlanta\". GEO: \"the elder King succeeded his father-in-law at the pulpit\".",
+  "obs": "(cena 7)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 1954, assumiu uma igreja em Montgomery, no Alabama. No ano seguinte, a cidade mudaria a vida dele.",
+  "situacao": "Confirmado",
+  "fonte": "Prêmio Nobel, biografia oficial",
+  "links": [
+   "https://www.nobelprize.org/prizes/peace/1964/king/biographical/#:~:text=became%20pastor%20of%20the%20Dexter%20Avenue%20Baptist%20Church"
+  ],
+  "trecho": "NOBEL: \"In 1954, Martin Luther King became pastor of the Dexter Avenue Baptist Church in Montgomery, Alabama\".",
+  "obs": "(cena 7)",
+  "conferido": false
+ },
+ {
+  "frase": "Como um ônibus mudou a história?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 8)",
+  "conferido": false
+ },
+ {
+  "frase": "Em primeiro de dezembro de 1955, Rosa Parks foi presa em Montgomery por não ceder o lugar no ônibus a um passageiro branco.",
+  "situacao": "Confirmado",
+  "fonte": "New Georgia Encyclopedia, Martin Luther King Jr.; Instituto King, Universidade Stanford: boicote aos ônibus",
+  "links": [
+   "https://www.georgiaencyclopedia.org/articles/history-archaeology/martin-luther-king-jr-1929-1968/#:~:text=refused%20to%20surrender%20her%20bus%20seat",
+   "https://kinginstitute.stanford.edu/montgomery-bus-boycott"
+  ],
+  "trecho": "GEO: \"On December 1, 1955, Rosa Parks\"; \"refused to surrender her bus seat to a white passenger\". BOI: \"the arrest of Rosa Parks on 1 December 1955\".",
+  "obs": "(cena 9)",
+  "conferido": false
+ },
+ {
+  "frase": "Outras duas passageiras já tinham sido presas naquele ano pelo mesmo motivo. Desta vez, a cidade reagiu.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: boicote aos ônibus",
+  "links": [
+   "https://kinginstitute.stanford.edu/montgomery-bus-boycott#:~:text=Neither%20arrest%2C%20however%2C%20mobilized"
+  ],
+  "trecho": "BOI: \"Seven months later, 18-year-old Mary Louise Smith was arrested for refusing to yield her seat to a white passenger. Neither arrest, however, mobilized Montgomery’s black community like that of Rosa Parks later that year\".",
+  "obs": "(cena 9)",
+  "conferido": false
+ },
+ {
+  "frase": "Quatro dias depois, nove em cada dez moradores negros da cidade não pegaram ônibus.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: boicote aos ônibus",
+  "links": [
+   "https://kinginstitute.stanford.edu/montgomery-bus-boycott#:~:text=90%20percent%20of%20Montgomery%E2%80%99s%20black%20citizens"
+  ],
+  "trecho": "BOI: \"On 5 December, 90 percent of Montgomery’s black citizens stayed off the buses\".",
+  "obs": "(cena 9)",
+  "conferido": false
+ },
+ {
+  "frase": "Para liderar o protesto, escolheram um pastor recém-chegado, de 26 anos: Martin Luther King.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: boicote aos ônibus; New Georgia Encyclopedia, Martin Luther King Jr.",
+  "links": [
+   "https://kinginstitute.stanford.edu/montgomery-bus-boycott#:~:text=King%20was%20elected%20president",
+   "https://www.georgiaencyclopedia.org/articles/history-archaeology/martin-luther-king-jr-1929-1968/"
+  ],
+  "trecho": "BOI: \"King was elected president\"; \"he was so new to Montgomery\". GEO: \"January 15, 1929\".",
+  "obs": "Idade calculada: nascido em janeiro de 1929, eleito em dezembro de 1955. (cena 9)",
+  "conferido": false
+ },
+ {
+  "frase": "A casa dele foi atacada com uma bomba. Ele foi preso e condenado.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: boicote aos ônibus",
+  "links": [
+   "https://kinginstitute.stanford.edu/montgomery-bus-boycott#:~:text=the%20homes%20of%20King%20and%20E.%20D.%20Nixon%20were%20bombed"
+  ],
+  "trecho": "BOI: \"In early 1956, the homes of King and E. D. Nixon were bombed\"; \"King was tried and convicted\".",
+  "obs": "(cena 10)",
+  "conferido": false
+ },
+ {
+  "frase": "E o povo continuou andando a pé por mais de um ano.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: boicote aos ônibus",
+  "links": [
+   "https://kinginstitute.stanford.edu/montgomery-bus-boycott#:~:text=a%2013-month%20mass%20protest"
+  ],
+  "trecho": "BOI: \"a 13-month mass protest\"; \"walked endless miles for a year\".",
+  "obs": "Havia também um sistema de caronas com cerca de 300 carros. (cena 10)",
+  "conferido": false
+ },
+ {
+  "frase": "Em dezembro de 1956, a separação nos ônibus caiu por ordem da Suprema Corte, e ele embarcou num ônibus para todos.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: boicote aos ônibus",
+  "links": [
+   "https://kinginstitute.stanford.edu/montgomery-bus-boycott#:~:text=he%20boarded%20an%20integrated%20bus"
+  ],
+  "trecho": "BOI: \"The Supreme Court upheld the lower court’s ruling, and on 20 December 1956 King called for the end of the boycott\"; \"he boarded an integrated bus\".",
+  "obs": "(cena 10)",
+  "conferido": false
+ },
+ {
+  "frase": "O que um espirro teria mudado?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 11)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 20 de setembro de 1958, Martin Luther King dava autógrafos numa loja em Nova York.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: Izola Curry",
+  "links": [
+   "https://kinginstitute.stanford.edu/curry-izola-ware#:~:text=while%20he%20signed%20copies%20of%20his%20book"
+  ],
+  "trecho": "IZO: \"while he signed copies of his book, Stride Toward Freedom , at Blumstein’s Department Store in Harlem, New York\".",
+  "obs": "(cena 12)",
+  "conferido": false
+ },
+ {
+  "frase": "Uma mulher com transtornos mentais se aproximou e cravou no peito dele um abridor de cartas de aço.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: Izola Curry",
+  "links": [
+   "https://kinginstitute.stanford.edu/curry-izola-ware#:~:text=seven-inch%20steel%20letter%20opener"
+  ],
+  "trecho": "IZO: \"a 42-year-old mentally disturbed woman\"; \"approached King with a seven-inch steel letter opener and drove the blade into the upper left side of his chest\".",
+  "obs": "Izola Curry foi diagnosticada e internada; o nome dela fica fora da narração. (cena 12)",
+  "conferido": false
+ },
+ {
+  "frase": "A cirurgia levou mais de duas horas. A lâmina tinha parado junto da aorta, a maior artéria do corpo.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: Izola Curry",
+  "links": [
+   "https://kinginstitute.stanford.edu/curry-izola-ware#:~:text=more%20than%20two%20hours%20of%20surgery"
+  ],
+  "trecho": "IZO: \"he underwent more than two hours of surgery to repair the wound\"; \"the weapon would have penetrated the aorta\".",
+  "obs": "\"Junto da aorta\" é o sentido da fala dos médicos. (cena 13)",
+  "conferido": false
+ },
+ {
+  "frase": "Os médicos disseram: se ele tivesse espirrado ou tossido, a lâmina teria furado a artéria.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: Izola Curry",
+  "links": [
+   "https://kinginstitute.stanford.edu/curry-izola-ware#:~:text=Had%20Dr.%20King%20sneezed%20or%20coughed"
+  ],
+  "trecho": "IZO: \"Had Dr. King sneezed or coughed, the weapon would have penetrated the aorta\".",
+  "obs": "(cena 13)",
+  "conferido": false
+ },
+ {
+  "frase": "Ele tinha 29 anos. E, quando saiu do hospital, disse que não guardava mágoa dela.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: Izola Curry",
+  "links": [
+   "https://kinginstitute.stanford.edu/curry-izola-ware#:~:text=I%20bear%20no%20bitterness%20toward%20her"
+  ],
+  "trecho": "IZO: \"the 29-year-old civil rights leader\"; \"I bear no bitterness toward her\".",
+  "obs": "A declaração é de quando ele voltou para casa, em Montgomery. (cena 13)",
+  "conferido": false
+ },
+ {
+  "frase": "A frase do sonho estava no papel?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 14)",
+  "conferido": false
+ },
+ {
+  "frase": "Em abril de 1963, King foi preso em Birmingham, uma cidade que resistia ao fim da segregação.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: campanha de Birmingham",
+  "links": [
+   "https://kinginstitute.stanford.edu/birmingham-campaign#:~:text=King%20was%20arrested%20in%20Birmingham"
+  ],
+  "trecho": "BIR: \"On Good Friday, 12 April, King was arrested in Birmingham after violating the anti-protest injunction and was kept in solitary confinement\".",
+  "obs": "(cena 15)",
+  "conferido": false
+ },
+ {
+  "frase": "Sozinho na cela, ele começou a escrever uma carta nas margens de um jornal.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: campanha de Birmingham",
+  "links": [
+   "https://kinginstitute.stanford.edu/birmingham-campaign#:~:text=on%20the%20margins%20of%20the%20Birmingham%20News"
+  ],
+  "trecho": "BIR: \"King penned the “ Letter from Birmingham Jail ” on the margins of the Birmingham News\".",
+  "obs": "(cena 15)",
+  "conferido": false
+ },
+ {
+  "frase": "Semanas depois, a televisão mostrou a polícia atacando jovens manifestantes com cães e jatos de água. O mundo se revoltou.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: campanha de Birmingham",
+  "links": [
+   "https://kinginstitute.stanford.edu/birmingham-campaign#:~:text=triggering%20international%20outrage"
+  ],
+  "trecho": "BIR: \"blasted by high-pressure fire hoses, clubbed by police officers, and attacked by police dogs appeared on television and in newspapers, triggering international outrage\".",
+  "obs": "(cena 15)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 28 de agosto daquele ano, cerca de 250 mil pessoas foram a Washington.",
+  "situacao": "Confirmado",
+  "fonte": "Prêmio Nobel, biografia oficial",
+  "links": [
+   "https://www.nobelprize.org/prizes/peace/1964/king/biographical/#:~:text=250%2C000%20people"
+  ],
+  "trecho": "NOBEL: \"he directed the peaceful march on Washington, D.C., of 250,000 people to whom he delivered his address\".",
+  "obs": "(cena 16)",
+  "conferido": false
+ },
+ {
+  "frase": "Antes dele, cantou Mahalia Jackson, a rainha do gospel. King escreveu a ela que já subiu para falar feliz.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: Mahalia Jackson",
+  "links": [
+   "https://kinginstitute.stanford.edu/jackson-mahalia#:~:text=before%20King%20took%20the%20podium"
+  ],
+  "trecho": "MAH: \"before King took the podium at the 1963 March on Washington\"; \"When I got up to speak, I was already happy\".",
+  "obs": "(cena 16)",
+  "conferido": false
+ },
+ {
+  "frase": "Ele tinha terminado o texto do discurso às três e meia da madrugada.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: o discurso do sonho",
+  "links": [
+   "https://kinginstitute.stanford.edu/i-have-dream#:~:text=until%203%3A30%20A.M."
+  ],
+  "trecho": "SON: \"King recalled that he did not finish the complete text of the speech until 3:30 A.M. on the morning of 28 August\".",
+  "obs": "(cena 16)",
+  "conferido": false
+ },
+ {
+  "frase": "Ele começou lendo. A multidão respondia. E, de repente, veio uma ideia que já tinha usado em outros discursos.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: o discurso do sonho",
+  "links": [
+   "https://kinginstitute.stanford.edu/i-have-dream#:~:text=I%20started%20out%20reading%20the%20speech"
+  ],
+  "trecho": "SON: \"I started out reading the speech, and I read it down to a point\"; \"the audience response was wonderful that day\"; \"all of a sudden this thing came to me that\"; \"used many times before\".",
+  "obs": "(cena 17)",
+  "conferido": false
+ },
+ {
+  "frase": "Eu tenho um sonho.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: o discurso do sonho",
+  "links": [
+   "https://kinginstitute.stanford.edu/i-have-dream#:~:text=I%20Have%20a%20Dream"
+  ],
+  "trecho": "SON: \"I have a dream\".",
+  "obs": "Citação curta, traduzida, sem o áudio original. (cena 17)",
+  "conferido": false
+ },
+ {
+  "frase": "King contou depois que largou o papel ali mesmo e não voltou mais a ele.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: o discurso do sonho",
+  "links": [
+   "https://kinginstitute.stanford.edu/i-have-dream#:~:text=turned%20aside%20from%20the%20manuscript"
+  ],
+  "trecho": "SON: \"I just turned aside from the manuscript altogether. I didn’t come back to it\".",
+  "obs": "(cena 17)",
+  "conferido": false
+ },
+ {
+  "frase": "Por que o FBI espionava King?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 18)",
+  "conferido": false
+ },
+ {
+  "frase": "Desde 1955, o FBI vigiava Martin Luther King. O diretor, J. Edgar Hoover, achava que ele era influenciado por comunistas.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: FBI",
+  "links": [
+   "https://kinginstitute.stanford.edu/federal-bureau-investigation-fbi#:~:text=began%20monitoring%20Martin%20Luther%20King"
+  ],
+  "trecho": "FBI: \"began monitoring Martin Luther King, Jr., in December 1955\"; \"believing that the civil rights leader was influenced by Communists\".",
+  "obs": "(cena 19)",
+  "conferido": false
+ },
+ {
+  "frase": "Em outubro de 1963, dois meses depois do discurso do sonho, o governo autorizou grampear o telefone da casa dele.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: FBI",
+  "links": [
+   "https://kinginstitute.stanford.edu/federal-bureau-investigation-fbi#:~:text=authorized%20wiretaps%20on%20King%E2%80%99s%20home"
+  ],
+  "trecho": "FBI: \"Robert Kennedy authorized wiretaps on King’s home and Southern Christian Leadership Conference (SCLC) offices in October 1963\".",
+  "obs": "(cena 19)",
+  "conferido": false
+ },
+ {
+  "frase": "Prova de influência comunista, o FBI nunca encontrou.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: FBI",
+  "links": [
+   "https://kinginstitute.stanford.edu/federal-bureau-investigation-fbi#:~:text=no%20evidence%20of%20Communist%20influence"
+  ],
+  "trecho": "FBI: \"though no evidence of Communist influence\".",
+  "obs": "(cena 19)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 1964, aos 35 anos, King se tornou o homem mais jovem a receber o Nobel da Paz até então. Prometeu doar todo o dinheiro ao movimento.",
+  "situacao": "Confirmado",
+  "fonte": "Prêmio Nobel, biografia oficial",
+  "links": [
+   "https://www.nobelprize.org/prizes/peace/1964/king/biographical/#:~:text=the%20youngest%20man%20to%20have%20received%20the%20Nobel%20Peace%20Prize"
+  ],
+  "trecho": "NOBEL: \"At the age of thirty-five, Martin Luther King, Jr., was the youngest man to have received the Nobel Peace Prize\"; \"he would turn over the prize money of $54,123 to the furtherance of the civil rights movement\".",
+  "obs": "(cena 20)",
+  "conferido": false
+ },
+ {
+  "frase": "Ainda em 1964, o Congresso proibiu a segregação em lugares públicos.",
+  "situacao": "Confirmado",
+  "fonte": "New Georgia Encyclopedia, Martin Luther King Jr.",
+  "links": [
+   "https://www.georgiaencyclopedia.org/articles/history-archaeology/martin-luther-king-jr-1929-1968/#:~:text=Congress%20passed%20the%201964%20Civil%20Rights%20Act"
+  ],
+  "trecho": "GEO: \"The same year, Congress passed the 1964 Civil Rights Act, outlawing segregation in public facilities\".",
+  "obs": "(cena 20)",
+  "conferido": false
+ },
+ {
+  "frase": "Só que, no mesmo ano, Hoover o chamou de o mentiroso mais notório do país.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: FBI",
+  "links": [
+   "https://kinginstitute.stanford.edu/federal-bureau-investigation-fbi#:~:text=most%20notorious%20liar%20in%20the%20country"
+  ],
+  "trecho": "FBI: \"announcing at a press conference in November 1964, that King was the “most notorious liar in the country”\".",
+  "obs": "(cena 20)",
+  "conferido": false
+ },
+ {
+  "frase": "Por volta dessa época, o FBI mandou a King, sem se identificar, uma gravação comprometedora da vida particular dele. E uma carta.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: FBI",
+  "links": [
+   "https://kinginstitute.stanford.edu/federal-bureau-investigation-fbi#:~:text=anonymously%20sent%20King%20a%20compromising%20tape%20recording"
+  ],
+  "trecho": "FBI: \"at about this same time, the FBI anonymously sent King a compromising tape recording\"; \"along with an anonymous letter\".",
+  "obs": "O conteúdo da gravação é alegação de quem o perseguia; o roteiro não dá detalhe. (cena 21)",
+  "conferido": false
+ },
+ {
+  "frase": "A equipe dele entendeu a carta como uma pressão para que King tirasse a própria vida.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Instituto King, Universidade Stanford: FBI",
+  "links": [
+   "https://kinginstitute.stanford.edu/federal-bureau-investigation-fbi#:~:text=that%20SCLC%20staff%20interpreted%20as"
+  ],
+  "trecho": "FBI: \"an anonymous letter that SCLC staff interpreted as encouraging King to commit suicide to avoid public embarrassment\".",
+  "obs": "Tema sensível: dito uma vez, atribuído, sem mostrar a carta. (cena 21)",
+  "conferido": false
+ },
+ {
+  "frase": "O que ele fez depois do Nobel?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 22)",
+  "conferido": false
+ },
+ {
+  "frase": "Em Selma, no Alabama, só dois por cento dos moradores negros estavam na lista de eleitores.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: de Selma a Montgomery",
+  "links": [
+   "https://kinginstitute.stanford.edu/selma-montgomery-march#:~:text=only%20two%20percent%20were%20on%20the%20voting%20rolls"
+  ],
+  "trecho": "SEL: \"only two percent were on the voting rolls\".",
+  "obs": "(cena 23)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 7 de março de 1965, manifestantes tentaram marchar até a capital do estado. A polícia os atacou com cassetetes e gás, diante das câmeras.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: de Selma a Montgomery",
+  "links": [
+   "https://kinginstitute.stanford.edu/selma-montgomery-march#:~:text=attacked%20the%20crowd%20with%20clubs%20and%20tear%20gas"
+  ],
+  "trecho": "SEL: \"activists in Selma and Marion set out on 7 March to march from Selma to the state capitol in Montgomery\"; \"the troopers attacked the crowd with clubs and tear gas\"; \"Television coverage of “Bloody Sunday,”\".",
+  "obs": "(cena 23)",
+  "conferido": false
+ },
+ {
+  "frase": "Duas semanas depois, King voltou com a marcha. No último dia, eram 25 mil pessoas.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: de Selma a Montgomery",
+  "links": [
+   "https://kinginstitute.stanford.edu/selma-montgomery-march#:~:text=swelled%20on%20the%20last%20day%20to%2025%2C000"
+  ],
+  "trecho": "SEL: \"The federally sanctioned march left Selma on 21 March\"; \"the number of demonstrators swelled on the last day to 25,000\".",
+  "obs": "(cena 23)",
+  "conferido": false
+ },
+ {
+  "frase": "Naquele mesmo mês, o presidente Johnson mandou ao Congresso a lei que protegia o direito ao voto.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: de Selma a Montgomery",
+  "links": [
+   "https://kinginstitute.stanford.edu/selma-montgomery-march#:~:text=Johnson%20submitted%20voting%20rights%20legislation"
+  ],
+  "trecho": "SEL: \"On 17 March Johnson submitted voting rights legislation to Congress\".",
+  "obs": "(cena 24)",
+  "conferido": false
+ },
+ {
+  "frase": "E, em 4 de abril de 1967, King fez algo que lhe custou aliados: condenou a guerra do Vietnã, contra o governo do mesmo Johnson.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: guerra do Vietnã",
+  "links": [
+   "https://kinginstitute.stanford.edu/vietnam-war#:~:text=on%204%20April%201967"
+  ],
+  "trecho": "VIE: \"on 4 April 1967, King made his best known and most comprehensive statement against the war\"; \"many within the civil rights movement further distanced themselves from his stance\".",
+  "obs": "(cena 24)",
+  "conferido": false
+ },
+ {
+  "frase": "Faltava exatamente um ano para a morte dele.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: assassinato",
+  "links": [
+   "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr#:~:text=4%20April%201968"
+  ],
+  "trecho": "MOR: \"Thursday, 4 April 1968, Martin Luther King was shot dead\".",
+  "obs": "(cena 24)",
+  "conferido": false
+ },
+ {
+  "frase": "Quem matou Martin Luther King?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 25)",
+  "conferido": false
+ },
+ {
+  "frase": "Martin Luther King estava em Memphis por causa de uma greve de coletores de lixo.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: assassinato",
+  "links": [
+   "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr#:~:text=on%20behalf%20of%20striking%20Memphis%20sanitation%20workers"
+  ],
+  "trecho": "MOR: \"to prepare for a march the following Monday on behalf of striking Memphis sanitation workers\".",
+  "obs": "(cena 26)",
+  "conferido": false
+ },
+ {
+  "frase": "Dois deles tinham morrido esmagados por um caminhão com defeito. Os outros 1.300 pararam.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: greve de Memphis",
+  "links": [
+   "https://kinginstitute.stanford.edu/memphis-sanitation-workers-strike#:~:text=crushed%20to%20death%20by%20a%20malfunctioning%20truck"
+  ],
+  "trecho": "GRE: \"two Memphis garbage collectors, Echol Cole and Robert Walker, were crushed to death by a malfunctioning truck\"; \"1,300 black men from the Memphis Department of Public Works went on strike\".",
+  "obs": "\"Os outros\" = 1.300 trabalhadores do mesmo departamento. (cena 26)",
+  "conferido": false
+ },
+ {
+  "frase": "Nas ruas, os grevistas carregavam cartazes com uma frase só: eu sou um homem.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: greve de Memphis",
+  "links": [
+   "https://kinginstitute.stanford.edu/memphis-sanitation-workers-strike#:~:text=carrying%20signs%20that%20read"
+  ],
+  "trecho": "GRE: \"carrying signs that read, “I Am a Man”\".",
+  "obs": "(cena 27)",
+  "conferido": false
+ },
+ {
+  "frase": "Na noite de 3 de abril, debaixo de tempestade, eles foram ouvir King. Ele falou da própria morte.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: greve de Memphis",
+  "links": [
+   "https://kinginstitute.stanford.edu/memphis-sanitation-workers-strike#:~:text=preached%20about%20his%20own%20mortality"
+  ],
+  "trecho": "GRE: \"He arrived on 3 April and was persuaded to speak by a crowd of dedicated sanitation workers who had braved another storm to hear him. A weary King preached about his own mortality\".",
+  "obs": "(cena 27)",
+  "conferido": false
+ },
+ {
+  "frase": "Disse que gostaria de viver muito, que tinha visto a Terra Prometida, e que talvez não chegasse lá com eles.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: greve de Memphis",
+  "links": [
+   "https://kinginstitute.stanford.edu/memphis-sanitation-workers-strike#:~:text=I%20may%20not%20get%20there%20with%20you"
+  ],
+  "trecho": "GRE: \"I would like to live a long life\"; \"I’ve seen the Promised Land. I may not get there with you\".",
+  "obs": "(cena 27)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 4 de abril de 1968, às seis e cinco da tarde, ele saiu na sacada do quarto 306 do Lorraine Motel e foi atingido por um único tiro.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: assassinato",
+  "links": [
+   "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr#:~:text=stepped%20out%20onto%20the%20balcony%20of%20room%20306"
+  ],
+  "trecho": "MOR: \"At 6:05 P.M. on Thursday, 4 April 1968\"; \"stepped out onto the balcony of room 306\"; \"An assassin fired a single shot\".",
+  "obs": "(cena 28)",
+  "conferido": false
+ },
+ {
+  "frase": "Uma hora depois, estava morto. Tinha 39 anos.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: assassinato; New Georgia Encyclopedia, Martin Luther King Jr.",
+  "links": [
+   "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr#:~:text=pronounced%20him%20dead%20at%207%3A05",
+   "https://www.georgiaencyclopedia.org/articles/history-archaeology/martin-luther-king-jr-1929-1968/"
+  ],
+  "trecho": "MOR: \"doctors pronounced him dead at 7:05 P.M\". GEO: \"January 15, 1929\".",
+  "obs": "Idade calculada pelas datas. (cena 28)",
+  "conferido": false
+ },
+ {
+  "frase": "James Earl Ray, um foragido da prisão, confessou o crime e foi condenado a 99 anos. Pouco depois, voltou atrás.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: assassinato",
+  "links": [
+   "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr#:~:text=later%20confessed%20to%20the%20crime"
+  ],
+  "trecho": "MOR: \"a 40-year-old escaped fugitive, later confessed to the crime and was sentenced to a 99-year prison term\"; \"Ray recanted his confession soon after being sentenced\".",
+  "obs": "(cena 29)",
+  "conferido": false
+ },
+ {
+  "frase": "Um comitê da Câmara disse que ele podia ter tido cúmplices, mas não achou prova convincente de participação do governo.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: assassinato",
+  "links": [
+   "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr#:~:text=Ray%20may%20have%20had%20co-conspirators"
+  ],
+  "trecho": "MOR: \"suggested that Ray may have had co-conspirators\"; \"there was no convincing evidence of government complicity\".",
+  "obs": "(cena 29)",
+  "conferido": false
+ },
+ {
+  "frase": "A própria família de King passou a defender que Ray era inocente. Em 2000, o Departamento de Justiça disse que não havia provas para reabrir o caso.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: assassinato",
+  "links": [
+   "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr#:~:text=supported%20Ray%E2%80%99s%20claims%20of%20innocence"
+  ],
+  "trecho": "MOR: \"King’s son Dexter Scott King supported Ray’s claims of innocence\"; \"had failed to find sufficient evidence to warrant a further investigation\".",
+  "obs": "A página cita membros da família e o filho Dexter. (cena 29)",
+  "conferido": false
+ },
+ {
+  "frase": "O que há nos arquivos trancados?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 30)",
+  "conferido": false
+ },
+ {
+  "frase": "Quatro dias depois do assassinato, um deputado propôs um feriado para King. A lei só foi assinada quinze anos depois.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: o feriado",
+  "links": [
+   "https://kinginstitute.stanford.edu/king-national-holiday#:~:text=only%20four%20days%20after%20King%E2%80%99s%20assassination"
+  ],
+  "trecho": "FER: \"initially introduced a bill calling for a national holiday only four days after King’s assassination\"; \"ended on 2 November 1983, with the signing of legislation by President Ronald Reagan\".",
+  "obs": "(cena 31)",
+  "conferido": false
+ },
+ {
+  "frase": "No debate, um senador contrário pediu que abrissem as gravações do FBI. Não conseguiu.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: o feriado",
+  "links": [
+   "https://kinginstitute.stanford.edu/king-national-holiday#:~:text=sealed%20by%20court%20order%20until%20the%20year%202027"
+  ],
+  "trecho": "FER: \"North Carolina Senator Jesse Helms sought to diminish King’s reputation by calling for the release of Federal Bureau of Investigation surveillance tapes on King that had been sealed by court order until the year 2027\".",
+  "obs": "(cena 31)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 1977, a Justiça mandou o FBI entregar tudo ao Arquivo Nacional e fechou o material por cinquenta anos.",
+  "situacao": "Confirmado",
+  "fonte": "Yahoo News, juiz avalia pedido para abrir os registros do FBI (2025); The Washington Post, 1/2/1977",
+  "links": [
+   "https://www.yahoo.com/news/judge-weighs-government-request-unseal-003338566.html#:~:text=In%201977%2C%20a%20court%20order%20directed%20the%20FBI",
+   "https://www.washingtonpost.com/archive/politics/1977/02/01/fbi-tap-data-on-king-to-go-to-archives/c9b33a16-3730-40f1-9585-f7b05a56aefa/"
+  ],
+  "trecho": "YAHOO: \"In 1977, a court order directed the FBI to collect records about its surveillance and monitoring of King and turn them over to the National Archives\". WAPO: \"cannot be made public for at least 50 years\".",
+  "obs": "(cena 32)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 2025, o governo americano pediu para abrir antes da hora. A família foi contra, e o juiz negou.",
+  "situacao": "Confirmado",
+  "fonte": "New York Amsterdam News, 4/12/2025",
+  "links": [
+   "https://amsterdamnews.com/news/2025/12/04/judge-blocks-early-release-fbi-surveillance-files-martin-luther-king-jr/#:~:text=A%20federal%20judge%20has%20denied%20the%20early%20unsealing"
+  ],
+  "trecho": "AMST: \"A federal judge has denied the early unsealing\"; \"the King family joined the effort to prevent the documents from being released\".",
+  "obs": "(cena 32)",
+  "conferido": false
+ },
+ {
+  "frase": "A filha Bernice King quer que os arquivos fiquem fechados para sempre, ou que sejam destruídos.",
+  "situacao": "Confirmado",
+  "fonte": "Yahoo News, juiz avalia pedido para abrir os registros do FBI (2025)",
+  "links": [
+   "https://www.yahoo.com/news/judge-weighs-government-request-unseal-003338566.html#:~:text=permanently%20sealed%20or%20destroyed"
+  ],
+  "trecho": "YAHOO: \"said in a court filing that she hopes the files are permanently sealed or destroyed\".",
+  "obs": "(cena 32)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 2025, ninguém envolvido no processo sabia dizer o que há ali dentro.",
+  "situacao": "Confirmado",
+  "fonte": "Yahoo News, juiz avalia pedido para abrir os registros do FBI (2025)",
+  "links": [
+   "https://www.yahoo.com/news/judge-weighs-government-request-unseal-003338566.html#:~:text=knows%20what%27s%20in%20the%20archives"
+  ],
+  "trecho": "YAHOO: \"Nobody involved in the litigation knows what's in the archives\".",
+  "obs": "(cena 33)",
+  "conferido": false
+ },
+ {
+  "frase": "O prazo termina em 31 de janeiro. Mas prazo vencido não quer dizer arquivo aberto no dia seguinte.",
+  "situacao": "Interpretação",
+  "fonte": "Yahoo News, juiz avalia pedido para abrir os registros do FBI (2025)",
+  "links": [
+   "https://www.yahoo.com/news/judge-weighs-government-request-unseal-003338566.html"
+  ],
+  "trecho": "",
+  "obs": "Cautela do canal: nenhuma fonte diz o que o Arquivo Nacional fará. (cena 33)",
+  "conferido": false
+ },
+ {
+  "frase": "No funeral, tocaram uma gravação em que ele dizia como queria ser lembrado: como alguém que tentou dar a vida servindo aos outros.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: assassinato",
+  "links": [
+   "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr#:~:text=how%20he%20wanted%20to%20be%20remembered"
+  ],
+  "trecho": "MOR: \"During King’s funeral a tape recording was played in which King spoke of how he wanted to be remembered after his death\"; \"tried to give his life serving others\".",
+  "obs": "(cena 34)",
+  "conferido": false
+ },
+ {
+  "frase": "Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 35)",
+  "conferido": false
+ },
+ {
+  "frase": "Se esta história te fez pensar, inscreva-se no canal.",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 36)",
+  "conferido": false
+ },
+ {
+  "frase": "Toda semana, um novo dossiê.",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 36)",
+  "conferido": false
+ },
+ {
+  "frase": "O FBI espionou Martin Luther King, e esse segredo tem data para vencer.",
+  "situacao": "Confirmado",
+  "fonte": "Yahoo News, juiz avalia pedido para abrir os registros do FBI (2025)",
+  "links": [
+   "https://www.yahoo.com/news/judge-weighs-government-request-unseal-003338566.html#:~:text=until%20Jan.%2031%2C%202027"
+  ],
+  "trecho": "YAHOO: \"until Jan. 31, 2027\".",
+  "obs": "Reconferir na véspera. (Short segredo)",
+  "conferido": false
+ },
+ {
+  "frase": "A frase mais famosa de Martin Luther King não estava no papel.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: o discurso do sonho",
+  "links": [
+   "https://kinginstitute.stanford.edu/i-have-dream#:~:text=turned%20aside%20from%20the%20manuscript"
+  ],
+  "trecho": "SON: \"I just turned aside from the manuscript altogether\".",
+  "obs": "(Short sonho)",
+  "conferido": false
+ },
+ {
+  "frase": "Um espirro, e ele teria morrido ali.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: Izola Curry",
+  "links": [
+   "https://kinginstitute.stanford.edu/curry-izola-ware#:~:text=just%20a%20sneeze%20away%20from%20death"
+  ],
+  "trecho": "IZO: \"He was just a sneeze away from death\".",
+  "obs": "(Short espirro)",
+  "conferido": false
+ },
+ {
+  "frase": "Ele ganhou o Nobel da Paz e recebeu do FBI uma carta sem assinatura.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: FBI",
+  "links": [
+   "https://kinginstitute.stanford.edu/federal-bureau-investigation-fbi#:~:text=anonymously%20sent%20King%20a%20compromising%20tape%20recording"
+  ],
+  "trecho": "FBI: \"the FBI anonymously sent King a compromising tape recording\"; \"along with an anonymous letter\".",
+  "obs": "(Short carta)",
+  "conferido": false
+ },
+ {
+  "frase": "Milhares de pessoas ficaram mais de um ano sem pegar ônibus.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: boicote aos ônibus",
+  "links": [
+   "https://kinginstitute.stanford.edu/montgomery-bus-boycott#:~:text=a%2013-month%20mass%20protest"
+  ],
+  "trecho": "BOI: \"Montgomery’s black residents stayed off the buses through 1956\"; \"a 13-month mass protest\".",
+  "obs": "(Short onibus)",
+  "conferido": false
+ },
+ {
+  "frase": "O homem condenado por matar Martin Luther King confessou. Depois, disse que era inocente.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: assassinato",
+  "links": [
+   "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr#:~:text=continued%20to%20maintain%20his%20innocence"
+  ],
+  "trecho": "MOR: \"later confessed to the crime\"; \"Ray continued to maintain his innocence\".",
+  "obs": "(Short memphis)",
+  "conferido": false
+ },
+ {
+  "frase": "Martin Luther King não nasceu Martin.",
+  "situacao": "Confirmado",
+  "fonte": "New Georgia Encyclopedia, Martin Luther King Jr.",
+  "links": [
+   "https://www.georgiaencyclopedia.org/articles/history-archaeology/martin-luther-king-jr-1929-1968/#:~:text=born%20Michael%20Luther%20King%20Jr.%20in%20Atlanta"
+  ],
+  "trecho": "GEO: \"He was born Michael Luther King Jr. in Atlanta on January 15, 1929\".",
+  "obs": "(Short nome)",
+  "conferido": false
+ }
+]

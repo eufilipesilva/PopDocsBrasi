@@ -1,0 +1,206 @@
+{
+ "assunto": "Martin Luther King",
+ "comeca": "2027-01-12",
+ "chamada": [
+  "diz",
+  "O dossiê completo está no canal PopDocsBrasil. Te vejo lá!"
+ ],
+ "shorts": [
+  {
+   "nome": "segredo",
+   "pergunta": "Esses arquivos deveriam ser abertos ou não?",
+   "yt": [
+    "O segredo do FBI sobre Martin Luther King tem data para vencer",
+    "O que o FBI guardou sobre Martin Luther King?"
+   ],
+   "desc": "Os registros da espionagem do FBI contra Martin Luther King estão sob sigilo judicial desde 1977. O prazo termina em 31 de janeiro de 2027.",
+   "tags": "FBI, arquivos secretos, sigilo, Bernice King, Arquivo Nacional",
+   "voz": [
+    [
+     "longo",
+     31
+    ],
+    [
+     "longo",
+     32
+    ]
+   ],
+   "abre": {
+    "diz": "O FBI espionou Martin Luther King, e esse segredo tem data para vencer."
+   },
+   "capa": {
+    "foto": "king_1964",
+    "titulo": "TRANCADO|POR 50 ANOS",
+    "faixa": "o segredo do FBI sobre King"
+   }
+  },
+  {
+   "nome": "sonho",
+   "pergunta": "Você já improvisou na hora mais importante?",
+   "yt": [
+    "\"Eu tenho um sonho\" foi improvisado",
+    "A frase mais famosa de Martin Luther King não estava no papel"
+   ],
+   "desc": "King terminou o texto às três e meia da madrugada. Diante de 250 mil pessoas, largou o papel.",
+   "tags": "eu tenho um sonho, discurso, Marcha sobre Washington, 1963",
+   "voz": [
+    [
+     "longo",
+     15
+    ],
+    [
+     "longo",
+     16
+    ]
+   ],
+   "abre": {
+    "diz": "A frase mais famosa de Martin Luther King não estava no papel."
+   },
+   "capa": {
+    "foto": "king_washington",
+    "titulo": "NÃO ESTAVA|NO PAPEL",
+    "faixa": "o discurso do sonho, 1963"
+   }
+  },
+  {
+   "nome": "espirro",
+   "pergunta": "Você perdoaria?",
+   "yt": [
+    "Um espirro teria matado Martin Luther King",
+    "O dia em que Martin Luther King quase morreu, dez anos antes"
+   ],
+   "desc": "Em 1958, uma lâmina parou junto da aorta de Martin Luther King. Os médicos disseram que um espirro bastaria.",
+   "tags": "atentado, Harlem, 1958, perdão",
+   "voz": [
+    [
+     "longo",
+     11
+    ],
+    [
+     "longo",
+     12
+    ]
+   ],
+   "abre": {
+    "diz": "Um espirro, e ele teria morrido ali."
+   },
+   "capa": {
+    "foto": "king_1958",
+    "titulo": "A UM ESPIRRO|DA MORTE",
+    "faixa": "Martin Luther King, 1958"
+   }
+  },
+  {
+   "nome": "carta",
+   "pergunta": "Quem vigia quem vigia?",
+   "yt": [
+    "A carta anônima que o FBI mandou para Martin Luther King",
+    "Nobel da Paz e alvo do FBI no mesmo ano"
+   ],
+   "desc": "Em 1964, enquanto recebia o Nobel da Paz, Martin Luther King era alvo de uma campanha do FBI.",
+   "tags": "FBI, J. Edgar Hoover, Nobel da Paz, 1964",
+   "voz": [
+    [
+     "longo",
+     19
+    ],
+    [
+     "longo",
+     20
+    ]
+   ],
+   "abre": {
+    "diz": "Ele ganhou o Nobel da Paz e recebeu do FBI uma carta sem assinatura."
+   },
+   "capa": {
+    "foto": "king_nobel",
+    "titulo": "A CARTA|DO FBI",
+    "faixa": "para um Nobel da Paz"
+   }
+  },
+  {
+   "nome": "onibus",
+   "pergunta": "Você ficaria um ano sem ônibus por uma causa?",
+   "yt": [
+    "Eles ficaram mais de um ano sem pegar ônibus",
+    "O protesto que revelou Martin Luther King"
+   ],
+   "desc": "Depois da prisão de Rosa Parks, os moradores negros de Montgomery deixaram os ônibus vazios até a Suprema Corte acabar com a separação.",
+   "tags": "Rosa Parks, boicote aos ônibus, Montgomery, direitos civis",
+   "voz": [
+    [
+     "longo",
+     8
+    ],
+    [
+     "longo",
+     9
+    ]
+   ],
+   "abre": {
+    "diz": "Milhares de pessoas ficaram mais de um ano sem pegar ônibus."
+   },
+   "capa": {
+    "foto": "rosa_parks",
+    "titulo": "UM ANO SEM|PEGAR ÔNIBUS",
+    "faixa": "Montgomery, 1955"
+   }
+  },
+  {
+   "nome": "memphis",
+   "pergunta": "O caso deveria ser reaberto?",
+   "yt": [
+    "Quem matou Martin Luther King?",
+    "Por que a família de King duvidou da versão oficial?"
+   ],
+   "desc": "James Earl Ray confessou, foi condenado e voltou atrás. A família de Martin Luther King passou a defender a inocência dele.",
+   "tags": "James Earl Ray, Lorraine Motel, Memphis, 1968",
+   "voz": [
+    [
+     "longo",
+     27
+    ],
+    [
+     "longo",
+     28
+    ]
+   ],
+   "abre": {
+    "diz": "O homem condenado por matar Martin Luther King confessou. Depois, disse que era inocente."
+   },
+   "capa": {
+    "foto": "lorraine",
+    "titulo": "ELE CONFESSOU|E VOLTOU ATRÁS",
+    "faixa": "o assassinato de King"
+   }
+  },
+  {
+   "nome": "nome",
+   "pergunta": "Você sabia do nome verdadeiro dele?",
+   "yt": [
+    "Martin Luther King nasceu com outro nome",
+    "Por que o pai de Martin Luther King trocou o nome dos dois?"
+   ],
+   "desc": "Ele nasceu Michael. Em 1934, depois de uma viagem à Europa, o pai trocou o nome dos dois.",
+   "tags": "Michael King, Martinho Lutero, Atlanta, infância",
+   "voz": [
+    [
+     "longo",
+     5
+    ],
+    [
+     "longo",
+     6
+    ]
+   ],
+   "abre": {
+    "diz": "Martin Luther King não nasceu Martin."
+   },
+   "capa": {
+    "foto": "king_1964b",
+    "titulo": "O NOME DELE|ERA OUTRO",
+    "faixa": "Martin Luther King"
+   }
+  }
+ ]
+}

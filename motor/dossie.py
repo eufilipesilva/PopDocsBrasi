@@ -34,7 +34,7 @@ def ler(E):
     """Executa videos/<slug>/roteiro.py e devolve o que ele define (F, R, S, ANO, YT...). None se o episódio é antigo e não tem."""
     p = os.path.join(E, 'roteiro.py')
     if not os.path.exists(p): return None
-    sys.modules.setdefault('dossie', sys.modules[__name__]); M = types.SimpleNamespace(ANO={}, YT={}, SEMPRE={}, RECONFERIR=[], LINK=''); g = {'__file__': p, '__name__': 'roteiro'}
+    sys.modules.setdefault('dossie', sys.modules[__name__]); M = types.SimpleNamespace(R=[], S=[], SEMANA=None, ANO={}, YT={}, SEMPRE={}, RECONFERIR=[], LINK=''); g = {'__file__': p, '__name__': 'roteiro'}
     exec(compile(open(p, encoding='utf-8').read(), p, 'exec'), g); M.__dict__.update({k: v for k, v in g.items() if not k.startswith('__')}); return M
 
 
@@ -60,6 +60,27 @@ def planilha(chec, dest):
     d = DataValidation(type='list', formula1='"Confirmado,Atribuído à fonte,Hipótese,Interpretação,Texto autoral,Precisa corrigir"'); w.add_data_validation(d); d.add(f'D2:D{len(chec) + 1}'); wb.save(dest)
 
 
+def semana(M, cenas, V):
+    """SEMANA do roteiro.py -> semana.json: a abertura é voz nova e o resto do Short sai da voz do longo. Guarda o que já foi ajustado à mão (fotos, socos, reserva...)."""
+    n, c, onde = '00', 0, {}
+    for i, s in enumerate(cenas):
+        if s['t'] == 'chapter': n, c = s['num'], 0
+        elif s['n']: c += 1; onde[n, c] = i
+    velho = jload(p := os.path.join(V, 'semana.json'), {}); ja = {x['nome']: x for x in velho.get('shorts', [])}; L = []; ch = velho.get('chamada') or ['diz', 'O dossiê completo está no canal PopDocsBrasil. Te vejo lá!']
+    for d in M.SEMANA['shorts']:
+        a = d['abre']['frase']; voz = []; tx = a
+        for num, de, ate, *q in d['voz']:   # ('03', 1, 4) = cenas faladas 1 a 4 do capítulo 03; com 'início' e 'fim', só o pedaço da cena
+            for k in range(de, ate + 1):
+                if (num, k) not in onde: sys.exit(f'  ! SEMANA {d["nome"]}: o capítulo {num} não tem a cena falada {k}')
+                t = cenas[onde[num, k]]['n']; i = t.find(q[0]) if q else 0; f_ = t.find(q[1], max(i, 0)) if len(q) > 1 else len(t)
+                if i < 0 or f_ < 0: sys.exit(f'  ! SEMANA {d["nome"]}: não achei {q} em "{t}"')
+                voz.append(['longo', onde[num, k], *q]); tx += ' ' + t[i:f_ + len(q[1]) if len(q) > 1 else f_]
+        seg = len(tx + ch[1]) / 15 + .3 * len(voz); print(f'    Short {d["nome"]:<14} ~{seg:.0f} s' + ('  ! passa de 58 s' if seg > 58 else '  ! curto' if seg < 24 else ''))
+        o = ja.get(d['nome'], {}); L.append({**o, **{k: v for k, v in d.items() if k not in ('abre', 'voz', 'capa')}, 'voz': voz, 'abre': {**o.get('abre', {}), 'diz': a}, 'capa': {**d.get('capa', {}), **o.get('capa', {})}})
+    N = {**velho, 'assunto': M.NOME, 'comeca': M.SEMANA['comeca'], 'chamada': ch, 'shorts': L}
+    if N != velho: jsave(N, p)
+
+
 def roteiro(E):
     E = os.path.abspath(E); M = ler(E); p = lambda a: os.path.join(E, a)
     if not M: sys.exit(f'  ! {p("roteiro.py")} não existe. Crie a pasta com: motor.py {E} novo "Nome" "TÍTULO"')
@@ -81,6 +102,7 @@ def roteiro(E):
         for fr, _ in sh['partes']: [linha(x, f'Short {sh["nome"]}') for x in fr]
         shorts.append(dict(nome=sh['nome'], capa=sh['capa'], titulo=sh.get('titulo') or M.NOME.upper(), nota=sh.get('nota', ''), destaques=sh.get('destaques', []), gigantes=sh.get('gigantes', []),
                            cenas=[dict(cena=1, n=' '.join(x['frase'] for x in fr), pre=.05 if k == 0 else .1, post=.2, fotos=[data(a) for a in ft]) for k, (fr, ft) in enumerate(sh['partes'])]))
+    if M.SEMANA: [linha(d['abre'], f'Short {d["nome"]}') for d in M.SEMANA['shorts']]; semana(M, cenas, E)
     for a, o in (('scenes.json', cenas), ('checagem.json', chec), ('shorts.json', shorts)):
         if jload(p(a)) != o: jsave(o, p(a))
     if cfg.get('trilhas') and not cfg.get('musicas'):   # as trilhas se alternam a cada dois capítulos
@@ -93,9 +115,10 @@ def roteiro(E):
         else: md.append(f'**{i + 1}.** {s["n"] or "(abertura: título, sem voz)"}  '); txt.append(s['n'])
     md += ['', '# Shorts', '']
     for sh, o in zip(M.S, shorts): md += [f'## {sh["nome"]}', '', 'Títulos: ' + ' / '.join(sh['yt']), '', *[c['n'] + '  ' for c in o['cenas']], '']
+    if M.SEMANA: md += ['Abertura nova de cada um; o resto usa a voz do vídeo longo.', '', *[f'- **{d["nome"]}**: {d["abre"]["frase"]}' for d in M.SEMANA['shorts']]]
     open(p('roteiro.md'), 'w', encoding='utf-8').write('\n'.join(md)); open(p('narracao-por-capitulo.txt'), 'w', encoding='utf-8').write('\n'.join(txt))
     planilha(chec, p(f'{slug}-checagem.xlsx'))
-    print(f'  longo: {len(cenas)} cenas, {cl} caracteres (~{minutos:.1f} min) · {len(shorts)} Shorts, {cs} caracteres · {len(chec)} frases na checagem')
+    print(f'  longo: {len(cenas)} cenas, {cl} caracteres (~{minutos:.1f} min) · {len(shorts) + len((M.SEMANA or {}).get("shorts", []))} Shorts, {cs + sum(len(d["abre"]["frase"]) for d in (M.SEMANA or {}).get("shorts", []))} caracteres · {len(chec)} frases na checagem')
 
 
 # ---------------------------------------------------------------- pasta nova

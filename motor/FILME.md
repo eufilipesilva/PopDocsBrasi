@@ -98,3 +98,9 @@ Todo Short da semana abre com o fato mais forte nos 3 primeiros segundos: corte 
 ## Pasta para publicar
 
 `python motor/publicar.py videos/<slug> "Nome" [link do vídeo longo]` junta o longo e os 7 Shorts, com capas e textos, em `Claude Pasta\PUBLICAR - <Nome>`. Com o link, rode de novo: só os textos mudam.
+
+## Shorts escritos no próprio roteiro (`SEMANA`)
+Nos dossiês novos, `S` fica vazio e os 7 Shorts vêm da lista `SEMANA` do `roteiro.py`.
+Só a abertura (`abre`) é voz nova; o resto usa a voz do vídeo longo (`voz=[('capítulo', primeira, última)]`).
+`motor.py videos/<slug> roteiro` gera o `semana.json` e avisa se um Short passar de 58 s ou ficar abaixo de 24 s.
+As aberturas entram na checagem e no `fontes.py` como as outras frases. Modelo: `videos/jobim/roteiro.py`.
