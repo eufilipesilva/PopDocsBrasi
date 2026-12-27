@@ -3,6 +3,7 @@
  "comeca": "2026-12-27",
  "chamada": ["diz", "O dossiê completo está no canal."],
  "reserva": ["ss_multidao", "ss_mar", "ss_largada", "ss_paulista", "ss12", "ss18_c", "ss_pelotao", "ss_elite", "ss_atleta"],
+ "desce": {"jorge_ben72": 210},
  "shorts": [
   {
    "nome": "tochas",

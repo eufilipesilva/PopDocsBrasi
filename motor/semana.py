@@ -13,6 +13,7 @@ semana.json: {"assunto", "comeca": "2026-12-27", "chamada": [...], "shorts": [..
   capa      {"foto", "titulo": "A CORRIDA|DAS TOCHAS", "faixa", "foco"}      yt [títulos]   desc   tags
   reserva   (uma vez, para a semana toda, ou num Short só) imagens que servem para qualquer frase do assunto; sem isto o motor usa as mais repetidas nos Shorts do roteiro
   focos     (para a semana toda) {chave: [x, y]}: onde está o assunto da imagem, de 0 a 1, quando o motor não acerta sozinho
+  desce     (para a semana toda) {chave: 240}: na abertura, baixa a imagem tantos pixels para a tarja não cobrir o rosto
   fotos     (só para corrigir) {"chegou a correr": "paulista_1920"}: a imagem que entra quando a voz diz estas palavras; duas chaves separadas por + dividem a tela
 Quando o Short já está no roteiro.py, capa, títulos, descrição e tags vêm de lá e podem faltar aqui.
 
@@ -35,6 +36,12 @@ J = lambda f, p=None: json.load(open(f, encoding="utf-8")) if os.path.exists(f) 
 forte = lambda w: len(norm(w)) > 3 and w.lower().strip('.,:;?!"“”') not in FRACAS
 chave = lambda f: f if isinstance(f, str) else f.get("foto")      # nos dossiês mais velhos a foto do Short é só o nome
 suave = lambda u: (lambda v: v * v * (3 - 2 * v))(min(1., max(0., u)))
+
+
+def desce(q, n):
+    """baixa a imagem n pixels para a tarja não cobrir um rosto; o alto se funde no preto"""
+    if not n: return q
+    r = np.empty_like(q); r[:] = TIP.PRETO; f = np.clip(np.arange(H - n) / 190, 0, 1)[:, None, None] ** 1.4; r[n:] = (q[:H - n] * f + r[n:] * (1 - f)).astype(np.uint8); return r
 
 
 def le_som(f):
@@ -369,7 +376,7 @@ class Pintor:
                 if fx: D.rectangle([W * g / 2 - w / 2 - 34 * g, y, W * g / 2 + w / 2 + 34 * g, y + a * 1.42], fill=(*TIP.OURO, 255))
                 D.text((W * g / 2 - w / 2, y + a * .21 - th[1]), l, font=ft, fill=(*(TIP.PRETO if fx else TIP.CREME), 255)); im.alpha_composite(z.rotate(1.6, center=(W * g / 2, y + a * .7), resample=Image.BICUBIC) if fx else z); y += e
             c = np.asarray(im.resize((W, im.height // g), Image.LANCZOS)).astype(np.float32); self.tx["so", n] = c, self.camera(self.X.B[k], W, H, n, p["t1"] - p["bate"], self.X.E.get("focos", {}).get(k), alvo=.30)
-        c, K = self.tx["so", n]; q = self.janela(k, K, min(1, max(0, d) / (p["t1"] - p["bate"])), W, H); z = 1.10 - .10 * u; q = cv2.warpAffine(q, np.float32([[z, 0, W / 2 * (1 - z)], [0, z, H * .4 * (1 - z)]]), (W, H)); y = np.arange(H, dtype=np.float32); q = (q * (.80 - .42 * np.clip((y - 560) / 420, 0, 1))[:, None, None]).astype(np.uint8)
+        c, K = self.tx["so", n]; q = self.janela(k, K, min(1, max(0, d) / (p["t1"] - p["bate"])), W, H); z = 1.10 - .10 * u; q = cv2.warpAffine(q, np.float32([[z, 0, W / 2 * (1 - z)], [0, z, H * .4 * (1 - z)]]), (W, H)); q = desce(q, self.X.E.get("desce", {}).get(k, 0)); y = np.arange(H, dtype=np.float32); q = (q * (.80 - .42 * np.clip((y - 560) / 420, 0, 1))[:, None, None]).astype(np.uint8)
         z = 1.26 - .26 * u; h = c.shape[0]; m = np.float32([[z, 0, W / 2 * (1 - z)], [0, z, h / 2 * (1 - z)]]); cola(q, cv2.warpAffine(c, m, (W, h)) if u < 1 else c, 0, 1130 - h / 2); cola(q, self.credito(k), 40, TOPO); return q
 
     def enfeites(self, q, n, p, t):

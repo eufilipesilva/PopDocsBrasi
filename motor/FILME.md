@@ -93,3 +93,7 @@ Todo Short da semana abre com o fato mais forte nos 3 primeiros segundos: corte 
 - No `semana.json`: `"abre": {"diz": "frase nova"}` ou `{"voz": [...]}` (trecho já gravado), com `"socos": [{"em": "palavras na voz", "texto": "LINHA|LINHA", "foto": "chave"}]`.
 - `python motor/voz_semana.py videos/<slug>` mostra as frases sem voz e o custo; com `--gravar`, grava. Roda na nuvem, onde está a chave.
 - `python motor/semana.py videos/<slug> --final --teste` monta no PC com voz grátis, sem tocar nos arquivos finais.
+
+## Pasta para publicar
+
+`python motor/publicar.py videos/<slug> "Nome" [link do vídeo longo]` junta o longo e os 7 Shorts, com capas e textos, em `Claude Pasta\PUBLICAR - <Nome>`. Com o link, rode de novo: só os textos mudam.
