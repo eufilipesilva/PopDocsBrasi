@@ -15,6 +15,7 @@ semana.json: {"assunto", "comeca": "2026-12-27", "chamada": [...], "shorts": [..
   focos     (para a semana toda) {chave: [x, y]}: onde está o assunto da imagem, de 0 a 1, quando o motor não acerta sozinho
             "#1973|ÚLTIMA NOITE" no lugar da imagem = cartão com o número ou a data, para quando não há foto da época
   epocas    (por Short, só para corrigir) {"Naquele tempo": 1968}: de que ano a voz fala daí em diante; 0 = de nenhum. Sem isto, valem os anos que ela diz
+  ritmo     (para a semana toda) 1.06 = voz 6% mais rápida, sem mudar o tom      corta (por Short) ["frase inteira", ...] que sai do áudio já gravado
   desce     (para a semana toda) {chave: 240}: na abertura, baixa a imagem tantos pixels para a tarja não cobrir o rosto
   fotos     (só para corrigir) {"chegou a correr": "paulista_1920"}: a imagem que entra quando a voz diz estas palavras; duas chaves separadas por + dividem a tela
 Quando o Short já está no roteiro.py, capa, títulos, descrição e tags vêm de lá e podem faltar aqui.
@@ -53,8 +54,8 @@ def desce(q, n):
     r = np.empty_like(q); r[:] = TIP.PRETO; f = np.clip(np.arange(H - n) / 190, 0, 1)[:, None, None] ** 1.4; r[n:] = (q[:H - n] * f + r[n:] * (1 - f)).astype(np.uint8); return r
 
 
-def le_som(f):
-    return np.frombuffer(subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", f, "-f", "f32le", "-ac", "1", "-ar", "48000", "-"], capture_output=True, check=True).stdout, np.float32)
+def le_som(f, ritmo=1):
+    return np.frombuffer(subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", f, *(["-af", f"atempo={ritmo}"] if ritmo != 1 else []), "-f", "f32le", "-ac", "1", "-ar", "48000", "-"], capture_output=True, check=True).stdout, np.float32)
 
 
 # ------------------------------------------------------------------ o dossiê: voz, imagens e textos
@@ -120,7 +121,10 @@ class Dossie:
                 if not pq: break
             else: print(f'   olhar os tempos de "{n[:46]}": {pq}', flush=True)
             self.tempo = {**J(f"{self.WD}/palavras.json", {}), **self.tempo, k: ws}; json.dump(self.tempo, open(f"{self.WD}/palavras.json", "w", encoding="utf-8"), ensure_ascii=False)
-        return s, self.tempo[k]
+        r = (self.E or {}).get("ritmo", 1)
+        if r == 1: return s, self.tempo[k]
+        if (k, r) not in self.som: self.som[k, r] = le_som(f, r)
+        return self.som[k, r], [(a / r, b / r, w) for a, b, w in self.tempo[k]]
 
 
 # ------------------------------------------------------------------ um Short: voz cortada, frases, imagens
@@ -138,11 +142,17 @@ class Curta:
             if len(v) > 2 and v[2]: a = acha(v[2])
             if a is not None and len(v) > 3 and v[3]: b = acha(v[3], a); b = None if b is None else b + len(v[3].split())
             if a is None or b is None: raise SystemExit(f'{self.nome}: não achei "{v[2:]}" em "{tx[:80]}..."')
-            chama = n == len(V) - 1 and bool(self.X.E.get("chamada")); t0 = t; gr = [[a]]
-            for i in range(a + 1, b): gr.append([i]) if ws[i][0] - ws[i - 1][1] > .42 else gr[-1].append(i)
+            chama = n == len(V) - 1 and bool(self.X.E.get("chamada")); t0 = t; fora = set()
+            for q in self.d.get("corta", []):                         # frase que sai do Short sem gravar de novo
+                i = acha(q)
+                if i is not None: fora |= set(range(i, i + len(q.split()))); self.cortou = getattr(self, "cortou", set()) | {q}
+            I = [i for i in range(a, b) if i not in fora]; gr = [[I[0]]]
+            for i, j in zip(I[1:], I): gr.append([i]) if i != j + 1 or ws[i][0] - ws[j][1] > .42 else gr[-1].append(i)
             for g in gr:                                              # cada bloco sem pausa longa é um pedaço de som; entre eles fica só um respiro
                 x0 = max(0, ws[g[0]][0] - .07, ws[g[0] - 1][1] + .02 if g[0] else 0); x1 = min(len(s) / 48000, ws[g[-1]][1] + .16, ws[g[-1] + 1][0] - .02 if g[-1] + 1 < len(ws) else 9e9); som = s[int(x0 * 48000):int(x1 * 48000)].copy(); f = min(480, len(som) // 3); som[:f] *= np.linspace(0, 1, f); som[-f:] *= np.linspace(1, 0, f); pcs.append(som); self.ws += [(t + ws[i][0] - x0, t + ws[i][1] - x0, ws[i][2], len(self.partes)) for i in g]; t += len(som) / 48000; p = .24 if re.search(r"[.!?:…]$", ws[g[-1]][2]) else .10; p += .34 if ab and not n and g is gr[-1] else 0; pcs.append(np.zeros(int(p * 48000), np.float32)); t += len(pcs[-1]) / 48000      # depois do soco, um respiro
-            self.partes.append(dict(v=v, t0=t0, t1=t, src=src, cena=cena, chama=chama, abre=bool(ab) and not n, a=a, tx=" ".join(w[2] for w in ws[a:b]))); self.fontes += [k for k in [*fs, *(ab.get("fontes", []) if ab and not n else [])] if k not in self.fontes]
+            self.partes.append(dict(v=v, t0=t0, t1=t, src=src, cena=cena, chama=chama, abre=bool(ab) and not n, a=a, tx=" ".join(ws[i][2] for i in I))); self.fontes += [k for k in [*fs, *(ab.get("fontes", []) if ab and not n else [])] if k not in self.fontes]
+        falta = set(self.d.get("corta", [])) - getattr(self, "cortou", set())
+        if falta: raise SystemExit(f'{self.nome}: a voz não diz {sorted(falta)} (corta do semana.json)')
         self.som = np.concatenate([*pcs, np.zeros(int(.5 * 48000), np.float32)]); self.dur = len(self.som) / 48000
 
     def frases(self):

@@ -22,17 +22,34 @@
     ]
    ],
    "abre": {
-    "diz": "Tim Maia não queria que você ouvisse este disco."
+    "diz": "Tim Maia não queria que você ouvisse este disco.",
+    "socos": [
+     {
+      "em": "não queria",
+      "texto": "NÃO QUERIA|QUE VOCÊ OUVISSE",
+      "foto": "tim_1972b"
+     }
+    ]
    },
    "capa": {
-    "foto": "vinil",
+    "foto": "tim_1972",
     "titulo": "O DISCO|RENEGADO",
     "faixa": "por Tim Maia"
    },
    "fontes_fala": [
     "BBC",
     "ESH"
-   ]
+   ],
+   "fotos": {
+    "As músicas falavam": "tim_1972",
+    "E o livro dizia": "tim_1970",
+    "planeta.": "#OUTRO|PLANETA",
+    "Tim acreditou.": "tim_1972",
+    "Aí ele quis": "#APAGAR|TUDO",
+    "Vinte anos depois,": "#20 ANOS|DEPOIS",
+    "Só que o plano": "tim_1972",
+    "Sabe o maior": "#RACIONAIS|O NOME VEM DAÍ"
+   }
   },
   {
    "nome": "discovoador",
@@ -204,5 +221,13 @@
     "EBIO"
    ]
   }
- ]
+ ],
+ "ritmo": 1.06,
+ "reserva": [
+  "tim_1972",
+  "tim_1970"
+ ],
+ "desce": {
+  "tim_1972b": 240
+ }
 }
