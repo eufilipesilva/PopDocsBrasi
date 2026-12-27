@@ -1,0 +1,335 @@
+[
+ {
+  "t": "photo",
+  "bg": "tim_1972",
+  "cap": "Tim Maia",
+  "date": "1972",
+  "n": "Tim Maia gravou dois discos e passou o resto da vida tentando sumir com eles. Na época, ele largou a bebida, jogou fora a geladeira e ficou à espera de um disco voador."
+ },
+ {
+  "t": "photo",
+  "bg": "vinil",
+  "cap": "",
+  "date": "",
+  "n": "O disco voador não veio. E os discos que ele quis apagar viraram um tesouro."
+ },
+ {
+  "t": "name",
+  "name": "TIM MAIA",
+  "role": "Cantor e compositor · 1942-1998",
+  "src": "Brazil Journal",
+  "bg": "tim_1970",
+  "n": "Este é o dossiê de Tim Maia."
+ },
+ {
+  "t": "title",
+  "dur": 6,
+  "bg": "tijuca",
+  "n": ""
+ },
+ {
+  "t": "chapter",
+  "num": "01",
+  "name": "Quem foi Tim Maia?",
+  "bg": "tijuca",
+  "n": "Quem foi Tim Maia?"
+ },
+ {
+  "t": "photo",
+  "bg": "tijuca",
+  "cap": "Tijuca, no Rio de Janeiro",
+  "date": "",
+  "n": "Tim Maia era Sebastião Rodrigues Maia, nascido na Tijuca, no Rio, em 28 de setembro de 1942. Veio de uma família enorme. Quando criança, ajudava em casa entregando marmita."
+ },
+ {
+  "t": "fact",
+  "kicker": "UM GRUPO DE BAIRRO",
+  "big": "THE SPUTNIKS",
+  "sub": "1957, com Roberto Carlos",
+  "src": "Brazil Journal; Dicionário Cravo Albin",
+  "bg": "roberto_1960",
+  "n": "Em 1957, montou um grupo vocal com o nome do satélite russo: os Sputniks. Um dos integrantes era um rapaz chamado Roberto Carlos."
+ },
+ {
+  "t": "photo",
+  "bg": "bateria",
+  "cap": "",
+  "date": "",
+  "n": "Cantou no coral da igreja aos oito anos. Aos 14, já tocava bateria num conjunto do bairro, os Tijucanos do Ritmo."
+ },
+ {
+  "t": "chapter",
+  "num": "02",
+  "name": "O que ele foi buscar nos Estados Unidos?",
+  "bg": "tarrytown",
+  "n": "O que ele foi buscar nos Estados Unidos?"
+ },
+ {
+  "t": "photo",
+  "bg": "tarrytown",
+  "cap": "Tarrytown, perto de Nova York",
+  "date": "",
+  "n": "Em 1959, foi tentar a sorte nos Estados Unidos. Parou em Tarrytown, uma cidadezinha perto de Nova York, e viveu de bicos. Ninguém conseguia falar o nome dele. Virou Jim."
+ },
+ {
+  "t": "photo",
+  "bg": "igreja_eua",
+  "cap": "",
+  "date": "",
+  "n": "Aos sábados, ele ia a uma igreja da cidade. Foi lá que aprendeu o jeito de cantar dos negros americanos. Entrou num grupo, os Ideals, e gravou a primeira música. Mas também se meteu em confusão. Foi preso e, em 1964, deportado."
+ },
+ {
+  "t": "fact",
+  "kicker": "NA BAGAGEM",
+  "big": "SOUL MUSIC",
+  "sub": "a música negra americana",
+  "src": "Brazil Journal, 2024",
+  "bg": "tim_1970",
+  "n": "Voltou sem dinheiro e sem fama, mas com um som na cabeça: a soul music, a música negra americana."
+ },
+ {
+  "t": "chapter",
+  "num": "03",
+  "name": "Como ele virou o rei da soul music brasileira?",
+  "bg": "tim_1970",
+  "n": "Como ele virou o rei da soul music brasileira?"
+ },
+ {
+  "t": "photo",
+  "bg": "jovem_guarda",
+  "cap": "",
+  "date": "",
+  "n": "No Brasil, os velhos amigos da Tijuca tinham virado astros da televisão. Tim dizia que foi esnobado por Roberto e Erasmo Carlos. Muita gente contesta. Aos poucos, as portas abriram. Roberto gravou uma música dele. Elis Regina o chamou para um dueto."
+ },
+ {
+  "t": "fact",
+  "kicker": "O PRIMEIRO LP",
+  "big": "24 SEMANAS",
+  "sub": "nas paradas do Rio, em 1970",
+  "src": "Dicionário Cravo Albin",
+  "bg": "tim_1970",
+  "n": "Em 1970 saiu o primeiro LP. Ficou 24 semanas nas paradas do Rio. Ele misturava soul com samba, forró e baião."
+ },
+ {
+  "t": "photo",
+  "bg": "tim_1972",
+  "cap": "Tim Maia",
+  "date": "1972",
+  "n": "Até 1974, foi um sucesso atrás do outro. Também era o auge dos excessos: muita bebida e muita droga."
+ },
+ {
+  "t": "fact",
+  "kicker": "ANTES DO PRÓPRIO DISCO",
+  "big": "1968",
+  "sub": "ele produziu o primeiro disco de soul do Brasil",
+  "src": "Brazil Journal, 2024",
+  "bg": "estudio",
+  "n": "Dois anos antes de lançar o próprio LP, ele tinha produzido o disco de outro cantor, Eduardo Araújo. É considerado o primeiro disco de soul brasileiro."
+ },
+ {
+  "t": "chapter",
+  "num": "04",
+  "name": "Por que Tim Maia largou tudo?",
+  "bg": "disco_voador",
+  "n": "Por que Tim Maia largou tudo?"
+ },
+ {
+  "t": "photo",
+  "bg": "livro",
+  "cap": "",
+  "date": "",
+  "n": "No segundo semestre de 1974, Tim foi à casa de um amigo, o compositor Tibério Gaspar. O amigo foi tomar banho. Em cima da mesa, havia um livro. Era \"Universo em Desencanto\", o livro da Cultura Racional, um grupo que dizia que os seres humanos vieram de outro planeta."
+ },
+ {
+  "t": "status",
+  "kicker": "O QUE MUDOU NA VIDA DELE",
+  "rows": [
+   [
+    "Bebida e cigarro",
+    "Largou"
+   ],
+   [
+    "Roupa",
+    "Só branca"
+   ],
+   [
+    "Fogão e geladeira",
+    "Jogou fora"
+   ]
+  ],
+  "src": "BBC News Brasil, 2025",
+  "bg": "disco_voador",
+  "n": "Tim se converteu. Parou de beber, de fumar e de usar drogas. Só se vestia de branco. Desfez-se do fogão, da geladeira e até do carpete da sala. Só a cama enorme escapou. Dormir no chão já era demais."
+ },
+ {
+  "t": "quote",
+  "q": "A gente comprava o livro, botava debaixo do braço, mas era só para mostrar a ele.",
+  "who": "Paulinho Trompete, músico da banda",
+  "src": "ES Hoje, 2025",
+  "bg": "banda",
+  "n": "A banda foi junto. Ou fingiu que foi. Um dos músicos contou que carregava o livro debaixo do braço só para Tim ver. Na saída, guardava o livro e tirava o branco."
+ },
+ {
+  "t": "photo",
+  "bg": "disco_voador",
+  "cap": "",
+  "date": "",
+  "n": "Salvação? O guitarrista Paulinho Guitarra diz que não. Para ele, foi por causa dos extraterrestres. Os dois adoravam o assunto. Foram conhecer o líder do grupo, Manoel Jacintho Coelho, e saíram quase às seis da manhã, carregados de livros, camisetas e adesivos."
+ },
+ {
+  "t": "chapter",
+  "num": "05",
+  "name": "O que tinha no disco Racional?",
+  "bg": "estudio",
+  "n": "O que tinha no disco Racional?"
+ },
+ {
+  "t": "photo",
+  "bg": "estudio",
+  "cap": "",
+  "date": "",
+  "n": "Tim estava gravando um disco novo. O instrumental já estava pronto. Ele apagou as letras e cantou outras, sobre o livro. Sem cigarro e sem noitada, a voz nunca tinha soado tão limpa. A gravadora ouviu aquilo e dispensou o cantor."
+ },
+ {
+  "t": "fact",
+  "kicker": "A GRAVADORA DELE",
+  "big": "SEROMA",
+  "sub": "SEbastião ROdrigues MAia",
+  "src": "BBC News Brasil, 2025",
+  "bg": "vinil",
+  "n": "Tim comprou as fitas e abriu a própria gravadora: Seroma. É o começo de cada nome dele. Sebastião, Rodrigues, Maia. Ele e os músicos levavam os discos às lojas com as próprias mãos. Quase ninguém comprou. As rádios não tocavam, e os shows sumiram."
+ },
+ {
+  "t": "photo",
+  "bg": "estudio",
+  "cap": "",
+  "date": "",
+  "n": "Teve até truque. Só uma música quase não falava do grupo. Era essa que ele mostrava aos chefes, para continuar usando o estúdio caro."
+ },
+ {
+  "t": "chapter",
+  "num": "06",
+  "name": "O que ele fez quando o disco voador não veio?",
+  "bg": "janela",
+  "n": "O que ele fez quando o disco voador não veio?"
+ },
+ {
+  "t": "photo",
+  "bg": "janela",
+  "cap": "",
+  "date": "",
+  "n": "No fim de 1976, o disco voador ainda não tinha pousado. A paciência acabou. Segundo o músico Serginho Trombone, Tim foi até a sede do grupo e gritou da janela: cadê o disco voador?"
+ },
+ {
+  "t": "cols",
+  "kicker": "DUAS VERSÕES DA JANELA",
+  "cols": [
+   [
+    "Na biografia",
+    "Ele estava nu"
+   ],
+   [
+    "Quem estava lá",
+    "Estava vestido"
+   ]
+  ],
+  "src": "ES Hoje, 2025",
+  "bg": "janela",
+  "n": "Existe outra janela famosa. O livro de Nelson Motta conta que Tim apareceu nu, gritando que tudo era uma farsa. O guitarrista Paulinho Guitarra estava no apartamento e desmente. Tim gritou, sim. Mas estava vestido. Tinha gente da família na sala."
+ },
+ {
+  "t": "cols",
+  "kicker": "E OS INSTRUMENTOS BRANCOS?",
+  "cols": [
+   [
+    "Serginho Trombone",
+    "Pintamos todos"
+   ],
+   [
+    "Paulinho Guitarra",
+    "Só alguns amplificadores"
+   ]
+  ],
+  "src": "BBC News Brasil e ES Hoje, 2025",
+  "bg": "banda",
+  "n": "Outra lenda: a banda teria pintado todos os instrumentos de branco. Serginho Trombone jurava que sim. Paulinho diz que não: ninguém vai pintar um trombone, porque estraga. Foram só uns amplificadores e um órgão."
+ },
+ {
+  "t": "photo",
+  "bg": "jackson_pandeiro",
+  "cap": "Jackson do Pandeiro",
+  "date": "",
+  "n": "Tim tentou tirar outro famoso de lá: Jackson do Pandeiro, um gigante da música nordestina. Jackson não quis. Para ele, aquilo fazia sentido. Ainda gravou quatro músicas sobre o grupo."
+ },
+ {
+  "t": "chapter",
+  "num": "07",
+  "name": "Por que ele quis apagar o disco?",
+  "bg": "vinil",
+  "n": "Por que ele quis apagar o disco?"
+ },
+ {
+  "t": "quote",
+  "q": "Deixa isso para lá, Marisa Monte!",
+  "who": "Tim Maia, segundo a cantora",
+  "src": "BBC News Brasil, 2025",
+  "bg": "tim_1987",
+  "n": "Tim não quis mais ouvir falar daqueles discos. Desfez-se de tudo que lembrasse a fase. Vinte anos depois, Marisa Monte pediu para gravar uma das músicas. Ele insistiu tanto para ela esquecer que ela desistiu."
+ },
+ {
+  "t": "photo",
+  "bg": "vinil",
+  "cap": "",
+  "date": "",
+  "n": "Quanto mais ele escondia, mais o disco valia. Colecionadores pagavam fortunas pelos poucos que sobraram. O disco inspirou até o nome do maior grupo de rap do país: os Racionais."
+ },
+ {
+  "t": "fact",
+  "kicker": "O DISCO VOLTA ÀS LOJAS",
+  "big": "2006",
+  "sub": "refeito a partir de uma cópia",
+  "src": "Dicionário Cravo Albin",
+  "bg": "estudio",
+  "n": "Em 2006, ele voltou às lojas, em CD. Tiveram de restaurar o som a partir de uma cópia: as fitas originais estavam perdidas."
+ },
+ {
+  "t": "chapter",
+  "num": "08",
+  "name": "Como foi o último show de Tim Maia?",
+  "bg": "teatro_niteroi",
+  "n": "Como foi o último show de Tim Maia?"
+ },
+ {
+  "t": "photo",
+  "bg": "tim_1987",
+  "cap": "Tim Maia",
+  "date": "1987",
+  "n": "Depois da fase Racional, ele voltou às pistas e às paradas. E também às confusões: faltava a shows e brigava pelo som. Jorge Ben Jor o chamou de síndico do Brasil numa música. E ele já tinha sido síndico mesmo, num prédio da Barra da Tijuca."
+ },
+ {
+  "t": "fact",
+  "kicker": "TEATRO MUNICIPAL DE NITERÓI",
+  "big": "8 DE MARÇO DE 1998",
+  "sub": "o último show",
+  "src": "Novabrasil",
+  "bg": "teatro_niteroi",
+  "n": "Em 8 de março de 1998, Tim Maia subiu ao palco do Teatro Municipal de Niterói. As câmeras de TV gravavam. Não conseguiu terminar os primeiros versos. Fez um sinal com as mãos, pedindo para esperar, e saiu. Não voltou. Morreu uma semana depois, em 15 de março, aos 55 anos."
+ },
+ {
+  "t": "photo",
+  "bg": "tim_1972",
+  "cap": "Tim Maia",
+  "date": "1972",
+  "n": "Hoje os dois discos estão no streaming. Qualquer pessoa pode ouvir o que ele tentou esconder. Tim Maia procurou no céu uma coisa de outro mundo. Ela estava no disco."
+ },
+ {
+  "t": "end",
+  "n": "Este dossiê foi feito só com fontes públicas, listadas no comentário fixado."
+ },
+ {
+  "t": "end",
+  "credits": true,
+  "bg": "tim_1970",
+  "n": "Se esta história te fez pensar, inscreva-se no canal. Toda semana, um novo dossiê."
+ }
+]

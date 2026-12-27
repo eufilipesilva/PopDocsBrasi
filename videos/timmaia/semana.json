@@ -1,0 +1,214 @@
+{
+ "assunto": "Tim Maia",
+ "comeca": "2027-02-23",
+ "chamada": [
+  "diz",
+  "O dossiê completo está no canal PopDocsBrasil. Te vejo lá!"
+ ],
+ "shorts": [
+  {
+   "nome": "racional",
+   "pergunta": "Você ouviria um disco que o artista renegou?",
+   "yt": [
+    "O disco que Tim Maia quis apagar",
+    "Tim Maia pediu para Marisa Monte esquecer esta música"
+   ],
+   "desc": "Tim Maia renegou os discos da fase Racional. Eles viraram peça de colecionador.",
+   "tags": "Tim Maia Racional, Marisa Monte, Racionais, vinil raro, música brasileira",
+   "voz": [
+    [
+     "longo",
+     32
+    ],
+    [
+     "longo",
+     33
+    ],
+    [
+     "longo",
+     34
+    ]
+   ],
+   "abre": {
+    "diz": "Tim Maia não queria que você ouvisse este disco."
+   },
+   "capa": {
+    "foto": "vinil",
+    "titulo": "O DISCO|RENEGADO",
+    "faixa": "por Tim Maia"
+   }
+  },
+  {
+   "nome": "discovoador",
+   "pergunta": "O que você largaria por uma ideia?",
+   "yt": [
+    "Tim Maia largou tudo e esperou um disco voador",
+    "O livro que mudou a vida de Tim Maia"
+   ],
+   "desc": "Em 1974, Tim Maia leu \"Universo em Desencanto\", largou a bebida e jogou fora até a geladeira.",
+   "tags": "Universo em Desencanto, Cultura Racional, Tibério Gaspar, 1974, disco voador",
+   "voz": [
+    [
+     "longo",
+     18
+    ],
+    [
+     "longo",
+     19
+    ]
+   ],
+   "abre": {
+    "diz": "Um livro em cima da mesa fez Tim Maia esperar um disco voador."
+   },
+   "capa": {
+    "foto": "disco_voador",
+    "titulo": "À ESPERA DO|DISCO VOADOR",
+    "faixa": "Tim Maia, 1974"
+   }
+  },
+  {
+   "nome": "janela",
+   "pergunta": "Em qual versão você acredita?",
+   "yt": [
+    "Tim Maia nu na janela: lenda ou verdade?",
+    "O guitarrista que desmente as lendas de Tim Maia"
+   ],
+   "desc": "O guitarrista Paulinho Guitarra estava lá e conta outra versão das lendas de Tim Maia.",
+   "tags": "Paulinho Guitarra, Nelson Motta, Vale Tudo, Serginho Trombone, lendas da música",
+   "voz": [
+    [
+     "longo",
+     28
+    ],
+    [
+     "longo",
+     29
+    ]
+   ],
+   "abre": {
+    "diz": "Tim Maia apareceu nu na janela? Depende de quem conta."
+   },
+   "capa": {
+    "foto": "janela",
+    "titulo": "LENDA OU|VERDADE?",
+    "faixa": "as histórias de Tim Maia"
+   }
+  },
+  {
+   "nome": "seroma",
+   "pergunta": "Que nome teria a sua gravadora?",
+   "yt": [
+    "O nome escondido na gravadora de Tim Maia",
+    "Dispensado, Tim Maia abriu a própria gravadora"
+   ],
+   "desc": "A gravadora dispensou Tim Maia. Ele comprou as fitas e abriu a Seroma.",
+   "tags": "Seroma, gravadora independente, Tim Maia Racional, 1975",
+   "voz": [
+    [
+     "longo",
+     23
+    ],
+    [
+     "longo",
+     24
+    ]
+   ],
+   "abre": {
+    "diz": "A palavra Seroma esconde um nome."
+   },
+   "capa": {
+    "foto": "estudio",
+    "titulo": "SE + RO + MA",
+    "faixa": "o código de Tim Maia"
+   }
+  },
+  {
+   "nome": "jim",
+   "pergunta": "E se ele tivesse ficado por lá?",
+   "yt": [
+    "Tim Maia foi deportado e voltou com um som novo",
+    "Quando Tim Maia se chamava Jim"
+   ],
+   "desc": "Tim Maia viveu perto de Nova York, aprendeu a cantar numa igreja e foi deportado em 1964.",
+   "tags": "Tarrytown, Nova York, soul music, The Ideals, deportado, 1964",
+   "voz": [
+    [
+     "longo",
+     9
+    ],
+    [
+     "longo",
+     10
+    ],
+    [
+     "longo",
+     11
+    ]
+   ],
+   "abre": {
+    "diz": "Antes de ser Tim Maia, ele foi Jim. E foi deportado."
+   },
+   "capa": {
+    "foto": "tarrytown",
+    "titulo": "ELE ERA|O JIM",
+    "faixa": "Tim Maia nos Estados Unidos"
+   }
+  },
+  {
+   "nome": "amigos",
+   "pergunta": "Quem está certo nessa história?",
+   "yt": [
+    "Tim Maia e Roberto Carlos tiveram um grupo juntos",
+    "Tim Maia disse que Roberto Carlos o esnobou"
+   ],
+   "desc": "Em 1957, os Sputniks reuniam Tim Maia e Roberto Carlos na Tijuca.",
+   "tags": "Roberto Carlos, Erasmo Carlos, Sputniks, Tijuca, Jovem Guarda",
+   "voz": [
+    [
+     "longo",
+     6
+    ],
+    [
+     "longo",
+     13
+    ],
+    [
+     "longo",
+     14
+    ]
+   ],
+   "abre": {
+    "diz": "Tim Maia e Roberto Carlos já dividiram o mesmo grupo."
+   },
+   "capa": {
+    "foto": "roberto_1960",
+    "titulo": "ANTES|DA FAMA",
+    "faixa": "Tim Maia e Roberto Carlos"
+   }
+  },
+  {
+   "nome": "ultimo",
+   "pergunta": "Qual música de Tim Maia não sai da sua cabeça?",
+   "yt": [
+    "O último show de Tim Maia durou poucos versos",
+    "O sinal que Tim Maia fez antes de sair do palco"
+   ],
+   "desc": "Em 8 de março de 1998, em Niterói, Tim Maia não terminou os primeiros versos e saiu do palco.",
+   "tags": "Niterói, Teatro Municipal, 1998, síndico do Brasil, Jorge Ben Jor",
+   "voz": [
+    [
+     "longo",
+     37
+    ]
+   ],
+   "abre": {
+    "diz": "O último show de Tim Maia não chegou ao fim da primeira música."
+   },
+   "capa": {
+    "foto": "teatro_niteroi",
+    "titulo": "O ÚLTIMO|SHOW",
+    "faixa": "Tim Maia, 8 de março de 1998"
+   }
+  }
+ ]
+}
