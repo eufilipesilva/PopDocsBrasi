@@ -815,42 +815,236 @@
   "conferido": false
  },
  {
-  "frase": "Num desenho, enterraram Elis Regina dez anos antes de ela morrer.",
+  "frase": "Em 1972, enterraram Elis Regina viva. Num cemitério de papel.",
+  "situacao": "Confirmado",
+  "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025)",
+  "links": [
+   "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640#:~:text=dentro%20de%20um%20jazigo%20no%20cemit%C3%A9rio%20dos%20mortos-vivos"
+  ],
+  "trecho": "UFU: \"ela é colocada dentro de um jazigo no cemitério dos mortos-vivos do Cabôco Mamadô\"; \"O Pasquim, Rio de Janeiro, 2-8 mai. 1972\".",
+  "obs": "(Short tumulo)",
+  "conferido": false
+ },
+ {
+  "frase": "O coveiro era um cartunista: Henfil. Ele tinha um personagem, dono de um cemitério.",
+  "situacao": "Confirmado",
+  "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025)",
+  "links": [
+   "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640#:~:text=mais%20um%20cartum%20de%20Henfil%20acerca%20do%20show%20de%20Elis"
+  ],
+  "trecho": "UFU: \"mais um cartum de Henfil acerca do show de Elis na Olimpíada\". UFU: \"no cemitério do Cabôco Mamadô, personagem que o cartunista acionava\".",
+  "obs": "(Short tumulo)",
+  "conferido": false
+ },
+ {
+  "frase": "E enterrava ali os famosos que chegavam perto da ditadura.",
+  "situacao": "Confirmado",
+  "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025)",
+  "links": [
+   "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640#:~:text=para%20enterrar%20figuras%20p%C3%BAblicas"
+  ],
+  "trecho": "UFU: \"para enterrar figuras públicas que estabeleciam relações de proximidade com a ditadura militar\".",
+  "obs": "(Short tumulo)",
+  "conferido": false
+ },
+ {
+  "frase": "O que Elis tinha feito? Cantado na Olimpíada do Exército.",
+  "situacao": "Confirmado",
+  "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025)",
+  "links": [
+   "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640#:~:text=o%20show%20realizado%20por%20Elis%20Regina%20no%20gin%C3%A1sio%20do%20Gr%C3%AAmio"
+  ],
+  "trecho": "UFU: \"o show realizado por Elis Regina no ginásio do Grêmio Foot-Ball Porto Alegrense, no dia 2 de maio, compondo a programação cultural da III Olimpíada do Exército\".",
+  "obs": "(Short tumulo)",
+  "conferido": false
+ },
+ {
+  "frase": "Primeiro, ele a desenhou regendo um coral de mortos-vivos. Na edição seguinte, ela já estava no túmulo.",
+  "situacao": "Confirmado",
+  "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025)",
+  "links": [
+   "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640#:~:text=%C3%A0%20frente%20de%20um%20coral%20de%20mortos-vivos"
+  ],
+  "trecho": "UFU: \"representa Elis “Regente” à frente de um coral de mortos-vivos\"; \"Dessa vez, ela é colocada dentro de um jazigo no cemitério dos mortos-vivos\".",
+  "obs": "(Short tumulo)",
+  "conferido": false
+ },
+ {
+  "frase": "Por que ela aceitou cantar? Ela disse que foi por medo. Um ex-empresário disse que foi pelo dinheiro.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025)",
+  "links": [
+   "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640#:~:text=disseram%20que%20n%C3%A3o%20e%20se%20lascaram"
+  ],
+  "trecho": "UFU: \"Eu tinha exemplos muito recentes de pessoas que disseram que não e se lascaram, então eu disse que sim\"; \"25 outubro de 1978 da revista Veja\". UFU: \"ela nunca levantou objeções à sua participação no evento\"; \"por razões estritamente comerciais\".",
+  "obs": "(Short tumulo)",
+  "conferido": false
+ },
+ {
+  "frase": "E você, em quem acredita?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(Short tumulo)",
+  "conferido": false
+ },
+ {
+  "frase": "A maior cantora do Brasil entra no palco. E recebe uma vaia.",
   "situacao": "Confirmado",
   "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025); Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
   "links": [
-   "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640#:~:text=dentro%20de%20um%20jazigo%20no%20cemit%C3%A9rio%20dos%20mortos-vivos",
+   "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640#:~:text=marcado%20pelas%20intensas%20vaias%20do%20p%C3%BAblico",
    "https://dicionariompb.com.br/artista/elis-regina/"
   ],
-  "trecho": "UFU: \"ela é colocada dentro de um jazigo no cemitério dos mortos-vivos do Cabôco Mamadô\"; \"2-8 mai. 1972\". CRAVO: \"19 de janeiro de 1982\".",
-  "obs": "Cartum de Henfil no Pasquim. (Short tumulo)",
+  "trecho": "UFU: \"O show de Elis aconteceu em 11 de maio\"; \"ele foi marcado pelas intensas vaias do público\". CRAVO: \"foi defendida por Caetano Veloso\"; \"e que gritou: “Respeitem a maior cantora desta terra”\".",
+  "obs": "(Short vaia)",
   "conferido": false
  },
  {
-  "frase": "A maior cantora do Brasil foi vaiada. Um homem gritou por ela.",
+  "frase": "São Paulo, 1973. Alguém grita da plateia: vai cantar na Olimpíada do Exército!",
   "situacao": "Confirmado",
-  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina; ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025)",
+  "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025)",
   "links": [
-   "https://dicionariompb.com.br/artista/elis-regina/#:~:text=Respeitem%20a%20maior%20cantora%20desta%20terra",
-   "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640"
+   "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640#:~:text=marcado%20pelas%20intensas%20vaias%20do%20p%C3%BAblico"
   ],
-  "trecho": "CRAVO: \"gritou: “Respeitem a maior cantora desta terra”\". UFU: \"marcado pelas intensas vaias do público\".",
-  "obs": "\"A maior cantora\" é a opinião de Caetano, citada logo depois. (Short vaia)",
+  "trecho": "UFU: \"O show de Elis aconteceu em 11 de maio\"; \"ele foi marcado pelas intensas vaias do público\". UFU: \"ao ouvir o gracejo “Vai cantar na Olimpíada do Exército!”\".",
+  "obs": "(Short vaia)",
   "conferido": false
  },
  {
-  "frase": "Num desenho, Henfil enterrou Elis Regina. Em outro, mostrou o perdão.",
+  "frase": "Um ano antes, Elis Regina tinha cantado para os militares. O público não esqueceu.",
+  "situacao": "Confirmado",
+  "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025)",
+  "links": [
+   "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640#:~:text=o%20show%20realizado%20por%20Elis%20Regina%20no%20gin%C3%A1sio%20do%20Gr%C3%AAmio"
+  ],
+  "trecho": "UFU: \"o show realizado por Elis Regina no ginásio do Grêmio Foot-Ball Porto Alegrense, no dia 2 de maio, compondo a programação cultural da III Olimpíada do Exército\".",
+  "obs": "(Short vaia)",
+  "conferido": false
+ },
+ {
+  "frase": "Aí, no meio do barulho, outra voz corta tudo. Pede respeito à maior cantora do Brasil.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
+  "links": [
+   "https://dicionariompb.com.br/artista/elis-regina/#:~:text=Respeitem%20a%20maior%20cantora%20desta%20terra"
+  ],
+  "trecho": "CRAVO: \"foi defendida por Caetano Veloso\"; \"e que gritou: “Respeitem a maior cantora desta terra”\".",
+  "obs": "(Short vaia)",
+  "conferido": false
+ },
+ {
+  "frase": "Quem era? Caetano Veloso.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
+  "links": [
+   "https://dicionariompb.com.br/artista/elis-regina/#:~:text=Respeitem%20a%20maior%20cantora%20desta%20terra"
+  ],
+  "trecho": "CRAVO: \"foi defendida por Caetano Veloso\"; \"e que gritou: “Respeitem a maior cantora desta terra”\".",
+  "obs": "(Short vaia)",
+  "conferido": false
+ },
+ {
+  "frase": "E o dia ainda guardava mais uma. Cortaram os microfones de Chico Buarque e Gilberto Gil, que cantavam Cálice.",
+  "situacao": "Confirmado",
+  "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025)",
+  "links": [
+   "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640#:~:text=cortes%20dos%20microfones%20de%20Chico%20e%20Gil"
+  ],
+  "trecho": "UFU: \"justo no dia do episódio dos cortes dos microfones de Chico e Gil pela censura enquanto cantavam “Cálice”\".",
+  "obs": "(Short vaia)",
+  "conferido": false
+ },
+ {
+  "frase": "E Elis? Três meses depois, foi cantar para estudantes: 36 dias de shows em universidades.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
+  "links": [
+   "https://dicionariompb.com.br/artista/elis-regina/#:~:text=partiu%20em%20excurs%C3%A3o%20para%20o%20chamado%20circuito%20universit%C3%A1rio"
+  ],
+  "trecho": "CRAVO: \"No dia 10 de agosto, partiu em excursão para o chamado circuito universitário\"; \"com a qual percorreu os estados de São Paulo, Santa Catarina e Paraná, durante trinta e seis dias\".",
+  "obs": "(Short vaia)",
+  "conferido": false
+ },
+ {
+  "frase": "Um cartunista enterrou Elis Regina num desenho. Sete anos depois, desenhou o perdão.",
   "situacao": "Interpretação",
   "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025)",
   "links": [
-   "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640#:~:text=o%20perd%C3%A3o%20do%20pr%C3%B3prio%20Henfil%20a%20Elis%20Regina"
+   "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640#:~:text=mais%20um%20cartum%20de%20Henfil%20acerca%20do%20show%20de%20Elis"
   ],
-  "trecho": "UFU: \"o perdão do próprio Henfil a Elis Regina, no cartum\".",
+  "trecho": "UFU: \"mais um cartum de Henfil acerca do show de Elis na Olimpíada\". UFU: \"o perdão do próprio Henfil a Elis Regina, no cartum\".",
   "obs": "(Short hino)",
   "conferido": false
  },
  {
-  "frase": "Teve gente na rua contra a guitarra elétrica. Elis Regina era uma das líderes.",
+  "frase": "O que aconteceu no meio? Uma música.",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(Short hino)",
+  "conferido": false
+ },
+ {
+  "frase": "Natal de 1977. Morre Charlie Chaplin, e João Bosco começa a tocar uma canção dele. Dali sai outra melodia.",
+  "situacao": "Confirmado",
+  "fonte": "João Bosco em entrevista à revista Cult, reproduzida por Outras Palavras",
+  "links": [
+   "https://outraspalavras.net/outrasmidias/o-feitico-de-elis-que-hoje-chegaria-aos-80/#:~:text=no%20dia%20da%20morte%20de%20Charlie%20Chaplin"
+  ],
+  "trecho": "BOSCO: \"Ela foi feita no Natal de 1977, no dia da morte de Charlie Chaplin\"; \"comecei a tocar uma música dele, em Minas Gerais, na casa dos meus pais\". BOSCO: \"Dessa música, “Smile”, nasceu a melodia de “O bêbado e a equilibrista”\"; \"encontrei com Aldir Blanc, falei isso tudo e ele escreveu essa letra magnífica\".",
+  "obs": "(Short hino)",
+  "conferido": false
+ },
+ {
+  "frase": "Aldir Blanc escreve a letra. Elis escuta num camarim e quer gravar na hora.",
+  "situacao": "Confirmado",
+  "fonte": "João Bosco em entrevista à revista Cult, reproduzida por Outras Palavras",
+  "links": [
+   "https://outraspalavras.net/outrasmidias/o-feitico-de-elis-que-hoje-chegaria-aos-80/#:~:text=nasceu%20a%20melodia%20de"
+  ],
+  "trecho": "BOSCO: \"Dessa música, “Smile”, nasceu a melodia de “O bêbado e a equilibrista”\"; \"encontrei com Aldir Blanc, falei isso tudo e ele escreveu essa letra magnífica\". BOSCO: \"Em janeiro de 1979, eu ia gravar um especial em São Paulo com a Elis. No camarim, mostrei essa música para ela\"; \"Queria gravar imediatamente\".",
+  "obs": "(Short hino)",
+  "conferido": false
+ },
+ {
+  "frase": "Era O bêbado e a equilibrista. Virou o hino da anistia.",
+  "situacao": "Confirmado",
+  "fonte": "João Bosco em entrevista à revista Cult, reproduzida por Outras Palavras; Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
+  "links": [
+   "https://outraspalavras.net/outrasmidias/o-feitico-de-elis-que-hoje-chegaria-aos-80/#:~:text=nasceu%20a%20melodia%20de",
+   "https://dicionariompb.com.br/artista/elis-regina/"
+  ],
+  "trecho": "BOSCO: \"Dessa música, “Smile”, nasceu a melodia de “O bêbado e a equilibrista”\"; \"encontrei com Aldir Blanc, falei isso tudo e ele escreveu essa letra magnífica\". CRAVO: \"No dia 15 de maio, foi lançado o primeiro compacto simples gravado pela WEA\"; \"foi imediatamente apelidado de “Hino da Anistia”, cuja campanha se intensificava no Brasil\".",
+  "obs": "(Short hino)",
+  "conferido": false
+ },
+ {
+  "frase": "E um dos exilados que o país queria de volta era irmão do cartunista. Do Henfil.",
+  "situacao": "Confirmado",
+  "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025)",
+  "links": [
+   "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640#:~:text=Herbert%20de%20Souza%2C%20o%20Betinho"
+  ],
+  "trecho": "UFU: \"manifestações relacionadas ao retorno dos exilados políticos ao país, inclusive o sociólogo\"; \"Herbert de Souza, o Betinho, irmão do cartunista Henfil\".",
+  "obs": "(Short hino)",
+  "conferido": false
+ },
+ {
+  "frase": "Ele desenhou de novo. E, desta vez, escreveu: Elis sabe o que está cantando.",
+  "situacao": "Confirmado",
+  "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025)",
+  "links": [
+   "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640#:~:text=ouvindo%2C%20atentamente%2C%20a%20can%C3%A7%C3%A3o"
+  ],
+  "trecho": "UFU: \"ouvindo, atentamente, a canção “O bêbado e a equilibrista”, com Elis\". UFU: \"Orelana acrescenta: “Elis sabe o que está cantando. Ela viveu a música”\".",
+  "obs": "(Short hino)",
+  "conferido": false
+ },
+ {
+  "frase": "Já teve passeata contra a guitarra elétrica no Brasil. E olha quem estava na frente.",
   "situacao": "Confirmado",
   "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025)",
   "links": [
@@ -861,35 +1055,315 @@
   "conferido": false
  },
  {
-  "frase": "Na primeira chance de cantar no rádio, Elis Regina se recusou.",
+  "frase": "São Paulo, 1967. Uma das líderes é Elis Regina. Ao lado dela, Gilberto Gil.",
+  "situacao": "Confirmado",
+  "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025); Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
+  "links": [
+   "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640#:~:text=marcha%20contra%20a%20guitarra%20el%C3%A9trica",
+   "https://dicionariompb.com.br/artista/elis-regina/"
+  ],
+  "trecho": "UFU: \"como uma das lideranças da emblemática marcha contra a guitarra elétrica ocorrida em São Paulo\". CRAVO: \"Participou, ao lado de Gilberto Gil e Edu Lobo, de uma passeata em defesa das raízes da MPB, contra a invasão da música estrangeira\".",
+  "obs": "(Short guitarra)",
+  "conferido": false
+ },
+ {
+  "frase": "O que a guitarra fez de errado? Nada. Ela era só o símbolo.",
+  "situacao": "Confirmado",
+  "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025)",
+  "links": [
+   "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640#:~:text=em%20protesto%20contra%20a"
+  ],
+  "trecho": "UFU: \"em protesto contra a “americanização” da música brasileira\".",
+  "obs": "(Short guitarra)",
+  "conferido": false
+ },
+ {
+  "frase": "A briga era contra a americanização da música brasileira.",
+  "situacao": "Confirmado",
+  "fonte": "ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025)",
+  "links": [
+   "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640#:~:text=em%20protesto%20contra%20a"
+  ],
+  "trecho": "UFU: \"em protesto contra a “americanização” da música brasileira\".",
+  "obs": "(Short guitarra)",
+  "conferido": false
+ },
+ {
+  "frase": "Agora pula para 1974. Elis vai aos Estados Unidos gravar um disco com Tom Jobim.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina; Universidade Estadual de Maringá, a história do álbum Elis & Tom (2024)",
+  "links": [
+   "https://dicionariompb.com.br/artista/elis-regina/#:~:text=gravado%20nos%20est%C3%BAdios%20da%20MGM%20em%20Los%20Angeles",
+   "https://uemfm.uem.br/index.php/2294-entre-os-conflitos-a-harmonia-conheca-a-historia-do-album-elis-tom"
+  ],
+  "trecho": "CRAVO: \"O disco foi gravado nos estúdios da MGM em Los Angeles, entre os dias 22 de fevereiro e 9 de março\". UEM: \"a cantora até quis desistir e fazer as malas para voltar para o Brasil\"; \"surgiram conflitos\".",
+  "obs": "(Short guitarra)",
+  "conferido": false
+ },
+ {
+  "frase": "E quem reclama da guitarra elétrica no estúdio? Ele.",
+  "situacao": "Confirmado",
+  "fonte": "Universidade Estadual de Maringá, a história do álbum Elis & Tom (2024)",
+  "links": [
+   "https://uemfm.uem.br/index.php/2294-entre-os-conflitos-a-harmonia-conheca-a-historia-do-album-elis-tom#:~:text=Tom%20criticou%20o%20uso%20da%20guitarra%20el%C3%A9trica"
+  ],
+  "trecho": "UEM: \"Tom criticou o uso da guitarra elétrica\".",
+  "obs": "(Short guitarra)",
+  "conferido": false
+ },
+ {
+  "frase": "Sete anos depois da passeata, a guitarra estava no disco dela.",
+  "situacao": "Interpretação",
+  "fonte": "Universidade Estadual de Maringá, a história do álbum Elis & Tom (2024)",
+  "links": [
+   "https://uemfm.uem.br/index.php/2294-entre-os-conflitos-a-harmonia-conheca-a-historia-do-album-elis-tom#:~:text=Tom%20criticou%20o%20uso%20da%20guitarra%20el%C3%A9trica"
+  ],
+  "trecho": "UEM: \"Tom criticou o uso da guitarra elétrica\".",
+  "obs": "(Short guitarra)",
+  "conferido": false
+ },
+ {
+  "frase": "Na primeira vez no rádio, Elis Regina não cantou.",
   "situacao": "Confirmado",
   "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
   "links": [
    "https://dicionariompb.com.br/artista/elis-regina/#:~:text=mas%20se%20recusou%20a%20cantar"
   ],
-  "trecho": "CRAVO: \"mas se recusou a cantar\".",
+  "trecho": "CRAVO: \"Aos sete anos de idade foi ao programa “Clube do Guri” (Rádio Farroupilha de Porto Alegre)\"; \"mas se recusou a cantar\".",
   "obs": "(Short guri)",
   "conferido": false
  },
  {
-  "frase": "Podia pedir um carro. Pediu um disco com Tom Jobim.",
+  "frase": "Porto Alegre. Ela tem sete anos e vai a um programa infantil. Chega a hora, e ela se recusa.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina; ECO, Da vida e morte de Elis Regina Carvalho Costa",
+  "links": [
+   "https://dicionariompb.com.br/artista/elis-regina/#:~:text=mas%20se%20recusou%20a%20cantar",
+   "https://eco.sapo.pt/opiniao/da-vida-e-morte-de-elis-regina-carvalho-costa/"
+  ],
+  "trecho": "CRAVO: \"Aos sete anos de idade foi ao programa “Clube do Guri” (Rádio Farroupilha de Porto Alegre)\"; \"mas se recusou a cantar\". ECO: \"Elis Regina Carvalho Costa nasceu em Porto Alegre, em 17 de Março de 1945\".",
+  "obs": "(Short guri)",
+  "conferido": false
+ },
+ {
+  "frase": "Podia ter acabado ali.",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(Short guri)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 1956, ela volta. E desta vez canta.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
+  "links": [
+   "https://dicionariompb.com.br/artista/elis-regina/#:~:text=cantou%20pela%20primeira%20vez%20no%20r%C3%A1dio"
+  ],
+  "trecho": "CRAVO: \"Em 1956, neste mesmo programa, cantou pela primeira vez no rádio. Passou a integrar o elenco fixo do programa, ganhando um pequeno cachê e presentes dos patrocinadores\".",
+  "obs": "(Short guri)",
+  "conferido": false
+ },
+ {
+  "frase": "Fica no elenco, com um pequeno cachê e presente dos patrocinadores.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
+  "links": [
+   "https://dicionariompb.com.br/artista/elis-regina/#:~:text=cantou%20pela%20primeira%20vez%20no%20r%C3%A1dio"
+  ],
+  "trecho": "CRAVO: \"Em 1956, neste mesmo programa, cantou pela primeira vez no rádio. Passou a integrar o elenco fixo do programa, ganhando um pequeno cachê e presentes dos patrocinadores\".",
+  "obs": "(Short guri)",
+  "conferido": false
+ },
+ {
+  "frase": "Ainda no colégio, vem o primeiro contrato. A mãe deixa, com uma condição: nota boa.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
+  "links": [
+   "https://dicionariompb.com.br/artista/elis-regina/#:~:text=com%20a%20condi%C3%A7%C3%A3o%20imposta%20pela%20m%C3%A3e"
+  ],
+  "trecho": "CRAVO: \"Em 1959, assinou seu primeiro contrato profissional com a Rádio Gaúcha de Porto Alegre (com a condição imposta pela mãe de que tirasse boas notas no colégio)\".",
+  "obs": "(Short guri)",
+  "conferido": false
+ },
+ {
+  "frase": "E aos vinte anos? A menina que não quis cantar comandava um programa toda semana na televisão.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina; ECO, Da vida e morte de Elis Regina Carvalho Costa",
+  "links": [
+   "https://dicionariompb.com.br/artista/elis-regina/#:~:text=Comandou%20o%20programa",
+   "https://eco.sapo.pt/opiniao/da-vida-e-morte-de-elis-regina-carvalho-costa/"
+  ],
+  "trecho": "CRAVO: \"No dia 19 de maio, estreou, na TV Record, o programa semanal “O Fino da Bossa”\"; \"Comandou o programa\". ECO: \"17 de Março de 1945\".",
+  "obs": "(Short guri)",
+  "conferido": false
+ },
+ {
+  "frase": "Ela podia pedir um carro de presente. Pediu uma coisa que ninguém pedia.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "João Bosco em entrevista à revista Cult, reproduzida por Outras Palavras",
+  "links": [
+   "https://outraspalavras.net/outrasmidias/o-feitico-de-elis-que-hoje-chegaria-aos-80/#:~:text=artistas%20da%20%C3%A9poca%20pediam%20autom%C3%B3veis"
+  ],
+  "trecho": "BOSCO: \"Quando Elis comemorou dez anos de carreira na Philips/Polygram, enquanto artistas da época pediam automóveis, dinheiro, em forma de presente\". BOSCO: \"ela pediu um disco com Antônio Carlos Jobim\".",
+  "obs": "(Short brilhante)",
+  "conferido": false
+ },
+ {
+  "frase": "Elis Regina fazia dez anos de gravadora. Outros artistas pediam carro, pediam dinheiro.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "João Bosco em entrevista à revista Cult, reproduzida por Outras Palavras",
+  "links": [
+   "https://outraspalavras.net/outrasmidias/o-feitico-de-elis-que-hoje-chegaria-aos-80/#:~:text=artistas%20da%20%C3%A9poca%20pediam%20autom%C3%B3veis"
+  ],
+  "trecho": "BOSCO: \"Quando Elis comemorou dez anos de carreira na Philips/Polygram, enquanto artistas da época pediam automóveis, dinheiro, em forma de presente\".",
+  "obs": "(Short brilhante)",
+  "conferido": false
+ },
+ {
+  "frase": "Ela pediu um disco. Com Tom Jobim.",
   "situacao": "Atribuído à fonte",
   "fonte": "João Bosco em entrevista à revista Cult, reproduzida por Outras Palavras",
   "links": [
    "https://outraspalavras.net/outrasmidias/o-feitico-de-elis-que-hoje-chegaria-aos-80/#:~:text=ela%20pediu%20um%20disco%20com%20Ant%C3%B4nio%20Carlos%20Jobim"
   ],
-  "trecho": "BOSCO: \"enquanto artistas da época pediam automóveis, dinheiro, em forma de presente, ela pediu um disco com Antônio Carlos Jobim\".",
+  "trecho": "BOSCO: \"ela pediu um disco com Antônio Carlos Jobim\".",
   "obs": "(Short brilhante)",
   "conferido": false
  },
  {
-  "frase": "Elis Regina foi velada com uma camiseta que não pôde usar no palco.",
+  "frase": "Foram gravar em Los Angeles. E o presente quase azedou: teve conflito no estúdio, e ela quis fazer as malas.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina; Universidade Estadual de Maringá, a história do álbum Elis & Tom (2024)",
+  "links": [
+   "https://dicionariompb.com.br/artista/elis-regina/#:~:text=gravado%20nos%20est%C3%BAdios%20da%20MGM%20em%20Los%20Angeles",
+   "https://uemfm.uem.br/index.php/2294-entre-os-conflitos-a-harmonia-conheca-a-historia-do-album-elis-tom"
+  ],
+  "trecho": "CRAVO: \"O disco foi gravado nos estúdios da MGM em Los Angeles, entre os dias 22 de fevereiro e 9 de março\". UEM: \"a cantora até quis desistir e fazer as malas para voltar para o Brasil\"; \"surgiram conflitos\".",
+  "obs": "(Short brilhante)",
+  "conferido": false
+ },
+ {
+  "frase": "Ficou. E nasceu Elis e Tom.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina; Universidade Estadual de Maringá, a história do álbum Elis & Tom (2024)",
+  "links": [
+   "https://dicionariompb.com.br/artista/elis-regina/#:~:text=gravado%20nos%20est%C3%BAdios%20da%20MGM%20em%20Los%20Angeles",
+   "https://uemfm.uem.br/index.php/2294-entre-os-conflitos-a-harmonia-conheca-a-historia-do-album-elis-tom"
+  ],
+  "trecho": "CRAVO: \"O disco foi gravado nos estúdios da MGM em Los Angeles, entre os dias 22 de fevereiro e 9 de março\". UEM: \"a cantora até quis desistir e fazer as malas para voltar para o Brasil\"; \"surgiram conflitos\".",
+  "obs": "(Short brilhante)",
+  "conferido": false
+ },
+ {
+  "frase": "No ano seguinte, ela foi mais longe: juntou música e teatro num espetáculo só. Falso Brilhante.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
+  "links": [
+   "https://dicionariompb.com.br/artista/elis-regina/#:~:text=O%20espet%C3%A1culo%20estreou%20dia%2017%20de%20dezembro"
+  ],
+  "trecho": "CRAVO: \"O espetáculo estreou dia 17 de dezembro no Teatro Bandeirantes (SP)\"; \"fez aulas de expressão corporal\".",
+  "obs": "(Short brilhante)",
+  "conferido": false
+ },
+ {
+  "frase": "280 mil pessoas foram assistir. Quem ia querer o carro?",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
+  "links": [
+   "https://dicionariompb.com.br/artista/elis-regina/#:~:text=depois%20de%20257%20apresenta%C3%A7%C3%B5es"
+  ],
+  "trecho": "CRAVO: \"temporada de 14 meses\"; \"depois de 257 apresentações e de ter sido visto por 280 mil pessoas\".",
+  "obs": "(Short brilhante)",
+  "conferido": false
+ },
+ {
+  "frase": "Elis Regina foi velada com uma roupa que não pôde usar no palco.",
   "situacao": "Confirmado",
   "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
   "links": [
    "https://dicionariompb.com.br/artista/elis-regina/#:~:text=a%20camiseta%20que%20n%C3%A3o%20p%C3%B4de%20ser%20usada%20no%20show"
   ],
-  "trecho": "CRAVO: \"Estava vestida com a camiseta que não pôde ser usada no show “Saudade do Brasil”\".",
+  "trecho": "CRAVO: \"Estava vestida com a camiseta que não pôde ser usada no show “Saudade do Brasil”, dois anos antes\".",
+  "obs": "(Short camiseta)",
+  "conferido": false
+ },
+ {
+  "frase": "Era uma camiseta. O que ela tinha de tão grave?",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
+  "links": [
+   "https://dicionariompb.com.br/artista/elis-regina/#:~:text=a%20camiseta%20que%20n%C3%A3o%20p%C3%B4de%20ser%20usada%20no%20show"
+  ],
+  "trecho": "CRAVO: \"Estava vestida com a camiseta que não pôde ser usada no show “Saudade do Brasil”, dois anos antes\".",
+  "obs": "(Short camiseta)",
+  "conferido": false
+ },
+ {
+  "frase": "Era a bandeira do Brasil. Só que faltava uma coisa.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
+  "links": [
+   "https://dicionariompb.com.br/artista/elis-regina/#:~:text=com%20seu%20nome%20no%20lugar%20de"
+  ],
+  "trecho": "CRAVO: \"a bandeira brasileira, com seu nome no lugar de “Ordem e Progresso”\".",
+  "obs": "(Short camiseta)",
+  "conferido": false
+ },
+ {
+  "frase": "No lugar de Ordem e Progresso, estava escrito o nome dela.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
+  "links": [
+   "https://dicionariompb.com.br/artista/elis-regina/#:~:text=com%20seu%20nome%20no%20lugar%20de"
+  ],
+  "trecho": "CRAVO: \"a bandeira brasileira, com seu nome no lugar de “Ordem e Progresso”\".",
+  "obs": "(Short camiseta)",
+  "conferido": false
+ },
+ {
+  "frase": "Ela quis usar num show. Não pôde.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
+  "links": [
+   "https://dicionariompb.com.br/artista/elis-regina/#:~:text=a%20camiseta%20que%20n%C3%A3o%20p%C3%B4de%20ser%20usada%20no%20show"
+  ],
+  "trecho": "CRAVO: \"Estava vestida com a camiseta que não pôde ser usada no show “Saudade do Brasil”, dois anos antes\".",
+  "obs": "(Short camiseta)",
+  "conferido": false
+ },
+ {
+  "frase": "Dois anos depois, em janeiro de 1982, Elis morreu. Tinha 36 anos.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina; O Povo, notícia de 20/1/1982, reproduzida em 2025",
+  "links": [
+   "https://dicionariompb.com.br/artista/elis-regina/#:~:text=a%20camiseta%20que%20n%C3%A3o%20p%C3%B4de%20ser%20usada%20no%20show",
+   "https://mais.opovo.com.br/colunistas/opovo-e-historia/2025/01/19/elis-morre-a-musica-esta-de-luto.html"
+  ],
+  "trecho": "CRAVO: \"Estava vestida com a camiseta que não pôde ser usada no show “Saudade do Brasil”, dois anos antes\". CRAVO: \"Faleceu repentinamente no dia 19 de janeiro de 1982, terça-feira, às 11h45, em São Paulo\". OPOVO: \"Com apenas 36 anos, era considerada a maior intérprete da música popular\".",
+  "obs": "(Short camiseta)",
+  "conferido": false
+ },
+ {
+  "frase": "Milhares de pessoas seguiram o corpo até o cemitério, a pé, de carro, de moto.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
+  "links": [
+   "https://dicionariompb.com.br/artista/elis-regina/#:~:text=A%20p%C3%A9%2C%20de%20carro%20ou%20moto"
+  ],
+  "trecho": "CRAVO: \"A pé, de carro ou moto, milhares de pessoas acompanharam o carro do Corpo de Bombeiros que levou o caixão\".",
+  "obs": "(Short camiseta)",
+  "conferido": false
+ },
+ {
+  "frase": "E ali, na despedida, a camiseta que não subiu ao palco foi com ela.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina",
+  "links": [
+   "https://dicionariompb.com.br/artista/elis-regina/#:~:text=a%20camiseta%20que%20n%C3%A3o%20p%C3%B4de%20ser%20usada%20no%20show"
+  ],
+  "trecho": "CRAVO: \"Estava vestida com a camiseta que não pôde ser usada no show “Saudade do Brasil”, dois anos antes\".",
   "obs": "(Short camiseta)",
   "conferido": false
  }

@@ -406,7 +406,7 @@
    "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=os%20executivos%20dispensaram%20o%20cantor"
   ],
   "trecho": "ESH: \"os executivos dispensaram o cantor, que pagou pelas fitas\".",
-  "obs": "(cena 24)",
+  "obs": "(cena 24) Também em: Short seroma.",
   "conferido": false
  },
  {
@@ -579,7 +579,7 @@
    "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html#:~:text=insistiu%20tanto%20que%20a%20cantora%20desistiu%20da%20ideia"
   ],
   "trecho": "BBC: \"faixa que Marisa Monte queria incluir no álbum Barulhinho Bom, de 1996. Mas Tim Maia insistiu tanto que a cantora desistiu da ideia\".",
-  "obs": "(cena 33)",
+  "obs": "(cena 33) Também em: Short racional.",
   "conferido": false
  },
  {
@@ -728,82 +728,530 @@
   "conferido": false
  },
  {
-  "frase": "Tim Maia não queria que você ouvisse este disco. É da época em que ele esperava um disco voador.",
+  "frase": "Tim Maia não queria que você ouvisse este disco.",
   "situacao": "Confirmado",
   "fonte": "Tom Cardoso, BBC News Brasil, no Correio Braziliense (3/4/2025)",
   "links": [
    "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html#:~:text=ca%C3%ADssem%20no%20esquecimento"
   ],
-  "trecho": "BBC: \"fez com que Tim Maia fizesse de tudo para que os dois álbuns caíssem no esquecimento\"; \"o cantor percebeu que os discos voadores jamais pousariam\".",
+  "trecho": "BBC: \"fez com que Tim Maia fizesse de tudo para que os dois álbuns caíssem no esquecimento\"; \"Já Tim passou a renegar, até o fim da vida\".",
   "obs": "(Short racional)",
   "conferido": false
  },
  {
-  "frase": "Um livro em cima da mesa fez Tim Maia esperar um disco voador.",
+  "frase": "As músicas falavam de um livro. E o livro dizia que os seres humanos vieram de outro planeta.",
+  "situacao": "Confirmado",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "links": [
+   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=foi%20gravada%20meses%20antes%20de%20Tim%20Maia%20aderir%20%C3%A0%20seita"
+  ],
+  "trecho": "ESH: \"toda a parte instrumental dos álbuns dessa fase foi gravada meses antes de Tim Maia aderir à seita, com outras letras\"; \"As letras originais foram todas apagadas\". ESH: \"avistou o livro “Universo em Desencanto”\"; \"criou o culto baseado na ideia de que os humanos não são deste planeta\".",
+  "obs": "(Short racional)",
+  "conferido": false
+ },
+ {
+  "frase": "Tim acreditou. E ficou esperando um disco voador, que nunca veio.",
   "situacao": "Confirmado",
   "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025); Tom Cardoso, BBC News Brasil, no Correio Braziliense (3/4/2025)",
   "links": [
-   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=avistou%20o%20livro",
+   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=passou%20a%20usar%20somente%20roupas%20brancas",
    "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html"
   ],
-  "trecho": "ESH: \"avistou o livro “Universo em Desencanto”\". BBC: \"vivia olhando para o céu procurando discos voadores\".",
+  "trecho": "ESH: \"parou de beber, fumar, usar drogas e comer carne vermelha\"; \"passou a usar somente roupas brancas\". BBC: \"o cantor percebeu que os discos voadores jamais pousariam\". BBC: \"o cantor parou de beber, fumar\"; \"Jogou fora fogão, geladeira\"; \"O Tim vivia olhando para o céu procurando discos voadores\".",
+  "obs": "(Short racional)",
+  "conferido": false
+ },
+ {
+  "frase": "Aí ele quis apagar tudo.",
+  "situacao": "Confirmado",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "links": [
+   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=desfazer%20de%20todos%20os%20vest%C3%ADgios%20desse%20per%C3%ADodo"
+  ],
+  "trecho": "ESH: \"fez questão de se desfazer de todos os vestígios desse período, incluindo os discos\".",
+  "obs": "(Short racional)",
+  "conferido": false
+ },
+ {
+  "frase": "Só que o plano deu errado. Quanto mais ele escondia, mais o disco valia.",
+  "situacao": "Confirmado",
+  "fonte": "Tom Cardoso, BBC News Brasil, no Correio Braziliense (3/4/2025)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html#:~:text=pagaram%20caro%20pelos%20rar%C3%ADssimos%20LPs"
+  ],
+  "trecho": "BBC: \"cultuados por colecionadores e fãs de música, no Brasil e no exterior, os LPs chegaram a ser vendidos por fortunas em sebos\"; \"pagaram caro pelos raríssimos LPs\".",
+  "obs": "(Short racional)",
+  "conferido": false
+ },
+ {
+  "frase": "Sabe o maior grupo de rap do país, os Racionais? O nome vem daí.",
+  "situacao": "Confirmado",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "links": [
+   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=Inspirou%20o%20nome%20do%20maior%20grupo%20de%20rap%20do%20pa%C3%ADs"
+  ],
+  "trecho": "ESH: \"Inspirou o nome do maior grupo de rap do país, os Racionais MCs\".",
+  "obs": "(Short racional)",
+  "conferido": false
+ },
+ {
+  "frase": "Tim Maia jogou fora a geladeira e ficou esperando um disco voador.",
+  "situacao": "Confirmado",
+  "fonte": "Tom Cardoso, BBC News Brasil, no Correio Braziliense (3/4/2025)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html#:~:text=olhando%20para%20o%20c%C3%A9u%20procurando%20discos%20voadores"
+  ],
+  "trecho": "BBC: \"o cantor parou de beber, fumar\"; \"Jogou fora fogão, geladeira\"; \"O Tim vivia olhando para o céu procurando discos voadores\".",
   "obs": "(Short discovoador)",
   "conferido": false
  },
  {
-  "frase": "Tim Maia esperou um disco voador que nunca veio. Aí apareceu nu na janela? Depende de quem conta.",
-  "situacao": "Atribuído à fonte",
-  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025); Tom Cardoso, BBC News Brasil, no Correio Braziliense (3/4/2025)",
+  "frase": "Tudo começou com um banho. Não o dele: o de um amigo.",
+  "situacao": "Confirmado",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
   "links": [
-   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=Mas%20ele%20estava%20vestido",
-   "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html"
+   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=pediu%20que%20ele%20o%20esperasse%20no%20quarto"
   ],
-  "trecho": "ESH: \"o cantor surgiu pelado na janela\"; \"Mas ele estava vestido\". BBC: \"o cantor percebeu que os discos voadores jamais pousariam\".",
+  "trecho": "ESH: \"No segundo semestre de 1974, o compositor Tibério Gaspar recebeu Tim Maia na sua casa\"; \"pediu que ele o esperasse no quarto enquanto tomava banho\"; \"em cima da mesa\".",
+  "obs": "(Short discovoador)",
+  "conferido": false
+ },
+ {
+  "frase": "É uma das versões. O amigo entra no chuveiro. Em cima da mesa, tem um livro.",
+  "situacao": "Confirmado",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "links": [
+   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=pediu%20que%20ele%20o%20esperasse%20no%20quarto"
+  ],
+  "trecho": "ESH: \"No segundo semestre de 1974, o compositor Tibério Gaspar recebeu Tim Maia na sua casa\"; \"pediu que ele o esperasse no quarto enquanto tomava banho\"; \"em cima da mesa\".",
+  "obs": "(Short discovoador)",
+  "conferido": false
+ },
+ {
+  "frase": "O livro diz que os seres humanos vieram de outro planeta. E Tim acredita.",
+  "situacao": "Confirmado",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "links": [
+   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=os%20humanos%20n%C3%A3o%20s%C3%A3o%20deste%20planeta"
+  ],
+  "trecho": "ESH: \"avistou o livro “Universo em Desencanto”\"; \"criou o culto baseado na ideia de que os humanos não são deste planeta\". ESH: \"parou de beber, fumar, usar drogas e comer carne vermelha\"; \"passou a usar somente roupas brancas\".",
+  "obs": "(Short discovoador)",
+  "conferido": false
+ },
+ {
+  "frase": "Para de beber, de fumar, de usar drogas. Só se veste de branco.",
+  "situacao": "Confirmado",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "links": [
+   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=passou%20a%20usar%20somente%20roupas%20brancas"
+  ],
+  "trecho": "ESH: \"parou de beber, fumar, usar drogas e comer carne vermelha\"; \"passou a usar somente roupas brancas\".",
+  "obs": "(Short discovoador)",
+  "conferido": false
+ },
+ {
+  "frase": "Lá se vão o fogão, a geladeira, até o carpete da sala.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Tom Cardoso, BBC News Brasil, no Correio Braziliense (3/4/2025)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html#:~:text=Jogou%20fora%20fog%C3%A3o%2C%20geladeira%20e%20at%C3%A9%20o%20carpete%20da%20sala"
+  ],
+  "trecho": "BBC: \"Jogou fora fogão, geladeira e até o carpete da sala\".",
+  "obs": "(Short discovoador)",
+  "conferido": false
+ },
+ {
+  "frase": "Só uma coisa ele não teve coragem de largar: a cama enorme. Dormir no chão já era demais.",
+  "situacao": "Confirmado",
+  "fonte": "Tom Cardoso, BBC News Brasil, no Correio Braziliense (3/4/2025)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html#:~:text=Dormir%20no%20ch%C3%A3o%20j%C3%A1%20seria%20demais"
+  ],
+  "trecho": "BBC: \"Tim só não jogou fora a cama king size . Dormir no chão já seria demais\".",
+  "obs": "(Short discovoador)",
+  "conferido": false
+ },
+ {
+  "frase": "Tim Maia apareceu nu na janela, gritando. Será?",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "links": [
+   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=que%20o%20cantor%20surgiu%20pelado%20na%20janela"
+  ],
+  "trecho": "ESH: \"Nelson Motta afirma na biografia sobre Tim Maia, “Vale Tudo”, que o cantor surgiu pelado na janela\".",
   "obs": "(Short janela)",
   "conferido": false
  },
  {
-  "frase": "A palavra Seroma esconde um nome. Tim Maia a criou quando seguia um grupo que falava em discos voadores.",
+  "frase": "Ele tinha largado tudo para esperar um disco voador. O tempo passou, e nada.",
   "situacao": "Confirmado",
   "fonte": "Tom Cardoso, BBC News Brasil, no Correio Braziliense (3/4/2025)",
   "links": [
-   "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html#:~:text=fundou%20a%20pr%C3%B3pria%20gravadora"
+   "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html#:~:text=olhando%20para%20o%20c%C3%A9u%20procurando%20discos%20voadores"
   ],
-  "trecho": "BBC: \"fundou a própria gravadora\"; \"o cantor percebeu que os discos voadores jamais pousariam\".",
+  "trecho": "BBC: \"o cantor parou de beber, fumar\"; \"Jogou fora fogão, geladeira\"; \"O Tim vivia olhando para o céu procurando discos voadores\". BBC: \"o cantor percebeu que os discos voadores jamais pousariam\".",
+  "obs": "(Short janela)",
+  "conferido": false
+ },
+ {
+  "frase": "Um músico dele conta que Tim foi até a sede do grupo e gritou: cadê o disco voador?",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Tom Cardoso, BBC News Brasil, no Correio Braziliense (3/4/2025)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html#:~:text=Cad%C3%AA%20o%20disco%20voador%3F"
+  ],
+  "trecho": "BBC: \"Ele gritava: 'Cadê o disco voador? Cadê o disco voador?'\", recordou Serginho Trombone\".",
+  "obs": "(Short janela)",
+  "conferido": false
+ },
+ {
+  "frase": "E um livro conta a cena mais famosa: ele na janela, nu, gritando que era tudo uma farsa.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "links": [
+   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=que%20o%20cantor%20surgiu%20pelado%20na%20janela"
+  ],
+  "trecho": "ESH: \"Nelson Motta afirma na biografia sobre Tim Maia, “Vale Tudo”, que o cantor surgiu pelado na janela\".",
+  "obs": "(Short janela)",
+  "conferido": false
+ },
+ {
+  "frase": "Só que tinha uma testemunha. O guitarrista dele estava no apartamento.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "links": [
+   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=tinha%20gente%20da%20fam%C3%ADlia%20dele%20l%C3%A1"
+  ],
+  "trecho": "ESH: \"Mas ele estava vestido. Não estava nu. Até porque tinha gente da família dele lá\".",
+  "obs": "(Short janela)",
+  "conferido": false
+ },
+ {
+  "frase": "Tim gritou? Gritou. Mas estava vestido. Tinha gente da família dele lá.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "links": [
+   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=tinha%20gente%20da%20fam%C3%ADlia%20dele%20l%C3%A1"
+  ],
+  "trecho": "ESH: \"Mas ele estava vestido. Não estava nu. Até porque tinha gente da família dele lá\".",
+  "obs": "(Short janela)",
+  "conferido": false
+ },
+ {
+  "frase": "Em quem você acredita: no livro ou no guitarrista?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(Short janela)",
+  "conferido": false
+ },
+ {
+  "frase": "Tim Maia escondeu o próprio nome numa palavra: Seroma. Tente achar.",
+  "situacao": "Confirmado",
+  "fonte": "Tom Cardoso, BBC News Brasil, no Correio Braziliense (3/4/2025); Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html#:~:text=abrevia%C3%A7%C3%A3o%20de%20seu%20nome",
+   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/"
+  ],
+  "trecho": "BBC: \"Tim não desistiu e fundou a própria gravadora, a Seroma — abreviação de seu nome, Sebastião Rodrigues Maia\". ESH: \"que pagou pelas fitas e fundou seu selo próprio\".",
   "obs": "(Short seroma)",
   "conferido": false
  },
  {
-  "frase": "Antes de ser Tim Maia, ele foi Jim. E foi deportado.",
+  "frase": "Enquanto você pensa: ele estava com um disco novo quase pronto. Aí apagou as letras.",
   "situacao": "Confirmado",
-  "fonte": "Brazil Journal, o legado e a lacuna de Tim Maia (2024); eBiografia, Tim Maia",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
   "links": [
-   "https://braziljournal.com/o-legado-e-a-lacuna-de-tim-maia-26-anos-depois#:~:text=acabou%20deportado",
-   "https://www.ebiografia.com/tim_maia/"
+   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=foi%20gravada%20meses%20antes%20de%20Tim%20Maia%20aderir%20%C3%A0%20seita"
   ],
-  "trecho": "BRJ: \"Tim/Jim acabou deportado\". EBIO: \"em 1964 foi deportado do país\".",
+  "trecho": "ESH: \"toda a parte instrumental dos álbuns dessa fase foi gravada meses antes de Tim Maia aderir à seita, com outras letras\"; \"As letras originais foram todas apagadas\".",
+  "obs": "(Short seroma)",
+  "conferido": false
+ },
+ {
+  "frase": "Pôs outras no lugar, sobre um livro que dizia que viemos de outro planeta.",
+  "situacao": "Confirmado",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "links": [
+   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=foi%20gravada%20meses%20antes%20de%20Tim%20Maia%20aderir%20%C3%A0%20seita"
+  ],
+  "trecho": "ESH: \"toda a parte instrumental dos álbuns dessa fase foi gravada meses antes de Tim Maia aderir à seita, com outras letras\"; \"As letras originais foram todas apagadas\". ESH: \"avistou o livro “Universo em Desencanto”\"; \"criou o culto baseado na ideia de que os humanos não são deste planeta\".",
+  "obs": "(Short seroma)",
+  "conferido": false
+ },
+ {
+  "frase": "Ele comprou as fitas e abriu a própria gravadora. Levava os discos às lojas com as próprias mãos.",
+  "situacao": "Confirmado",
+  "fonte": "Tom Cardoso, BBC News Brasil, no Correio Braziliense (3/4/2025); Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html#:~:text=abrevia%C3%A7%C3%A3o%20de%20seu%20nome",
+   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/"
+  ],
+  "trecho": "BBC: \"Tim não desistiu e fundou a própria gravadora, a Seroma — abreviação de seu nome, Sebastião Rodrigues Maia\". ESH: \"que pagou pelas fitas e fundou seu selo próprio\". BBC: \"com a ajuda dos músicos de sua banda, passou a entregar pessoalmente os discos nas grandes lojas\".",
+  "obs": "(Short seroma)",
+  "conferido": false
+ },
+ {
+  "frase": "Quase ninguém comprou.",
+  "situacao": "Confirmado",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "links": [
+   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=dado%20o%20fracasso%20de%20vendas%20dos%20discos"
+  ],
+  "trecho": "ESH: \"a falta de shows, dado o fracasso de vendas dos discos\"; \"As rádios não tocavam\".",
+  "obs": "(Short seroma)",
+  "conferido": false
+ },
+ {
+  "frase": "E Seroma, achou? Sebastião Rodrigues Maia. Junte o começo de cada nome.",
+  "situacao": "Confirmado",
+  "fonte": "Tom Cardoso, BBC News Brasil, no Correio Braziliense (3/4/2025); Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html#:~:text=abrevia%C3%A7%C3%A3o%20de%20seu%20nome",
+   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/"
+  ],
+  "trecho": "BBC: \"Tim não desistiu e fundou a própria gravadora, a Seroma — abreviação de seu nome, Sebastião Rodrigues Maia\". ESH: \"que pagou pelas fitas e fundou seu selo próprio\".",
+  "obs": "(Short seroma)",
+  "conferido": false
+ },
+ {
+  "frase": "Tim Maia já foi expulso dos Estados Unidos. E lá ele nem se chamava Tim.",
+  "situacao": "Confirmado",
+  "fonte": "eBiografia, Tim Maia; Brazil Journal, o legado e a lacuna de Tim Maia (2024)",
+  "links": [
+   "https://www.ebiografia.com/tim_maia/#:~:text=em%201964%20foi%20deportado%20do%20pa%C3%ADs",
+   "https://braziljournal.com/o-legado-e-a-lacuna-de-tim-maia-26-anos-depois"
+  ],
+  "trecho": "EBIO: \"Passou seis meses na prisão e em 1964 foi deportado do país\". BRJ: \"acabou deportado por se envolver num roubo\". BRJ: \"conhecido na cidade como \"Jim\" porque ninguém sabia pronunciar Sebastião\".",
   "obs": "(Short jim)",
   "conferido": false
  },
  {
-  "frase": "Tim Maia e Roberto Carlos já dividiram o mesmo grupo.",
+  "frase": "1959. O rapaz da Tijuca vai tentar a sorte perto de Nova York e vive de bicos.",
+  "situacao": "Confirmado",
+  "fonte": "Brazil Journal, o legado e a lacuna de Tim Maia (2024); eBiografia, Tim Maia",
+  "links": [
+   "https://braziljournal.com/o-legado-e-a-lacuna-de-tim-maia-26-anos-depois#:~:text=uma%20cidadezinha%20nos%20arredores%20de%20Nova%20York",
+   "https://www.ebiografia.com/tim_maia/"
+  ],
+  "trecho": "BRJ: \"Foi morar em Tarrytown, uma cidadezinha nos arredores de Nova York. Ali viveu de pequenos bicos\". EBIO: \"Em 1959, foi tentar a sorte nos Estados Unidos\". BRJ: \"Sebastião Rodrigues Maia nasceu no dia 28 de setembro de 1942 na Tijuca, zona norte do Rio\".",
+  "obs": "(Short jim)",
+  "conferido": false
+ },
+ {
+  "frase": "Ninguém consegue falar o nome dele. Vira Jim.",
   "situacao": "Confirmado",
   "fonte": "Brazil Journal, o legado e a lacuna de Tim Maia (2024)",
   "links": [
-   "https://braziljournal.com/o-legado-e-a-lacuna-de-tim-maia-26-anos-depois#:~:text=um%20certo%20Roberto%20Carlos"
+   "https://braziljournal.com/o-legado-e-a-lacuna-de-tim-maia-26-anos-depois#:~:text=porque%20ningu%C3%A9m%20sabia%20pronunciar%20Sebasti%C3%A3o"
   ],
-  "trecho": "BRJ: \"que tinha em seus integrantes um certo Roberto Carlos\".",
+  "trecho": "BRJ: \"conhecido na cidade como \"Jim\" porque ninguém sabia pronunciar Sebastião\".",
+  "obs": "(Short jim)",
+  "conferido": false
+ },
+ {
+  "frase": "Um colega contou que, aos sábados, ele ia a uma igreja. E que foi ali que aprendeu a cantar como os negros americanos.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Brazil Journal, o legado e a lacuna de Tim Maia (2024)",
+  "links": [
+   "https://braziljournal.com/o-legado-e-a-lacuna-de-tim-maia-26-anos-depois#:~:text=costumava%20passar%20os%20s%C3%A1bados%20numa%20igreja%20da%20cidade"
+  ],
+  "trecho": "BRJ: \"Jim costumava passar os sábados numa igreja da cidade, onde aprendeu o canto dos negros americanos\".",
+  "obs": "(Short jim)",
+  "conferido": false
+ },
+ {
+  "frase": "Entrou num grupo, gravou a primeira música. E se meteu em confusão. Preso. Deportado.",
+  "situacao": "Confirmado",
+  "fonte": "Brazil Journal, o legado e a lacuna de Tim Maia (2024); eBiografia, Tim Maia",
+  "links": [
+   "https://braziljournal.com/o-legado-e-a-lacuna-de-tim-maia-26-anos-depois#:~:text=gravou%20seu%20primeiro%20single",
+   "https://www.ebiografia.com/tim_maia/"
+  ],
+  "trecho": "BRJ: \"vocalista do grupo The Ideals\"; \"gravou seu primeiro single\". EBIO: \"Passou seis meses na prisão e em 1964 foi deportado do país\". BRJ: \"acabou deportado por se envolver num roubo\".",
+  "obs": "(Short jim)",
+  "conferido": false
+ },
+ {
+  "frase": "Voltou sem dinheiro e sem fama. Mas trouxe uma coisa que ninguém pôde tomar.",
+  "situacao": "Interpretação",
+  "fonte": "Brazil Journal, o legado e a lacuna de Tim Maia (2024)",
+  "links": [
+   "https://braziljournal.com/o-legado-e-a-lacuna-de-tim-maia-26-anos-depois#:~:text=quem%20formatou%20a%20soul%20music%20para%20o%20p%C3%BAblico%20brasileiro"
+  ],
+  "trecho": "BRJ: \"Tim, contudo, foi o sujeito que trouxe o know-how\"; \"foi Tim quem formatou a soul music para o público brasileiro\".",
+  "obs": "(Short jim)",
+  "conferido": false
+ },
+ {
+  "frase": "O som na cabeça: a soul music.",
+  "situacao": "Interpretação",
+  "fonte": "Brazil Journal, o legado e a lacuna de Tim Maia (2024)",
+  "links": [
+   "https://braziljournal.com/o-legado-e-a-lacuna-de-tim-maia-26-anos-depois#:~:text=quem%20formatou%20a%20soul%20music%20para%20o%20p%C3%BAblico%20brasileiro"
+  ],
+  "trecho": "BRJ: \"Tim, contudo, foi o sujeito que trouxe o know-how\"; \"foi Tim quem formatou a soul music para o público brasileiro\".",
+  "obs": "(Short jim)",
+  "conferido": false
+ },
+ {
+  "frase": "Tim Maia e Roberto Carlos começaram no mesmo grupo. Aí a fama chegou só para um.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Brazil Journal, o legado e a lacuna de Tim Maia (2024)",
+  "links": [
+   "https://braziljournal.com/o-legado-e-a-lacuna-de-tim-maia-26-anos-depois#:~:text=o%20grupo%20vocal%20The%20Sputniks"
+  ],
+  "trecho": "BRJ: \"formou, em 1957, o grupo vocal The Sputniks\". BRJ: \"que tinha em seus integrantes um certo Roberto Carlos\". BRJ: \"Tim Maia disse ter sido esnobado – versão que muitos contestam – por Roberto e Erasmo Carlos, parceiros dos tempos da Tijuca\".",
   "obs": "(Short amigos)",
   "conferido": false
  },
  {
-  "frase": "O último show de Tim Maia não chegou ao fim da primeira música.",
+  "frase": "Rio, 1957. Os dois cantam nos Sputniks. O nome é de um satélite russo.",
+  "situacao": "Confirmado",
+  "fonte": "Brazil Journal, o legado e a lacuna de Tim Maia (2024)",
+  "links": [
+   "https://braziljournal.com/o-legado-e-a-lacuna-de-tim-maia-26-anos-depois#:~:text=o%20grupo%20vocal%20The%20Sputniks"
+  ],
+  "trecho": "BRJ: \"formou, em 1957, o grupo vocal The Sputniks\". BRJ: \"que tinha em seus integrantes um certo Roberto Carlos\".",
+  "obs": "(Short amigos)",
+  "conferido": false
+ },
+ {
+  "frase": "Tim vai tentar a sorte nos Estados Unidos. Quando volta, os velhos amigos são astros da televisão.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Brazil Journal, o legado e a lacuna de Tim Maia (2024); eBiografia, Tim Maia",
+  "links": [
+   "https://braziljournal.com/o-legado-e-a-lacuna-de-tim-maia-26-anos-depois#:~:text=uma%20cidadezinha%20nos%20arredores%20de%20Nova%20York",
+   "https://www.ebiografia.com/tim_maia/"
+  ],
+  "trecho": "BRJ: \"Foi morar em Tarrytown, uma cidadezinha nos arredores de Nova York. Ali viveu de pequenos bicos\". EBIO: \"Em 1959, foi tentar a sorte nos Estados Unidos\". BRJ: \"Tim Maia disse ter sido esnobado – versão que muitos contestam – por Roberto e Erasmo Carlos, parceiros dos tempos da Tijuca\".",
+  "obs": "(Short amigos)",
+  "conferido": false
+ },
+ {
+  "frase": "E ele? Dizia que foi esnobado, por Roberto e por Erasmo. Muita gente contesta.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Brazil Journal, o legado e a lacuna de Tim Maia (2024)",
+  "links": [
+   "https://braziljournal.com/o-legado-e-a-lacuna-de-tim-maia-26-anos-depois#:~:text=vers%C3%A3o%20que%20muitos%20contestam"
+  ],
+  "trecho": "BRJ: \"Tim Maia disse ter sido esnobado – versão que muitos contestam – por Roberto e Erasmo Carlos, parceiros dos tempos da Tijuca\".",
+  "obs": "(Short amigos)",
+  "conferido": false
+ },
+ {
+  "frase": "Aos poucos, a porta abriu. E quem gravou uma música dele? O próprio Roberto.",
+  "situacao": "Confirmado",
+  "fonte": "Brazil Journal, o legado e a lacuna de Tim Maia (2024); Dicionário Cravo Albin da Música Popular Brasileira: Tim Maia",
+  "links": [
+   "https://braziljournal.com/o-legado-e-a-lacuna-de-tim-maia-26-anos-depois#:~:text=colaborou%20em%20discos%20de%20Roberto",
+   "https://dicionariompb.com.br/artista/tim-maia/"
+  ],
+  "trecho": "BRJ: \"colaborou em discos de Roberto (a canção Não Vou Ficar )\". CRAVO: \"foi convidado para gravar, em dueto com Elis Regina\".",
+  "obs": "(Short amigos)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 1970, saiu o primeiro LP de Tim. Ficou 24 semanas nas paradas do Rio.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Tim Maia",
+  "links": [
+   "https://dicionariompb.com.br/artista/tim-maia/#:~:text=durante%2024%20semanas%20nas%20paradas%20de%20sucesso%20cariocas"
+  ],
+  "trecho": "CRAVO: \"O disco esteve durante 24 semanas nas paradas de sucesso cariocas\".",
+  "obs": "(Short amigos)",
+  "conferido": false
+ },
+ {
+  "frase": "Agora eram dois astros da mesma turma.",
+  "situacao": "Interpretação",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Tim Maia; Brazil Journal, o legado e a lacuna de Tim Maia (2024)",
+  "links": [
+   "https://dicionariompb.com.br/artista/tim-maia/#:~:text=durante%2024%20semanas%20nas%20paradas%20de%20sucesso%20cariocas",
+   "https://braziljournal.com/o-legado-e-a-lacuna-de-tim-maia-26-anos-depois"
+  ],
+  "trecho": "CRAVO: \"O disco esteve durante 24 semanas nas paradas de sucesso cariocas\". BRJ: \"Tim Maia disse ter sido esnobado – versão que muitos contestam – por Roberto e Erasmo Carlos, parceiros dos tempos da Tijuca\".",
+  "obs": "(Short amigos)",
+  "conferido": false
+ },
+ {
+  "frase": "Tim Maia subiu ao palco, fez um sinal com as mãos e saiu. Para sempre.",
   "situacao": "Confirmado",
   "fonte": "Novabrasil, o último show de Tim Maia",
   "links": [
-   "https://novabrasilfm.com.br/notas-musicais/brasilidade/o-ultimo-show-de-tim-maia-o-sindico-do-brasil/#:~:text=n%C3%A3o%20conseguiu%20completar%20os%20primeiros%20versos"
+   "https://novabrasilfm.com.br/notas-musicais/brasilidade/o-ultimo-show-de-tim-maia-o-sindico-do-brasil/#:~:text=no%20dia%2008%20de%20mar%C3%A7o%20de%201998"
   ],
-  "trecho": "NOVA: \"não conseguiu completar os primeiros versos da canção\".",
+  "trecho": "NOVA: \"aconteceu no dia 08 de março de 1998, no Teatro Municipal de Niterói\"; \"uma gravação para a televisão\". NOVA: \"não conseguiu completar os primeiros versos da canção, fez sinal de espera com as mãos e se retirou\". NOVA: \"uma semana após o show, no dia 15 de março\"; \"nos deixou de forma precoce aos 55 anos\".",
+  "obs": "(Short ultimo)",
+  "conferido": false
+ },
+ {
+  "frase": "Niterói, 1998. As câmeras de TV estão gravando.",
+  "situacao": "Confirmado",
+  "fonte": "Novabrasil, o último show de Tim Maia",
+  "links": [
+   "https://novabrasilfm.com.br/notas-musicais/brasilidade/o-ultimo-show-de-tim-maia-o-sindico-do-brasil/#:~:text=no%20dia%2008%20de%20mar%C3%A7o%20de%201998"
+  ],
+  "trecho": "NOVA: \"aconteceu no dia 08 de março de 1998, no Teatro Municipal de Niterói\"; \"uma gravação para a televisão\".",
+  "obs": "(Short ultimo)",
+  "conferido": false
+ },
+ {
+  "frase": "Tim era famoso por faltar aos próprios shows. Naquela noite, ele foi.",
+  "situacao": "Confirmado",
+  "fonte": "Brazil Journal, o legado e a lacuna de Tim Maia (2024); eBiografia, Tim Maia; Novabrasil, o último show de Tim Maia",
+  "links": [
+   "https://braziljournal.com/o-legado-e-a-lacuna-de-tim-maia-26-anos-depois#:~:text=viraram%20folclore",
+   "https://www.ebiografia.com/tim_maia/",
+   "https://novabrasilfm.com.br/notas-musicais/brasilidade/o-ultimo-show-de-tim-maia-o-sindico-do-brasil/"
+  ],
+  "trecho": "BRJ: \"seus cancelamentos em cima da hora viraram folclore\"; \"Em 1983, se reinventou como intérprete romântico\". EBIO: \"Tim faltava aos shows e entrevistas e se queixava do sistema de som\". NOVA: \"aconteceu no dia 08 de março de 1998, no Teatro Municipal de Niterói\"; \"uma gravação para a televisão\".",
+  "obs": "(Short ultimo)",
+  "conferido": false
+ },
+ {
+  "frase": "Começa a cantar. E não consegue terminar os primeiros versos.",
+  "situacao": "Confirmado",
+  "fonte": "Novabrasil, o último show de Tim Maia",
+  "links": [
+   "https://novabrasilfm.com.br/notas-musicais/brasilidade/o-ultimo-show-de-tim-maia-o-sindico-do-brasil/#:~:text=fez%20sinal%20de%20espera%20com%20as%20m%C3%A3os"
+  ],
+  "trecho": "NOVA: \"não conseguiu completar os primeiros versos da canção, fez sinal de espera com as mãos e se retirou\".",
+  "obs": "(Short ultimo)",
+  "conferido": false
+ },
+ {
+  "frase": "Pede com as mãos: esperem. E sai.",
+  "situacao": "Confirmado",
+  "fonte": "Novabrasil, o último show de Tim Maia",
+  "links": [
+   "https://novabrasilfm.com.br/notas-musicais/brasilidade/o-ultimo-show-de-tim-maia-o-sindico-do-brasil/#:~:text=fez%20sinal%20de%20espera%20com%20as%20m%C3%A3os"
+  ],
+  "trecho": "NOVA: \"não conseguiu completar os primeiros versos da canção, fez sinal de espera com as mãos e se retirou\".",
+  "obs": "(Short ultimo)",
+  "conferido": false
+ },
+ {
+  "frase": "Quem conhecia a fama dele podia achar que era só mais uma confusão.",
+  "situacao": "Interpretação",
+  "fonte": "Brazil Journal, o legado e a lacuna de Tim Maia (2024); eBiografia, Tim Maia",
+  "links": [
+   "https://braziljournal.com/o-legado-e-a-lacuna-de-tim-maia-26-anos-depois#:~:text=viraram%20folclore",
+   "https://www.ebiografia.com/tim_maia/"
+  ],
+  "trecho": "BRJ: \"seus cancelamentos em cima da hora viraram folclore\"; \"Em 1983, se reinventou como intérprete romântico\". EBIO: \"Tim faltava aos shows e entrevistas e se queixava do sistema de som\".",
+  "obs": "(Short ultimo)",
+  "conferido": false
+ },
+ {
+  "frase": "Ele não voltou. Uma semana depois, Tim Maia morreu. Tinha 55 anos.",
+  "situacao": "Confirmado",
+  "fonte": "Novabrasil, o último show de Tim Maia",
+  "links": [
+   "https://novabrasilfm.com.br/notas-musicais/brasilidade/o-ultimo-show-de-tim-maia-o-sindico-do-brasil/#:~:text=uma%20semana%20ap%C3%B3s%20o%20show%2C%20no%20dia%2015%20de%20mar%C3%A7o"
+  ],
+  "trecho": "NOVA: \"uma semana após o show, no dia 15 de março\"; \"nos deixou de forma precoce aos 55 anos\".",
   "obs": "(Short ultimo)",
   "conferido": false
  }

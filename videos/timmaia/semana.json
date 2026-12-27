@@ -17,22 +17,22 @@
    "tags": "Tim Maia Racional, Marisa Monte, Racionais, vinil raro, música brasileira",
    "voz": [
     [
-     "longo",
-     32
-    ],
-    [
-     "longo",
-     33
+     "diz",
+     "As músicas falavam de um livro. E o livro dizia que os seres humanos vieram de outro planeta. Tim acreditou. E ficou esperando um disco voador, que nunca veio. Aí ele quis apagar tudo. Vinte anos depois, Marisa Monte pediu para gravar uma das músicas. Ele insistiu tanto para ela esquecer que ela desistiu. Só que o plano deu errado. Quanto mais ele escondia, mais o disco valia. Sabe o maior grupo de rap do país, os Racionais? O nome vem daí."
     ]
    ],
    "abre": {
-    "diz": "Tim Maia não queria que você ouvisse este disco. É da época em que ele esperava um disco voador."
+    "diz": "Tim Maia não queria que você ouvisse este disco."
    },
    "capa": {
     "foto": "vinil",
     "titulo": "O DISCO|RENEGADO",
     "faixa": "por Tim Maia"
-   }
+   },
+   "fontes_fala": [
+    "BBC",
+    "ESH"
+   ]
   },
   {
    "nome": "discovoador",
@@ -45,22 +45,22 @@
    "tags": "Universo em Desencanto, Cultura Racional, Tibério Gaspar, 1974, disco voador",
    "voz": [
     [
-     "longo",
-     18
-    ],
-    [
-     "longo",
-     19
+     "diz",
+     "Tudo começou com um banho. Não o dele: o de um amigo. É uma das versões. O amigo entra no chuveiro. Em cima da mesa, tem um livro. O livro diz que os seres humanos vieram de outro planeta. E Tim acredita. Para de beber, de fumar, de usar drogas. Só se veste de branco. Lá se vão o fogão, a geladeira, até o carpete da sala. Só uma coisa ele não teve coragem de largar: a cama enorme. Dormir no chão já era demais."
     ]
    ],
    "abre": {
-    "diz": "Um livro em cima da mesa fez Tim Maia esperar um disco voador."
+    "diz": "Tim Maia jogou fora a geladeira e ficou esperando um disco voador."
    },
    "capa": {
     "foto": "disco_voador",
     "titulo": "À ESPERA DO|DISCO VOADOR",
     "faixa": "Tim Maia, 1974"
-   }
+   },
+   "fontes_fala": [
+    "BBC",
+    "ESH"
+   ]
   },
   {
    "nome": "janela",
@@ -73,22 +73,22 @@
    "tags": "Paulinho Guitarra, Nelson Motta, Vale Tudo, Serginho Trombone, lendas da música",
    "voz": [
     [
-     "longo",
-     27
-    ],
-    [
-     "longo",
-     28
+     "diz",
+     "Ele tinha largado tudo para esperar um disco voador. O tempo passou, e nada. Um músico dele conta que Tim foi até a sede do grupo e gritou: cadê o disco voador? E um livro conta a cena mais famosa: ele na janela, nu, gritando que era tudo uma farsa. Só que tinha uma testemunha. O guitarrista dele estava no apartamento. Tim gritou? Gritou. Mas estava vestido. Tinha gente da família dele lá. Em quem você acredita: no livro ou no guitarrista?"
     ]
    ],
    "abre": {
-    "diz": "Tim Maia esperou um disco voador que nunca veio. Aí apareceu nu na janela? Depende de quem conta."
+    "diz": "Tim Maia apareceu nu na janela, gritando. Será?"
    },
    "capa": {
     "foto": "janela",
     "titulo": "LENDA OU|VERDADE?",
     "faixa": "as histórias de Tim Maia"
-   }
+   },
+   "fontes_fala": [
+    "ESH",
+    "BBC"
+   ]
   },
   {
    "nome": "seroma",
@@ -101,29 +101,22 @@
    "tags": "Seroma, gravadora independente, Tim Maia Racional, 1975",
    "voz": [
     [
-     "longo",
-     23,
-     "Tim estava",
-     "sobre o livro."
-    ],
-    [
-     "longo",
-     23,
-     "A gravadora ouviu"
-    ],
-    [
-     "longo",
-     24
+     "diz",
+     "Enquanto você pensa: ele estava com um disco novo quase pronto. Aí apagou as letras. Pôs outras no lugar, sobre um livro que dizia que viemos de outro planeta. A gravadora ouviu aquilo e dispensou o cantor. Ele comprou as fitas e abriu a própria gravadora. Levava os discos às lojas com as próprias mãos. Quase ninguém comprou. E Seroma, achou? Sebastião Rodrigues Maia. Junte o começo de cada nome."
     ]
    ],
    "abre": {
-    "diz": "A palavra Seroma esconde um nome. Tim Maia a criou quando seguia um grupo que falava em discos voadores."
+    "diz": "Tim Maia escondeu o próprio nome numa palavra: Seroma. Tente achar."
    },
    "capa": {
     "foto": "estudio",
     "titulo": "SE + RO + MA",
     "faixa": "o código de Tim Maia"
-   }
+   },
+   "fontes_fala": [
+    "BBC",
+    "ESH"
+   ]
   },
   {
    "nome": "jim",
@@ -136,22 +129,22 @@
    "tags": "Tarrytown, Nova York, soul music, The Ideals, deportado, 1964",
    "voz": [
     [
-     "longo",
-     9
-    ],
-    [
-     "longo",
-     10
+     "diz",
+     "1959. O rapaz da Tijuca vai tentar a sorte perto de Nova York e vive de bicos. Ninguém consegue falar o nome dele. Vira Jim. Um colega contou que, aos sábados, ele ia a uma igreja. E que foi ali que aprendeu a cantar como os negros americanos. Entrou num grupo, gravou a primeira música. E se meteu em confusão. Preso. Deportado. Voltou sem dinheiro e sem fama. Mas trouxe uma coisa que ninguém pôde tomar. O som na cabeça: a soul music."
     ]
    ],
    "abre": {
-    "diz": "Antes de ser Tim Maia, ele foi Jim. E foi deportado."
+    "diz": "Tim Maia já foi expulso dos Estados Unidos. E lá ele nem se chamava Tim."
    },
    "capa": {
     "foto": "tarrytown",
     "titulo": "ELE ERA|O JIM",
     "faixa": "Tim Maia nos Estados Unidos"
-   }
+   },
+   "fontes_fala": [
+    "EBIO",
+    "BRJ"
+   ]
   },
   {
    "nome": "amigos",
@@ -164,28 +157,23 @@
    "tags": "Roberto Carlos, Erasmo Carlos, Sputniks, Tijuca, Jovem Guarda",
    "voz": [
     [
-     "longo",
-     6
-    ],
-    [
-     "longo",
-     13
-    ],
-    [
-     "longo",
-     14,
-     "Em 1970",
-     "paradas do Rio."
+     "diz",
+     "Rio, 1957. Os dois cantam nos Sputniks. O nome é de um satélite russo. Tim vai tentar a sorte nos Estados Unidos. Quando volta, os velhos amigos são astros da televisão. E ele? Dizia que foi esnobado, por Roberto e por Erasmo. Muita gente contesta. Aos poucos, a porta abriu. E quem gravou uma música dele? O próprio Roberto. Em 1970, saiu o primeiro LP de Tim. Ficou 24 semanas nas paradas do Rio. Agora eram dois astros da mesma turma."
     ]
    ],
    "abre": {
-    "diz": "Tim Maia e Roberto Carlos já dividiram o mesmo grupo."
+    "diz": "Tim Maia e Roberto Carlos começaram no mesmo grupo. Aí a fama chegou só para um."
    },
    "capa": {
     "foto": "roberto_1960",
     "titulo": "ANTES|DA FAMA",
     "faixa": "Tim Maia e Roberto Carlos"
-   }
+   },
+   "fontes_fala": [
+    "BRJ",
+    "EBIO",
+    "CRAVO"
+   ]
   },
   {
    "nome": "ultimo",
@@ -198,24 +186,23 @@
    "tags": "Niterói, Teatro Municipal, 1998, síndico do Brasil, Jorge Ben Jor",
    "voz": [
     [
-     "longo",
-     36,
-     "Depois da",
-     "pelo som."
-    ],
-    [
-     "longo",
-     37
+     "diz",
+     "Niterói, 1998. As câmeras de TV estão gravando. Tim era famoso por faltar aos próprios shows. Naquela noite, ele foi. Começa a cantar. E não consegue terminar os primeiros versos. Pede com as mãos: esperem. E sai. Quem conhecia a fama dele podia achar que era só mais uma confusão. Ele não voltou. Uma semana depois, Tim Maia morreu. Tinha 55 anos."
     ]
    ],
    "abre": {
-    "diz": "O último show de Tim Maia não chegou ao fim da primeira música."
+    "diz": "Tim Maia subiu ao palco, fez um sinal com as mãos e saiu. Para sempre."
    },
    "capa": {
     "foto": "teatro_niteroi",
     "titulo": "O ÚLTIMO|SHOW",
     "faixa": "Tim Maia, 8 de março de 1998"
-   }
+   },
+   "fontes_fala": [
+    "NOVA",
+    "BRJ",
+    "EBIO"
+   ]
   }
  ]
 }

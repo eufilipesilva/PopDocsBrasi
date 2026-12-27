@@ -20,6 +20,24 @@ VOZ_CANAL = 'UNBIyLbtFB9k7FKW8wJv'   # a voz do vídeo do Diesel, em tudo que é
 def f(frase, sit, fontes='', trecho='', obs='', acha=None):
     """Uma frase falada. fontes: chaves de F separadas por espaço. acha: texto que o link abre destacado (só na 1ª fonte)."""
     return dict(frase=frase, sit=sit, fontes=fontes.split(), trecho=trecho, obs=obs, acha=acha)
+def u(frase, *inicios, sit=None):
+    """Frase nova de Short que conta, com outras palavras, o que o vídeo longo já diz. inicios: o começo da frase do longo de onde vem a fonte (uma ou mais)."""
+    return dict(frase=frase, usa=inicios, sit=sit)
+def resolve(M):
+    """As frases u(...) herdam fonte, trecho e destaque das frases do longo. O Short com `fala` vira abertura (1ª frase) + texto próprio, sem reaproveitar a voz do longo."""
+    L = [x for _, fr in M.R for x in fr]
+    def ve(x):
+        if 'usa' not in x: return x
+        o = []
+        for i in x['usa']:
+            a = [y for y in L if y['frase'].startswith(i)]
+            if len(a) != 1: sys.exit(f'  ! u("{x["frase"][:50]}"): {len(a)} frases do longo começam com "{i}"')
+            o += a
+        fs = list(dict.fromkeys(k for y in o for k in y['fontes'])); s = [y['sit'] for y in o]
+        return dict(frase=x['frase'], sit=x['sit'] or (I if I in s else A if A in s else C), fontes=fs, trecho=' '.join(dict.fromkeys(y['trecho'] for y in o if y['trecho'])), obs='', acha=o[0]['acha'])
+    for d in (M.SEMANA or {}).get('shorts', []):
+        if 'fala' in d: d['fala'] = [ve(x) for x in d['fala']]; d['abre'] = d['fala'][0]; d['voz'] = []
+    return M
 def cap(num, nome, bg): return dict(t='chapter', num=num, name=nome, bg=bg), [f(nome if nome.endswith('?') else nome + '.', T)]
 def arte(big, kicker, sub, fundo, tipo='fato', src=''): return dict(tipo=tipo, kicker=kicker, big=big, sub=sub, fundo=fundo, src=src)
 def cit(q, who, fundo): return dict(tipo='citacao', q=q, who=who, fundo=fundo)
@@ -27,7 +45,7 @@ def tela(k, foco=None): return {'foto': k, **({'foco': foco} if foco else {})}  
 def chamada(quem):
     """As duas frases finais, iguais em todos os Shorts do dossiê: a voz delas é gerada uma vez só."""
     return [f(f'Quer saber o resto da história? O dossiê completo {quem} está no canal PopDocsBrasil.', T), f('Se inscreve e ativa o sininho para não perder os próximos.', T)]
-__all__ = ['C', 'A', 'I', 'T', 'f', 'cap', 'arte', 'cit', 'tela', 'chamada']
+__all__ = ['C', 'A', 'I', 'T', 'f', 'u', 'cap', 'arte', 'cit', 'tela', 'chamada']
 
 
 def ler(E):
@@ -35,7 +53,7 @@ def ler(E):
     p = os.path.join(E, 'roteiro.py')
     if not os.path.exists(p): return None
     sys.modules.setdefault('dossie', sys.modules[__name__]); M = types.SimpleNamespace(R=[], S=[], SEMANA=None, ANO={}, YT={}, SEMPRE={}, RECONFERIR=[], LINK=''); g = {'__file__': p, '__name__': 'roteiro'}
-    exec(compile(open(p, encoding='utf-8').read(), p, 'exec'), g); M.__dict__.update({k: v for k, v in g.items() if not k.startswith('__')}); return M
+    exec(compile(open(p, encoding='utf-8').read(), p, 'exec'), g); M.__dict__.update({k: v for k, v in g.items() if not k.startswith('__')}); return resolve(M)
 
 
 def planilha(chec, dest):
@@ -75,8 +93,9 @@ def semana(M, cenas, V):
                 t = cenas[onde[num, k]]['n']; i = t.find(q[0]) if q else 0; f_ = t.find(q[1], max(i, 0)) if len(q) > 1 else len(t)
                 if i < 0 or f_ < 0: sys.exit(f'  ! SEMANA {d["nome"]}: não achei {q} em "{t}"')
                 voz.append(['longo', onde[num, k], *q]); tx += ' ' + t[i:f_ + len(q[1]) if len(q) > 1 else f_]
+        if 'fala' in d: b = ' '.join(x['frase'] for x in d['fala'][1:]); voz = [['diz', b]]; tx += ' ' + b
         seg = len(tx + ch[1]) / 15 + .3 * len(voz); print(f'    Short {d["nome"]:<14} ~{seg:.0f} s' + ('  ! passa de 58 s' if seg > 58 else '  ! curto' if seg < 24 else ''))
-        o = ja.get(d['nome'], {}); L.append({**o, **{k: v for k, v in d.items() if k not in ('abre', 'voz', 'capa')}, 'voz': voz, 'abre': {**o.get('abre', {}), 'diz': a}, 'capa': {**d.get('capa', {}), **o.get('capa', {})}})
+        o = ja.get(d['nome'], {}); L.append({**o, **{k: v for k, v in d.items() if k not in ('abre', 'voz', 'capa', 'fala')}, **({'fontes_fala': list(dict.fromkeys(k for x in d['fala'] for k in x['fontes']))} if 'fala' in d else {}), 'voz': voz, 'abre': {**o.get('abre', {}), 'diz': a}, 'capa': {**d.get('capa', {}), **o.get('capa', {})}})
     N = {**velho, 'assunto': M.NOME, 'comeca': M.SEMANA['comeca'], 'chamada': ch, 'shorts': L}
     if N != velho: jsave(N, p)
 
@@ -102,7 +121,7 @@ def roteiro(E):
         for fr, _ in sh['partes']: [linha(x, f'Short {sh["nome"]}') for x in fr]
         shorts.append(dict(nome=sh['nome'], capa=sh['capa'], titulo=sh.get('titulo') or M.NOME.upper(), nota=sh.get('nota', ''), destaques=sh.get('destaques', []), gigantes=sh.get('gigantes', []),
                            cenas=[dict(cena=1, n=' '.join(x['frase'] for x in fr), pre=.05 if k == 0 else .1, post=.2, fotos=[data(a) for a in ft]) for k, (fr, ft) in enumerate(sh['partes'])]))
-    if M.SEMANA: [linha(d['abre'], f'Short {d["nome"]}') for d in M.SEMANA['shorts']]; semana(M, cenas, E)
+    if M.SEMANA: [linha(x, f'Short {d["nome"]}') for d in M.SEMANA['shorts'] for x in d.get('fala', [d['abre']])]; semana(M, cenas, E)
     for a, o in (('scenes.json', cenas), ('checagem.json', chec), ('shorts.json', shorts)):
         if jload(p(a)) != o: jsave(o, p(a))
     if cfg.get('trilhas') and not cfg.get('musicas'):   # as trilhas se alternam a cada dois capítulos
@@ -115,10 +134,10 @@ def roteiro(E):
         else: md.append(f'**{i + 1}.** {s["n"] or "(abertura: título, sem voz)"}  '); txt.append(s['n'])
     md += ['', '# Shorts', '']
     for sh, o in zip(M.S, shorts): md += [f'## {sh["nome"]}', '', 'Títulos: ' + ' / '.join(sh['yt']), '', *[c['n'] + '  ' for c in o['cenas']], '']
-    if M.SEMANA: md += ['Abertura nova de cada um; o resto usa a voz do vídeo longo.', '', *[f'- **{d["nome"]}**: {d["abre"]["frase"]}' for d in M.SEMANA['shorts']]]
+    if M.SEMANA: md += [f'- **{d["nome"]}**: {" ".join(x["frase"] for x in d.get("fala", [d["abre"]]))}' for d in M.SEMANA['shorts']]
     open(p('roteiro.md'), 'w', encoding='utf-8').write('\n'.join(md)); open(p('narracao-por-capitulo.txt'), 'w', encoding='utf-8').write('\n'.join(txt))
     planilha(chec, p(f'{slug}-checagem.xlsx'))
-    print(f'  longo: {len(cenas)} cenas, {cl} caracteres (~{minutos:.1f} min) · {len(shorts) + len((M.SEMANA or {}).get("shorts", []))} Shorts, {cs + sum(len(d["abre"]["frase"]) for d in (M.SEMANA or {}).get("shorts", []))} caracteres · {len(chec)} frases na checagem')
+    print(f'  longo: {len(cenas)} cenas, {cl} caracteres (~{minutos:.1f} min) · {len(shorts) + len((M.SEMANA or {}).get("shorts", []))} Shorts, {cs + sum(len(x["frase"]) + 1 for d in (M.SEMANA or {}).get("shorts", []) for x in d.get("fala", [d["abre"]]))} caracteres · {len(chec)} frases na checagem')
 
 
 # ---------------------------------------------------------------- pasta nova

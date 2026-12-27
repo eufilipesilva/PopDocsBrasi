@@ -17,24 +17,24 @@
    "tags": "Jimmy Durante, 1955, Almirante, Dorival Caymmi, velório",
    "voz": [
     [
-     "longo",
-     35
-    ],
-    [
-     "longo",
-     36,
-     "Uma semana",
-     "na rua."
+     "diz",
+     "É agosto de 1955. Ela grava um programa de TV e, de repente, os joelhos dobram. O apresentador a segura. Não consigo respirar, ela diz. E continua. Vai até o fim. Volta para casa, recebe os amigos, lembra coisas do Brasil. De madrugada, o coração para. Carmen tinha 46 anos. Anos antes, a elite do Rio tinha virado a cara para ela. Quando o corpo chegou, fala-se em meio milhão de pessoas na rua."
     ]
    ],
    "abre": {
-    "diz": "Carmen Miranda perdeu o ar no meio da gravação. E não parou."
+    "diz": "Carmen Miranda perdeu o ar na frente das câmeras. E sorriu."
    },
    "capa": {
     "foto": "carmen_1943",
     "titulo": "A ÚLTIMA|NOITE",
     "faixa": "Carmen Miranda, 1955"
-   }
+   },
+   "fontes_fala": [
+    "ALESP",
+    "POVO",
+    "CRAVO",
+    "ENCY"
+   ]
   },
   {
    "nome": "baiana",
@@ -47,24 +47,24 @@
    "tags": "Dorival Caymmi, Ary Barroso, O que é que a baiana tem, Banana da Terra, Carnaval, Bahia",
    "voz": [
     [
-     "longo",
-     14,
-     "A roupa",
-     "negras da Bahia."
-    ],
-    [
-     "longo",
-     15
+     "diz",
+     "Ela ia cantar músicas de Ary Barroso num filme. Ele deu o preço, e a produção foi atrás de outro. Carmen se lembrou de um rapaz com uma canção sobre a Bahia. Um tal de Dorival Caymmi. A música perguntava: o que é que a baiana tem? E ela se vestiu para responder. Turbante de quase três quilos. Salto de vinte centímetros. As lojas americanas copiaram. Só que aquela roupa já tinha dona, muito antes dela: as mulheres negras da Bahia."
     ]
    ],
    "abre": {
-    "diz": "Uma música saiu cara demais. E foi assim que Carmen Miranda cantou a baiana no cinema."
+    "diz": "Carmen Miranda só cantou de baiana no cinema porque alguém cobrou caro demais."
    },
    "capa": {
     "foto": "carmen_1938",
     "titulo": "A ROUPA|DE BAIANA",
     "faixa": "de onde ela veio"
-   }
+   },
+   "fontes_fala": [
+    "CRAVO",
+    "POVO",
+    "ALESP",
+    "ENCY"
+   ]
   },
   {
    "nome": "gelo",
@@ -77,24 +77,23 @@
    "tags": "Cassino da Urca, Disseram que eu voltei americanizada, samba, 1940, Rio de Janeiro",
    "voz": [
     [
-     "longo",
-     22
-    ],
-    [
-     "longo",
-     23,
-     "Uma biografia",
-     "americanizada\"."
+     "diz",
+     "Julho de 1940. Ela volta dos Estados Unidos famosa, e o povo vai para a rua. Dias depois, canta para a elite do Rio, no Cassino da Urca. Fala em inglês. E a plateia gela. Diziam que ela tinha voltado americanizada. Uma biografia conta que ela saiu do palco chorando. Agora vem a parte boa. Ela voltou ao mesmo cassino. Com um samba novo. O título? Disseram que eu voltei americanizada. Foi um sucesso. Mas doeu: ela só voltaria ao Brasil 14 anos depois."
     ]
    ],
    "abre": {
-    "diz": "O povo foi para a rua receber Carmen Miranda. A elite virou a cara."
+    "diz": "Carmen Miranda cumprimentou a plateia em inglês. E o clima acabou ali."
    },
    "capa": {
     "foto": "cassino_urca",
     "titulo": "AMERICANIZADA?",
     "faixa": "o gelo no Cassino da Urca"
-   }
+   },
+   "fontes_fala": [
+    "ENCY",
+    "ALESP",
+    "CRAVO"
+   ]
   },
   {
    "nome": "paga",
@@ -107,18 +106,23 @@
    "tags": "Ginger Rogers, Hollywood, Time, 1945, salário",
    "voz": [
     [
-     "longo",
-     26
+     "diz",
+     "Uma revista de cinema da época diz que sim: 201 mil dólares em 1944. Só que existe uma lista oficial, a do ano seguinte. E o nome no topo é outro. Ginger Rogers, atriz. 292 mil. E tem mais um detalhe. No começo, metade do que Carmen ganhava ia para o empresário. Em 1942, ela pagou para se livrar do contrato. Então o certo é: uma das mais bem pagas. E ainda teve de comprar a própria liberdade."
     ]
    ],
    "abre": {
-    "diz": "Todo mundo repete isto sobre Carmen Miranda. Fomos conferir."
+    "diz": "Todo mundo repete que Carmen Miranda foi a mulher mais bem paga dos Estados Unidos. Fomos conferir."
    },
    "capa": {
     "foto": "carmen_1941",
     "titulo": "A MAIS BEM|PAGA?",
     "faixa": "a lista oficial de 1945"
-   }
+   },
+   "fontes_fala": [
+    "HERALD",
+    "ENCY",
+    "TIME"
+   ]
   },
   {
    "nome": "rapazes",
@@ -131,24 +135,23 @@
    "tags": "Bando da Lua, Broadway, Lee Shubert, Nova York, 1939",
    "voz": [
     [
-     "longo",
-     18
-    ],
-    [
-     "longo",
-     19,
-     "Em maio",
-     "do espetáculo."
+     "diz",
+     "Rio, 1939. Um empresário americano vê Carmen no Cassino da Urca e faz o convite. Só para ela. E os meus rapazes, ela pergunta. Eram os músicos dela. Não posso levar, ele diz. E ela: sem eles, não vou! Quem você acha que cedeu? Em maio, ela embarcou para Nova York. Com quatro deles. Cantava em português. E escreveu a um amigo: não entendem patavinas do que canto. Mesmo assim, virou a sensação do espetáculo."
     ]
    ],
    "abre": {
-    "diz": "A Broadway chamou Carmen Miranda. Ela respondeu: sem eles, não vou."
+    "diz": "A Broadway chamou Carmen Miranda. E ela disse: assim, não vou."
    },
    "capa": {
     "foto": "bando_da_lua",
     "titulo": "SEM ELES,|NÃO VOU",
     "faixa": "Carmen e o Bando da Lua"
-   }
+   },
+   "fontes_fala": [
+    "CRAVO",
+    "POVO",
+    "ENCY"
+   ]
   },
   {
    "nome": "pai",
@@ -161,22 +164,24 @@
    "tags": "Portugal, Marco de Canaveses, rádio, 1929, nome artístico",
    "voz": [
     [
-     "longo",
-     5
-    ],
-    [
-     "longo",
-     7
+     "diz",
+     "O nome dela era Maria do Carmo. Tinha nascido em Portugal e veio para o Rio ainda bebê. O pai era barbeiro. E não podia nem sonhar que a filha cantava no rádio. Um tio, fã de ópera, tinha dado a ela um apelido: Carmen. Foi com ele que ela entrou no ar. O plano deu certo. Até o dia em que ele descobriu. Ficou furioso. Mas já era tarde: a filha dele era famosa. E o disfarce virou um dos nomes mais conhecidos do Brasil."
     ]
    ],
    "abre": {
-    "diz": "Carmen Miranda trocou de nome no rádio para enganar o pai."
+    "diz": "Carmen Miranda cantava escondida do pai. E o disfarce era o nome."
    },
    "capa": {
     "foto": "carmen_1930",
     "titulo": "O NOME|SECRETO",
     "faixa": "antes de ser Carmen"
-   }
+   },
+   "fontes_fala": [
+    "CRAVO",
+    "ALESP",
+    "POVO",
+    "ENCY"
+   ]
   },
   {
    "nome": "tai",
@@ -189,22 +194,23 @@
    "tags": "Taí, marchinha, Carnaval, César Ladeira, rádio, 1930",
    "voz": [
     [
-     "longo",
-     9
-    ],
-    [
-     "longo",
-     10
+     "diz",
+     "Janeiro de 1930. Uma moça de vinte anos grava uma marchinha. No disco, o título era Pra você gostar de mim. Mas o povo só chamava de Taí. Em um mês, 35 mil discos. Para a época, um número gigante. Ela virou a cantora de rádio mais cara do Brasil. E que tamanho você acha que ela tinha? Um metro e cinquenta e poucos. Daí o apelido, criado por um locutor: a Pequena Notável."
     ]
    ],
    "abre": {
-    "diz": "Um disco de 1930 fez o Brasil inteiro cantar."
+    "diz": "O povo trocou o nome desta música. E ela transformou Carmen Miranda em estrela."
    },
    "capa": {
     "foto": "carmen_1930",
     "titulo": "35 MIL|DISCOS",
     "faixa": "o estouro de Taí"
-   }
+   },
+   "fontes_fala": [
+    "POVO",
+    "ALESP",
+    "CRAVO"
+   ]
   }
  ]
 }

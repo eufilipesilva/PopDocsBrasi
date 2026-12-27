@@ -129,7 +129,7 @@
   "conferido": false
  },
  {
-  "frase": "Uma historiadora que trabalha na casa dela diz: não sabemos em que circunstâncias essa criança foi gerada.",
+  "frase": "Uma historiadora que trabalha no Museu do Diamante diz: não sabemos em que circunstâncias essa criança foi gerada.",
   "situacao": "Atribuído à fonte",
   "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: a construção do mito",
   "links": [
@@ -581,17 +581,6 @@
   "conferido": false
  },
  {
-  "frase": "Era o que um homem branco da elite diria, na época, sobre uma mulher que tinha sido escravizada.",
-  "situacao": "Atribuído à fonte",
-  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: a construção do mito",
-  "links": [
-   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/construcao-do-mito.htm#:~:text=no%20que%20um%20homem%20branco%20da%20elite"
-  ],
-  "trecho": "MITO: \"Ele o faz baseado no que um homem branco da elite, no século XIX, quando a escravidão ainda era vigente, diria sobre uma escrava forra\".",
-  "obs": "Avaliação de Júnia Furtado. (cena 27)",
-  "conferido": false
- },
- {
   "frase": "Em 1966, veio um romance: Chica que manda, de Agripa Vasconcelos.",
   "situacao": "Confirmado",
   "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: a construção do mito",
@@ -775,80 +764,562 @@
   "conferido": false
  },
  {
-  "frase": "Em 1770, Xica da Silva ditou um testamento. Foi fechado com linha vermelha e lacre.",
+  "frase": "O testamento de Xica da Silva ficou fechado por quase 26 anos. O que tinha lá dentro?",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: o testamento",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/o-testamento.htm#:~:text=sendo%20reaberto%20quase%2026%20anos%20depois"
+  ],
+  "trecho": "TEST: \"sendo reaberto quase 26 anos depois, com a morte dela\".",
+  "obs": "(Short testamento)",
+  "conferido": false
+ },
+ {
+  "frase": "Quatro folhas, fechadas com linha vermelha e lacre. Ela ditou em 1770.",
   "situacao": "Confirmado",
   "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: o testamento",
   "links": [
    "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/o-testamento.htm#:~:text=cinco%20pontos%20de%20linha%20vermelha"
   ],
-  "trecho": "TEST: \"escrito em 12 de novembro de 1770\"; \"cerrado com cinco pontos de linha vermelha e outros tantos pingos de lacre da mesma\".",
+  "trecho": "TEST: \"em quatro folhas de papel feito em tramas de linho e algodão\"; \"cerrado com cinco pontos de linha vermelha e outros tantos pingos de lacre\"; \"escrito em 12 de novembro de 1770\".",
   "obs": "(Short testamento)",
   "conferido": false
  },
  {
-  "frase": "A história mais cruel sobre Xica da Silva nunca aconteceu. Foi inventada num livro.",
+  "frase": "Primeira surpresa: ela conta que nunca foi casada. E dá o nome dos catorze filhos.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: o testamento",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/o-testamento.htm#:~:text=entrem%20igualmente%20e%20sem%20diferen%C3%A7a%20alguma"
+  ],
+  "trecho": "TEST: \"Declaro que nunca fui casada e que tenho quatorze filhos naturais\"; \"entrem igualmente e sem diferença alguma na Repartição de todos os meus bens\".",
+  "obs": "(Short testamento)",
+  "conferido": false
+ },
+ {
+  "frase": "Manda dividir tudo em partes iguais, sem diferença alguma.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: o testamento",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/o-testamento.htm#:~:text=entrem%20igualmente%20e%20sem%20diferen%C3%A7a%20alguma"
+  ],
+  "trecho": "TEST: \"Declaro que nunca fui casada e que tenho quatorze filhos naturais\"; \"entrem igualmente e sem diferença alguma na Repartição de todos os meus bens\".",
+  "obs": "(Short testamento)",
+  "conferido": false
+ },
+ {
+  "frase": "E não esquece da mãe, que estava muito pobre: deixa ouro para ela.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: o testamento",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/o-testamento.htm#:~:text=trezentas%20oitavas%20de%20ouro"
+  ],
+  "trecho": "TEST: \"a dita minha Mãe, Maria da Costa, por estar muito pobre, tenho a assistido até o presente\"; \"trezentas oitavas de ouro\".",
+  "obs": "(Short testamento)",
+  "conferido": false
+ },
+ {
+  "frase": "Agora, o que derruba a lenda. Diziam que ela ficou desamparada quando o companheiro foi embora.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: o testamento",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/o-testamento.htm#:~:text=n%C3%A3o%20ficou%20desassistida%20financeiramente"
+  ],
+  "trecho": "TEST: \"ao contrário do que foi decantado em narrativas posteriores\"; \"não ficou desassistida financeiramente\"; \"joias, peças com diamantes, ouro, casas e um significativo número de escravizados\".",
+  "obs": "(Short testamento)",
+  "conferido": false
+ },
+ {
+  "frase": "Desamparada? Ela tinha joias, ouro e casas.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: o testamento",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/o-testamento.htm#:~:text=n%C3%A3o%20ficou%20desassistida%20financeiramente"
+  ],
+  "trecho": "TEST: \"ao contrário do que foi decantado em narrativas posteriores\"; \"não ficou desassistida financeiramente\"; \"joias, peças com diamantes, ouro, casas e um significativo número de escravizados\".",
+  "obs": "(Short testamento)",
+  "conferido": false
+ },
+ {
+  "frase": "Contam que Xica da Silva mandou arrancar os dentes de uma mulher. Por ciúme.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: a construção do mito",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/construcao-do-mito.htm#:~:text=em%20uma%20bandeja%20de%20prata%2C%20os%20pr%C3%B3prios%20dentes"
+  ],
+  "trecho": "MITO: \"Chica faz a mulher oferecer ao contratador de diamantes, em uma bandeja de prata, os próprios dentes, que ela havia mandado arrancar\". MITO: \"é uma das histórias criadas por Agripa Vasconcelos\"; \"o livro de Agripa fez tanto sucesso\"; \"se tornou a memória coletiva oral sobre ela, embora sejam histórias criadas\".",
+  "obs": "(Short dentes)",
+  "conferido": false
+ },
+ {
+  "frase": "E que mandou servir numa bandeja de prata.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: a construção do mito",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/construcao-do-mito.htm#:~:text=em%20uma%20bandeja%20de%20prata%2C%20os%20pr%C3%B3prios%20dentes"
+  ],
+  "trecho": "MITO: \"Chica faz a mulher oferecer ao contratador de diamantes, em uma bandeja de prata, os próprios dentes, que ela havia mandado arrancar\".",
+  "obs": "(Short dentes)",
+  "conferido": false
+ },
+ {
+  "frase": "Muita gente jura que é verdade. Você já ouviu essa?",
   "situacao": "Confirmado",
   "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: a construção do mito",
   "links": [
    "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/construcao-do-mito.htm#:~:text=%C3%A9%20uma%20das%20hist%C3%B3rias%20criadas%20por%20Agripa%20Vasconcelos"
   ],
-  "trecho": "MITO: \"é uma das histórias criadas por Agripa Vasconcelos em “Chica que manda”\".",
-  "obs": "\"Mais cruel\" é escolha do canal; o romance tem outras cenas de violência. (Short dentes)",
+  "trecho": "MITO: \"é uma das histórias criadas por Agripa Vasconcelos\"; \"o livro de Agripa fez tanto sucesso\"; \"se tornou a memória coletiva oral sobre ela, embora sejam histórias criadas\".",
+  "obs": "(Short dentes)",
   "conferido": false
  },
  {
-  "frase": "Um homem comprou Xica da Silva. Poucos meses depois, deu a ela a liberdade.",
+  "frase": "Pois ela saiu daqui: um romance de 1966, chamado Chica que manda.",
   "situacao": "Confirmado",
-  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: desconstrução do mito",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: a construção do mito",
   "links": [
-   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm#:~:text=poucos%20meses%20depois%20de%20ser%20adquirida"
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/construcao-do-mito.htm#:~:text=surgida%20em%201966"
   ],
-  "trecho": "DESC: \"foi alforriada por João Fernandes poucos meses depois de ser adquirida\".",
+  "trecho": "MITO: \"Outra obra literária, surgida em 1966\"; \"estão no livro ‘Chica que manda’, de Agripa Vasconcelos\". MITO: \"é uma das histórias criadas por Agripa Vasconcelos\"; \"o livro de Agripa fez tanto sucesso\"; \"se tornou a memória coletiva oral sobre ela, embora sejam histórias criadas\".",
+  "obs": "(Short dentes)",
+  "conferido": false
+ },
+ {
+  "frase": "O escritor inventou a cena. E o livro fez tanto sucesso que a invenção virou memória.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: a construção do mito",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/construcao-do-mito.htm#:~:text=%C3%A9%20uma%20das%20hist%C3%B3rias%20criadas%20por%20Agripa%20Vasconcelos"
+  ],
+  "trecho": "MITO: \"é uma das histórias criadas por Agripa Vasconcelos\"; \"o livro de Agripa fez tanto sucesso\"; \"se tornou a memória coletiva oral sobre ela, embora sejam histórias criadas\".",
+  "obs": "(Short dentes)",
+  "conferido": false
+ },
+ {
+  "frase": "Quando ele escreveu isso, a Xica da Silva de verdade já tinha morrido fazia 170 anos.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: a construção do mito; Tribunal de Justiça de Minas Gerais, especial Chica da Silva: o testamento",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/construcao-do-mito.htm#:~:text=surgida%20em%201966",
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/o-testamento.htm"
+  ],
+  "trecho": "MITO: \"Outra obra literária, surgida em 1966\"; \"estão no livro ‘Chica que manda’, de Agripa Vasconcelos\". TEST: \"com a morte dela, em 15 de fevereiro de 1796, no Arraial do Tejuco\"; \"E assim foi feito. Nos assoalhos do interior da Igreja de São Francisco de Assis\"; \"Francisca foi enterrada\".",
+  "obs": "(Short dentes)",
+  "conferido": false
+ },
+ {
+  "frase": "Ela não pôde responder. Mas deixou um testamento.",
+  "situacao": "Interpretação",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: o testamento",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/o-testamento.htm#:~:text=cinco%20pontos%20de%20linha%20vermelha"
+  ],
+  "trecho": "TEST: \"cerrado com cinco pontos de linha vermelha e outros tantos pingos de lacre da mesma\".",
+  "obs": "(Short dentes)",
+  "conferido": false
+ },
+ {
+  "frase": "Um homem comprou Xica da Silva. E fez o que quase nenhum fazia.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: desconstrução do mito; Revista Pesquisa FAPESP, \"Chica da Silva sem X\" (2003)",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm#:~:text=poucos%20meses%20depois%20de%20ser%20adquirida",
+   "https://revistapesquisa.fapesp.br/chica-da-silva-sem-x/"
+  ],
+  "trecho": "DESC: \"foi alforriada por João Fernandes poucos meses depois de ser adquirida\"; \"registrada em 25 de dezembro de 1753\". FAP: \"fato raro entre os proprietários mineiros\". DESC: \"Eles costumavam dar a liberdade a elas apenas em seus testamentos\".",
   "obs": "(Short alforria)",
   "conferido": false
  },
  {
-  "frase": "Xica da Silva nasceu escravizada. E todos os filhos dela tiveram a melhor educação que ela podia dar.",
+  "frase": "Minas Gerais, 1753. João Fernandes chega para comandar o contrato dos diamantes. Tem 26 anos. Ela, cerca de 20.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: desconstrução do mito; Tribunal de Justiça de Minas Gerais, especial Chica da Silva: contexto histórico",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm#:~:text=ele%20chega%20ao%20Tejuco%20em%20agosto%20de%201753",
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/contexto-historico.htm"
+  ],
+  "trecho": "DESC: \"ele chega ao Tejuco em agosto de 1753\". CTX: \"ela, com cerca de 20 anos, e ele, com 26 anos\". DESC: \"Ele havia se formado em Direito Canônico em Coimbra\"; \"para assumir a administração do contrato de diamantes\". DESC: \"comprou do médico português Manuel Pires Sardinha a escravizada Francisca\". CTX: \"ela, com cerca de 20 anos\".",
+  "obs": "(Short alforria)",
+  "conferido": false
+ },
+ {
+  "frase": "Poucos meses depois da compra, ele dá a ela a liberdade.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: desconstrução do mito; Revista Pesquisa FAPESP, \"Chica da Silva sem X\" (2003)",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm#:~:text=poucos%20meses%20depois%20de%20ser%20adquirida",
+   "https://revistapesquisa.fapesp.br/chica-da-silva-sem-x/"
+  ],
+  "trecho": "DESC: \"foi alforriada por João Fernandes poucos meses depois de ser adquirida\"; \"registrada em 25 de dezembro de 1753\". FAP: \"fato raro entre os proprietários mineiros\".",
+  "obs": "(Short alforria)",
+  "conferido": false
+ },
+ {
+  "frase": "O que tem de estranho nisso? Segundo a historiadora Júnia Furtado, os homens costumavam fazer isso só no testamento.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: desconstrução do mito",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm#:~:text=apenas%20em%20seus%20testamentos"
+  ],
+  "trecho": "DESC: \"Eles costumavam dar a liberdade a elas apenas em seus testamentos\".",
+  "obs": "(Short alforria)",
+  "conferido": false
+ },
+ {
+  "frase": "Os dois nunca se casaram. Mas viveram juntos, à vista de todos, por cerca de 17 anos.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: desconstrução do mito; Tribunal de Justiça de Minas Gerais, especial Chica da Silva: o testamento",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm#:~:text=aproximadamente%2017%20anos%20de%20relacionamento",
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/o-testamento.htm"
+  ],
+  "trecho": "DESC: \"além de pública, relação do casal foi duradoura\"; \"ao longo de aproximadamente 17 anos de relacionamento\". TEST: \"Declaro que nunca fui casada\".",
+  "obs": "(Short alforria)",
+  "conferido": false
+ },
+ {
+  "frase": "Tiveram treze filhos.",
   "situacao": "Confirmado",
   "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: desconstrução do mito",
   "links": [
-   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm#:~:text=dando%20a%20eles%20a%20melhor%20educa%C3%A7%C3%A3o%20poss%C3%ADvel"
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm#:~:text=nove%20meninas%20e%20quatro%20meninos"
   ],
-  "trecho": "DESC: \"nasceu escravizada\"; \"criou 14 filhos, dando a eles a melhor educação possível\".",
+  "trecho": "DESC: \"nove meninas e quatro meninos\"; \"o contratador de diamantes reconheceu toda essa descendência em seu testamento\".",
+  "obs": "(Short alforria)",
+  "conferido": false
+ },
+ {
+  "frase": "E a carta de liberdade dela foi registrada num dia fácil de lembrar: o Natal.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: desconstrução do mito; Revista Pesquisa FAPESP, \"Chica da Silva sem X\" (2003)",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm#:~:text=poucos%20meses%20depois%20de%20ser%20adquirida",
+   "https://revistapesquisa.fapesp.br/chica-da-silva-sem-x/"
+  ],
+  "trecho": "DESC: \"foi alforriada por João Fernandes poucos meses depois de ser adquirida\"; \"registrada em 25 de dezembro de 1753\". FAP: \"fato raro entre os proprietários mineiros\".",
+  "obs": "(Short alforria)",
+  "conferido": false
+ },
+ {
+  "frase": "No século dezoito, uma mulher que nasceu escravizada pôs as nove filhas para estudar.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: desconstrução do mito; Tribunal de Justiça de Minas Gerais, especial Chica da Silva: contexto histórico",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm#:~:text=todas%20as%20nove%20filhas%20alfabetizadas",
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/contexto-historico.htm"
+  ],
+  "trecho": "DESC: \"Chica da Silva teve todas as nove filhas alfabetizadas, o que não é pouco, se pensarmos que estamos falando do século XVIII\". CTX: \"herdaria da mãe a condição de escravizada\".",
   "obs": "(Short filhas)",
   "conferido": false
  },
  {
-  "frase": "O testamento de Xica da Silva já ficou guardado num cofre, dentro de uma casa.",
+  "frase": "Hoje parece pouco. Naquele tempo, não era.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: desconstrução do mito",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm#:~:text=todas%20as%20nove%20filhas%20alfabetizadas"
+  ],
+  "trecho": "DESC: \"Chica da Silva teve todas as nove filhas alfabetizadas, o que não é pouco, se pensarmos que estamos falando do século XVIII\".",
+  "obs": "(Short filhas)",
+  "conferido": false
+ },
+ {
+  "frase": "O nome dela era Xica da Silva. E as meninas foram para o principal colégio da época para moças.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: desconstrução do mito",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm#:~:text=o%20principal%20educand%C3%A1rio%20da%20%C3%A9poca"
+  ],
+  "trecho": "DESC: \"viveram como internas suas nove filhas\"; \"Macaúbas, o principal educandário da época\".",
+  "obs": "(Short filhas)",
+  "conferido": false
+ },
+ {
+  "frase": "Ela não quis ficar longe. O casal mandou construir uma casa bem ao lado, para visitar as filhas.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: desconstrução do mito",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm#:~:text=mandou%20construir%20ao%20lado%20do%20recolhimento%20uma%20casa"
+  ],
+  "trecho": "DESC: \"passavam temporadas ali, visitando as filhas. Por isso, o casal mandou construir ao lado do recolhimento uma casa\".",
+  "obs": "(Short filhas)",
+  "conferido": false
+ },
+ {
+  "frase": "E os meninos? O companheiro dela teve de ir a Portugal, e levou três deles.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: desconstrução do mito",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm#:~:text=disputar%20com%20a%20madrasta%20a%20heran%C3%A7a%20do%20pai"
+  ],
+  "trecho": "DESC: \"João Fernandes volta a Portugal para disputar com a madrasta a herança do pai, que havia morrido em 8 de setembro de 1770\". DESC: \"leva consigo três filhos do sexo masculino, deixando apenas o mais novo, e leva com ele também Simão Pires Sardinha, o filho que Chica teve com o proprietário anterior\".",
+  "obs": "(Short filhas)",
+  "conferido": false
+ },
+ {
+  "frase": "Levou também Simão, que nem era filho dele.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: desconstrução do mito",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm#:~:text=leva%20com%20ele%20tamb%C3%A9m%20Sim%C3%A3o%20Pires%20Sardinha"
+  ],
+  "trecho": "DESC: \"leva consigo três filhos do sexo masculino, deixando apenas o mais novo, e leva com ele também Simão Pires Sardinha, o filho que Chica teve com o proprietário anterior\".",
+  "obs": "(Short filhas)",
+  "conferido": false
+ },
+ {
+  "frase": "Para a historiadora Júnia Furtado, era o empenho dos dois em dar aos filhos a melhor educação.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: desconstrução do mito",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm#:~:text=oferecer%20a%20melhor%20educa%C3%A7%C3%A3o%20para%20os%20filhos"
+  ],
+  "trecho": "DESC: \"esse movimento é mais um a revelar o empenho do casal em oferecer a melhor educação para os filhos\".",
+  "obs": "(Short filhas)",
+  "conferido": false
+ },
+ {
+  "frase": "Um homem guardou o testamento de Xica da Silva num cofre. Dentro de casa.",
   "situacao": "Confirmado",
   "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: o testamento",
   "links": [
    "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/o-testamento.htm#:~:text=guard%C3%A1-lo%20em%20um%20cofre%20em%20sua%20casa"
   ],
-  "trecho": "TEST: \"ele tomou a decisão de guardá-lo em um cofre em sua casa\".",
+  "trecho": "TEST: \"Eu mostrava o livro, mas não deixava que ele saísse do cartório\"; \"ele ficou com receio de o testamento de Chica da Silva ser extraviado\"; \"guardá-lo em um cofre em sua casa\".",
   "obs": "(Short cofre)",
   "conferido": false
  },
  {
-  "frase": "Xica da Silva foi escravizada. Depois de livre, também foi dona de pessoas escravizadas.",
+  "frase": "Ladrão? Não. Tabelião.",
   "situacao": "Confirmado",
-  "fonte": "Correio da Manhã (26/11/2026); Tribunal de Justiça de Minas Gerais, especial Chica da Silva: desconstrução do mito",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: o testamento",
   "links": [
-   "https://www.correiodamanha.com.br/cultura/carnaval/2026/11/337783-a-volta-de-xica-ao-palco-que-a-consagrou.html#:~:text=livre%2C%20tornou-se%20dona%20de%20gente",
-   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm"
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/o-testamento.htm#:~:text=em%20meados%20da%20d%C3%A9cada%20de%201980"
   ],
-  "trecho": "CM: \"foi comprada, depois alforriada, e que, livre, tornou-se dona de gente\". DESC: \"teve muitos escravizados\".",
-  "obs": "(Short escravizados)",
+  "trecho": "TEST: \"localizado no Fórum da Comarca do Serro pelo tabelião João Bosco de Moura e Silva, com a ajuda da professora e historiadora Maria Eremita de Souza, em meados da década de 1980\".",
+  "obs": "(Short cofre)",
   "conferido": false
  },
  {
-  "frase": "Em 1963, Xica da Silva fez o Salgueiro campeão do Carnaval.",
+  "frase": "Nos anos 1980, com a ajuda de uma professora, João Bosco de Moura e Silva achou o documento no fórum.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: o testamento",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/o-testamento.htm#:~:text=em%20meados%20da%20d%C3%A9cada%20de%201980"
+  ],
+  "trecho": "TEST: \"localizado no Fórum da Comarca do Serro pelo tabelião João Bosco de Moura e Silva, com a ajuda da professora e historiadora Maria Eremita de Souza, em meados da década de 1980\".",
+  "obs": "(Short cofre)",
+  "conferido": false
+ },
+ {
+  "frase": "Até a biógrafa de Xica da Silva tinha procurado. E não encontrou.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: desconstrução do mito",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm#:~:text=mas%20nunca%20conseguiu%20localiz%C3%A1-lo"
+  ],
+  "trecho": "DESC: \"esperava encontrar o testamento da personagem, no Fórum do Serro, mas nunca conseguiu localizá-lo\".",
+  "obs": "(Short cofre)",
+  "conferido": false
+ },
+ {
+  "frase": "Ele mostrava o livro a quem ia ao cartório. Mas começou a ter medo: e se alguém sumisse com aquilo?",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: o testamento",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/o-testamento.htm#:~:text=guard%C3%A1-lo%20em%20um%20cofre%20em%20sua%20casa"
+  ],
+  "trecho": "TEST: \"Eu mostrava o livro, mas não deixava que ele saísse do cartório\"; \"ele ficou com receio de o testamento de Chica da Silva ser extraviado\"; \"guardá-lo em um cofre em sua casa\".",
+  "obs": "(Short cofre)",
+  "conferido": false
+ },
+ {
+  "frase": "Foi aí que levou para o cofre.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: o testamento",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/o-testamento.htm#:~:text=guard%C3%A1-lo%20em%20um%20cofre%20em%20sua%20casa"
+  ],
+  "trecho": "TEST: \"Eu mostrava o livro, mas não deixava que ele saísse do cartório\"; \"ele ficou com receio de o testamento de Chica da Silva ser extraviado\"; \"guardá-lo em um cofre em sua casa\".",
+  "obs": "(Short cofre)",
+  "conferido": false
+ },
+ {
+  "frase": "Mais tarde, entregou tudo a uma juíza. E, em 2023, o Brasil ficou sabendo.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, lançamento do documentário (26/2/2025); Tribunal de Justiça de Minas Gerais, especial Chica da Silva: o testamento",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/documentario-e-reportagens-sobre-chica-da-silva-sao-lancados-em-solenidade-no-edificio-sede-do-tjmg.htm#:~:text=dos%20150%20anos%20do%20Tribunal%20de%20Justi%C3%A7a%2C%20em%202023",
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/o-testamento.htm"
+  ],
+  "trecho": "TJ25: \"deu a notícia no evento comemorativo dos 150 anos do Tribunal de Justiça, em 2023\". TEST: \"o tabelião João Bosco entregou o documento à juíza\".",
+  "obs": "(Short cofre)",
+  "conferido": false
+ },
+ {
+  "frase": "Uma igreja de Diamantina tem a torre no lugar errado. E puseram a culpa em Xica da Silva.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: desconstrução do mito",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm#:~:text=para%20n%C3%A3o%20ser%20incomodada%20pelo%20som%20dos%20sinos"
+  ],
+  "trecho": "DESC: \"é a única cuja torre foi construída nos fundos da edificação\"; \"Chica da Silva exigiu essa alteração para não ser incomodada pelo som dos sinos\".",
+  "obs": "(Short torre)",
+  "conferido": false
+ },
+ {
+  "frase": "Ela fica nos fundos. E a lenda tem duas explicações.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: desconstrução do mito",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm#:~:text=surgem%20duas%20lendas"
+  ],
+  "trecho": "DESC: \"é a única cuja torre foi construída nos fundos da edificação\"; \"surgem duas lendas\".",
+  "obs": "(Short torre)",
+  "conferido": false
+ },
+ {
+  "frase": "A primeira: Xica não queria ouvir os sinos.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: desconstrução do mito",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm#:~:text=para%20n%C3%A3o%20ser%20incomodada%20pelo%20som%20dos%20sinos"
+  ],
+  "trecho": "DESC: \"é a única cuja torre foi construída nos fundos da edificação\"; \"Chica da Silva exigiu essa alteração para não ser incomodada pelo som dos sinos\".",
+  "obs": "(Short torre)",
+  "conferido": false
+ },
+ {
+  "frase": "A segunda: negros não podiam passar da torre. Então ela mandou pôr a torre lá atrás.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: desconstrução do mito",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm#:~:text=negros%20n%C3%A3o%20podiam%20ir%20al%C3%A9m%20das%20torres"
+  ],
+  "trecho": "DESC: \"ao argumento de que negros não podiam ir além das torres, quando no interior das igrejas\".",
+  "obs": "(Short torre)",
+  "conferido": false
+ },
+ {
+  "frase": "Boas histórias. Só que não param em pé.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: desconstrução do mito",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm#:~:text=nenhuma%20das%20hip%C3%B3teses%20se%20sustenta"
+  ],
+  "trecho": "DESC: \"Na avaliação de Jaqueline Ribeiro, nenhuma das hipóteses se sustenta\"; \"não impediria que o repicar dos sinos chegasse até sua casa, a poucos passos da Igreja\".",
+  "obs": "(Short torre)",
+  "conferido": false
+ },
+ {
+  "frase": "A casa dela ficava a poucos passos: o sino chegaria lá do mesmo jeito.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: desconstrução do mito",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm#:~:text=nenhuma%20das%20hip%C3%B3teses%20se%20sustenta"
+  ],
+  "trecho": "DESC: \"Na avaliação de Jaqueline Ribeiro, nenhuma das hipóteses se sustenta\"; \"não impediria que o repicar dos sinos chegasse até sua casa, a poucos passos da Igreja\".",
+  "obs": "(Short torre)",
+  "conferido": false
+ },
+ {
+  "frase": "E ela já entrava nas igrejas, porque era das principais irmandades do lugar.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: desconstrução do mito",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm#:~:text=pertencia%20%C3%A0s%20principais%20irmandades%20do%20Tejuco"
+  ],
+  "trecho": "DESC: \"Chica da Silva pertencia às principais irmandades do Tejuco\"; \"a de São Francisco de Assis e a de Nossa Senhora do Carmo — as duas últimas congregavam a elite\".",
+  "obs": "(Short torre)",
+  "conferido": false
+ },
+ {
+  "frase": "Então por que a torre ficou atrás? Isso a nossa pesquisa não encontrou.",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(Short torre)",
+  "conferido": false
+ },
+ {
+  "frase": "Uma peruca de mais de um metro. Uma cauda de sete. E uma escola que nunca tinha ganhado sozinha.",
+  "situacao": "Confirmado",
+  "fonte": "Agência O Globo, na Folha de Pernambuco (26/5/2026); Correio da Manhã (26/11/2026)",
+  "links": [
+   "https://www.folhape.com.br/cultura/ela-e-imensa-e-toda-vez-que-aparece-arrebenta-fica-gigante-diz/489868/#:~:text=cauda%20de%20sete%20metros%20de%20comprimento",
+   "https://www.correiodamanha.com.br/cultura/carnaval/2026/11/337783-a-volta-de-xica-ao-palco-que-a-consagrou.html"
+  ],
+  "trecho": "FOLHA: \"peruca de 1,10m, enfeitada com pérolas, e cauda de sete metros de comprimento\"; \"o seu segundo titulo e o primeiro sozinha\". CM: \"conquistou o primeiro título só seu\".",
+  "obs": "(Short salgueiro)",
+  "conferido": false
+ },
+ {
+  "frase": "Carnaval de 1963. O Salgueiro entra na avenida com Xica da Silva.",
   "situacao": "Confirmado",
   "fonte": "Agência O Globo, na Folha de Pernambuco (26/5/2026)",
   "links": [
-   "https://www.folhape.com.br/cultura/ela-e-imensa-e-toda-vez-que-aparece-arrebenta-fica-gigante-diz/489868/#:~:text=o%20seu%20segundo%20titulo"
+   "https://www.folhape.com.br/cultura/ela-e-imensa-e-toda-vez-que-aparece-arrebenta-fica-gigante-diz/489868/#:~:text=No%20carnaval%20de%201963%2C%20o%20Salgueiro%20apresentou"
   ],
-  "trecho": "FOLHA: \"garantiu à escola o seu segundo titulo e o primeiro sozinha\".",
+  "trecho": "FOLHA: \"No carnaval de 1963, o Salgueiro apresentou \"Xica da Silva\"\".",
+  "obs": "(Short salgueiro)",
+  "conferido": false
+ },
+ {
+  "frase": "Quem veste a peruca é Isabel Valença. E a escola é campeã.",
+  "situacao": "Confirmado",
+  "fonte": "Agência O Globo, na Folha de Pernambuco (26/5/2026); Correio da Manhã (26/11/2026)",
+  "links": [
+   "https://www.folhape.com.br/cultura/ela-e-imensa-e-toda-vez-que-aparece-arrebenta-fica-gigante-diz/489868/#:~:text=cauda%20de%20sete%20metros%20de%20comprimento",
+   "https://www.correiodamanha.com.br/cultura/carnaval/2026/11/337783-a-volta-de-xica-ao-palco-que-a-consagrou.html"
+  ],
+  "trecho": "FOLHA: \"peruca de 1,10m, enfeitada com pérolas, e cauda de sete metros de comprimento\"; \"o seu segundo titulo e o primeiro sozinha\". CM: \"conquistou o primeiro título só seu\".",
+  "obs": "(Short salgueiro)",
+  "conferido": false
+ },
+ {
+  "frase": "Dali, Xica foi para o cinema, com Zezé Motta. E para a novela, com Taís Araújo.",
+  "situacao": "Confirmado",
+  "fonte": "Correio da Manhã (26/11/2026); Agência O Globo, na Folha de Pernambuco (26/5/2026)",
+  "links": [
+   "https://www.correiodamanha.com.br/cultura/carnaval/2026/11/337783-a-volta-de-xica-ao-palco-que-a-consagrou.html#:~:text=a%20do%20cinema%20dos%20anos%201970",
+   "https://www.folhape.com.br/cultura/ela-e-imensa-e-toda-vez-que-aparece-arrebenta-fica-gigante-diz/489868/"
+  ],
+  "trecho": "CM: \"Zezé Motta, a do cinema dos anos 1970, e Taís Araújo, a da novela\". FOLHA: \"entre 1996 e 1997\".",
+  "obs": "(Short salgueiro)",
+  "conferido": false
+ },
+ {
+  "frase": "Só que essa era a Xica da lenda.",
+  "situacao": "Interpretação",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: a construção do mito",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/construcao-do-mito.htm#:~:text=uma%20mulher%20mal%C3%A9vola%2C%20ciumenta%20e%20cruel"
+  ],
+  "trecho": "MITO: \"não possuía graças, não possuía beleza\"; \"não possuía atrativo nenhum\"; \"Ele a apresenta como uma mulher malévola, ciumenta e cruel\".",
+  "obs": "(Short salgueiro)",
+  "conferido": false
+ },
+ {
+  "frase": "A de verdade estava guardada em Minas, num testamento.",
+  "situacao": "Confirmado",
+  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: desconstrução do mito; Tribunal de Justiça de Minas Gerais, especial Chica da Silva: o testamento",
+  "links": [
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/desconstrucao-do-mito.htm#:~:text=localizou%20a%20Carta%20de%20Alforria%20de%20Francisca%20da%20Silva",
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/o-testamento.htm"
+  ],
+  "trecho": "DESC: \"Vasculhando arquivos no Fórum do Serro, a professora Júnia Furtado localizou a Carta de Alforria de Francisca da Silva\". TEST: \"localizado no Fórum da Comarca do Serro pelo tabelião João Bosco de Moura e Silva, com a ajuda da professora e historiadora Maria Eremita de Souza, em meados da década de 1980\".",
+  "obs": "(Short salgueiro)",
+  "conferido": false
+ },
+ {
+  "frase": "E, para o Carnaval de 2027, o Salgueiro escolheu Xica de novo. Desta vez, com o testamento como base.",
+  "situacao": "Confirmado",
+  "fonte": "Agência O Globo, na Folha de Pernambuco (26/5/2026)",
+  "links": [
+   "https://www.folhape.com.br/cultura/ela-e-imensa-e-toda-vez-que-aparece-arrebenta-fica-gigante-diz/489868/#:~:text=que%20servir%C3%A1%20de%20base%20para%20o%20enredo%20do%20Salgueiro"
+  ],
+  "trecho": "FOLHA: \"para o carnaval de 2027\"; \"O documento, que servirá de base para o enredo do Salgueiro\".",
   "obs": "(Short salgueiro)",
   "conferido": false
  }

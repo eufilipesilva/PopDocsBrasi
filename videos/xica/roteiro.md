@@ -1,6 +1,6 @@
 # Roteiro: Xica da Silva: a verdade que a lenda escondeu
 
-Longo: 35 cenas, 6184 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de voz nova.
+Longo: 35 cenas, 6095 caracteres, cerca de 7 minutos. Shorts: 0, 0 caracteres de voz nova.
 
 **1.** Uma mulher nasceu escravizada e foi enterrada na igreja dos brancos mais ricos da cidade. Um livro disse que ela não tinha beleza nem atrativo nenhum. Um romance a transformou em mulher cruel.  
 **2.** Mas ela deixou a própria versão: um testamento, fechado com linha vermelha e lacre.  
@@ -11,7 +11,7 @@ Longo: 35 cenas, 6184 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de
 
 **6.** Nos documentos, o nome dela é Francisca da Silva de Oliveira. Xica da Silva é o apelido que aparece num livro de 1868, mais de setenta anos depois da morte dela.  
 **7.** Ela nasceu em Milho Verde, um povoado do Serro, em Minas Gerais, entre 1731 e 1735. A mãe, Maria da Costa, tinha sido trazida da África como escravizada. O pai era um militar branco, que nunca a reconheceu. Da mãe, ela herdou a escravidão.  
-**8.** Perto dali, a terra dava diamantes. No século dezoito, a região foi um dos maiores centros de extração do mundo. Ainda adolescente, ela teve um filho, Simão, com um dos seus donos, um médico português que tinha cerca de 60 anos. Uma historiadora que trabalha na casa dela diz: não sabemos em que circunstâncias essa criança foi gerada.  
+**8.** Perto dali, a terra dava diamantes. No século dezoito, a região foi um dos maiores centros de extração do mundo. Ainda adolescente, ela teve um filho, Simão, com um dos seus donos, um médico português que tinha cerca de 60 anos. Uma historiadora que trabalha no Museu do Diamante diz: não sabemos em que circunstâncias essa criança foi gerada.  
 
 ## 02. Como ela ficou livre?
 
@@ -42,7 +42,7 @@ Longo: 35 cenas, 6184 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de
 ## 07. Quem inventou a Xica cruel?
 
 **26.** Francisca morreu em 15 de fevereiro de 1796. Foi enterrada na igreja de São Francisco de Assis, como tinha pedido.  
-**27.** Em 1868, o advogado Joaquim Felício dos Santos publicou um livro sobre a região. Em pouco mais de duas páginas, falou de Xica da Silva. Escreveu que ela não tinha graça, nem beleza, nem espírito. Segundo Júnia Furtado, ele não se baseou em documentos. Era o que um homem branco da elite diria, na época, sobre uma mulher que tinha sido escravizada. Em 1966, veio um romance: Chica que manda, de Agripa Vasconcelos.  
+**27.** Em 1868, o advogado Joaquim Felício dos Santos publicou um livro sobre a região. Em pouco mais de duas páginas, falou de Xica da Silva. Escreveu que ela não tinha graça, nem beleza, nem espírito. Segundo Júnia Furtado, ele não se baseou em documentos. Em 1966, veio um romance: Chica que manda, de Agripa Vasconcelos.  
 **28.** Nele, por ciúme, ela manda arrancar os dentes de uma mulher escravizada e servir numa bandeja de prata. A cena foi inventada pelo escritor. Mas o livro fez tanto sucesso que muita gente repete a história como verdade.  
 
 ## 08. Como a verdade voltou?
@@ -56,12 +56,10 @@ Longo: 35 cenas, 6184 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de
 
 # Shorts
 
-Abertura nova de cada um; o resto usa a voz do vídeo longo.
-
-- **testamento**: Em 1770, Xica da Silva ditou um testamento. Foi fechado com linha vermelha e lacre.
-- **dentes**: A história mais cruel sobre Xica da Silva nunca aconteceu. Foi inventada num livro.
-- **alforria**: Um homem comprou Xica da Silva. Poucos meses depois, deu a ela a liberdade.
-- **filhas**: Xica da Silva nasceu escravizada. E todos os filhos dela tiveram a melhor educação que ela podia dar.
-- **cofre**: O testamento de Xica da Silva já ficou guardado num cofre, dentro de uma casa.
-- **escravizados**: Xica da Silva foi escravizada. Depois de livre, também foi dona de pessoas escravizadas.
-- **salgueiro**: Em 1963, Xica da Silva fez o Salgueiro campeão do Carnaval.
+- **testamento**: O testamento de Xica da Silva ficou fechado por quase 26 anos. O que tinha lá dentro? Quatro folhas, fechadas com linha vermelha e lacre. Ela ditou em 1770. Primeira surpresa: ela conta que nunca foi casada. E dá o nome dos catorze filhos. Manda dividir tudo em partes iguais, sem diferença alguma. E não esquece da mãe, que estava muito pobre: deixa ouro para ela. Agora, o que derruba a lenda. Diziam que ela ficou desamparada quando o companheiro foi embora. Desamparada? Ela tinha joias, ouro e casas.
+- **dentes**: Contam que Xica da Silva mandou arrancar os dentes de uma mulher. Por ciúme. E que mandou servir numa bandeja de prata. Muita gente jura que é verdade. Você já ouviu essa? Pois ela saiu daqui: um romance de 1966, chamado Chica que manda. O escritor inventou a cena. E o livro fez tanto sucesso que a invenção virou memória. Quando ele escreveu isso, a Xica da Silva de verdade já tinha morrido fazia 170 anos. Ela não pôde responder. Mas deixou um testamento.
+- **alforria**: Um homem comprou Xica da Silva. E fez o que quase nenhum fazia. Minas Gerais, 1753. João Fernandes chega para comandar o contrato dos diamantes. Tem 26 anos. Ela, cerca de 20. Poucos meses depois da compra, ele dá a ela a liberdade. O que tem de estranho nisso? Segundo a historiadora Júnia Furtado, os homens costumavam fazer isso só no testamento. Os dois nunca se casaram. Mas viveram juntos, à vista de todos, por cerca de 17 anos. Tiveram treze filhos. E a carta de liberdade dela foi registrada num dia fácil de lembrar: o Natal.
+- **filhas**: No século dezoito, uma mulher que nasceu escravizada pôs as nove filhas para estudar. Hoje parece pouco. Naquele tempo, não era. O nome dela era Xica da Silva. E as meninas foram para o principal colégio da época para moças. Ela não quis ficar longe. O casal mandou construir uma casa bem ao lado, para visitar as filhas. E os meninos? O companheiro dela teve de ir a Portugal, e levou três deles. Levou também Simão, que nem era filho dele. Para a historiadora Júnia Furtado, era o empenho dos dois em dar aos filhos a melhor educação.
+- **cofre**: Um homem guardou o testamento de Xica da Silva num cofre. Dentro de casa. Ladrão? Não. Tabelião. Nos anos 1980, com a ajuda de uma professora, João Bosco de Moura e Silva achou o documento no fórum. Até a biógrafa de Xica da Silva tinha procurado. E não encontrou. Ele mostrava o livro a quem ia ao cartório. Mas começou a ter medo: e se alguém sumisse com aquilo? Foi aí que levou para o cofre. Mais tarde, entregou tudo a uma juíza. E, em 2023, o Brasil ficou sabendo.
+- **torre**: Uma igreja de Diamantina tem a torre no lugar errado. E puseram a culpa em Xica da Silva. Ela fica nos fundos. E a lenda tem duas explicações. A primeira: Xica não queria ouvir os sinos. A segunda: negros não podiam passar da torre. Então ela mandou pôr a torre lá atrás. Boas histórias. Só que não param em pé. A casa dela ficava a poucos passos: o sino chegaria lá do mesmo jeito. E ela já entrava nas igrejas, porque era das principais irmandades do lugar. Então por que a torre ficou atrás? Isso a nossa pesquisa não encontrou.
+- **salgueiro**: Uma peruca de mais de um metro. Uma cauda de sete. E uma escola que nunca tinha ganhado sozinha. Carnaval de 1963. O Salgueiro entra na avenida com Xica da Silva. Quem veste a peruca é Isabel Valença. E a escola é campeã. Dali, Xica foi para o cinema, com Zezé Motta. E para a novela, com Taís Araújo. Só que essa era a Xica da lenda. A de verdade estava guardada em Minas, num testamento. E, para o Carnaval de 2027, o Salgueiro escolheu Xica de novo. Desta vez, com o testamento como base.

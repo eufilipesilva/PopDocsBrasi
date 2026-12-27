@@ -17,28 +17,23 @@
    "tags": "Benjamin Abrahão, cangaço, Maria Bonita, Aba Film, 1936",
    "voz": [
     [
-     "longo",
-     30,
-     "Benjamin",
-     "levava uma câmera."
-    ],
-    [
-     "longo",
-     31
-    ],
-    [
-     "longo",
-     32
+     "diz",
+     "A polícia de vários estados atrás de Lampião. E quem acha? Um mascate com uma câmera na mão. Benjamin Abrahão não foi de mãos vazias. Levou óculos alemães e cartões com a foto do próprio Lampião. Vaidade funciona. O bando rezou, leu e posou com as armas. E Lampião assinou o bilhete: ninguém mais ia filmar. Nem ele ia deixar. O filme foi proibido. E o cineasta acabou assassinado, meses antes de Lampião. Do que ele filmou, só uma parte sobreviveu."
     ]
    ],
    "abre": {
-    "diz": "Lampião assinou um papel dando exclusividade a um cineasta."
+    "diz": "O homem mais procurado do sertão deu exclusividade a um cineasta. Por escrito."
    },
    "capa": {
     "foto": "lampiao_abrahao_1936",
     "titulo": "FILME|EXCLUSIVO",
     "faixa": "assinado por Lampião"
-   }
+   },
+   "fontes_fala": [
+    "FENIX",
+    "POVO20",
+    "POVO38"
+   ]
   },
   {
    "nome": "mossoro",
@@ -51,37 +46,22 @@
    "tags": "Mossoró, Rio Grande do Norte, Rodolfo Fernandes, cangaço, 1927",
    "voz": [
     [
-     "longo",
-     18,
-     "Junho",
-     "ele ataca."
-    ],
-    [
-     "longo",
-     18,
-     "O prefeito não",
-     "não pagou."
-    ],
-    [
-     "longo",
-     19,
-     "Em vez de"
-    ],
-    [
-     "longo",
-     20,
-     "No dia",
-     "em retirada."
+     "diz",
+     "Mossoró, 1927. Um refém escreve ao prefeito e aconselha a pagar. O prefeito não paga. Aí o próprio Lampião escreve: se o dinheiro não vier, ele entra, e vai haver muito estrago. Sabe qual foi a resposta? Atirador na torre das igrejas. No mercado. Na cadeia. Na casa do prefeito. No dia 13 de junho, ele atacou. E deu de cara com os moradores armados. O homem que fazia o sertão correr teve de correr."
     ]
    ],
    "abre": {
-    "diz": "Quatrocentos contos ou guerra. Uma cidade respondeu não a Lampião."
+    "diz": "Lampião mandou a conta para uma cidade inteira: 400 contos, ou eu ataco."
    },
    "capa": {
     "foto": "mossoro",
     "titulo": "A CIDADE|QUE DISSE NÃO",
     "faixa": "Mossoró, 1927"
-   }
+   },
+   "fontes_fala": [
+    "TS",
+    "TN"
+   ]
   },
   {
    "nome": "capitao",
@@ -94,30 +74,23 @@
    "tags": "Padre Cícero, Juazeiro do Norte, Coluna Prestes, cangaço, 1926",
    "voz": [
     [
-     "longo",
-     13,
-     "Em março",
-     "o prendeu."
-    ],
-    [
-     "longo",
-     14
-    ],
-    [
-     "longo",
-     15,
-     "Bastou",
-     "ao crime."
+     "diz",
+     "Ceará, 1926. Ele entra na cidade do Padre Cícero, e ninguém prende. Quatro mil pessoas vão ver de perto. Por que tanta gentileza? O governo precisava de homens para enfrentar uma marcha de rebeldes. A oferta: perdão pelos crimes e patente de capitão. Parecia bom demais. E era. Foi pisar em Pernambuco, e a polícia veio atrás dele. O papel não valia nada. Ele voltou para o crime. Mas gostou do título: dez anos depois, ainda assinava capitão."
     ]
    ],
    "abre": {
-    "diz": "Lampião foi convidado a lutar do lado do governo."
+    "diz": "Ofereceram a Lampião o posto de capitão. Do lado da lei."
    },
    "capa": {
     "foto": "padre_cicero_1924",
     "titulo": "LAMPIÃO,|CAPITÃO",
     "faixa": "Juazeiro do Norte, 1926"
-   }
+   },
+   "fontes_fala": [
+    "POVOCE",
+    "TS",
+    "FENIX"
+   ]
   },
   {
    "nome": "robinhood",
@@ -130,30 +103,21 @@
    "tags": "Robin Hood, New York Times, cangaço, sertão, história do Brasil",
    "voz": [
     [
-     "longo",
-     22
-    ],
-    [
-     "longo",
-     23,
-     "Agora",
-     "uma estrada."
-    ],
-    [
-     "longo",
-     24,
-     "Por que",
-     "abria caminho."
+     "diz",
+     "Ele dava esmola? Dava. Com plateia. E a fama corria o sertão, cada vez maior. Agora, a parte que a fama não conta. Em 1925, o bando matou pelo menos sete pessoas. Uma era criança. Quatro anos depois, matou nove trabalhadores. O que eles faziam? Abriam uma estrada. Por que uma estrada incomodava tanto? Porque ela levava a polícia até ele. O isolamento do sertão era o esconderijo. Robin Hood não queimava estação de trem. Lampião queimava."
     ]
    ],
    "abre": {
-    "diz": "Lampião não era Robin Hood."
+    "diz": "Um jornal de Nova York comparou Lampião a Robin Hood. Vamos ver se combina."
    },
    "capa": {
     "foto": "lampiao_1936",
     "titulo": "ROBIN HOOD?|NÃO",
     "faixa": "a lenda de Lampião"
-   }
+   },
+   "fontes_fala": [
+    "POVO20"
+   ]
   },
   {
    "nome": "vinganca",
@@ -166,28 +130,21 @@
    "tags": "cangaço, Virgolino Ferreira, sertão, Pernambuco, história do Brasil",
    "voz": [
     [
-     "longo",
-     10
-    ],
-    [
-     "longo",
-     7,
-     "Em 1918",
-     "do sertão."
-    ],
-    [
-     "longo",
-     11
+     "diz",
+     "A versão dele era de cinema: o pai, um inocente, morto pela polícia. E o filho, em busca de vingança. O pai foi mesmo morto. Mas a briga começou antes. Já havia confusão com vizinhos, acusação de roubo de gado, tiroteio. E os irmãos já andavam armados. E a vingança? Aqui vem o melhor. Ela nunca aconteceu. Os homens apontados como culpados viveram décadas a mais que os irmãos cangaceiros. Mas a história era boa. E muita gente ainda conta do jeito que ele queria."
     ]
    ],
    "abre": {
-    "diz": "A vingança que fez a fama de Lampião nunca aconteceu."
+    "diz": "Lampião dizia que virou cangaceiro para vingar o pai. Só que a conta não fecha."
    },
    "capa": {
     "foto": "lampiao_1927",
     "titulo": "A VINGANÇA|QUE NÃO HOUVE",
     "faixa": "Lampião"
-   }
+   },
+   "fontes_fala": [
+    "POVO20"
+   ]
   },
   {
    "nome": "maria",
@@ -200,22 +157,23 @@
    "tags": "Maria Bonita, Dia da Mulher, Jeremoabo, Bahia, cangaço",
    "voz": [
     [
-     "longo",
-     26
-    ],
-    [
-     "longo",
-     27
+     "diz",
+     "A data era 8 de março, Dia da Mulher. Perfeita demais, não é? Aí apareceu um registro de batismo no interior da Bahia. Pesquisadores dizem que é o dela. E a data era outra: 17 de janeiro de 1910. Tem mais. No bando, ela nem era Maria Bonita. Era dona Maria, ou a mulher do capitão. E Lampião e ela tiveram uma filha. Em segredo, a menina foi entregue a um aliado. Data errada, nome trocado, filha escondida. O que mais a lenda não contou?"
     ]
    ],
    "abre": {
-    "diz": "O aniversário de Maria Bonita estava errado."
+    "diz": "Durante anos, festejaram o aniversário de Maria Bonita no dia errado."
    },
    "capa": {
     "foto": "maria_bonita_1936",
     "titulo": "A DATA|ERRADA",
     "faixa": "o batismo de Maria Bonita"
-   }
+   },
+   "fontes_fala": [
+    "POVO25",
+    "POVO38",
+    "POVO20"
+   ]
   },
   {
    "nome": "oito",
@@ -228,28 +186,24 @@
    "tags": "Angico, Sergipe, 1938, cangaço, notícias falsas",
    "voz": [
     [
-     "longo",
-     34
-    ],
-    [
-     "longo",
-     35
-    ],
-    [
-     "longo",
-     36,
-     "Os soldados",
-     "em Salvador."
+     "diz",
+     "Em janeiro de 1938, foi de tuberculose, diziam. Ele estava vivo. Seis meses depois, a notícia correu de novo. Quem ia acreditar? Só que era verdade. A polícia tinha cercado o bando ao amanhecer, numa grota em Sergipe. Morreram Lampião, Maria Bonita e mais nove. Desta vez, ninguém pôde duvidar. Os soldados cortaram as cabeças. As dos dois viraram peça de museu. A família só conseguiu enterrar 31 anos depois."
     ]
    ],
    "abre": {
-    "diz": "Oito vezes anunciaram a morte de Lampião. Ele estava vivo."
+    "diz": "Anunciaram a morte de Lampião pelo menos oito vezes. E ele lia os jornais."
    },
    "capa": {
     "foto": "lampiao_1927",
     "titulo": "MORTO|8 VEZES",
     "faixa": "as notícias falsas de Lampião"
-   }
+   },
+   "fontes_fala": [
+    "POVO20",
+    "TS",
+    "POVO38",
+    "CNN"
+   ]
   }
  ]
 }

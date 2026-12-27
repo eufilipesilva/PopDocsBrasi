@@ -17,25 +17,21 @@
    "tags": "testamento, Macaúbas, 1770, Francisca da Silva de Oliveira",
    "voz": [
     [
-     "longo",
-     19,
-     "Declarou que",
-     "uma casa."
-    ],
-    [
-     "longo",
-     20,
-     "E cuidou da mãe"
+     "diz",
+     "Quatro folhas, fechadas com linha vermelha e lacre. Ela ditou em 1770. Primeira surpresa: ela conta que nunca foi casada. E dá o nome dos catorze filhos. Manda dividir tudo em partes iguais, sem diferença alguma. E não esquece da mãe, que estava muito pobre: deixa ouro para ela. Agora, o que derruba a lenda. Diziam que ela ficou desamparada quando o companheiro foi embora. Desamparada? Ela tinha joias, ouro e casas."
     ]
    ],
    "abre": {
-    "diz": "Em 1770, Xica da Silva ditou um testamento. Foi fechado com linha vermelha e lacre."
+    "diz": "O testamento de Xica da Silva ficou fechado por quase 26 anos. O que tinha lá dentro?"
    },
    "capa": {
     "foto": "papel_antigo",
     "titulo": "O TESTAMENTO|DE XICA",
     "faixa": "o que ela deixou escrito"
-   }
+   },
+   "fontes_fala": [
+    "TEST"
+   ]
   },
   {
    "nome": "dentes",
@@ -48,27 +44,22 @@
    "tags": "Chica que manda, Agripa Vasconcelos, lenda, mito",
    "voz": [
     [
-     "longo",
-     26,
-     "Em 1966"
-    ],
-    [
-     "longo",
-     27
-    ],
-    [
-     "longo",
-     32
+     "diz",
+     "E que mandou servir numa bandeja de prata. Muita gente jura que é verdade. Você já ouviu essa? Pois ela saiu daqui: um romance de 1966, chamado Chica que manda. O escritor inventou a cena. E o livro fez tanto sucesso que a invenção virou memória. Quando ele escreveu isso, a Xica da Silva de verdade já tinha morrido fazia 170 anos. Ela não pôde responder. Mas deixou um testamento."
     ]
    ],
    "abre": {
-    "diz": "A história mais cruel sobre Xica da Silva nunca aconteceu. Foi inventada num livro."
+    "diz": "Contam que Xica da Silva mandou arrancar os dentes de uma mulher. Por ciúme."
    },
    "capa": {
     "foto": "livro_antigo",
     "titulo": "ISSO NUNCA|ACONTECEU",
     "faixa": "a lenda da Xica cruel"
-   }
+   },
+   "fontes_fala": [
+    "MITO",
+    "TEST"
+   ]
   },
   {
    "nome": "alforria",
@@ -81,31 +72,24 @@
    "tags": "alforria, João Fernandes de Oliveira, Tejuco, 1753",
    "voz": [
     [
-     "longo",
-     9,
-     "Em agosto",
-     "dos diamantes."
-    ],
-    [
-     "longo",
-     10,
-     "Naquele tempo"
-    ],
-    [
-     "longo",
-     12,
-     "Os dois",
-     "17 anos."
+     "diz",
+     "Minas Gerais, 1753. João Fernandes chega para comandar o contrato dos diamantes. Tem 26 anos. Ela, cerca de 20. Poucos meses depois da compra, ele dá a ela a liberdade. O que tem de estranho nisso? Segundo a historiadora Júnia Furtado, os homens costumavam fazer isso só no testamento. Os dois nunca se casaram. Mas viveram juntos, à vista de todos, por cerca de 17 anos. Tiveram treze filhos. E a carta de liberdade dela foi registrada num dia fácil de lembrar: o Natal."
     ]
    ],
    "abre": {
-    "diz": "Um homem comprou Xica da Silva. Poucos meses depois, deu a ela a liberdade."
+    "diz": "Um homem comprou Xica da Silva. E fez o que quase nenhum fazia."
    },
    "capa": {
     "foto": "tejuco",
     "titulo": "COMPRADA|E LIBERTADA",
     "faixa": "Xica da Silva, 1753"
-   }
+   },
+   "fontes_fala": [
+    "DESC",
+    "FAP",
+    "CTX",
+    "TEST"
+   ]
   },
   {
    "nome": "filhas",
@@ -118,26 +102,22 @@
    "tags": "Macaúbas, educação, século 18, mulheres na história",
    "voz": [
     [
-     "longo",
-     16,
-     "As nove",
-     "para moças."
-    ],
-    [
-     "longo",
-     17,
-     "Em setembro",
-     "melhor educação."
+     "diz",
+     "Hoje parece pouco. Naquele tempo, não era. O nome dela era Xica da Silva. E as meninas foram para o principal colégio da época para moças. Ela não quis ficar longe. O casal mandou construir uma casa bem ao lado, para visitar as filhas. E os meninos? O companheiro dela teve de ir a Portugal, e levou três deles. Levou também Simão, que nem era filho dele. Para a historiadora Júnia Furtado, era o empenho dos dois em dar aos filhos a melhor educação."
     ]
    ],
    "abre": {
-    "diz": "Xica da Silva nasceu escravizada. E todos os filhos dela tiveram a melhor educação que ela podia dar."
+    "diz": "No século dezoito, uma mulher que nasceu escravizada pôs as nove filhas para estudar."
    },
    "capa": {
     "foto": "macaubas",
     "titulo": "NOVE FILHAS|ALFABETIZADAS",
     "faixa": "no século 18"
-   }
+   },
+   "fontes_fala": [
+    "DESC",
+    "CTX"
+   ]
   },
   {
    "nome": "cofre",
@@ -150,47 +130,49 @@
    "tags": "Serro, cartório, João Bosco de Moura e Silva, Maria Eremita de Souza",
    "voz": [
     [
-     "longo",
-     30,
-     "Quem achou"
+     "diz",
+     "Ladrão? Não. Tabelião. Nos anos 1980, com a ajuda de uma professora, João Bosco de Moura e Silva achou o documento no fórum. Até a biógrafa de Xica da Silva tinha procurado. E não encontrou. Ele mostrava o livro a quem ia ao cartório. Mas começou a ter medo: e se alguém sumisse com aquilo? Foi aí que levou para o cofre. Mais tarde, entregou tudo a uma juíza. E, em 2023, o Brasil ficou sabendo."
     ]
    ],
    "abre": {
-    "diz": "O testamento de Xica da Silva já ficou guardado num cofre, dentro de uma casa."
+    "diz": "Um homem guardou o testamento de Xica da Silva num cofre. Dentro de casa."
    },
    "capa": {
     "foto": "serro",
     "titulo": "GUARDADO|NUM COFRE",
     "faixa": "o testamento de Xica"
-   }
+   },
+   "fontes_fala": [
+    "TEST",
+    "DESC",
+    "TJ25"
+   ]
   },
   {
-   "nome": "escravizados",
-   "pergunta": "Você sabia disso?",
+   "nome": "torre",
+   "pergunta": "Qual lenda da sua cidade você queria conferir?",
    "yt": [
-    "Xica da Silva também teve pessoas escravizadas",
-    "A parte difícil da história de Xica da Silva"
+    "A igreja com a torre no lugar errado e a lenda de Xica da Silva",
+    "Xica da Silva mandou mudar a torre da igreja?"
    ],
-   "desc": "Pelo menos 104 pessoas ao longo da vida, segundo os registros estudados pela historiadora Júnia Furtado, que explica o contexto da época.",
-   "tags": "escravidão, Júnia Furtado, libertos, Minas Gerais",
+   "desc": "A igreja do Carmo, em Diamantina, tem a torre nos fundos. A lenda diz que foi ordem de Xica da Silva. Fomos conferir.",
+   "tags": "Igreja do Carmo, Diamantina, lenda, torre, sinos",
+   "fontes_fala": [
+    "DESC"
+   ],
    "voz": [
     [
-     "longo",
-     22,
-     "Ao longo"
-    ],
-    [
-     "longo",
-     23
+     "diz",
+     "Ela fica nos fundos. E a lenda tem duas explicações. A primeira: Xica não queria ouvir os sinos. A segunda: negros não podiam passar da torre. Então ela mandou pôr a torre lá atrás. Boas histórias. Só que não param em pé. A casa dela ficava a poucos passos: o sino chegaria lá do mesmo jeito. E ela já entrava nas igrejas, porque era das principais irmandades do lugar. Então por que a torre ficou atrás? Isso a nossa pesquisa não encontrou."
     ]
    ],
    "abre": {
-    "diz": "Xica da Silva foi escravizada. Depois de livre, também foi dona de pessoas escravizadas."
+    "diz": "Uma igreja de Diamantina tem a torre no lugar errado. E puseram a culpa em Xica da Silva."
    },
    "capa": {
-    "foto": "mineracao",
-    "titulo": "A PARTE|DIFÍCIL",
-    "faixa": "a história de Xica da Silva"
+    "foto": "igreja_carmo",
+    "titulo": "A TORRE NO|LUGAR ERRADO",
+    "faixa": "e a culpa foi para Xica"
    }
   },
   {
@@ -204,27 +186,25 @@
    "tags": "Salgueiro, Carnaval, Isabel Valença, samba-enredo",
    "voz": [
     [
-     "longo",
-     29,
-     "Isabel Valença"
-    ],
-    [
-     "longo",
-     31
-    ],
-    [
-     "longo",
-     32
+     "diz",
+     "Carnaval de 1963. O Salgueiro entra na avenida com Xica da Silva. Quem veste a peruca é Isabel Valença. E a escola é campeã. Dali, Xica foi para o cinema, com Zezé Motta. E para a novela, com Taís Araújo. Só que essa era a Xica da lenda. A de verdade estava guardada em Minas, num testamento. E, para o Carnaval de 2027, o Salgueiro escolheu Xica de novo. Desta vez, com o testamento como base."
     ]
    ],
    "abre": {
-    "diz": "Em 1963, Xica da Silva fez o Salgueiro campeão do Carnaval."
+    "diz": "Uma peruca de mais de um metro. Uma cauda de sete. E uma escola que nunca tinha ganhado sozinha."
    },
    "capa": {
     "foto": "carnaval",
     "titulo": "XICA CAMPEÃ|DO CARNAVAL",
     "faixa": "Salgueiro, 1963"
-   }
+   },
+   "fontes_fala": [
+    "FOLHA",
+    "CM",
+    "MITO",
+    "DESC",
+    "TEST"
+   ]
   }
  ]
 }

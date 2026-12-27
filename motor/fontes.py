@@ -81,7 +81,7 @@ def confere(E, de_novo=False):
         for fr, fotos in sh["partes"]:
             frases += [(f'Short {sh["nome"]}', x) for x in fr]; tela = " ".join(str(a.get("src", "")) for a in fotos if isinstance(a, dict))
             if RECUSADOS.search(tela): R.append((2, f'Short {sh["nome"]}', f'a tela mostra "{tela.strip()}"'))
-    frases += [(f'Short {d["nome"]}', d["abre"]) for d in (M.SEMANA or {}).get("shorts", [])]
+    frases += [(f'Short {d["nome"]}', x) for d in (M.SEMANA or {}).get("shorts", []) for x in d.get("fala", [d["abre"]])]
     ruim = {k for k, (n, u) in F.items() if RECUSADOS.search(n) or RECUSADOS.search(urllib.parse.urlparse(u).netloc)}; usa = {k for _, x in frases for k in x["fontes"]} - ruim
     porsite = {}
     for u in {F[k][1].split("#")[0] for k in usa}: porsite.setdefault(urllib.parse.urlparse(u).netloc, []).append(u)

@@ -17,29 +17,21 @@
    "tags": "Sabiá, Chico Buarque, Geraldo Vandré, Festival Internacional da Canção, 1968",
    "voz": [
     [
-     "longo",
-     27,
-     "Em setembro",
-     "Chico Buarque."
-    ],
-    [
-     "longo",
-     28
-    ],
-    [
-     "longo",
-     29,
-     "Tom foi embora"
+     "diz",
+     "Rio, 1968. Tom Jobim vai para a final do festival com uma certeza: vai perder. Tanta certeza que fez uma aposta com Vinicius. Se ganhasse, pagava uma caixa de uísque. O público já tinha outro favorito: uma música que incomodava os generais da ditadura. Só que o júri escolheu Sabiá, de Tom e Chico Buarque. Por três pontos. E o ginásio veio abaixo em vaias. Tom foi embora sozinho, no fusca. Dentro do túnel, chorou. Ganhou o festival. E perdeu a aposta."
     ]
    ],
    "abre": {
-    "diz": "Ganhou o primeiro lugar e chorou sozinho no carro."
+    "diz": "Ele ganhou o primeiro lugar. E saiu debaixo de vaia."
    },
    "capa": {
     "foto": "jobim_chico_fic",
     "titulo": "GANHOU E|FOI VAIADO",
     "faixa": "Tom Jobim, 1968"
-   }
+   },
+   "fontes_fala": [
+    "CORREIO"
+   ]
   },
   {
    "nome": "sinatra",
@@ -52,24 +44,22 @@
    "tags": "Frank Sinatra, bossa nova, bar Veloso, Ipanema, 1967",
    "voz": [
     [
-     "longo",
-     23
-    ],
-    [
-     "longo",
-     25,
-     "O disco foi gravado",
-     "laringite."
+     "diz",
+     "Parece mentira. Muita gente conta como lenda, e a história pode mesmo ter ganhado enfeite. Ele procurava um freguês do bar: Tom Jobim. Queria gravar um disco de bossa nova com ele. O pessoal da bossa nova ficou com medo. Sinatra cantava com orquestra grande, barulhenta. Ia estragar tudo. E aí, o que ele fez? Cantou quase sussurrando. Ele mesmo brincou: não canto tão baixinho desde que tive laringite. O disco ficou 28 semanas na parada americana. Tudo por causa de um telefonema."
     ]
    ],
    "abre": {
-    "diz": "Dizem que o telefone tocou num bar do Rio, e era Frank Sinatra."
+    "diz": "Toca o telefone de um bar no Rio. Do outro lado da linha, Frank Sinatra."
    },
    "capa": {
     "foto": "sinatra",
     "titulo": "SINATRA LIGOU|PARA UM BAR",
     "faixa": "procurando Tom Jobim"
-   }
+   },
+   "fontes_fala": [
+    "BRAZZIL",
+    "UDIS"
+   ]
   },
   {
    "nome": "astrud",
@@ -82,22 +72,24 @@
    "tags": "Astrud Gilberto, Garota de Ipanema, Stan Getz, João Gilberto, Grammy",
    "voz": [
     [
-     "longo",
-     19
-    ],
-    [
-     "longo",
-     20
+     "diz",
+     "Nova York, 1963. Astrud Gilberto está no ensaio do marido, João Gilberto, com Tom Jobim no piano. Ela contava que foi de surpresa: pediram que cantasse em inglês. A música? Garota de Ipanema. Segundo ela, o saxofonista avisou: esta canção vai te deixar famosa. Acertou em cheio. O disco vendeu milhões, e a gravação ganhou o Grammy. E o pagamento? Segundo o escritor Ruy Castro, 120 dólares. O preço de uma noite de trabalho. E o nome dela nem saiu na primeira versão do disco."
     ]
    ],
    "abre": {
-    "diz": "Astrud Gilberto cantou o maior sucesso do Brasil no mundo e recebeu 120 dólares."
+    "diz": "Ela cantou um sucesso mundial. Quanto você acha que ela recebeu?"
    },
    "capa": {
     "foto": "estudio",
     "titulo": "120 DÓLARES|POR UM HINO",
     "faixa": "a voz da Garota de Ipanema"
-   }
+   },
+   "fontes_fala": [
+    "POVO23",
+    "CRAVO",
+    "NYT",
+    "GRAMMY"
+   ]
   },
   {
    "nome": "garota",
@@ -110,28 +102,22 @@
    "tags": "Garota de Ipanema, Vinicius de Moraes, Helô Pinheiro, Ecad, bossa nova",
    "voz": [
     [
-     "longo",
-     14
-    ],
-    [
-     "longo",
-     15,
-     "Só que",
-     "Au Bon Gourmet."
-    ],
-    [
-     "longo",
-     16
+     "diz",
+     "Num bar de Ipanema, dois amigos viam uma moça passar. Os amigos eram Tom Jobim e Vinicius de Moraes. A moça era Heloísa Pinheiro, moradora do bairro. E virou música. Só que o título não era Garota de Ipanema. Era Menina que Passa. Agora imagina o mundo inteiro cantando Menina que Passa. O nome mudou. E a estreia foi num restaurante de Copacabana, em 1962. Em 2023, já eram 442 gravações. E ela só estava passando."
     ]
    ],
    "abre": {
-    "diz": "Garota de Ipanema tinha outro nome."
+    "diz": "A música brasileira mais gravada de todas tinha outro nome."
    },
    "capa": {
     "foto": "ipanema_antiga",
     "titulo": "ELA TINHA|OUTRO NOME",
     "faixa": "Garota de Ipanema"
-   }
+   },
+   "fontes_fala": [
+    "POVO23",
+    "CRAVO"
+   ]
   },
   {
    "nome": "aguas",
@@ -144,28 +130,24 @@
    "tags": "Águas de Março, O Pasquim, Chico Buarque, 1972",
    "voz": [
     [
-     "longo",
-     32
-    ],
-    [
-     "longo",
-     33
-    ],
-    [
-     "longo",
-     34,
-     "A versão que ficou",
-     "com Elis Regina."
+     "diz",
+     "1972. Tom Jobim está num sítio, num barraco provisório, enquanto constroem a casa dele. No fim de um dia de trabalho, a ideia vem inteira: letra e melodia, de uma vez. E ele escreve ali mesmo, no papel de pão. Já descobriu qual é? Chico Buarque chegou a dizer que é o samba mais bonito do mundo. Águas de Março. E sabe onde saiu a primeira gravação? Dentro de um jornal. Dois anos depois, veio o dueto com Elis Regina. E aí ninguém esqueceu mais."
     ]
    ],
    "abre": {
-    "diz": "Um clássico do Brasil foi escrito em papel de pão."
+    "diz": "Um dos maiores clássicos do Brasil foi escrito em papel de embrulhar pão."
    },
    "capa": {
     "foto": "jobim_1972",
     "titulo": "ESCRITA EM|PAPEL DE PÃO",
     "faixa": "Águas de Março"
-   }
+   },
+   "fontes_fala": [
+    "USP",
+    "RS",
+    "CRAVO",
+    "UEM"
+   ]
   },
   {
    "nome": "elis",
@@ -178,23 +160,22 @@
    "tags": "Elis Regina, Elis e Tom, César Camargo Mariano, Águas de Março, 1974",
    "voz": [
     [
-     "longo",
-     32,
-     "Era \"Águas"
-    ],
-    [
-     "longo",
-     34
+     "diz",
+     "Los Angeles, 1974. No estúdio, nada agrada. Tom implica com o piano elétrico. Implica com a guitarra. E faz pouco do arranjador. Só tem um detalhe: o arranjador é o marido de Elis. Ela pensa em largar tudo e voltar para o Brasil. Não voltou. Os dois se entenderam ali mesmo, no estúdio. E a prova está gravada. Na próxima vez, escute Águas de Março até o fim. Lá no finalzinho, dá para ouvir a risada dela."
     ]
    ],
    "abre": {
-    "diz": "No meio do disco com Tom Jobim, Elis Regina quis largar tudo."
+    "diz": "Elis Regina quis fazer as malas no meio do disco com Tom Jobim."
    },
    "capa": {
     "foto": "elis_1972",
     "titulo": "ELA QUASE|FOI EMBORA",
     "faixa": "Elis e Tom, 1974"
-   }
+   },
+   "fontes_fala": [
+    "UEM",
+    "RS"
+   ]
   },
   {
    "nome": "ineditas",
@@ -207,19 +188,23 @@
    "tags": "músicas inéditas, Gabriel Gonzaga, Instituto Antonio Carlos Jobim, centenário",
    "voz": [
     [
-     "longo",
-     38,
-     "Nos papéis"
+     "diz",
+     "Ele morreu em 1994. E um pesquisador diz que ainda tem música nova dele. Gabriel Gonzaga foi mexer nos papéis guardados no instituto que leva o nome de Tom. Comparou cada música com os discos. Comparou com as partituras já publicadas. Doze não apareciam em lugar nenhum. Estima-se que sejam dos anos 50, de antes de a bossa nova se firmar. Ou seja: podem ter ficado quase setenta anos no papel. O livro com elas está previsto para janeiro de 2027. O mês em que Tom faria cem anos."
     ]
    ],
    "abre": {
-    "diz": "Um pesquisador diz ter achado 12 músicas de Tom Jobim que nunca foram gravadas."
+    "diz": "Pode existir um Tom Jobim que ninguém nunca ouviu."
    },
    "capa": {
     "foto": "jobim_1965",
     "titulo": "12 MÚSICAS|QUE NINGUÉM OUVIU",
     "faixa": "Tom Jobim, 100 anos"
-   }
+   },
+   "fontes_fala": [
+    "RIO",
+    "NYT",
+    "POVO94"
+   ]
   }
  ]
 }

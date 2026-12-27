@@ -101,6 +101,8 @@ Todo Short da semana abre com o fato mais forte nos 3 primeiros segundos: corte 
 
 ## Shorts escritos no próprio roteiro (`SEMANA`)
 Nos dossiês novos, `S` fica vazio e os 7 Shorts vêm da lista `SEMANA` do `roteiro.py`.
-Só a abertura (`abre`) é voz nova; o resto usa a voz do vídeo longo (`voz=[('capítulo', primeira, última)]`).
+O Short tem fala própria: `fala=[u('frase', 'começo da frase do longo'), ...]`. A primeira frase é o gancho. `u` conta com outras palavras o que o longo já diz e herda a fonte dele; fato novo usa `f(...)`; pergunta ou ponte, `f('...', T)`. Toda a fala é voz nova (cerca de 500 caracteres por Short).
+O jeito antigo ainda funciona: `abre=f(...)` com pedaços da voz do longo (`voz=[('capítulo', primeira, última)]`).
+Escrita: a primeira frase abre uma pergunta na cabeça de quem ouve, a resposta demora, e o melhor fica para o fim. Frase curta, no presente, em tom de conversa. Sem pedaço de aula, sem data que não ajude e sem começar com som de "s".
 `motor.py videos/<slug> roteiro` gera o `semana.json` e avisa se um Short passar de 58 s ou ficar abaixo de 24 s.
 As aberturas entram na checagem e no `fontes.py` como as outras frases. Modelo: `videos/jobim/roteiro.py`.

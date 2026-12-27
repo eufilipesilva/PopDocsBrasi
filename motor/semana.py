@@ -95,7 +95,7 @@ class Dossie:
     # ---------- voz
     def texto(self, v):
         """(texto gravado, fonte do fato, chaves das fontes, cena do longo ou None)"""
-        if v[0] == "diz": return v[1], "", [], None                 # frase escrita só para o Short (gravada com --voz)
+        if v[0] == "diz": return v[1], "", next((d.get("fontes_fala", []) for d in self.E["shorts"] if ["diz", v[1]] in d["voz"]), []), None                 # frase escrita só para o Short (gravada com --voz)
         if v[0] == "longo": s = self.S[v[1]]; L = list(self.M.R)[v[1]][1] if v[1] < len(self.M.R) else []; return s.get("n", ""), s.get("src", ""), [k for x in L for k in x["fontes"]], v[1]
         if v[0] not in self.cur: raise SystemExit(f'semana.json: não há Short "{v[0]}" no roteiro.py (existem {", ".join(self.cur)} e "longo")')
         return self.cur[v[0]]["cenas"][v[1]]["n"], "", [k for x in self.rot[v[0]]["partes"][v[1]][0] for k in x["fontes"]], None

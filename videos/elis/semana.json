@@ -17,22 +17,21 @@
    "tags": "Henfil, O Pasquim, ditadura militar, Olimpíada do Exército, 1972",
    "voz": [
     [
-     "longo",
-     17
-    ],
-    [
-     "longo",
-     18
+     "diz",
+     "O coveiro era um cartunista: Henfil. Ele tinha um personagem, dono de um cemitério. E enterrava ali os famosos que chegavam perto da ditadura. O que Elis tinha feito? Cantado na Olimpíada do Exército. Primeiro, ele a desenhou regendo um coral de mortos-vivos. Na edição seguinte, ela já estava no túmulo. Por que ela aceitou cantar? Ela disse que foi por medo. Um ex-empresário disse que foi pelo dinheiro. E você, em quem acredita?"
     ]
    ],
    "abre": {
-    "diz": "Num desenho, enterraram Elis Regina dez anos antes de ela morrer."
+    "diz": "Em 1972, enterraram Elis Regina viva. Num cemitério de papel."
    },
    "capa": {
     "foto": "elis_1972",
     "titulo": "ENTERRADA|VIVA",
     "faixa": "num desenho, em 1972"
-   }
+   },
+   "fontes_fala": [
+    "UFU"
+   ]
   },
   {
    "nome": "vaia",
@@ -45,29 +44,22 @@
    "tags": "Caetano Veloso, Phono 73, Cálice, Chico Buarque, Gilberto Gil, 1973",
    "voz": [
     [
-     "longo",
-     21,
-     "Em maio de 1973"
-    ],
-    [
-     "longo",
-     22
-    ],
-    [
-     "longo",
-     23,
-     "Três meses",
-     "Paraná."
+     "diz",
+     "São Paulo, 1973. Alguém grita da plateia: vai cantar na Olimpíada do Exército! Um ano antes, Elis Regina tinha cantado para os militares. O público não esqueceu. Aí, no meio do barulho, outra voz corta tudo. Pede respeito à maior cantora do Brasil. Quem era? Caetano Veloso. E o dia ainda guardava mais uma. Cortaram os microfones de Chico Buarque e Gilberto Gil, que cantavam Cálice. E Elis? Três meses depois, foi cantar para estudantes: 36 dias de shows em universidades."
     ]
    ],
    "abre": {
-    "diz": "A maior cantora do Brasil foi vaiada. Um homem gritou por ela."
+    "diz": "A maior cantora do Brasil entra no palco. E recebe uma vaia."
    },
    "capa": {
     "foto": "elis_1972",
     "titulo": "VAIARAM|ELIS REGINA",
     "faixa": "e Caetano respondeu"
-   }
+   },
+   "fontes_fala": [
+    "UFU",
+    "CRAVO"
+   ]
   },
   {
    "nome": "hino",
@@ -80,32 +72,23 @@
    "tags": "O bêbado e a equilibrista, João Bosco, Aldir Blanc, Betinho, Henfil, anistia",
    "voz": [
     [
-     "longo",
-     29,
-     "No Natal",
-     "a equilibrista\"."
-    ],
-    [
-     "longo",
-     30,
-     "O disco saiu",
-     "hino da anistia."
-    ],
-    [
-     "longo",
-     31,
-     "Ainda em",
-     "viveu a música."
+     "diz",
+     "O que aconteceu no meio? Uma música. Natal de 1977. Morre Charlie Chaplin, e João Bosco começa a tocar uma canção dele. Dali sai outra melodia. Aldir Blanc escreve a letra. Elis escuta num camarim e quer gravar na hora. Era O bêbado e a equilibrista. Virou o hino da anistia. E um dos exilados que o país queria de volta era irmão do cartunista. Do Henfil. Ele desenhou de novo. E, desta vez, escreveu: Elis sabe o que está cantando."
     ]
    ],
    "abre": {
-    "diz": "Num desenho, Henfil enterrou Elis Regina. Em outro, mostrou o perdão."
+    "diz": "Um cartunista enterrou Elis Regina num desenho. Sete anos depois, desenhou o perdão."
    },
    "capa": {
     "foto": "elis_1979",
     "titulo": "O HINO|DA ANISTIA",
     "faixa": "Elis Regina, 1979"
-   }
+   },
+   "fontes_fala": [
+    "UFU",
+    "BOSCO",
+    "CRAVO"
+   ]
   },
   {
    "nome": "guitarra",
@@ -118,24 +101,23 @@
    "tags": "guitarra elétrica, passeata, Gilberto Gil, Edu Lobo, MPB, 1967",
    "voz": [
     [
-     "longo",
-     13,
-     "Em 1967",
-     "música brasileira."
-    ],
-    [
-     "longo",
-     15
+     "diz",
+     "São Paulo, 1967. Uma das líderes é Elis Regina. Ao lado dela, Gilberto Gil. O que a guitarra fez de errado? Nada. Ela era só o símbolo. A briga era contra a americanização da música brasileira. Agora pula para 1974. Elis vai aos Estados Unidos gravar um disco com Tom Jobim. E quem reclama da guitarra elétrica no estúdio? Ele. Sete anos depois da passeata, a guitarra estava no disco dela."
     ]
    ],
    "abre": {
-    "diz": "Teve gente na rua contra a guitarra elétrica. Elis Regina era uma das líderes."
+    "diz": "Já teve passeata contra a guitarra elétrica no Brasil. E olha quem estava na frente."
    },
    "capa": {
     "foto": "passeata_1967",
     "titulo": "CONTRA A|GUITARRA",
     "faixa": "a marcha de 1967"
-   }
+   },
+   "fontes_fala": [
+    "UFU",
+    "CRAVO",
+    "UEM"
+   ]
   },
   {
    "nome": "guri",
@@ -148,22 +130,22 @@
    "tags": "Clube do Guri, Porto Alegre, Arrastão, Pimentinha, rádio",
    "voz": [
     [
-     "longo",
-     5
-    ],
-    [
-     "longo",
-     6
+     "diz",
+     "Porto Alegre. Ela tem sete anos e vai a um programa infantil. Chega a hora, e ela se recusa. Podia ter acabado ali. Em 1956, ela volta. E desta vez canta. Fica no elenco, com um pequeno cachê e presente dos patrocinadores. Ainda no colégio, vem o primeiro contrato. A mãe deixa, com uma condição: nota boa. E aos vinte anos? A menina que não quis cantar comandava um programa toda semana na televisão."
     ]
    ],
    "abre": {
-    "diz": "Na primeira chance de cantar no rádio, Elis Regina se recusou."
+    "diz": "Na primeira vez no rádio, Elis Regina não cantou."
    },
    "capa": {
     "foto": "elis_1965",
     "titulo": "ELA SE RECUSOU|A CANTAR",
     "faixa": "Elis Regina, aos 7 anos"
-   }
+   },
+   "fontes_fala": [
+    "CRAVO",
+    "ECO"
+   ]
   },
   {
    "nome": "brilhante",
@@ -176,30 +158,23 @@
    "tags": "Elis e Tom, Falso Brilhante, Belchior, Tom Jobim, 1974",
    "voz": [
     [
-     "longo",
-     25
-    ],
-    [
-     "longo",
-     26,
-     "Em dezembro",
-     "\"Falso Brilhante\"."
-    ],
-    [
-     "longo",
-     26,
-     "Foram 257",
-     "assistiram."
+     "diz",
+     "Elis Regina fazia dez anos de gravadora. Outros artistas pediam carro, pediam dinheiro. Ela pediu um disco. Com Tom Jobim. Foram gravar em Los Angeles. E o presente quase azedou: teve conflito no estúdio, e ela quis fazer as malas. Ficou. E nasceu Elis e Tom. No ano seguinte, ela foi mais longe: juntou música e teatro num espetáculo só. Falso Brilhante. 280 mil pessoas foram assistir. Quem ia querer o carro?"
     ]
    ],
    "abre": {
-    "diz": "Podia pedir um carro. Pediu um disco com Tom Jobim."
+    "diz": "Ela podia pedir um carro de presente. Pediu uma coisa que ninguém pedia."
    },
    "capa": {
     "foto": "elis_1972",
     "titulo": "O PRESENTE|DE ELIS",
     "faixa": "um disco com Tom Jobim"
-   }
+   },
+   "fontes_fala": [
+    "BOSCO",
+    "CRAVO",
+    "UEM"
+   ]
   },
   {
    "nome": "camiseta",
@@ -212,22 +187,22 @@
    "tags": "Saudade do Brasil, Teatro Bandeirantes, 1982, bandeira do Brasil",
    "voz": [
     [
-     "longo",
-     36
-    ],
-    [
-     "longo",
-     37
+     "diz",
+     "Era uma camiseta. O que ela tinha de tão grave? Era a bandeira do Brasil. Só que faltava uma coisa. No lugar de Ordem e Progresso, estava escrito o nome dela. Ela quis usar num show. Não pôde. Dois anos depois, em janeiro de 1982, Elis morreu. Tinha 36 anos. Milhares de pessoas seguiram o corpo até o cemitério, a pé, de carro, de moto. E ali, na despedida, a camiseta que não subiu ao palco foi com ela."
     ]
    ],
    "abre": {
-    "diz": "Elis Regina foi velada com uma camiseta que não pôde usar no palco."
+    "diz": "Elis Regina foi velada com uma roupa que não pôde usar no palco."
    },
    "capa": {
     "foto": "bandeira",
     "titulo": "A CAMISETA|DE ELIS",
     "faixa": "a despedida, em 1982"
-   }
+   },
+   "fontes_fala": [
+    "CRAVO",
+    "OPOVO"
+   ]
   }
  ]
 }

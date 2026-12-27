@@ -12,7 +12,7 @@ from comum import achar_narracao, chave_narracao, eleven_key, voz
 def faltam(V):
     """(ajustes do episódio, [(chave, frase)]) das frases sem voz gravada"""
     cfg = json.load(open(f"{V}/video.json", encoding="utf-8")); E = json.load(open(f"{V}/semana.json", encoding="utf-8"))
-    T = [d["abre"]["diz"] for d in E["shorts"] if "diz" in (d.get("abre") or {})]
+    T = [d["abre"]["diz"] for d in E["shorts"] if "diz" in (d.get("abre") or {})] + [v[1] for d in E["shorts"] for v in d["voz"] if v[0] == "diz"]
     if (E.get("chamada") or [""])[0] == "diz": T.append(E["chamada"][1])
     R = {chave_narracao(t, cfg): t for t in T}
     return cfg, [(k, t) for k, t in R.items() if not achar_narracao(k, (V,), V)]

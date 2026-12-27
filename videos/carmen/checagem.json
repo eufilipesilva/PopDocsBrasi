@@ -573,7 +573,7 @@
    "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/miranda-carmen-1909-1955#:~:text=she%20bought%20her%20way%20out%20of%20it"
   ],
   "trecho": "ENCY: \"In 1942, she bought her way out of it\".",
-  "obs": "(cena 28)",
+  "obs": "(cena 28) Também em: Short paga.",
   "conferido": false
  },
  {
@@ -810,77 +810,556 @@
   "conferido": false
  },
  {
-  "frase": "Carmen Miranda perdeu o ar no meio da gravação. E não parou.",
+  "frase": "Carmen Miranda perdeu o ar na frente das câmeras. E sorriu.",
   "situacao": "Confirmado",
-  "fonte": "Assembleia Legislativa de São Paulo, acervo histórico",
+  "fonte": "Assembleia Legislativa de São Paulo, acervo histórico; DW, no O Povo, 70 anos sem Carmen Miranda (6/8/2025)",
   "links": [
-   "https://www.al.sp.gov.br/noticia/?id=270370#:~:text=uma%20s%C3%BAbita%20e%20r%C3%A1pida%20falta%20de%20ar"
+   "https://www.al.sp.gov.br/noticia/?id=270370#:~:text=uma%20s%C3%BAbita%20e%20r%C3%A1pida%20falta%20de%20ar",
+   "https://www.opovo.com.br/vidaearte/2025/08/06/70-anos-sem-carmen-miranda-por-que-a-quotpequena-notavel-quot-ganhou-fama-internacional.html"
   ],
-  "trecho": "ALESP: \"teve uma súbita e rápida falta de ar\"; \"seguiu o script até o fim\".",
+  "trecho": "ALESP: \"teve uma súbita e rápida falta de ar, caindo sobre os seus calcanhares\". POVO: \"\"Não consigo respirar\", arriscou um sorriso\". ALESP: \"Na noite de 4 de agosto de 1955, participou, em companhia de cômico Jimmy Durante, da gravação de um programa de televisão\".",
   "obs": "(Short ultima)",
   "conferido": false
  },
  {
-  "frase": "Uma música saiu cara demais. E foi assim que Carmen Miranda cantou a baiana no cinema.",
+  "frase": "É agosto de 1955. Ela grava um programa de TV e, de repente, os joelhos dobram.",
+  "situacao": "Confirmado",
+  "fonte": "Assembleia Legislativa de São Paulo, acervo histórico; DW, no O Povo, 70 anos sem Carmen Miranda (6/8/2025)",
+  "links": [
+   "https://www.al.sp.gov.br/noticia/?id=270370#:~:text=Na%20noite%20de%204%20de%20agosto%20de%201955",
+   "https://www.opovo.com.br/vidaearte/2025/08/06/70-anos-sem-carmen-miranda-por-que-a-quotpequena-notavel-quot-ganhou-fama-internacional.html"
+  ],
+  "trecho": "POVO: \"\"Não consigo respirar\", arriscou um sorriso\". ALESP: \"Na noite de 4 de agosto de 1955, participou, em companhia de cômico Jimmy Durante, da gravação de um programa de televisão\". ALESP: \"teve uma súbita e rápida falta de ar, caindo sobre os seus calcanhares\".",
+  "obs": "(Short ultima)",
+  "conferido": false
+ },
+ {
+  "frase": "O apresentador a segura. Não consigo respirar, ela diz. E continua.",
+  "situacao": "Confirmado",
+  "fonte": "Assembleia Legislativa de São Paulo, acervo histórico; DW, no O Povo, 70 anos sem Carmen Miranda (6/8/2025)",
+  "links": [
+   "https://www.al.sp.gov.br/noticia/?id=270370#:~:text=seguiu%20o%20script%20at%C3%A9%20o%20fim",
+   "https://www.opovo.com.br/vidaearte/2025/08/06/70-anos-sem-carmen-miranda-por-que-a-quotpequena-notavel-quot-ganhou-fama-internacional.html"
+  ],
+  "trecho": "ALESP: \"mas amparada por Durante, brincaram e seguiu o script até o fim\"; \"Eram 3:45 da madrugada daquela sexta feira, dia 5 de agosto de 1955\". POVO: \"\"Não consigo respirar\", arriscou um sorriso\". ALESP: \"Na noite de 4 de agosto de 1955, participou, em companhia de cômico Jimmy Durante, da gravação de um programa de televisão\".",
+  "obs": "(Short ultima)",
+  "conferido": false
+ },
+ {
+  "frase": "Vai até o fim. Volta para casa, recebe os amigos, lembra coisas do Brasil.",
+  "situacao": "Confirmado",
+  "fonte": "Assembleia Legislativa de São Paulo, acervo histórico; Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda",
+  "links": [
+   "https://www.al.sp.gov.br/noticia/?id=270370#:~:text=seguiu%20o%20script%20at%C3%A9%20o%20fim",
+   "https://dicionariompb.com.br/artista/carmen-miranda/"
+  ],
+  "trecho": "ALESP: \"mas amparada por Durante, brincaram e seguiu o script até o fim\"; \"Eram 3:45 da madrugada daquela sexta feira, dia 5 de agosto de 1955\". ALESP: \"seguiu para sua casa, onde conversaram, beberam e rememoram algumas coisas do Brasil\"; \"um fulminante ataque cardíaco\". CRAVO: \"com apenas 46 anos\".",
+  "obs": "(Short ultima)",
+  "conferido": false
+ },
+ {
+  "frase": "De madrugada, o coração para. Carmen tinha 46 anos.",
+  "situacao": "Confirmado",
+  "fonte": "Assembleia Legislativa de São Paulo, acervo histórico; Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda",
+  "links": [
+   "https://www.al.sp.gov.br/noticia/?id=270370#:~:text=rememoram%20algumas%20coisas%20do%20Brasil",
+   "https://dicionariompb.com.br/artista/carmen-miranda/"
+  ],
+  "trecho": "ALESP: \"seguiu para sua casa, onde conversaram, beberam e rememoram algumas coisas do Brasil\"; \"um fulminante ataque cardíaco\". CRAVO: \"com apenas 46 anos\".",
+  "obs": "(Short ultima)",
+  "conferido": false
+ },
+ {
+  "frase": "Anos antes, a elite do Rio tinha virado a cara para ela.",
+  "situacao": "Confirmado",
+  "fonte": "Assembleia Legislativa de São Paulo, acervo histórico; Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda; Kendall W. Brown, Women in World History, Encyclopedia.com",
+  "links": [
+   "https://www.al.sp.gov.br/noticia/?id=270370#:~:text=teve%20fria%20recep%C3%A7%C3%A3o%2C%20acusada%20de%20se%20ter%20americanizado",
+   "https://dicionariompb.com.br/artista/carmen-miranda/",
+   "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/miranda-carmen-1909-1955"
+  ],
+  "trecho": "ALESP: \"teve fria recepção, acusada de se ter americanizado\". CRAVO: \"sendo então recebida com frieza por uma platéia seleta\". ENCY: \"She greeted the audience in English\"; \"the elite of Rio\".",
+  "obs": "(Short ultima)",
+  "conferido": false
+ },
+ {
+  "frase": "Quando o corpo chegou, fala-se em meio milhão de pessoas na rua.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda; Assembleia Legislativa de São Paulo, acervo histórico",
+  "links": [
+   "https://dicionariompb.com.br/artista/carmen-miranda/#:~:text=calculada%20em%20cerca%20de%20meio%20milh%C3%A3o%20de%20pessoas",
+   "https://www.al.sp.gov.br/noticia/?id=270370"
+  ],
+  "trecho": "CRAVO: \"uma multidão de fãs calculada em cerca de meio milhão de pessoas\". ALESP: \"pousava no Aeroporto do Galeão\"; \"Em um caminhão aberto do Corpo de Bombeiros do Distrito Federal e envolto com a Bandeira Nacional\".",
+  "obs": "(Short ultima)",
+  "conferido": false
+ },
+ {
+  "frase": "Carmen Miranda só cantou de baiana no cinema porque alguém cobrou caro demais.",
   "situacao": "Confirmado",
   "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda",
   "links": [
-   "https://dicionariompb.com.br/artista/carmen-miranda/#:~:text=exigiu%20um%20pre%C3%A7o%20alt%C3%ADssimo"
+   "https://dicionariompb.com.br/artista/carmen-miranda/#:~:text=interpretaria%20duas%20m%C3%BAsicas%20de%20Ary%20Barroso"
   ],
-  "trecho": "CRAVO: \"Como o compositor exigiu um preço altíssimo por sua inclusão no filme\"; \"com o traje de baiana que a imortalizaria\".",
+  "trecho": "CRAVO: \"interpretaria duas músicas de Ary Barroso\"; \"arranjassem outro compositor que tivesse composições com temática baiana\". CRAVO: \"apareceu pela primeira vez com o traje de baiana que a imortalizaria\".",
   "obs": "(Short baiana)",
   "conferido": false
  },
  {
-  "frase": "O povo foi para a rua receber Carmen Miranda. A elite virou a cara.",
+  "frase": "Ela ia cantar músicas de Ary Barroso num filme. Ele deu o preço, e a produção foi atrás de outro.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda",
+  "links": [
+   "https://dicionariompb.com.br/artista/carmen-miranda/#:~:text=interpretaria%20duas%20m%C3%BAsicas%20de%20Ary%20Barroso"
+  ],
+  "trecho": "CRAVO: \"interpretaria duas músicas de Ary Barroso\"; \"arranjassem outro compositor que tivesse composições com temática baiana\".",
+  "obs": "(Short baiana)",
+  "conferido": false
+ },
+ {
+  "frase": "Carmen se lembrou de um rapaz com uma canção sobre a Bahia. Um tal de Dorival Caymmi.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda",
+  "links": [
+   "https://dicionariompb.com.br/artista/carmen-miranda/#:~:text=A%20cantora%20lembrou-se%20de%20um%20jovem"
+  ],
+  "trecho": "CRAVO: \"A cantora lembrou-se de um jovem que lhe mostrara uma música que registrava as belezas da Bahia. Era Dorival Caymmi\".",
+  "obs": "(Short baiana)",
+  "conferido": false
+ },
+ {
+  "frase": "A música perguntava: o que é que a baiana tem? E ela se vestiu para responder.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda",
+  "links": [
+   "https://dicionariompb.com.br/artista/carmen-miranda/#:~:text=com%20o%20traje%20de%20baiana%20que%20a%20imortalizaria"
+  ],
+  "trecho": "CRAVO: \"apareceu pela primeira vez com o traje de baiana que a imortalizaria\".",
+  "obs": "(Short baiana)",
+  "conferido": false
+ },
+ {
+  "frase": "Turbante de quase três quilos. Salto de vinte centímetros.",
+  "situacao": "Confirmado",
+  "fonte": "DW, no O Povo, 70 anos sem Carmen Miranda (6/8/2025)",
+  "links": [
+   "https://www.opovo.com.br/vidaearte/2025/08/06/70-anos-sem-carmen-miranda-por-que-a-quotpequena-notavel-quot-ganhou-fama-internacional.html#:~:text=Carmen%20gostava%20de%20usar%20saltos%20plataformas"
+  ],
+  "trecho": "POVO: \"saltos plataformas (de impressionantes 20,5 centímetros!) e turbantes recheados de frutas tropicais (de quase 3 quilos!)\".",
+  "obs": "(Short baiana)",
+  "conferido": false
+ },
+ {
+  "frase": "As lojas americanas copiaram.",
   "situacao": "Confirmado",
   "fonte": "Assembleia Legislativa de São Paulo, acervo histórico",
   "links": [
-   "https://www.al.sp.gov.br/noticia/?id=270370#:~:text=teve%20fria%20recep%C3%A7%C3%A3o"
+   "https://www.al.sp.gov.br/noticia/?id=270370#:~:text=foram%20copiados%20pelos%20maiores%20magazines"
   ],
-  "trecho": "ALESP: \"teve uma triunfal acolhida pelas ruas do Rio de Janeiro\"; \"teve fria recepção\".",
+  "trecho": "ALESP: \"Suas roupas, sapatos e turbantes foram copiados pelos maiores magazines dos Estados Unidos\".",
+  "obs": "(Short baiana)",
+  "conferido": false
+ },
+ {
+  "frase": "Só que aquela roupa já tinha dona, muito antes dela: as mulheres negras da Bahia.",
+  "situacao": "Confirmado",
+  "fonte": "Kendall W. Brown, Women in World History, Encyclopedia.com",
+  "links": [
+   "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/miranda-carmen-1909-1955#:~:text=appearing%20on%20stage%20in%20bahiana%20clothing"
+  ],
+  "trecho": "ENCY: \"the African-inspired samba and the women's traditional dress\"; \"many of the African slaves imported by the planters\"; \"appearing on stage in bahiana clothing\".",
+  "obs": "(Short baiana)",
+  "conferido": false
+ },
+ {
+  "frase": "Carmen Miranda cumprimentou a plateia em inglês. E o clima acabou ali.",
+  "situacao": "Confirmado",
+  "fonte": "Kendall W. Brown, Women in World History, Encyclopedia.com; Assembleia Legislativa de São Paulo, acervo histórico; Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda",
+  "links": [
+   "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/miranda-carmen-1909-1955#:~:text=She%20greeted%20the%20audience%20in%20English",
+   "https://www.al.sp.gov.br/noticia/?id=270370",
+   "https://dicionariompb.com.br/artista/carmen-miranda/"
+  ],
+  "trecho": "ENCY: \"She greeted the audience in English\"; \"the elite of Rio\". ALESP: \"teve fria recepção, acusada de se ter americanizado\". CRAVO: \"sendo então recebida com frieza por uma platéia seleta\".",
   "obs": "(Short gelo)",
   "conferido": false
  },
  {
-  "frase": "Todo mundo repete isto sobre Carmen Miranda. Fomos conferir.",
-  "situacao": "Texto autoral",
-  "fonte": "Texto do canal",
-  "links": [],
-  "trecho": "",
+  "frase": "Julho de 1940. Ela volta dos Estados Unidos famosa, e o povo vai para a rua.",
+  "situacao": "Confirmado",
+  "fonte": "Assembleia Legislativa de São Paulo, acervo histórico",
+  "links": [
+   "https://www.al.sp.gov.br/noticia/?id=270370#:~:text=e%20em%20carro%20aberto%2C%20teve%20uma%20triunfal%20acolhida"
+  ],
+  "trecho": "ALESP: \"Em julho de 1940, retornou ao Brasil, e em carro aberto, teve uma triunfal acolhida pelas ruas do Rio de Janeiro\".",
+  "obs": "(Short gelo)",
+  "conferido": false
+ },
+ {
+  "frase": "Dias depois, canta para a elite do Rio, no Cassino da Urca. Fala em inglês. E a plateia gela.",
+  "situacao": "Confirmado",
+  "fonte": "Kendall W. Brown, Women in World History, Encyclopedia.com; Assembleia Legislativa de São Paulo, acervo histórico; Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda",
+  "links": [
+   "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/miranda-carmen-1909-1955#:~:text=She%20greeted%20the%20audience%20in%20English",
+   "https://www.al.sp.gov.br/noticia/?id=270370",
+   "https://dicionariompb.com.br/artista/carmen-miranda/"
+  ],
+  "trecho": "ENCY: \"She greeted the audience in English\"; \"the elite of Rio\". ALESP: \"teve fria recepção, acusada de se ter americanizado\". CRAVO: \"sendo então recebida com frieza por uma platéia seleta\".",
+  "obs": "(Short gelo)",
+  "conferido": false
+ },
+ {
+  "frase": "Diziam que ela tinha voltado americanizada. Uma biografia conta que ela saiu do palco chorando.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Assembleia Legislativa de São Paulo, acervo histórico; Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda; Kendall W. Brown, Women in World History, Encyclopedia.com",
+  "links": [
+   "https://www.al.sp.gov.br/noticia/?id=270370#:~:text=teve%20fria%20recep%C3%A7%C3%A3o%2C%20acusada%20de%20se%20ter%20americanizado",
+   "https://dicionariompb.com.br/artista/carmen-miranda/",
+   "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/miranda-carmen-1909-1955"
+  ],
+  "trecho": "ALESP: \"teve fria recepção, acusada de se ter americanizado\". CRAVO: \"sendo então recebida com frieza por uma platéia seleta\". ENCY: \"Miranda left the stage in tears and immediately canceled the remainder of her schedule at the Cassino\".",
+  "obs": "(Short gelo)",
+  "conferido": false
+ },
+ {
+  "frase": "Agora vem a parte boa. Ela voltou ao mesmo cassino. Com um samba novo.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda",
+  "links": [
+   "https://dicionariompb.com.br/artista/carmen-miranda/#:~:text=dois%20meses%20depois%20voltou%20ao%20Cassino"
+  ],
+  "trecho": "CRAVO: \"dois meses depois voltou ao Cassino para show em que apresentou com êxito “Disseram que eu voltei americanizada”\".",
+  "obs": "(Short gelo)",
+  "conferido": false
+ },
+ {
+  "frase": "O título? Disseram que eu voltei americanizada.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda",
+  "links": [
+   "https://dicionariompb.com.br/artista/carmen-miranda/#:~:text=dois%20meses%20depois%20voltou%20ao%20Cassino"
+  ],
+  "trecho": "CRAVO: \"dois meses depois voltou ao Cassino para show em que apresentou com êxito “Disseram que eu voltei americanizada”\".",
+  "obs": "(Short gelo)",
+  "conferido": false
+ },
+ {
+  "frase": "Foi um sucesso. Mas doeu: ela só voltaria ao Brasil 14 anos depois.",
+  "situacao": "Confirmado",
+  "fonte": "Kendall W. Brown, Women in World History, Encyclopedia.com; Assembleia Legislativa de São Paulo, acervo histórico",
+  "links": [
+   "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/miranda-carmen-1909-1955#:~:text=pained%20and%20depressed%20her",
+   "https://www.al.sp.gov.br/noticia/?id=270370"
+  ],
+  "trecho": "ENCY: \"the snub by Rio's elite pained and depressed her, and Miranda delayed her next return to Brazil for several years\". ALESP: \"depois de 14 anos de ausência\".",
+  "obs": "(Short gelo)",
+  "conferido": false
+ },
+ {
+  "frase": "Todo mundo repete que Carmen Miranda foi a mulher mais bem paga dos Estados Unidos. Fomos conferir.",
+  "situacao": "Confirmado",
+  "fonte": "Motion Picture Herald, volume 163 (1946), rendas de 1944; Kendall W. Brown, Women in World History, Encyclopedia.com",
+  "links": [
+   "https://archive.org/stream/motionpictureher163unse/motionpictureher163unse_djvu.txt#:~:text=led%20all%20of%20the%20women%20money-makers",
+   "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/miranda-carmen-1909-1955"
+  ],
+  "trecho": "HERALD: \"led all of the women money-makers\". ENCY: \"This made her the highest-paid woman in the United States\".",
   "obs": "(Short paga)",
   "conferido": false
  },
  {
-  "frase": "A Broadway chamou Carmen Miranda. Ela respondeu: sem eles, não vou.",
+  "frase": "Uma revista de cinema da época diz que sim: 201 mil dólares em 1944.",
+  "situacao": "Confirmado",
+  "fonte": "Motion Picture Herald, volume 163 (1946), rendas de 1944; Kendall W. Brown, Women in World History, Encyclopedia.com",
+  "links": [
+   "https://archive.org/stream/motionpictureher163unse/motionpictureher163unse_djvu.txt#:~:text=led%20all%20of%20the%20women%20money-makers",
+   "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/miranda-carmen-1909-1955"
+  ],
+  "trecho": "HERALD: \"led all of the women money-makers\". ENCY: \"This made her the highest-paid woman in the United States\".",
+  "obs": "(Short paga)",
+  "conferido": false
+ },
+ {
+  "frase": "Só que existe uma lista oficial, a do ano seguinte. E o nome no topo é outro.",
+  "situacao": "Confirmado",
+  "fonte": "TIME, lista de salários do Tesouro dos Estados Unidos relativa a 1945",
+  "links": [
+   "https://time.com/archive/6785229/the-big-money#:~:text=was%20ahead%20of%20Deanna%20Durbin"
+  ],
+  "trecho": "TIME: \"Ginger Rogers ($292,159) was ahead of Deanna Durbin by $30,000\"; \"the Treasury report for the calendar year 1945\".",
+  "obs": "(Short paga)",
+  "conferido": false
+ },
+ {
+  "frase": "Ginger Rogers, atriz. 292 mil.",
+  "situacao": "Confirmado",
+  "fonte": "TIME, lista de salários do Tesouro dos Estados Unidos relativa a 1945",
+  "links": [
+   "https://time.com/archive/6785229/the-big-money#:~:text=was%20ahead%20of%20Deanna%20Durbin"
+  ],
+  "trecho": "TIME: \"Ginger Rogers ($292,159) was ahead of Deanna Durbin by $30,000\"; \"the Treasury report for the calendar year 1945\".",
+  "obs": "(Short paga)",
+  "conferido": false
+ },
+ {
+  "frase": "E tem mais um detalhe. No começo, metade do que Carmen ganhava ia para o empresário.",
+  "situacao": "Confirmado",
+  "fonte": "Kendall W. Brown, Women in World History, Encyclopedia.com",
+  "links": [
+   "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/miranda-carmen-1909-1955#:~:text=having%20to%20pay%2050%25%20to%20Lee%20Shubert"
+  ],
+  "trecho": "ENCY: \"Miranda resented having to pay 50% to Lee Shubert, who had signed her to the original, exploitative contract\".",
+  "obs": "(Short paga)",
+  "conferido": false
+ },
+ {
+  "frase": "Então o certo é: uma das mais bem pagas. E ainda teve de comprar a própria liberdade.",
+  "situacao": "Interpretação",
+  "fonte": "TIME, lista de salários do Tesouro dos Estados Unidos relativa a 1945; Kendall W. Brown, Women in World History, Encyclopedia.com",
+  "links": [
+   "https://time.com/archive/6785229/the-big-money#:~:text=It%20listed%20only%20salaries%20paid%20by%20companies",
+   "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/miranda-carmen-1909-1955"
+  ],
+  "trecho": "TIME: \"It listed only salaries paid by companies\". ENCY: \"In 1942, she bought her way out of it\".",
+  "obs": "(Short paga)",
+  "conferido": false
+ },
+ {
+  "frase": "A Broadway chamou Carmen Miranda. E ela disse: assim, não vou.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda; DW, no O Povo, 70 anos sem Carmen Miranda (6/8/2025)",
+  "links": [
+   "https://dicionariompb.com.br/artista/carmen-miranda/#:~:text=foi%20vista%20pelo%20empres%C3%A1rio%20Lee%20Schubert",
+   "https://www.opovo.com.br/vidaearte/2025/08/06/70-anos-sem-carmen-miranda-por-que-a-quotpequena-notavel-quot-ganhou-fama-internacional.html"
+  ],
+  "trecho": "CRAVO: \"Em fevereiro de 1939, em uma apresentação no Cassino da Urca, foi vista pelo empresário Lee Schubert\". POVO: \"não incluía os sete integrantes do grupo Bando da Lua\". POVO: \"\"Não posso levá-los”, respondeu Shubert. \"Sem eles, não vou!\", decidiu\".",
+  "obs": "(Short rapazes)",
+  "conferido": false
+ },
+ {
+  "frase": "Rio, 1939. Um empresário americano vê Carmen no Cassino da Urca e faz o convite. Só para ela.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda; DW, no O Povo, 70 anos sem Carmen Miranda (6/8/2025)",
+  "links": [
+   "https://dicionariompb.com.br/artista/carmen-miranda/#:~:text=foi%20vista%20pelo%20empres%C3%A1rio%20Lee%20Schubert",
+   "https://www.opovo.com.br/vidaearte/2025/08/06/70-anos-sem-carmen-miranda-por-que-a-quotpequena-notavel-quot-ganhou-fama-internacional.html"
+  ],
+  "trecho": "CRAVO: \"Em fevereiro de 1939, em uma apresentação no Cassino da Urca, foi vista pelo empresário Lee Schubert\". POVO: \"não incluía os sete integrantes do grupo Bando da Lua\".",
+  "obs": "(Short rapazes)",
+  "conferido": false
+ },
+ {
+  "frase": "E os meus rapazes, ela pergunta. Eram os músicos dela.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "DW, no O Povo, 70 anos sem Carmen Miranda (6/8/2025)",
+  "links": [
+   "https://www.opovo.com.br/vidaearte/2025/08/06/70-anos-sem-carmen-miranda-por-que-a-quotpequena-notavel-quot-ganhou-fama-internacional.html#:~:text=E%20os%20meus%20rapazes%3F"
+  ],
+  "trecho": "POVO: \"\"E os meus rapazes?\", perguntou a cantora\".",
+  "obs": "(Short rapazes)",
+  "conferido": false
+ },
+ {
+  "frase": "Não posso levar, ele diz. E ela: sem eles, não vou!",
   "situacao": "Atribuído à fonte",
   "fonte": "DW, no O Povo, 70 anos sem Carmen Miranda (6/8/2025)",
   "links": [
    "https://www.opovo.com.br/vidaearte/2025/08/06/70-anos-sem-carmen-miranda-por-que-a-quotpequena-notavel-quot-ganhou-fama-internacional.html#:~:text=Sem%20eles%2C%20n%C3%A3o%20vou%21"
   ],
-  "trecho": "POVO: \"\"Sem eles, não vou!\", decidiu\".",
+  "trecho": "POVO: \"\"Não posso levá-los”, respondeu Shubert. \"Sem eles, não vou!\", decidiu\".",
   "obs": "(Short rapazes)",
   "conferido": false
  },
  {
-  "frase": "Carmen Miranda trocou de nome no rádio para enganar o pai.",
+  "frase": "Quem você acha que cedeu?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(Short rapazes)",
+  "conferido": false
+ },
+ {
+  "frase": "Em maio, ela embarcou para Nova York. Com quatro deles.",
+  "situacao": "Confirmado",
+  "fonte": "Kendall W. Brown, Women in World History, Encyclopedia.com; Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda",
+  "links": [
+   "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/miranda-carmen-1909-1955#:~:text=She%20sailed%20for%20New%20York%20on%20May%204%2C%201939",
+   "https://dicionariompb.com.br/artista/carmen-miranda/"
+  ],
+  "trecho": "ENCY: \"She sailed for New York on May 4, 1939\". CRAVO: \"ao lado de quatro integrantes do Bando da Lua\".",
+  "obs": "(Short rapazes)",
+  "conferido": false
+ },
+ {
+  "frase": "Cantava em português. E escreveu a um amigo: não entendem patavinas do que canto.",
+  "situacao": "Confirmado",
+  "fonte": "Kendall W. Brown, Women in World History, Encyclopedia.com; DW, no O Povo, 70 anos sem Carmen Miranda (6/8/2025)",
+  "links": [
+   "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/miranda-carmen-1909-1955#:~:text=her%20act%20was%20brief%20and%20sung%20in%20Portuguese",
+   "https://www.opovo.com.br/vidaearte/2025/08/06/70-anos-sem-carmen-miranda-por-que-a-quotpequena-notavel-quot-ganhou-fama-internacional.html"
+  ],
+  "trecho": "ENCY: \"Although her act was brief and sung in Portuguese, she was the hit of the show\". POVO: \"\"Não entendem patavinas do que canto, mas dizem que sou a artista estrangeira mais sensacional que até hoje apareceu aqui\"\".",
+  "obs": "(Short rapazes)",
+  "conferido": false
+ },
+ {
+  "frase": "Mesmo assim, virou a sensação do espetáculo.",
+  "situacao": "Confirmado",
+  "fonte": "Kendall W. Brown, Women in World History, Encyclopedia.com",
+  "links": [
+   "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/miranda-carmen-1909-1955#:~:text=her%20act%20was%20brief%20and%20sung%20in%20Portuguese"
+  ],
+  "trecho": "ENCY: \"Although her act was brief and sung in Portuguese, she was the hit of the show\".",
+  "obs": "(Short rapazes)",
+  "conferido": false
+ },
+ {
+  "frase": "Carmen Miranda cantava escondida do pai. E o disfarce era o nome.",
   "situacao": "Confirmado",
   "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda",
   "links": [
    "https://dicionariompb.com.br/artista/carmen-miranda/#:~:text=na%20tentativa%20de%20enganar%20o%20pai"
   ],
-  "trecho": "CRAVO: \"com o nome de Carmen Miranda, na tentativa de enganar o pai\".",
-  "obs": "Carmen já era apelido de família; o nome artístico foi usado para despistar. (Short pai)",
+  "trecho": "CRAVO: \"no dia 5 de março de 1929, apresentou-se pela primeira vez com o nome de Carmen Miranda, na tentativa de enganar o pai\".",
+  "obs": "(Short pai)",
   "conferido": false
  },
  {
-  "frase": "Um disco de 1930 fez o Brasil inteiro cantar.",
+  "frase": "O nome dela era Maria do Carmo. Tinha nascido em Portugal e veio para o Rio ainda bebê.",
+  "situacao": "Confirmado",
+  "fonte": "Assembleia Legislativa de São Paulo, acervo histórico; Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda",
+  "links": [
+   "https://www.al.sp.gov.br/noticia/?id=270370#:~:text=em%209%20de%20fevereiro%20de%201909",
+   "https://dicionariompb.com.br/artista/carmen-miranda/"
+  ],
+  "trecho": "ALESP: \"Maria do Carmo Miranda da Cunha nasceu em Marco de Canavezes, província do Porto, em 9 de fevereiro de 1909\". CRAVO: \"que exercia a profissão de barbeiro\"; \"vindo para o Brasil com apenas 18 meses\".",
+  "obs": "(Short pai)",
+  "conferido": false
+ },
+ {
+  "frase": "O pai era barbeiro. E não podia nem sonhar que a filha cantava no rádio.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda",
+  "links": [
+   "https://dicionariompb.com.br/artista/carmen-miranda/#:~:text=que%20exercia%20a%20profiss%C3%A3o%20de%20barbeiro"
+  ],
+  "trecho": "CRAVO: \"que exercia a profissão de barbeiro\"; \"vindo para o Brasil com apenas 18 meses\". CRAVO: \"no dia 5 de março de 1929, apresentou-se pela primeira vez com o nome de Carmen Miranda, na tentativa de enganar o pai\".",
+  "obs": "(Short pai)",
+  "conferido": false
+ },
+ {
+  "frase": "Um tio, fã de ópera, tinha dado a ela um apelido: Carmen. Foi com ele que ela entrou no ar.",
+  "situacao": "Confirmado",
+  "fonte": "DW, no O Povo, 70 anos sem Carmen Miranda (6/8/2025); Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda",
+  "links": [
+   "https://www.opovo.com.br/vidaearte/2025/08/06/70-anos-sem-carmen-miranda-por-que-a-quotpequena-notavel-quot-ganhou-fama-internacional.html#:~:text=de%20apelidar%20a%20pequena%20Maria%20do%20Carmo",
+   "https://dicionariompb.com.br/artista/carmen-miranda/"
+  ],
+  "trecho": "POVO: \"a ideia de apelidar a pequena Maria do Carmo Miranda da Cunha de Carmen\"; \"ópera homônima do compositor francês Georges Bizet\"; \"irmão de sua mãe\". CRAVO: \"no dia 5 de março de 1929, apresentou-se pela primeira vez com o nome de Carmen Miranda, na tentativa de enganar o pai\".",
+  "obs": "(Short pai)",
+  "conferido": false
+ },
+ {
+  "frase": "O plano deu certo. Até o dia em que ele descobriu.",
   "situacao": "Confirmado",
   "fonte": "Kendall W. Brown, Women in World History, Encyclopedia.com",
   "links": [
-   "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/miranda-carmen-1909-1955#:~:text=made%20Miranda%20a%20national%20sensation"
+   "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/miranda-carmen-1909-1955#:~:text=When%20he%20discovered%20her%20ruse"
   ],
-  "trecho": "ENCY: \"made Miranda a national sensation\".",
+  "trecho": "ENCY: \"When he discovered her ruse, Carmen's father was furious, but by then there was nothing that could hold back her rising fame\".",
+  "obs": "(Short pai)",
+  "conferido": false
+ },
+ {
+  "frase": "Ficou furioso. Mas já era tarde: a filha dele era famosa.",
+  "situacao": "Confirmado",
+  "fonte": "Kendall W. Brown, Women in World History, Encyclopedia.com",
+  "links": [
+   "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/miranda-carmen-1909-1955#:~:text=When%20he%20discovered%20her%20ruse"
+  ],
+  "trecho": "ENCY: \"When he discovered her ruse, Carmen's father was furious, but by then there was nothing that could hold back her rising fame\".",
+  "obs": "(Short pai)",
+  "conferido": false
+ },
+ {
+  "frase": "E o disfarce virou um dos nomes mais conhecidos do Brasil.",
+  "situacao": "Interpretação",
+  "fonte": "Kendall W. Brown, Women in World History, Encyclopedia.com; Assembleia Legislativa de São Paulo, acervo histórico",
+  "links": [
+   "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/miranda-carmen-1909-1955#:~:text=top-selling%20record%20of%201930",
+   "https://www.al.sp.gov.br/noticia/?id=270370"
+  ],
+  "trecho": "ENCY: \"It became Brazil's top-selling record of 1930\". ALESP: \"levou o nome do Brasil para os mais distantes cantos do mundo\".",
+  "obs": "(Short pai)",
+  "conferido": false
+ },
+ {
+  "frase": "O povo trocou o nome desta música. E ela transformou Carmen Miranda em estrela.",
+  "situacao": "Confirmado",
+  "fonte": "DW, no O Povo, 70 anos sem Carmen Miranda (6/8/2025); Assembleia Legislativa de São Paulo, acervo histórico",
+  "links": [
+   "https://www.opovo.com.br/vidaearte/2025/08/06/70-anos-sem-carmen-miranda-por-que-a-quotpequena-notavel-quot-ganhou-fama-internacional.html#:~:text=Em%20um%20m%C3%AAs%2C%20o%20disco%20vendeu%2035%20mil%20c%C3%B3pias",
+   "https://www.al.sp.gov.br/noticia/?id=270370"
+  ],
+  "trecho": "POVO: \"Em um mês, o disco vendeu 35 mil cópias\". ALESP: \"A venda desse disco atingiu o estratosférico número de 35 mil cópias\". ALESP: \"Em 27 de janeiro de 1930, gravou aquele que seria um dos maiores sucessos na história da música popular brasileira\".",
+  "obs": "(Short tai)",
+  "conferido": false
+ },
+ {
+  "frase": "Janeiro de 1930. Uma moça de vinte anos grava uma marchinha.",
+  "situacao": "Confirmado",
+  "fonte": "Assembleia Legislativa de São Paulo, acervo histórico",
+  "links": [
+   "https://www.al.sp.gov.br/noticia/?id=270370#:~:text=Em%2027%20de%20janeiro%20de%201930%2C%20gravou"
+  ],
+  "trecho": "ALESP: \"Em 27 de janeiro de 1930, gravou aquele que seria um dos maiores sucessos na história da música popular brasileira\". ALESP: \"Maria do Carmo Miranda da Cunha nasceu em Marco de Canavezes, província do Porto, em 9 de fevereiro de 1909\".",
+  "obs": "(Short tai)",
+  "conferido": false
+ },
+ {
+  "frase": "No disco, o título era Pra você gostar de mim. Mas o povo só chamava de Taí.",
+  "situacao": "Confirmado",
+  "fonte": "DW, no O Povo, 70 anos sem Carmen Miranda (6/8/2025); Assembleia Legislativa de São Paulo, acervo histórico",
+  "links": [
+   "https://www.opovo.com.br/vidaearte/2025/08/06/70-anos-sem-carmen-miranda-por-que-a-quotpequena-notavel-quot-ganhou-fama-internacional.html#:~:text=Em%20um%20m%C3%AAs%2C%20o%20disco%20vendeu%2035%20mil%20c%C3%B3pias",
+   "https://www.al.sp.gov.br/noticia/?id=270370"
+  ],
+  "trecho": "POVO: \"Em um mês, o disco vendeu 35 mil cópias\". ALESP: \"A venda desse disco atingiu o estratosférico número de 35 mil cópias\". ALESP: \"Em 27 de janeiro de 1930, gravou aquele que seria um dos maiores sucessos na história da música popular brasileira\".",
+  "obs": "(Short tai)",
+  "conferido": false
+ },
+ {
+  "frase": "Em um mês, 35 mil discos. Para a época, um número gigante.",
+  "situacao": "Confirmado",
+  "fonte": "DW, no O Povo, 70 anos sem Carmen Miranda (6/8/2025); Assembleia Legislativa de São Paulo, acervo histórico",
+  "links": [
+   "https://www.opovo.com.br/vidaearte/2025/08/06/70-anos-sem-carmen-miranda-por-que-a-quotpequena-notavel-quot-ganhou-fama-internacional.html#:~:text=Em%20um%20m%C3%AAs%2C%20o%20disco%20vendeu%2035%20mil%20c%C3%B3pias",
+   "https://www.al.sp.gov.br/noticia/?id=270370"
+  ],
+  "trecho": "POVO: \"Em um mês, o disco vendeu 35 mil cópias\". ALESP: \"A venda desse disco atingiu o estratosférico número de 35 mil cópias\".",
+  "obs": "(Short tai)",
+  "conferido": false
+ },
+ {
+  "frase": "Ela virou a cantora de rádio mais cara do Brasil. E que tamanho você acha que ela tinha?",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda",
+  "links": [
+   "https://dicionariompb.com.br/artista/carmen-miranda/#:~:text=a%20cantora%20de%20R%C3%A1dio%20mais%20cara%20do%20Brasil"
+  ],
+  "trecho": "CRAVO: \"foi também a cantora de Rádio mais cara do Brasil\".",
+  "obs": "(Short tai)",
+  "conferido": false
+ },
+ {
+  "frase": "Um metro e cinquenta e poucos. Daí o apelido, criado por um locutor: a Pequena Notável.",
+  "situacao": "Confirmado",
+  "fonte": "Assembleia Legislativa de São Paulo, acervo histórico",
+  "links": [
+   "https://www.al.sp.gov.br/noticia/?id=270370#:~:text=j%C3%A1%20que%20Carmen%20Miranda%20tinha%20apenas"
+  ],
+  "trecho": "ALESP: \"autor do cognome\"; \"já que Carmen Miranda tinha apenas 1.53 cm de altura\".",
   "obs": "(Short tai)",
   "conferido": false
  }
