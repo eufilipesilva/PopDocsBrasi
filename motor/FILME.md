@@ -41,6 +41,7 @@ O `publicar.txt` traz, dia a dia, título, descrição, tags e o comentário fix
 
 - **Fontes:** cada trecho citado no `roteiro.py` tem de estar na página da fonte. **A Wikipédia nunca vale como fonte de texto**: serve de pista para chegar ao documento original.
 - **Imagens:** só entra licença livre, sempre com crédito na tela. Avisa rosto cortado, foto ampliada demais e foto pequena que alguém esticou.
+- **Época:** avisa quando a foto está a mais de 12 anos do ano de que a voz fala. Sem foto da época, use um quadro do canal (linha do tempo, figuras, data) no `ajustes.json`; `videos/casper/ajustes.json` serve de modelo. O que pode ficar vai em `"_epocas"` no `imagens.json`.
 - **Tela:** texto por cima de texto, trecho grifado coberto ou fora da tela, plano parado, imagem repetida.
 - **Arquivo pronto:** duração, tela preta, imagem parada, erro de leitura e som igual ao do vídeo longo.
 

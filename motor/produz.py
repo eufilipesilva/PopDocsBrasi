@@ -51,9 +51,30 @@ def dirige(E):
     D = diretor.Diretor(E); L, mao = D.dirige(); us = {x[3] for x in D.porque if x[3]}; print(f"   {len(L)} planos, {len(us)} imagens diferentes, {mao} planos ajustados à mão"); D.avisa()
 
 
+FOLGA = 12                                                      # quantos anos a foto pode estar longe da época de que a voz fala
+
+
+def epocas(E, F):
+    """[(gravidade 1, hora, aviso)]: fotos de uma época enquanto a voz fala de outra. Página, desenho antigo e imagem sem ano não contam; nem plano aceito em "_epocas" do imagens.json: {"40": 0} (cena sem época) ou {"36": ["rosa"]} (imagens que podem)"""
+    import semana
+    X = json.load(open(f"{E}/imagens.json", encoding="utf-8")).get("_epocas", {}) if os.path.exists(f"{E}/imagens.json") else {}; R, N = [], {}
+    for p, a, b in F.L:
+        c = p["q"][0]; N[c] = N.get(c, 0) + 1; ok = X.get(str(c), []); ws = F.fala.c[c] if c < len(F.fala.c) else []
+        if ok == 0 or not ws or "capitulo" in p: continue
+        tk = [w for w in F.S[c]["n"].split() if re.sub(r"\W", "", w)]; n = min(len(ws), len(tk)); fala = lambda x, y: semana.anos_de(" ".join(tk[k] for k in range(n) if x <= ws[k][0] < y))
+        for k, t0, t1 in [(p.get("peca", {}).get("doc"), a, b)] + [(d.get("foto"), a, b) for d in p.get("cards", [])]:
+            m = k and k not in ok and re.search(r"1[89]\d\d|20\d\d", str(F.pecas.credito(k)["ano"])); antes = [y for i in range(n) if ws[i][0] < a - .15 for y in semana.anos_de(tk[i])]
+            if not m: continue
+            e = fala(a - .15, b - .15) or antes[-1:] or fala(0, 1e9)[:1]; y = int(m[0])
+            if not e or y < 1895 or y < 1950 and max(e) < 1950: continue
+            d = min(abs(y - x) for x in e)
+            if d > FOLGA: R.append((1, a, f"{c}.{N[c]}: a voz fala de {e[0]} e a imagem {k} é de {y}"))
+    return R
+
+
 def confere(E):
     import filme
-    F = filme.Filme(E); R = F.confere(); print(*[f'   {"!!" if g > 1 else " ."} {mmss(t)}  {s}' for g, t, s in R], f"   {sum(g > 1 for g, _, _ in R)} defeitos e {sum(g == 1 for g, _, _ in R)} avisos", sep="\n"); return F, R
+    F = filme.Filme(E); R = F.confere() + epocas(E, F); print(*[f'   {"!!" if g > 1 else " ."} {mmss(t)}  {s}' for g, t, s in R], f"   {sum(g > 1 for g, _, _ in R)} defeitos e {sum(g == 1 for g, _, _ in R)} avisos", sep="\n"); return F, R
 
 
 CSS = """body{background:#15110C;color:#F1E6D0;font:15px/1.45 'IBM Plex Mono',Consolas,monospace;margin:0;padding:28px 34px}h1{font:700 34px Oswald,Impact,sans-serif;margin:0 0 4px;letter-spacing:.5px}h2{font:700 21px Oswald,Impact,sans-serif;margin:34px 0 12px;color:#15110C;background:#D2A85A;display:inline-block;padding:3px 14px;transform:rotate(-.6deg)}

@@ -1,12 +1,10 @@
 {
  "ss_multidao": {
   "cenas": [
-   0,
-   37
+   0
   ],
   "chama": [
-   "Todo dia",
-   "Quem quebrou"
+   "Todo dia"
   ]
  },
  "gazeta_predio": {
@@ -71,26 +69,32 @@
  },
  "jo_estadio": {
   "cenas": [
-   17
+   17,
+   21
   ],
   "chama": [
-   "Um ano antes"
+   "Um ano antes",
+   "Nas palavras"
   ]
  },
  "jo_bandeiras": {
   "cenas": [
-   17
+   17,
+   21
   ],
   "chama": [
-   "e carregou a bandeira"
+   "e carregou a bandeira",
+   "Alfredo correu"
   ]
  },
  "rev32b": {
   "cenas": [
-   25
+   25,
+   27
   ],
   "chama": [
-   "No ano seguinte"
+   "No ano seguinte",
+   "em homenagem"
   ]
  },
  "rev32": {
@@ -121,12 +125,8 @@
   ]
  },
  "ss_mulheres": {
-  "cenas": [
-   36
-  ],
-  "chama": [
-   "E as mulheres"
-  ]
+  "cenas": [],
+  "chama": []
  },
  "ss_mar": {
   "cenas": [
@@ -146,12 +146,9 @@
  },
  "ss_largada": {
   "cenas": [
-   37,
    42
   ],
-  "chama": [
-   "Entre as mulheres"
-  ]
+  "chama": []
  },
  "paris_torre": {
   "arquivo": "La Tour Eiffel illuminée, publicité Citroën - btv1b53150713f.jpg",
@@ -387,12 +384,10 @@
   "arquivo": "Guilherme Gaensly - Nr. 14. S. Paulo. Rio Tietê, Clubs de Regatas., Acervo do Museu Paulista da USP (cropped).jpg",
   "cap": "Clubes de regatas no rio Tietê, São Paulo",
   "cenas": [
-   16,
-   21
+   16
   ],
   "chama": [
-   "À noite",
-   "Nas palavras"
+   "À noite"
   ],
   "date": "c. 1900",
   "recorte": [
@@ -785,37 +780,27 @@
  "rosa_mota": {
   "arquivo": "Rosa Mota carried the Olympic Flame (27962033086).jpg",
   "cap": "Rosa Mota com a tocha olímpica",
-  "cenas": [
-   36
-  ],
-  "chama": [
-   "A portuguesa Rosa"
-  ],
+  "cenas": [],
   "placa": [
    "ROSA MOTA",
    "seis vitórias seguidas, de 1981 a 1986"
   ],
-  "jeito": "cartao"
+  "jeito": "cartao",
+  "usa": false
  },
  "esperia": {
   "arquivo": "At São Paulo 2018 330 (cropped).jpg",
   "cap": "Clube Esperia, São Paulo",
   "date": "2018",
-  "cenas": [
-   21
-  ],
-  "chama": [
-   "Em uma manhã"
-  ]
+  "cenas": [],
+  "usa": false
  },
  "paulista_1988": {
   "arquivo": "Vista da Avenida Paulista em 1988.jpg",
   "cap": "Avenida Paulista, São Paulo",
   "date": "1988",
-  "coluna": {
-   "38": 2
-  },
-  "cenas": []
+  "cenas": [],
+  "usa": false
  },
  "casper_escada": {
   "arquivo": "\"Eu sou da Cásper\" slogans on the stairs of the Faculdade Cásper Líbero, São Paulo.jpg",
@@ -832,12 +817,8 @@
   "arquivo": "Tv Gazeta- São Paulo em 2025.jpg",
   "cap": "Fachada da Rádio e TV Gazeta, São Paulo",
   "date": "2025",
-  "cenas": [
-   31
-  ],
-  "chama": [
-   "virou a Rádio"
-  ]
+  "cenas": [],
+  "usa": false
  },
  "aeroporto": {
   "arquivo": "Aeroporto Santos Dumont (013RJ004028).jpg",
@@ -910,23 +891,14 @@
   "arquivo": "At São Paulo 2018 306.jpg",
   "cap": "Rio Tietê, São Paulo",
   "date": "2018",
-  "cenas": [
-   26
-  ],
-  "chama": [
-   "Ela durou"
-  ]
+  "cenas": [],
+  "usa": false
  },
  "rio_javaes": {
   "arquivo": "Rio Javaés.jpg",
   "cap": "Rio Javaés, Ilha do Bananal",
-  "cenas": [
-   35
-  ],
-  "chama": [
-   "Em 1964",
-   "cinco atletas"
-  ]
+  "cenas": [],
+  "usa": false
  },
  "paulista_gazeta": {
   "arquivo": "Avenida Paulista vista da Gazeta.jpg",
@@ -963,21 +935,13 @@
  },
  "ss_tatiele": {
   "arquivo": "TatieleRobertaDeCarvalho.jpg",
-  "cenas": [
-   36
-  ],
-  "chama": [
-   "A prova feminina"
-  ],
-  "cap": "Tatiele de Carvalho na São Silvestre"
+  "cenas": [],
+  "cap": "Tatiele de Carvalho na São Silvestre",
+  "usa": false
  },
  "ss_dupla": {
-  "cenas": [
-   21
-  ],
-  "chama": [
-   "Alfredo correu"
-  ]
+  "cenas": [],
+  "chama": []
  },
  "rotativa": {
   "arquivo": "Fabrication d'un journal (les rotatives) - btv1b53200727c.jpg",
@@ -1040,10 +1004,7 @@
   ],
   "chama": [
    "E é ela"
-  ],
-  "coluna": {
-   "38": 3
-  }
+  ]
  },
  "jorge_ben71": {
   "arquivo": "Jorge Ben e o Trio Mocotó no Teatro da Lagoa, 1971.jpg",
@@ -1073,28 +1034,16 @@
   "arquivo": "GiovanidosSantos2015.jpg",
   "cap": "Giovani dos Santos na São Silvestre",
   "date": "2015",
-  "cenas": [
-   37
-  ],
-  "chama": [
-   "Os brasileiros passaram"
-  ]
+  "cenas": [],
+  "usa": false
  },
  "ss_pelotao": {
-  "cenas": [
-   37
-  ],
-  "chama": [
-   "Ele tinha descoberto"
-  ]
+  "cenas": [],
+  "chama": []
  },
  "ss_atleta": {
-  "cenas": [
-   37
-  ],
-  "chama": [
-   "encontrou a rua"
-  ]
+  "cenas": [],
+  "chama": []
  },
  "ss_noite": {
   "cenas": [
@@ -1175,6 +1124,18 @@
      "contra": true
     }
    ]
+  },
+  "37": {
+   "conta": [
+    34
+   ],
+   "diz": [
+    "34"
+   ],
+   "faixa": "34 ANOS SEM VENCER",
+   "tx": "de 1946 a 1980",
+   "ate": "Quem quebrou",
+   "de": "Os brasileiros"
   }
  },
  "_colunas": {
@@ -1236,7 +1197,8 @@
   ],
   "chama": [
    "Em março de"
-  ]
+  ],
+  "date": ""
  },
  "porto_santos": {
   "arquivo": "Amérique du Sud - Brésil - État de São Paulo - Port de Santos, vue depuis un bateau (MédiHAL 1462036).jpg",
@@ -1249,9 +1211,6 @@
   ]
  },
  "paulista_noite": {
-  "coluna": {
-   "38": 1
-  },
   "cenas": []
  },
  "rio_central": {
@@ -1263,24 +1222,30 @@
   "cenas": []
  },
  "obelisco": {
-  "cenas": [
-   27
-  ],
-  "chama": [
-   "em homenagem à"
-  ]
+  "cenas": [],
+  "chama": []
  },
  "paulista_70a": {
   "arquivo": "The cleaning guys (8613928082).jpg",
   "cap": "Avenida Paulista, anos 1970",
   "date": "anos 1970",
-  "cenas": []
+  "cenas": [
+   37
+  ],
+  "chama": [
+   "Ele tinha"
+  ]
  },
  "paulista_70b": {
   "arquivo": "Avenida Paulista 1970.jpg",
   "cap": "Avenida Paulista, c. 1970",
   "date": "c. 1970",
-  "cenas": []
+  "cenas": [
+   37
+  ],
+  "chama": [
+   "encontrou a"
+  ]
  },
  "roelants_1": {
   "arquivo": "Gaston Roelants, Bestanddeelnr 920-4902.jpg",
@@ -1310,36 +1275,83 @@
   "arquivo": "São Paulo Skyline1.jpg",
   "cap": "São Paulo, 1971",
   "date": "1971",
-  "cenas": []
+  "cenas": [
+   21
+  ],
+  "chama": [
+   "Em uma manhã"
+  ],
+  "jeito": "cheia"
  },
  "sp_aerea71": {
   "arquivo": "São Paulo - Air View1.jpg",
   "cap": "São Paulo vista do alto, 1974",
   "date": "1974",
-  "cenas": []
+  "cenas": [
+   37
+  ],
+  "chama": [
+   "Quem quebrou"
+  ],
+  "jeito": "cheia"
  },
  "paulista_1968": {
   "arquivo": "Vista da Avenida Paulista, na região central de São Paulo, em 1968.jpg",
   "cap": "Avenida Paulista, 1968",
   "date": "1968",
-  "cenas": []
+  "cenas": [
+   35
+  ],
+  "chama": [
+   "formaram uma"
+  ]
  },
  "paulista_88b": {
   "arquivo": "Vista da Avenida Paulista em 1988.jpg",
   "cap": "Avenida Paulista, 1988",
   "date": "1988",
-  "cenas": []
+  "cenas": [],
+  "coluna": {
+   "38": 1
+  }
  },
  "paulista_94a": {
   "arquivo": "Avenida Paulista, vista do Edifício Gazeta para o Paraíso, c. 1994.jpg",
   "cap": "Avenida Paulista, c. 1994",
   "date": "c. 1994",
-  "cenas": []
+  "cenas": [
+   37
+  ],
+  "chama": [
+   "Entre as"
+  ],
+  "jeito": "cheia"
  },
  "paulista_94b": {
   "arquivo": "Avenida Paulista, vista do Edifício Gazeta para a Consolação, c. 1994.jpg",
   "cap": "Avenida Paulista, c. 1994",
   "date": "c. 1994",
-  "cenas": []
+  "cenas": [],
+  "coluna": {
+   "38": 2
+  }
+ },
+ "sp_masp93": {
+  "arquivo": "Vista aérea sobre a região do MASP e Jardim Paulista, c. 1993.jpg",
+  "cap": "Avenida Paulista e o MASP vistos do alto",
+  "date": "c. 1993",
+  "cenas": [],
+  "coluna": {
+   "38": 3
+  }
+ },
+ "_epocas": {
+  "32": 0,
+  "39": 0,
+  "40": 0,
+  "21": [
+   "jo_bandeiras",
+   "jo_estadio"
+  ]
  }
 }

@@ -620,7 +620,7 @@
   },
   "radios_mus": {
    "cap": "Rádios antigos no Museu Histórico de Monte Alto, São Paulo",
-   "date": "2010",
+   "date": "",
    "credit": "Marco Aurélio Esparz… / Wikimedia Commons · CC BY-SA 3.0",
    "license": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Radios_Antigos_no_Museu_Hist%C3%B3rico_de_Monte_Alto-SP_-_panoramio.jpg",
@@ -650,6 +650,162 @@
    "file": "Avenida Central na altura da Rua da Assembléia (002008OBAC040).jpg",
    "larg": 3840,
    "alt": 2836
+  },
+  "paulista_70a": {
+   "cap": "Avenida Paulista, anos 1970",
+   "date": "anos 1970",
+   "credit": "Carlos Ebert / Wikimedia Commons · CC BY 2.0",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_cleaning_guys_(8613928082).jpg",
+   "pagina": 95542189,
+   "obs": "Av Paulista, São Paulo, Brazil. Seventies <a href=\" http://fiveprime.org/blackmagic \" rel=\"noreferrer nofollow\">B l a c k M a g i c</a>",
+   "file": "The cleaning guys (8613928082).jpg",
+   "larg": 3840,
+   "alt": 2532
+  },
+  "paulista_70b": {
+   "cap": "Avenida Paulista, c. 1970",
+   "date": "c. 1970",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Avenida_Paulista_1970.jpg",
+   "pagina": 5215501,
+   "obs": "Paulista Avenue in São Paulo city, Brazil, around 1970",
+   "file": "Avenida Paulista 1970.jpg",
+   "larg": 1002,
+   "alt": 643
+  },
+  "roelants_1": {
+   "cap": "Gaston Roelants, 1967",
+   "date": "1967",
+   "credit": "Anefo / Wikimedia Commons · CC0",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gaston_Roelants,_Bestanddeelnr_920-4902.jpg",
+   "pagina": 66392476,
+   "obs": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : Atletiek Nederland-België-Zwitserland Beschrijving : Gaston Roelants Datum : 9 juli 1967 Trefwoorden : atleten, atletiek, sport, sporters Persoonsnaam : Roelants, G. Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwar",
+   "file": "Gaston Roelants, Bestanddeelnr 920-4902.jpg",
+   "larg": 2455,
+   "alt": 3703
+  },
+  "roelants_2": {
+   "cap": "Gaston Roelants, à frente, numa corrida com obstáculos, 1967",
+   "date": "1967",
+   "credit": "Fotograaf Onbekend / Anefo / Wikimedia Commons · CC0",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:3.000m_steeplechase._Gaston_Roelants_(Belgi%C3%AB),_op_de_voorgrond,_wint_._Nummer_11,_Bestanddeelnr_920-4895.jpg",
+   "pagina": 65929738,
+   "obs": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : Atletiek Nederland-België-Zwitserland Beschrijving : 3.000m steeplechase. Gaston Roelants (België), op de voorgrond, wint . Nummer 114 H. Memet (Zwitserland), Nummer 65 Albien Van Holsbeeck (België) Annotatie : Het handschrift in logboek ",
+   "file": "3.000m steeplechase. Gaston Roelants (België), op de voorgrond, wint . Nummer 11, Bestanddeelnr 920-4895.jpg",
+   "larg": 2455,
+   "alt": 3703
+  },
+  "roelants_3": {
+   "cap": "Gaston Roelants vence uma corrida perto de Bruxelas, 1962",
+   "date": "1962",
+   "credit": "Harry Pot for Anefo / Wikimedia Commons · CC0",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Te_Evere_bij_Brussel_de_grote_Cross_van_het_Dagblad_Le_Soir_gehouden,_hier_gaat_,_Bestanddeelnr_914-5213.jpg",
+   "pagina": 67322909,
+   "obs": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Te Evere bij Brussel de grote Cross van het Dagblad Le Soir gehouden, hier gaat de Belg Gaston Roelants over de finish Datum : 18 november 1962 Locatie : België, Brussel Trefwoorden : atletiek, sport, veldlopen",
+   "file": "Te Evere bij Brussel de grote Cross van het Dagblad Le Soir gehouden, hier gaat , Bestanddeelnr 914-5213.jpg",
+   "larg": 2455,
+   "alt": 3709
+  },
+  "sp_bento70": {
+   "cap": "Estação São Bento do metrô de São Paulo, c. 1975-78",
+   "date": "c. 1975-78",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_S%C3%A3o_Bento_(D%C3%A9cada_de_1970).jpg",
+   "pagina": 115625595,
+   "obs": "Vista de trem estacionando na plataforma da estação São Bento do Metrô de São Paulo. Imagem da coleção de imagens do extinto jornal \"Aqui São Paulo\" sob a guarda do Arquivo Público do Estado de São Paulo, código BR SP APESP ICO ASP AMP 012 067",
+   "file": "Estação São Bento (Década de 1970).jpg",
+   "larg": 2242,
+   "alt": 1487
+  },
+  "sp_1971": {
+   "cap": "São Paulo, 1971",
+   "date": "1971",
+   "credit": "roger4336 / Wikimedia Commons · CC BY-SA 2.0",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Paulo_Skyline1.jpg",
+   "pagina": 133854064,
+   "obs": "From Ibirapuera Park",
+   "file": "São Paulo Skyline1.jpg",
+   "larg": 998,
+   "alt": 593
+  },
+  "sp_aerea71": {
+   "cap": "São Paulo vista do alto, 1974",
+   "date": "1974",
+   "credit": "roger4336 / Wikimedia Commons · CC BY-SA 2.0",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Paulo_-_Air_View1.jpg",
+   "pagina": 133854078,
+   "obs": "A view of São Paulo, Brazil, from a plane coming in to land at Congonhas, the \"city\" airport. Most of the tall buildings are apartments, not business buildings, particularly those close to the camera. So far I have not identified any landmarks in the photo. The location is my guess for the foregroun",
+   "file": "São Paulo - Air View1.jpg",
+   "larg": 1200,
+   "alt": 772
+  },
+  "paulista_1968": {
+   "cap": "Avenida Paulista, 1968",
+   "date": "1968",
+   "credit": "Arquivo/Acervo Estadão / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Vista_da_Avenida_Paulista,_na_regi%C3%A3o_central_de_S%C3%A3o_Paulo,_em_1968.jpg",
+   "pagina": 65400494,
+   "obs": "Vista da Avenida Paulista, na região central de São Paulo, em 1968",
+   "file": "Vista da Avenida Paulista, na região central de São Paulo, em 1968.jpg",
+   "larg": 620,
+   "alt": 711
+  },
+  "paulista_88b": {
+   "cap": "Avenida Paulista, 1988",
+   "date": "1988",
+   "credit": "Alfredo Rizzutti/Acervo Estadão / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Vista_da_Avenida_Paulista_em_1988.jpg",
+   "pagina": 65400282,
+   "obs": "Vista da Avenida Paulista em 1988",
+   "file": "Vista da Avenida Paulista em 1988.jpg",
+   "larg": 620,
+   "alt": 997
+  },
+  "paulista_94a": {
+   "cap": "Avenida Paulista, c. 1994",
+   "date": "c. 1994",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Avenida_Paulista,_vista_do_Edif%C3%ADcio_Gazeta_para_o_Para%C3%ADso,_c._1994.jpg",
+   "pagina": 65378107,
+   "obs": "Postal da Avenida Paulista, vista do Edifício Gazeta para o Paraíso",
+   "file": "Avenida Paulista, vista do Edifício Gazeta para o Paraíso, c. 1994.jpg",
+   "larg": 1170,
+   "alt": 827
+  },
+  "paulista_94b": {
+   "cap": "Avenida Paulista, c. 1994",
+   "date": "c. 1994",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Avenida_Paulista,_vista_do_Edif%C3%ADcio_Gazeta_para_a_Consola%C3%A7%C3%A3o,_c._1994.jpg",
+   "pagina": 65377884,
+   "obs": "Postal da Avenida Paulista, vista do Edifício Gazeta para a Consolação",
+   "file": "Avenida Paulista, vista do Edifício Gazeta para a Consolação, c. 1994.jpg",
+   "larg": 822,
+   "alt": 1135
+  },
+  "sp_masp93": {
+   "cap": "Avenida Paulista e o MASP vistos do alto",
+   "date": "c. 1993",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_sobre_a_regi%C3%A3o_do_MASP_e_Jardim_Paulista,_c._1993.jpg",
+   "pagina": 65379535,
+   "obs": "Vista aérea sobre a região do MASP e Jardim Paulista",
+   "file": "Vista aérea sobre a região do MASP e Jardim Paulista, c. 1993.jpg",
+   "larg": 785,
+   "alt": 1146
   }
  },
  "bases": {
@@ -1259,42 +1415,54 @@
     0
    ],
    "peca": {
-    "doc": "braganca_est",
-    "w": 2000,
+    "quadro": [],
+    "tam": [
+     1920,
+     1080
+    ],
     "c": 5,
-    "lapis": [],
-    "tom": [
-     214,
-     207,
-     192
-    ]
+    "semente": 25,
+    "janela": false
    },
    "cam": [
     [
      null,
-     0.5718,
-     0.6309,
-     0.8564
-    ],
-    [
-     null,
-     0.4282,
-     0.6309,
-     0.8564
+     0.5,
+     0.5,
+     1.0
     ]
    ],
    "sobre": [
     {
      "data": "2/3/1889",
-     "x": 1590,
-     "y": 470,
+     "x": 960,
+     "y": 400,
      "q": [
       5,
       "dois de"
      ]
     }
    ],
-   "pq": "fala em \"Cásper nasceu\""
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "BRAGANÇA PAULISTA",
+     "tx": "interior de São Paulo",
+     "x": 960,
+     "topo": 640,
+     "alt": 92,
+     "tam": 32,
+     "larg": 620,
+     "q": [
+      5,
+      0.6
+     ]
+    }
+   ],
+   "pq": "fala em \"Cásper nasceu\"",
+   "trans": "corte",
+   "mao": 1
   },
   {
    "peca": {
@@ -3123,11 +3291,15 @@
     0
    ],
    "peca": {
-    "doc": "ss_dupla",
+    "doc": "jo_bandeiras",
     "w": 2000,
     "c": 21,
     "lapis": [],
-    "grade": 1
+    "tom": [
+     214,
+     207,
+     192
+    ]
    },
    "cam": [
     [
@@ -3145,10 +3317,10 @@
    ],
    "cards": [
     {
-     "foto": "ss_dupla",
+     "foto": "jo_bandeiras",
      "x": 960,
      "y": 538,
-     "w": 1181,
+     "w": 1087,
      "giro": -0.8
     }
    ],
@@ -3161,8 +3333,8 @@
     -0.12
    ],
    "peca": {
-    "doc": "esperia",
-    "w": 2448,
+    "doc": "sp_1971",
+    "w": 2000,
     "c": 21,
     "lapis": [],
     "grade": 1
@@ -3170,19 +3342,19 @@
    "cam": [
     [
      null,
-     0.4117,
-     0.5651,
-     0.8
+     0.458,
+     0.5664,
+     0.9161
     ],
     [
      null,
-     0.5541,
-     0.5651,
-     0.8
+     0.542,
+     0.5664,
+     0.9161
     ]
    ],
    "dur": 0.8,
-   "trans": "fusao",
+   "trans": "preto",
    "pq": "fala em \"Em uma\""
   },
   {
@@ -3192,8 +3364,8 @@
     -0.12
    ],
    "peca": {
-    "doc": "regatas_1",
-    "w": 2338,
+    "doc": "jo_estadio",
+    "w": 2448,
     "c": 21,
     "lapis": [],
     "tom": [
@@ -3205,15 +3377,15 @@
    "cam": [
     [
      null,
-     0.4821,
-     0.5075,
-     0.9522
+     0.5456,
+     0.6455,
+     0.8
     ],
     [
      null,
-     0.4796,
-     0.5537,
-     0.837
+     0.4,
+     0.6455,
+     0.8
     ]
    ],
    "placas": [
@@ -3231,7 +3403,7 @@
     }
    ],
    "dur": 0.8,
-   "trans": "preto",
+   "trans": "fusao",
    "pq": "fala em \"Nas palavras\""
   },
   {
@@ -3507,15 +3679,15 @@
    "cam": [
     [
      null,
-     0.4623,
-     0.5455,
-     0.8996
-    ],
-    [
-     null,
      0.4925,
      0.5462,
      0.985
+    ],
+    [
+     null,
+     0.4623,
+     0.5455,
+     0.8996
     ]
    ],
    "sobre": [
@@ -4010,29 +4182,85 @@
     -0.12
    ],
    "peca": {
-    "doc": "tiete_hoje",
-    "w": 2234,
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A TRAVESSIA DE SÃO PAULO A NADO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ],
+     [
+      "linha",
+      480,
+      460,
+      1440,
+      460,
+      {
+       "q": "Ela durou",
+       "cor": "ouro",
+       "esp": 9,
+       "dur": 2.2,
+       "c": 26
+      }
+     ]
+    ],
+    "tam": [
+     1920,
+     1080
+    ],
     "c": 26,
-    "lapis": [],
-    "grade": 1
+    "semente": 46,
+    "janela": false
    },
    "cam": [
     [
      null,
      0.5,
-     0.474,
-     0.8765
-    ],
-    [
-     null,
      0.5,
-     0.4831,
-     0.985
+     1.0
     ]
    ],
+   "cards": [],
+   "parado": true,
+   "placas": [
+    {
+     "faixa": "1932",
+     "tx": "a prova volta ao Tietê",
+     "x": 480,
+     "topo": 420,
+     "alt": 92,
+     "tam": 32,
+     "larg": 620,
+     "q": [
+      26,
+      "Ela durou",
+      0.1
+     ]
+    },
+    {
+     "faixa": "1944",
+     "tx": "a poluição já afetava o rio",
+     "x": 1440,
+     "topo": 420,
+     "alt": 92,
+     "tam": 32,
+     "larg": 620,
+     "q": [
+      26,
+      "1944"
+     ]
+    }
+   ],
+   "pq": "descansa o plano longo",
+   "trans": "fusao",
    "dur": 0.8,
-   "trans": "preto",
-   "pq": "fala em \"Ela durou\""
+   "mao": 1
   },
   {
    "q": [
@@ -4041,7 +4269,7 @@
    ],
    "peca": {
     "doc": "ciclismo_2",
-    "w": 2000,
+    "w": 2196,
     "c": 27,
     "lapis": [],
     "tom": [
@@ -4054,14 +4282,14 @@
     [
      null,
      0.4925,
-     0.5843,
+     0.5438,
      0.985
     ],
     [
      null,
-     0.4925,
-     0.4831,
-     0.985
+     0.4728,
+     0.5492,
+     0.8912
     ]
    ],
    "pq": "fala em \"Em 1933\""
@@ -4074,7 +4302,7 @@
    ],
    "peca": {
     "doc": "ciclismo_1",
-    "w": 2448,
+    "w": 2134,
     "c": 27,
     "lapis": [],
     "tom": [
@@ -4086,15 +4314,15 @@
    "cam": [
     [
      null,
-     0.4,
-     0.4173,
-     0.8
+     0.4586,
+     0.4322,
+     0.9173
     ],
     [
      null,
-     0.462,
-     0.4173,
-     0.8
+     0.4925,
+     0.446,
+     0.985
     ]
    ],
    "dur": 0.8,
@@ -4108,25 +4336,38 @@
     -0.12
    ],
    "peca": {
-    "doc": "obelisco",
-    "w": 2126,
+    "doc": "rev32b",
+    "w": 2000,
     "c": 27,
     "lapis": [],
-    "grade": 1
+    "tom": [
+     214,
+     207,
+     192
+    ]
    },
    "cam": [
     [
      null,
-     0.4925,
-     0.6161,
-     0.985
+     0.5,
+     0.4,
+     0.96
     ],
     [
      null,
-     0.4602,
-     0.6413,
-     0.9204
+     0.5,
+     0.5,
+     0.9
     ]
+   ],
+   "cards": [
+    {
+     "foto": "rev32b",
+     "x": 960,
+     "y": 538,
+     "w": 986,
+     "giro": -0.8
+    }
    ],
    "pq": "fala em \"em homenagem\""
   },
@@ -4312,15 +4553,15 @@
    "cam": [
     [
      null,
-     0.4607,
-     0.5463,
-     0.8951
-    ],
-    [
-     null,
      0.4925,
      0.5462,
      0.985
+    ],
+    [
+     null,
+     0.4607,
+     0.5463,
+     0.8951
     ]
    ],
    "dur": 0.8,
@@ -4489,7 +4730,7 @@
    ],
    "peca": {
     "doc": "radios_mus",
-    "w": 2184,
+    "w": 2262,
     "c": 31,
     "lapis": [],
     "grade": 1
@@ -4497,9 +4738,9 @@
    "cam": [
     [
      null,
-     0.5519,
-     0.336,
-     0.8961
+     0.5672,
+     0.3246,
+     0.8656
     ],
     [
      null,
@@ -4509,35 +4750,6 @@
     ]
    ],
    "pq": "fala em \"Em março\""
-  },
-  {
-   "q": [
-    31,
-    "virou",
-    -0.12
-   ],
-   "peca": {
-    "doc": "tvgazeta",
-    "w": 2498,
-    "c": 31,
-    "lapis": [],
-    "grade": 1
-   },
-   "cam": [
-    [
-     null,
-     0.5013,
-     0.5075,
-     0.7839
-    ],
-    [
-     null,
-     0.4269,
-     0.5075,
-     0.7839
-    ]
-   ],
-   "pq": "fala em \"virou a\""
   },
   {
    "q": [
@@ -4600,7 +4812,7 @@
    ],
    "peca": {
     "doc": "gazeta_predio",
-    "w": 2262,
+    "w": 2448,
     "c": 32,
     "lapis": [],
     "grade": 1
@@ -4608,15 +4820,15 @@
    "cam": [
     [
      null,
-     0.4925,
-     0.5784,
-     0.985
+     0.5464,
+     0.58,
+     0.8
     ],
     [
      null,
-     0.4327,
-     0.5702,
-     0.8653
+     0.4,
+     0.58,
+     0.8
     ]
    ],
    "placas": [
@@ -4645,7 +4857,7 @@
    ],
    "peca": {
     "doc": "paulista_gazeta",
-    "w": 2448,
+    "w": 2106,
     "c": 32,
     "lapis": [],
     "grade": 1
@@ -4653,15 +4865,15 @@
    "cam": [
     [
      null,
-     0.516,
-     0.5645,
-     0.8
+     0.4944,
+     0.5828,
+     0.985
     ],
     [
      null,
-     0.474,
-     0.5645,
-     0.8
+     0.4912,
+     0.585,
+     0.9296
     ]
    ],
    "dur": 0.8,
@@ -4685,13 +4897,13 @@
     [
      null,
      0.4925,
-     0.7136,
+     0.6159,
      0.985
     ],
     [
      null,
      0.4925,
-     0.6159,
+     0.7136,
      0.985
     ]
    ],
@@ -4791,7 +5003,7 @@
    ],
    "peca": {
     "doc": "zatopek_2",
-    "w": 2162,
+    "w": 2448,
     "c": 34,
     "lapis": [],
     "tom": [
@@ -4803,15 +5015,15 @@
    "cam": [
     [
      null,
-     0.5475,
-     0.2941,
-     0.905
+     0.518,
+     0.308,
+     0.8
     ],
     [
      null,
-     0.5075,
-     0.3201,
-     0.985
+     0.6,
+     0.308,
+     0.8
     ]
    ],
    "dur": 0.8,
@@ -4857,29 +5069,118 @@
     0
    ],
    "peca": {
-    "doc": "rio_javaes",
-    "w": 2448,
+    "quadro": [
+     [
+      "gente",
+      420,
+      480,
+      270,
+      5,
+      0,
+      5,
+      "corredor",
+      240,
+      {
+       "c": 35,
+       "q": "cinco atletas",
+       "dur": 1.6,
+       "cor": "ouro"
+      }
+     ]
+    ],
+    "tam": [
+     1920,
+     1080
+    ],
     "c": 35,
-    "lapis": [],
-    "grade": 1
+    "semente": 55,
+    "janela": false
    },
    "cam": [
     [
      null,
-     0.4308,
-     0.38,
-     0.8
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "cards": [],
+   "parado": true,
+   "placas": [
+    {
+     "faixa": "1964",
+     "tx": "40ª São Silvestre",
+     "x": 420,
+     "topo": 130,
+     "alt": 104,
+     "tam": 32,
+     "larg": 620,
+     "q": [
+      35,
+      0.3
+     ]
+    },
+    {
+     "faixa": "CINCO ATLETAS INDÍGENAS",
+     "tx": "da Ilha do Bananal",
+     "x": 960,
+     "topo": 655,
+     "alt": 80,
+     "tam": 32,
+     "larg": 1240,
+     "q": [
+      35,
+      "cinco atletas",
+      1.0
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "mao": 1,
+   "dur": 0.8,
+   "trans": "fusao"
+  },
+  {
+   "q": [
+    35,
+    "formaram",
+    -0.12
+   ],
+   "peca": {
+    "doc": "paulista_1968",
+    "w": 2000,
+    "c": 35,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
     ],
     [
      null,
-     0.6,
-     0.38,
-     0.8
+     0.5,
+     0.5,
+     0.9
     ]
    ],
-   "dur": 0.8,
-   "trans": "preto",
-   "pq": "fala em \"Em 1964\""
+   "cards": [
+    {
+     "foto": "paulista_1968",
+     "x": 960,
+     "y": 538,
+     "w": 582,
+     "giro": -0.8
+    }
+   ],
+   "pq": "fala em \"formaram uma\""
   },
   {
    "q": [
@@ -4971,68 +5272,770 @@
     0
    ],
    "peca": {
-    "doc": "ss_mulheres",
-    "w": 2000,
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "E AS MULHERES?",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ],
+     [
+      "linha",
+      400,
+      470,
+      1520,
+      470,
+      {
+       "q": 1.0,
+       "cor": "ouro",
+       "esp": 9,
+       "dur": 3.6,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      422.4,
+      440,
+      422.4,
+      458,
+      {
+       "q": 1.072,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      444.8,
+      440,
+      444.8,
+      458,
+      {
+       "q": 1.1440000000000001,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      467.2,
+      440,
+      467.2,
+      458,
+      {
+       "q": 1.216,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      489.6,
+      440,
+      489.6,
+      458,
+      {
+       "q": 1.288,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      512.0,
+      440,
+      512.0,
+      458,
+      {
+       "q": 1.3599999999999999,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      534.4,
+      440,
+      534.4,
+      458,
+      {
+       "q": 1.432,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      556.8,
+      440,
+      556.8,
+      458,
+      {
+       "q": 1.504,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      579.2,
+      440,
+      579.2,
+      458,
+      {
+       "q": 1.576,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      601.6,
+      440,
+      601.6,
+      458,
+      {
+       "q": 1.6480000000000001,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      624.0,
+      440,
+      624.0,
+      458,
+      {
+       "q": 1.72,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      646.4,
+      440,
+      646.4,
+      458,
+      {
+       "q": 1.792,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      668.8,
+      440,
+      668.8,
+      458,
+      {
+       "q": 1.864,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      691.2,
+      440,
+      691.2,
+      458,
+      {
+       "q": 1.936,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      713.6,
+      440,
+      713.6,
+      458,
+      {
+       "q": 2.008,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      736.0,
+      440,
+      736.0,
+      458,
+      {
+       "q": 2.08,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      758.4,
+      440,
+      758.4,
+      458,
+      {
+       "q": 2.152,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      780.8,
+      440,
+      780.8,
+      458,
+      {
+       "q": 2.224,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      803.2,
+      440,
+      803.2,
+      458,
+      {
+       "q": 2.2960000000000003,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      825.6,
+      440,
+      825.6,
+      458,
+      {
+       "q": 2.3680000000000003,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      848.0,
+      440,
+      848.0,
+      458,
+      {
+       "q": 2.44,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      870.4,
+      440,
+      870.4,
+      458,
+      {
+       "q": 2.5120000000000005,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      892.8,
+      440,
+      892.8,
+      458,
+      {
+       "q": 2.584,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      915.2,
+      440,
+      915.2,
+      458,
+      {
+       "q": 2.6559999999999997,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      937.6,
+      440,
+      937.6,
+      458,
+      {
+       "q": 2.728,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      960.0,
+      440,
+      960.0,
+      458,
+      {
+       "q": 2.8,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      982.4,
+      440,
+      982.4,
+      458,
+      {
+       "q": 2.872,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      1004.8,
+      440,
+      1004.8,
+      458,
+      {
+       "q": 2.944,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      1027.2,
+      440,
+      1027.2,
+      458,
+      {
+       "q": 3.016,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      1049.6,
+      440,
+      1049.6,
+      458,
+      {
+       "q": 3.088,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      1072.0,
+      440,
+      1072.0,
+      458,
+      {
+       "q": 3.16,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      1094.4,
+      440,
+      1094.4,
+      458,
+      {
+       "q": 3.232,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      1116.8,
+      440,
+      1116.8,
+      458,
+      {
+       "q": 3.3040000000000003,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      1139.2,
+      440,
+      1139.2,
+      458,
+      {
+       "q": 3.376,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      1161.6,
+      440,
+      1161.6,
+      458,
+      {
+       "q": 3.448,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      1184.0,
+      440,
+      1184.0,
+      458,
+      {
+       "q": 3.52,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      1206.4,
+      440,
+      1206.4,
+      458,
+      {
+       "q": 3.592,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      1228.8,
+      440,
+      1228.8,
+      458,
+      {
+       "q": 3.664,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      1251.2,
+      440,
+      1251.2,
+      458,
+      {
+       "q": 3.736,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      1273.6,
+      440,
+      1273.6,
+      458,
+      {
+       "q": 3.8080000000000003,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      1296.0,
+      440,
+      1296.0,
+      458,
+      {
+       "q": 3.88,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      1318.4,
+      440,
+      1318.4,
+      458,
+      {
+       "q": 3.952,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      1340.8,
+      440,
+      1340.8,
+      458,
+      {
+       "q": 4.024000000000001,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      1363.2,
+      440,
+      1363.2,
+      458,
+      {
+       "q": 4.096,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      1385.6,
+      440,
+      1385.6,
+      458,
+      {
+       "q": 4.168,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      1408.0,
+      440,
+      1408.0,
+      458,
+      {
+       "q": 4.24,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      1430.4,
+      440,
+      1430.4,
+      458,
+      {
+       "q": 4.311999999999999,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      1452.8,
+      440,
+      1452.8,
+      458,
+      {
+       "q": 4.384,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      1475.2,
+      440,
+      1475.2,
+      458,
+      {
+       "q": 4.456,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ],
+     [
+      "linha",
+      1497.6,
+      440,
+      1497.6,
+      458,
+      {
+       "q": 4.5280000000000005,
+       "cor": "creme",
+       "esp": 4,
+       "dur": 0.1,
+       "c": 36
+      }
+     ]
+    ],
+    "tam": [
+     1920,
+     1080
+    ],
     "c": 36,
-    "lapis": [],
-    "grade": 1
+    "semente": 56,
+    "janela": false
    },
    "cam": [
     [
      null,
      0.5,
-     0.4,
-     0.96
-    ],
-    [
-     null,
      0.5,
-     0.5,
-     0.9
+     1.0
     ]
    ],
-   "cards": [
+   "parado": true,
+   "cards": [],
+   "placas": [
     {
-     "foto": "ss_mulheres",
-     "x": 960,
-     "y": 538,
-     "w": 998,
-     "giro": -0.8,
-     "cor": 1
+     "faixa": "1925",
+     "tx": "a primeira São Silvestre",
+     "x": 400,
+     "topo": 430,
+     "alt": 92,
+     "tam": 32,
+     "larg": 620,
+     "q": [
+      36,
+      0.5
+     ]
+    },
+    {
+     "faixa": "1975",
+     "tx": "a primeira prova feminina",
+     "x": 1520,
+     "topo": 430,
+     "alt": 92,
+     "tam": 32,
+     "larg": 620,
+     "q": [
+      36,
+      "1975"
+     ]
     }
    ],
-   "pq": "abre a cena"
-  },
-  {
-   "q": [
-    36,
-    "A prova",
-    -0.12
-   ],
-   "peca": {
-    "doc": "ss_tatiele",
-    "w": 2250,
-    "c": 36,
-    "lapis": [],
-    "grade": 1
-   },
-   "cam": [
-    [
-     null,
-     0.4925,
-     0.5654,
-     0.985
-    ],
-    [
-     null,
-     0.435,
-     0.5784,
-     0.87
-    ]
-   ],
+   "pq": "abre a cena",
+   "mao": 1,
    "dur": 0.8,
-   "trans": "fusao",
-   "pq": "fala em \"A prova\""
+   "trans": "fusao"
   },
   {
    "q": [
@@ -5041,84 +6044,299 @@
     -0.12
    ],
    "peca": {
-    "doc": "rosa",
-    "w": 2000,
+    "quadro": [
+     [
+      "gente",
+      360,
+      560,
+      240,
+      6,
+      0,
+      1,
+      "corredor",
+      170,
+      {
+       "c": 36,
+       "q": 10.0,
+       "dur": 0.3,
+       "cor": "ouro"
+      }
+     ],
+     [
+      "gente",
+      360,
+      560,
+      240,
+      6,
+      1,
+      2,
+      "corredor",
+      170,
+      {
+       "c": 36,
+       "q": 10.36,
+       "dur": 0.3,
+       "cor": "ouro"
+      }
+     ],
+     [
+      "gente",
+      360,
+      560,
+      240,
+      6,
+      2,
+      3,
+      "corredor",
+      170,
+      {
+       "c": 36,
+       "q": 10.72,
+       "dur": 0.3,
+       "cor": "ouro"
+      }
+     ],
+     [
+      "gente",
+      360,
+      560,
+      240,
+      6,
+      3,
+      4,
+      "corredor",
+      170,
+      {
+       "c": 36,
+       "q": 11.08,
+       "dur": 0.3,
+       "cor": "ouro"
+      }
+     ],
+     [
+      "gente",
+      360,
+      560,
+      240,
+      6,
+      4,
+      5,
+      "corredor",
+      170,
+      {
+       "c": 36,
+       "q": 11.44,
+       "dur": 0.3,
+       "cor": "ouro"
+      }
+     ],
+     [
+      "gente",
+      360,
+      560,
+      240,
+      6,
+      5,
+      6,
+      "corredor",
+      170,
+      {
+       "c": 36,
+       "q": 11.8,
+       "dur": 0.3,
+       "cor": "ouro"
+      }
+     ],
+     [
+      "txt",
+      360,
+      705,
+      "1981",
+      44,
+      {
+       "f": "mono",
+       "cor": "creme",
+       "c": 36,
+       "q": 10.0
+      }
+     ],
+     [
+      "txt",
+      600,
+      705,
+      "1982",
+      44,
+      {
+       "f": "mono",
+       "cor": "creme",
+       "c": 36,
+       "q": 10.36
+      }
+     ],
+     [
+      "txt",
+      840,
+      705,
+      "1983",
+      44,
+      {
+       "f": "mono",
+       "cor": "creme",
+       "c": 36,
+       "q": 10.72
+      }
+     ],
+     [
+      "txt",
+      1080,
+      705,
+      "1984",
+      44,
+      {
+       "f": "mono",
+       "cor": "creme",
+       "c": 36,
+       "q": 11.08
+      }
+     ],
+     [
+      "txt",
+      1320,
+      705,
+      "1985",
+      44,
+      {
+       "f": "mono",
+       "cor": "creme",
+       "c": 36,
+       "q": 11.44
+      }
+     ],
+     [
+      "txt",
+      1560,
+      705,
+      "1986",
+      44,
+      {
+       "f": "mono",
+       "cor": "creme",
+       "c": 36,
+       "q": 11.8
+      }
+     ]
+    ],
+    "tam": [
+     1920,
+     1080
+    ],
     "c": 36,
-    "lapis": [],
-    "grade": 1
+    "semente": 91,
+    "janela": false
    },
    "cam": [
     [
      null,
      0.5,
-     0.42,
-     0.96
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "ROSA MOTA",
+     "tx": "seis vitórias seguidas",
+     "x": 960,
+     "topo": 210,
+     "alt": 96,
+     "tam": 32,
+     "larg": 900,
+     "q": [
+      36,
+      9.4
+     ]
+    }
+   ],
+   "pq": "fala em \"Rosa Mota\"",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O JEJUM",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ],
+     [
+      "gente",
+      340,
+      275,
+      77.5,
+      17,
+      0,
+      34,
+      "corredor",
+      65,
+      {
+       "c": 37,
+       "q": "34",
+       "dur": 2.2,
+       "cor": "ouro"
+      }
+     ]
     ],
+    "tam": [
+     1920,
+     1080
+    ],
+    "c": 37,
+    "semente": 57,
+    "janela": false
+   },
+   "cam": [
     [
      null,
      0.5,
      0.5,
-     0.9
+     1.0
     ]
    ],
-   "cards": [
-    {
-     "foto": "rosa_mota",
-     "recorte": [
-      0.0,
-      0.0,
-      1.0,
-      0.8547
-     ],
-     "x": 1320,
-     "y": 520,
-     "w": 499,
-     "giro": -1.0,
-     "cor": 1
-    }
-   ],
+   "parado": true,
+   "cards": [],
    "placas": [
     {
-     "faixa": "ROSA MOTA",
-     "tx": "seis vitórias seguidas, de 1981 a 1986",
-     "x": 650,
-     "y": 510,
+     "faixa": "34 ANOS SEM VENCER",
+     "tx": "de 1946 a 1980",
+     "x": 960,
+     "topo": 520,
      "alt": 92,
      "tam": 32,
-     "larg": 860
+     "larg": 1240,
+     "q": [
+      37,
+      "34",
+      0.3
+     ]
     }
    ],
-   "dur": 0.8,
-   "trans": "fusao",
-   "pq": "fala em \"Rosa Mota\""
-  },
-  {
    "q": [
     37,
     0
    ],
-   "peca": {
-    "doc": "ss_giovani",
-    "w": 2448,
-    "c": 37,
-    "lapis": [],
-    "grade": 1
-   },
-   "cam": [
-    [
-     null,
-     0.4665,
-     0.3398,
-     0.8
-    ],
-    [
-     null,
-     0.5609,
-     0.3398,
-     0.8
-    ]
-   ],
-   "pq": "fala em \"Os brasileiros\""
+   "mao": 1,
+   "pq": "esquema"
   },
   {
    "q": [
@@ -5127,7 +6345,7 @@
     -0.12
    ],
    "peca": {
-    "doc": "ss_multidao",
+    "doc": "sp_aerea71",
     "w": 2000,
     "c": 37,
     "lapis": [],
@@ -5136,34 +6354,16 @@
    "cam": [
     [
      null,
-     0.5,
-     0.4,
-     0.96
+     0.5599,
+     0.6319,
+     0.8421
     ],
     [
      null,
-     0.5,
-     0.5,
-     0.9
+     0.4211,
+     0.6319,
+     0.8421
     ]
-   ],
-   "cards": [
-    {
-     "foto": "ss_multidao",
-     "x": 742,
-     "y": 538,
-     "w": 375,
-     "giro": -0.8,
-     "cor": 1
-    },
-    {
-     "foto": "ss_mar",
-     "x": 1178,
-     "y": 538,
-     "w": 375,
-     "giro": 0.6,
-     "cor": 1
-    }
    ],
    "placas": [
     {
@@ -5191,34 +6391,29 @@
     -0.12
    ],
    "peca": {
-    "doc": "ss_pelotao",
-    "w": 2000,
+    "doc": "paulista_70a",
+    "w": 2448,
     "c": 37,
     "lapis": [],
-    "grade": 1
+    "tom": [
+     214,
+     207,
+     192
+    ]
    },
    "cam": [
     [
      null,
-     0.5,
-     0.4,
-     0.96
+     0.474,
+     0.627,
+     0.8
     ],
     [
      null,
-     0.5,
-     0.5,
-     0.9
+     0.6,
+     0.627,
+     0.8
     ]
-   ],
-   "cards": [
-    {
-     "foto": "ss_pelotao",
-     "x": 1486,
-     "y": 538,
-     "w": 348,
-     "giro": -0.8
-    }
    ],
    "sobre": [
     {
@@ -5235,8 +6430,7 @@
       37,
       "Ele tinha",
       0.2
-     ],
-     "larg": 1000
+     ]
     }
    ],
    "dur": 0.8,
@@ -5250,11 +6444,15 @@
     -0.12
    ],
    "peca": {
-    "doc": "ss_atleta",
+    "doc": "paulista_70b",
     "w": 2000,
     "c": 37,
     "lapis": [],
-    "grade": 1
+    "tom": [
+     214,
+     207,
+     192
+    ]
    },
    "cam": [
     [
@@ -5272,10 +6470,10 @@
    ],
    "cards": [
     {
-     "foto": "ss_atleta",
+     "foto": "paulista_70b",
      "x": 1486,
      "y": 538,
-     "w": 412,
+     "w": 700,
      "giro": -0.8
     }
    ],
@@ -5303,7 +6501,7 @@
     -0.12
    ],
    "peca": {
-    "doc": "ss_largada",
+    "doc": "paulista_94a",
     "w": 2000,
     "c": 37,
     "lapis": [],
@@ -5312,26 +6510,16 @@
    "cam": [
     [
      null,
-     0.5,
-     0.4,
-     0.96
+     0.5075,
+     0.5648,
+     0.985
     ],
     [
      null,
-     0.5,
-     0.5,
-     0.9
+     0.5674,
+     0.5623,
+     0.8652
     ]
-   ],
-   "cards": [
-    {
-     "foto": "ss_largada",
-     "x": 960,
-     "y": 538,
-     "w": 995,
-     "giro": -0.8,
-     "cor": 1
-    }
    ],
    "placas": [
     {
@@ -5356,34 +6544,6 @@
    "q": [
     38,
     0
-   ],
-   "peca": {
-    "doc": "paulista_noite",
-    "w": 2226,
-    "c": 38,
-    "lapis": [],
-    "grade": 1
-   },
-   "cam": [
-    [
-     null,
-     0.4399,
-     0.5388,
-     0.8797
-    ],
-    [
-     null,
-     0.4697,
-     0.5075,
-     0.9394
-    ]
-   ],
-   "pq": "a foto da 1ª coluna, inteira"
-  },
-  {
-   "q": [
-    38,
-    2.68
    ],
    "peca": {
     "quadro": [
@@ -5461,27 +6621,30 @@
    "parado": true,
    "cards": [
     {
-     "foto": "paulista_noite",
-     "recorte": [
-      0.1161,
-      0.0,
-      0.7599,
-      1
-     ],
-     "x": 322,
-     "y": 420,
-     "w": 365,
-     "giro": -0.9,
-     "apaga": false,
-     "cor": 1
-    },
-    {
-     "foto": "paulista_1988",
+     "foto": "paulista_88b",
      "recorte": [
       0.0,
       0.3426,
       1.0,
       0.8608
+     ],
+     "x": 322,
+     "y": 420,
+     "w": 365,
+     "giro": -0.9,
+     "q": [
+      38,
+      0.3
+     ],
+     "apaga": false
+    },
+    {
+     "foto": "paulista_94b",
+     "recorte": [
+      0.0,
+      0.2304,
+      1.0,
+      0.8339
      ],
      "x": 748,
      "y": 420,
@@ -5491,15 +6654,16 @@
       38,
       7.68
      ],
-     "apaga": false
+     "apaga": false,
+     "cor": 1
     },
     {
-     "foto": "ss_elite",
+     "foto": "sp_masp93",
      "recorte": [
       0.0,
-      0.0,
-      0.8004,
-      1
+      0.2614,
+      1.0,
+      0.8322
      ],
      "x": 1172,
      "y": 420,
@@ -5540,7 +6704,11 @@
      "topo": 575,
      "alt": 60,
      "tam": 31,
-     "larg": 385
+     "larg": 385,
+     "q": [
+      38,
+      0.55
+     ]
     },
     {
      "faixa": "1989",
@@ -5582,6 +6750,8 @@
      ]
     }
    ],
+   "dur": 0.8,
+   "trans": "fusao",
    "pq": "painel"
   },
   {
@@ -5599,19 +6769,17 @@
    "cam": [
     [
      null,
-     0.4944,
-     0.5828,
-     0.985
-    ],
-    [
-     null,
      0.5,
      0.5754,
      0.8838
+    ],
+    [
+     null,
+     0.4944,
+     0.5828,
+     0.985
     ]
    ],
-   "dur": 0.8,
-   "trans": "fusao",
    "pq": "fala em \"Em mais\""
   },
   {
@@ -5785,7 +6953,7 @@
    ],
    "peca": {
     "doc": "gazeta_predio",
-    "w": 2176,
+    "w": 2448,
     "c": 40,
     "lapis": [],
     "grade": 1
@@ -5793,15 +6961,15 @@
    "cam": [
     [
      null,
-     0.4925,
-     0.5784,
-     0.985
+     0.491,
+     0.58,
+     0.8
     ],
     [
      null,
-     0.4497,
-     0.5651,
-     0.8994
+     0.4,
+     0.58,
+     0.8
     ]
    ],
    "cards": [
@@ -5884,13 +7052,13 @@
      "festa54_5",
      "festa54_1",
      "festa54_9",
-     "ss_dupla",
-     "esperia",
+     "sp_1971",
      "julio_campanha",
      "vargas_1930",
      "vargas_comicio",
      "cruzeiro_30",
-     "rotativa"
+     "rotativa",
+     "rev32b"
     ]
    },
    "cam": [
@@ -5969,13 +7137,13 @@
      "festa54_5",
      "festa54_1",
      "festa54_9",
-     "ss_dupla",
-     "esperia",
+     "sp_1971",
      "julio_campanha",
      "vargas_1930",
      "vargas_comicio",
      "cruzeiro_30",
-     "rotativa"
+     "rotativa",
+     "rev32b"
     ]
    },
    "cam": [
