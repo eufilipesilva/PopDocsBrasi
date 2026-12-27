@@ -30,3 +30,4 @@ videos/*/previas/prancha.html
 # Shorts da semana (motor/semana.py): o vídeo fica só no PC; capas e textos vão para o Git
 videos/*/saidas/semana/*.mp4
 videos/*/saidas/semana/*-TESTE*
+videos/*/saidas/*-som.*

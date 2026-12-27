@@ -9,6 +9,8 @@ O fluxo completo do canal, da pesquisa à publicação, está no [`LEIA-ME.md`](
 - **Motor (código):** esta pasta, `motor/`
 - **Vídeos:** `videos/<slug>/`
 
+> **O desenho dos vídeos descrito aqui é o do motor antigo, aposentado em 26/12/2026.** O oficial está em [`FILME.md`](FILME.md). Deste manual continuam valendo o roteiro, a checagem, a voz e a pasta do vídeo.
+
 ## Arquivos do motor
 
 | Arquivo | O que faz |

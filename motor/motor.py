@@ -418,7 +418,10 @@ def limpar(V):
 if __name__ == '__main__':
     if not sys.flags.utf8_mode:  # Windows opens files as cp1252 by default; the project files are UTF-8
         sys.exit(subprocess.call([sys.executable, '-X', 'utf8'] + sys.argv))
-    args = [a for a in sys.argv[2:] if a != '--teste']; teste = '--teste' in sys.argv
+    args = [a for a in sys.argv[2:] if a not in ('--teste', '--antigo')]; teste = '--teste' in sys.argv
+    # since 26/12/2026 the official renderer is produz.py (long video) + semana.py (Shorts); this one still draws the older dossiers, which have no roteiro.py
+    if '--antigo' not in sys.argv and os.path.exists(f'{sys.argv[1]}/roteiro.py') and (not args or args[0] in ('tudo', 'shorts', 'capas', 'cena') or {'shots', 'clips', 'trans', 'mix'} & set(args)):
+        sys.exit(f'  ! o motor antigo foi aposentado. Vídeo longo: python motor/produz.py {sys.argv[1]} (e depois com --final). Shorts: python motor/semana.py {sys.argv[1]} --final.\n    Para usar o antigo mesmo assim, acrescente --antigo.')
     if args[:1] == ['novo']:   # python motor.py videos/<slug> novo "Nome" "TÍTULO"  (new dossier folder, see dossie.py)
         import dossie; dossie.novo(sys.argv[1], *args[1:3]); sys.exit(0)
     if args[:1] == ['roteiro']:   # python motor.py videos/<slug> roteiro  (roteiro.py -> scenes, Shorts, fact-check; no credits)
@@ -430,7 +433,7 @@ if __name__ == '__main__':
     if args[:1] == ['tudo']:   # python motor.py videos/<slug> tudo  (checks, long video, Shorts with covers, delivery: one command once the voice exists)
         import verificar, shorts, entrega
         if not verificar.verificar(sys.argv[1]): sys.exit('  ! resolva o que está marcado com ! antes de renderizar')
-        run([sys.executable, *sys.argv[:2]]); shorts.fazer(sys.argv[1]); entrega.entrega(sys.argv[1]); sys.exit(0)
+        run([sys.executable, *sys.argv[:2], '--antigo']); shorts.fazer(sys.argv[1]); entrega.entrega(sys.argv[1]); sys.exit(0)
     if args[:1] == ['shorts']:   # python motor.py videos/<slug> shorts [nome ...] [--teste]  (see shorts.py)
         import shorts; shorts.fazer(sys.argv[1], args[1:], teste); sys.exit(0)
     if args[:1] == ['capas']:   # python motor.py videos/<slug> capas [nome ...]  (vertical covers of the Shorts, see capas.py)

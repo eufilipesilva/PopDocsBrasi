@@ -3,10 +3,11 @@
 Canal de documentários no YouTube, estilo dossiê, sem rosto. Um vídeo por semana. Narração da ElevenLabs com a voz do vídeo do Diesel (`UNBIyLbtFB9k7FKW8wJv`) em todo vídeo e Short novo, por decisão do Filipe em 22/12/2026. Os episódios Eastman, Kellogg, Ponzi, Habsburgo, SL-1 e Jensen foram gravados com a voz Leonardo (`4XmhZ74tBbUVCXIYNMMo`).
 
 - O fluxo completo (pesquisa → roteiro → checagem → voz → render → Short → publicação) e o mapa das pastas estão em `LEIA-ME.md`.
-- O motor e o Estúdio estão em `motor/`. O manual completo está em `motor/LEIA-ME.md`, e a instalação em `motor/INSTALAR.md`.
+- **Motor oficial desde 26/12/2026: `produz.py` (vídeo longo) e `semana.py` (7 Shorts), com o manual em `motor/FILME.md`.** O antigo foi aposentado (zip em `motor/aposentado/`): não usar `motor.py ... tudo`, `shorts` nem `capas` em dossiê com `roteiro.py`.
+- O motor e o Estúdio estão em `motor/`. O manual das peças comuns está em `motor/LEIA-ME.md`, e a instalação em `motor/INSTALAR.md`.
 - Cada vídeo tem uma pasta em `videos/<slug>/` (cenas, fotos, transições, cores, narração em cache, saídas).
-- Dossiê novo: `motor.py videos/<slug> novo "Nome" "TÍTULO"`, escrever só `videos/<slug>/roteiro.py`, `... roteiro`, `... verificar`, voz, `... tudo` (longo, Shorts, capas, textos, pasta PUBLICAR e página). O que é gerado nunca se edita à mão. Modelo pronto: `videos/raoni/roteiro.py`.
-- Renderizar só o longo: `python motor/motor.py videos/<slug>`. Estúdio local: `python motor/estudio_local/servidor.py`.
+- Dossiê novo: `motor.py videos/<slug> novo "Nome" "TÍTULO"`, escrever só `videos/<slug>/roteiro.py`, `... roteiro`, `... verificar`, voz (na nuvem). Depois `imagens.json`, `produz.py videos/<slug>`, a prancha aprovada, `produz.py videos/<slug> --final`, `semana.json` e `semana.py videos/<slug> --final`. O que é gerado nunca se edita à mão. Modelo pronto: `videos/raoni/roteiro.py`.
+- Os dossiês antigos sem `roteiro.py` (Diesel, Eastman, Kellogg, Habsburgo, Ponzi, SL-1, Jensen, Kopenhagen) ainda são desenhados pelo `motor.py`. Estúdio local: `python motor/estudio_local/servidor.py`.
 
 ## Regras
 

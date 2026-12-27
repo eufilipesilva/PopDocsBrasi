@@ -4,7 +4,7 @@ uso:  python motor/produz.py videos/<slug>            PREPARA: confere as fontes
       python motor/produz.py videos/<slug> --final    MONTA: o vídeo inteiro, a conferência do arquivo pronto, uma cópia leve e os textos do YouTube
       python motor/produz.py videos/<slug> --textos   só os textos do YouTube e a legenda
 
-ANTES: roteiro.py e voz prontos (motor.py) e a lista videos/<slug>/imagens.json (cada imagem e a palavra que a chama; veja diretor.py).
+ANTES: roteiro.py e voz prontos (motor.py ... roteiro; a voz é gravada na nuvem) e a lista videos/<slug>/imagens.json (cada imagem e a palavra que a chama; veja diretor.py).
 A PRANCHA (videos/<slug>/previas/prancha.html) é o storyboard: cada plano com a imagem, a hora, a fala e o motivo da escolha. Abre com dois cliques.
 O número de cada plano (13.2 = segundo plano da cena 13) é o mesmo que se usa no ajustes.json para mudar alguma coisa. Depois de mudar, rode de novo.
 Nada aqui gasta crédito de voz, publica nem mexe no vídeo antigo: a saída fica na pasta de trabalho (filme.mp4 e filme-leve.mp4).
@@ -33,6 +33,17 @@ def baixa(E):
     P = {k: v["arquivo"] for k, v in json.load(open(f"{E}/imagens.json", encoding="utf-8")).items() if k[0] != "_" and v.get("arquivo") and v.get("usa") is not False} if os.path.exists(f"{E}/imagens.json") else {}
     falta = {k: a for k, a in P.items() if not os.path.exists(f"{E}/img/acervo/{k}.jpg")}; print(f"   {len(P)} imagens de acervo na lista, {len(falta)} para baixar")
     if falta: acervo.pega(E, falta)
+
+
+def som(E):
+    """a voz, a música, os tempos, a legenda e a miniatura, sem desenhar cena nenhuma. Dossiê que já tem o vídeo do motor antigo fica como está"""
+    import motor
+    v = motor.Video(E); s = f"{v.V}/saidas/{v.slug}"; m = s + "-som.m4a"; J = lambda f: json.load(open(f, encoding="utf-8")) if os.path.exists(f) else []
+    if os.path.exists(s + ".mp4") and os.path.exists(s + "-legendas.srt") and len(J(v.w("plan.json")) or J(f"{v.V}/previas/plan.json")) == len(v.S): print("   o som é o do vídeo que já existe"); return
+    v.tts(); v.plan(); v.som(); v.srt()
+    if not os.path.exists(m) or os.path.getmtime(m) < os.path.getmtime(s + "-som.wav"):
+        subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", s + "-som.wav", "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", s + "-som.parte.m4a"], check=True); os.replace(s + "-som.parte.m4a", m)
+    v.thumb()
 
 
 def dirige(E):
@@ -137,7 +148,7 @@ if __name__ == "__main__":
     if "--parte" in sys.argv: k = sys.argv.index("--parte"); quadros(E, int(sys.argv[k + 1]), PARTES, sys.argv[k + 2]); sys.exit()
     if "--textos" in sys.argv: import filme; textos(E, filme.Filme(E)); sys.exit()
     if "--final" not in sys.argv:
-        et("fontes", conferidas, E); et("imagens", baixa, E); et("direção", dirige, E); et("conferência e prancha", olha, E)
+        et("fontes", conferidas, E); et("imagens", baixa, E); et("som e tempos", som, E); et("direção", dirige, E); et("conferência e prancha", olha, E)
     else:
         import filme
         et("fontes", conferidas, E); F, R = et("conferência", confere, E)

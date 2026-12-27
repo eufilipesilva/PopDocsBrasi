@@ -2,6 +2,8 @@
 
 Este é o mapa do projeto. Ele diz em que ordem as coisas acontecem, que arquivo cada etapa produz e qual ferramenta usar. Os detalhes técnicos de cada ferramenta estão em [`motor/LEIA-ME.md`](motor/LEIA-ME.md), e a instalação no computador em [`motor/INSTALAR.md`](motor/INSTALAR.md).
 
+> **Motor oficial desde 26/12/2026:** `motor/produz.py` (vídeo longo) e `motor/semana.py` (7 Shorts), explicados em [`motor/FILME.md`](motor/FILME.md). Nas etapas 6 a 8 abaixo, os comandos `motor.py`, `tudo`, `shorts` e `capas` são do motor antigo, guardado em [`motor/aposentado/`](motor/aposentado/LEIA-ME.md), e só valem para dossiês sem `roteiro.py`.
+
 ## Quem faz o quê
 
 - **Filipe** escolhe o tema, aprova o roteiro, confere a checagem frase a frase, mexe no Estúdio e publica no YouTube.

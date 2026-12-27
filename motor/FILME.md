@@ -1,6 +1,6 @@
 # Vídeo longo em filme: do roteiro ao vídeo com dois comandos
 
-Neste modo a imagem enche a tela e troca na hora em que a voz fala dela, e a fala fica só na legenda. Serve para qualquer dossiê que já tenha `roteiro.py` e voz gravada. O caminho antigo (`motor.py ... tudo`) continua igual. Os 7 Shorts da semana saem do `semana.py` (veja abaixo).
+Neste modo a imagem enche a tela e troca na hora em que a voz fala dela, e a fala fica só na legenda. Serve para qualquer dossiê que já tenha `roteiro.py` e voz gravada. **Este é o motor oficial do canal desde 26/12/2026.** O antigo está guardado em `motor/aposentado/`. Os 7 Shorts da semana saem do `semana.py` (veja abaixo).
 
 ## Passo a passo
 
@@ -8,7 +8,7 @@ Neste modo a imagem enche a tela e troca na hora em que a voz fala dela, e a fal
 |---|---|---|
 | 1 | `roteiro.py` com a fonte de cada frase, checagem aprovada e voz gravada | como sempre |
 | 2 | `imagens.json`: cada imagem e a palavra da narração que a chama | Claude |
-| 3 | `produz.py videos/<slug>`: prepara tudo e escreve a prancha | o motor |
+| 3 | `produz.py videos/<slug>`: monta som, tempos, legenda e miniatura, dirige e escreve a prancha | o motor |
 | 4 | Abrir `videos/<slug>/previas/prancha.html` e dizer o que mudar | Filipe |
 | 5 | `produz.py videos/<slug> --final`: monta o vídeo e os textos do YouTube | o motor |
 

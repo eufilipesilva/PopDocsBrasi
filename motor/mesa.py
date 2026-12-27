@@ -561,8 +561,8 @@ class Video:
     def __init__(self, pasta):
         from comum import work_dir; import dinamico
         self.V = os.path.abspath(pasta); J = lambda f, p=None: json.load(open(f, encoding="utf-8")) if os.path.exists(f) else p; self.cfg = J(f"{self.V}/video.json"); self.slug = self.cfg["slug"]; self.S = J(f"{self.V}/scenes.json"); self.F = J(f"{self.V}/fotos.json", {}); self.D = J(f"{self.V}/{MESA}", {}); self.F = {**self.F, **self.D.get("fotos", {})}; self.WD = work_dir(self.slug) + "-mesa"; os.makedirs(f"{self.WD}/saidas", exist_ok=True); json.dump({"slug": self.slug}, open(f"{self.WD}/meta.json", "w"))
-        o = work_dir(self.slug); self.som = f"{self.V}/saidas/{self.slug}.mp4"; self.P = J(f"{o}/plan.json") or J(f"{self.V}/previas/plan.json"); wav = f"{o}/narr.wav"; srt = f"{self.V}/saidas/{self.slug}-legendas.srt"
-        if not self.P or len(self.P) != len(self.S) or not os.path.exists(self.som) or not os.path.exists(srt): raise SystemExit("monte antes o vídeo longo com o motor.py: a mesa usa o som e os tempos dele")
+        o = work_dir(self.slug); self.som = next((f for f in (f"{self.V}/saidas/{self.slug}.mp4", f"{self.V}/saidas/{self.slug}-som.m4a") if os.path.exists(f)), ""); self.P = J(f"{o}/plan.json") or J(f"{self.V}/previas/plan.json"); wav = f"{o}/narr.wav"; srt = f"{self.V}/saidas/{self.slug}-legendas.srt"
+        if not self.P or len(self.P) != len(self.S) or not os.path.exists(self.som) or not os.path.exists(srt): raise SystemExit("falta o som do vídeo: rode python motor/produz.py videos/<slug>")
         if not os.path.exists(wav): wav = self.som
         import filecmp, shutil; c = f"{self.WD}/saidas/{self.slug}-legendas.srt"
         if not os.path.exists(c) or not filecmp.cmp(srt, c, False): shutil.copy(srt, c)
