@@ -406,7 +406,7 @@
    "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=os%20executivos%20dispensaram%20o%20cantor"
   ],
   "trecho": "ESH: \"os executivos dispensaram o cantor, que pagou pelas fitas\".",
-  "obs": "(cena 24) Também em: Short seroma.",
+  "obs": "(cena 24)",
   "conferido": false
  },
  {
@@ -959,52 +959,7 @@
   "conferido": false
  },
  {
-  "frase": "Enquanto você pensa: ele estava com um disco novo quase pronto. Aí apagou as letras.",
-  "situacao": "Confirmado",
-  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
-  "links": [
-   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=foi%20gravada%20meses%20antes%20de%20Tim%20Maia%20aderir%20%C3%A0%20seita"
-  ],
-  "trecho": "ESH: \"toda a parte instrumental dos álbuns dessa fase foi gravada meses antes de Tim Maia aderir à seita, com outras letras\"; \"As letras originais foram todas apagadas\".",
-  "obs": "(Short seroma)",
-  "conferido": false
- },
- {
-  "frase": "Pôs outras no lugar, sobre um livro que dizia que viemos de outro planeta.",
-  "situacao": "Confirmado",
-  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
-  "links": [
-   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=foi%20gravada%20meses%20antes%20de%20Tim%20Maia%20aderir%20%C3%A0%20seita"
-  ],
-  "trecho": "ESH: \"toda a parte instrumental dos álbuns dessa fase foi gravada meses antes de Tim Maia aderir à seita, com outras letras\"; \"As letras originais foram todas apagadas\". ESH: \"avistou o livro “Universo em Desencanto”\"; \"criou o culto baseado na ideia de que os humanos não são deste planeta\".",
-  "obs": "(Short seroma)",
-  "conferido": false
- },
- {
-  "frase": "Ele comprou as fitas e abriu a própria gravadora. Levava os discos às lojas com as próprias mãos.",
-  "situacao": "Confirmado",
-  "fonte": "Tom Cardoso, BBC News Brasil, no Correio Braziliense (3/4/2025); Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
-  "links": [
-   "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html#:~:text=abrevia%C3%A7%C3%A3o%20de%20seu%20nome",
-   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/"
-  ],
-  "trecho": "BBC: \"Tim não desistiu e fundou a própria gravadora, a Seroma — abreviação de seu nome, Sebastião Rodrigues Maia\". ESH: \"que pagou pelas fitas e fundou seu selo próprio\". BBC: \"com a ajuda dos músicos de sua banda, passou a entregar pessoalmente os discos nas grandes lojas\".",
-  "obs": "(Short seroma)",
-  "conferido": false
- },
- {
-  "frase": "Quase ninguém comprou.",
-  "situacao": "Confirmado",
-  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
-  "links": [
-   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=dado%20o%20fracasso%20de%20vendas%20dos%20discos"
-  ],
-  "trecho": "ESH: \"a falta de shows, dado o fracasso de vendas dos discos\"; \"As rádios não tocavam\".",
-  "obs": "(Short seroma)",
-  "conferido": false
- },
- {
-  "frase": "E Seroma, achou? Sebastião Rodrigues Maia. Junte o começo de cada nome.",
+  "frase": "Achou? Sebastião Rodrigues Maia. Junte o começo de cada nome.",
   "situacao": "Confirmado",
   "fonte": "Tom Cardoso, BBC News Brasil, no Correio Braziliense (3/4/2025); Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
   "links": [

@@ -4,7 +4,7 @@ from dossie import *
 NOME = 'Tom Jobim'
 LINK = ''
 SEMPRE = {}
-RECONFERIR = ['O livro "Na solidão da noite", com as 12 inéditas, já saiu? O roteiro diz que está previsto para janeiro de 2027.',
+RECONFERIR = ['O livro "Na solidão da noite", com as 12 inéditas, já saiu? O roteiro diz só 2027: uma fonte dá janeiro, outra (Correio Braziliense, 11/2026) diz que a editora não marcou a data.',
               'O festival do centenário no Rio tem data confirmada? (hoje não entra no roteiro)']
 F = {
  'CRAVO': ('Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim', 'https://dicionariompb.com.br/artista/tom-jobim/'),
@@ -152,7 +152,7 @@ R = [
   [f('E a obra ainda não acabou. Nos papéis guardados pelo Instituto Antonio Carlos Jobim, o pesquisador Gabriel Gonzaga diz ter achado 12 músicas inéditas.', A, 'RIO', 'RIO: "figuram 12 canções descobertas pelo pesquisador paulista Gabriel Gonzaga no acervo do Instituto Antônio Carlos Jobim".', acha='12 canções descobertas pelo pesquisador'),
    f('Estima-se que sejam dos anos 50, de antes de a bossa nova se firmar.', A, 'RIO', 'RIO: "datem de 1952 a 1959, período bem anterior à consolidação da Bossa Nova".', acha='datem de 1952 a 1959'),
    f('Ele comparou cada uma com os discos e com as partituras já publicadas. Nenhuma aparecia.', C, 'RIO', 'RIO: "O estudioso analisou tanto a discografia oficial quanto a coleção de livros Cancioneiro Jobim, e constatou que nenhuma das peças aparecia nesses registros".', acha='nenhuma das peças aparecia nesses registros'),
-   f('O livro com as 12 está previsto para janeiro de 2027, o mês do centenário.', C, 'RIO', 'RIO: "previsto para ser lançado em janeiro de 2027, à época do centenário do maestro".', 'Reconferir antes de gravar e na véspera.', acha='previsto para ser lançado em janeiro de 2027')]),
+   f('O livro com as 12 está previsto para 2027, o ano do centenário.', C, 'RIO', 'RIO: "previsto para ser lançado em janeiro de 2027, à época do centenário do maestro".', 'Reconferir antes de gravar e na véspera.', acha='previsto para ser lançado em janeiro de 2027')]),
  (dict(t='quote', q='Acredito que aprendi minhas canções com os pássaros da floresta brasileira.', who='Tom Jobim, 1991', src='Associated Press, no New York Times', bg='jobim_1972'),
   [f('Numa entrevista de 1991, Tom disse que foi um menino de praia, e que acreditava ter aprendido suas canções com os pássaros da floresta brasileira.', C, 'NYT', 'NYT: "I was a beach boy, and I believe I learned my songs from the birds of the Brazilian forest," he told The Associated Press in a 1991 interview".', acha='I was a beach boy')]),
  (dict(t='end'), [f('Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.', T)]),
@@ -237,10 +237,10 @@ SEMANA = dict(comeca='2027-01-19', shorts=[
         u('Doze não apareciam em lugar nenhum.', 'Ele comparou', 'E a obra'),
         u('Estima-se que sejam dos anos 50, de antes de a bossa nova se firmar.', 'Estima-se'),
         u('Ou seja: podem ter ficado quase setenta anos no papel.', 'Estima-se', 'E a obra'),
-        u('O livro com elas está previsto para janeiro de 2027. O mês em que Tom faria cem anos.', 'O livro com as 12')], pergunta='Você quer ouvir uma música nova de Tom Jobim?',
+        u('O livro com elas está previsto para 2027. O ano em que Tom faria cem anos.', 'O livro com as 12')], pergunta='Você quer ouvir uma música nova de Tom Jobim?',
       capa=dict(foto='jobim_1965', titulo='12 MÚSICAS|INÉDITAS', faixa='Tom Jobim, 100 anos'),
       yt=['Acharam 12 músicas inéditas de Tom Jobim', 'As 12 músicas de Tom Jobim que ficaram fora dos discos'],
-      desc='Um pesquisador encontrou 12 composições inéditas no acervo do Instituto Antonio Carlos Jobim. O livro está previsto para janeiro de 2027.', tags='músicas inéditas, Gabriel Gonzaga, Instituto Antonio Carlos Jobim, centenário'),
+      desc='Um pesquisador encontrou 12 composições inéditas no acervo do Instituto Antonio Carlos Jobim. O livro está previsto para 2027.', tags='músicas inéditas, Gabriel Gonzaga, Instituto Antonio Carlos Jobim, centenário'),
 ])
 
 # ---------------------------------------------------------------- textos do YouTube

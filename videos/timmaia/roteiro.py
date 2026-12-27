@@ -175,14 +175,9 @@ SEMANA = dict(comeca='2027-02-23', shorts=[
       capa=dict(foto='janela', titulo='LENDA OU|VERDADE?', faixa='as histórias de Tim Maia'),
       yt=['Tim Maia nu na janela: lenda ou verdade?', 'O guitarrista que desmente as lendas de Tim Maia'],
       desc='O guitarrista Paulinho Guitarra estava lá e conta outra versão das lendas de Tim Maia.', tags='Paulinho Guitarra, Nelson Motta, Vale Tudo, Serginho Trombone, lendas da música'),
- dict(nome='seroma', fala=[
+ dict(nome='seroma', fala=[        # pergunta + 3 segundos para pensar + resposta; formato em teste (modelo: F:/popdocs-work/x/teste-seroma/faz.py)
         u('Tim Maia escondeu o próprio nome numa palavra: Seroma. Tente achar.', 'Tim comprou as fitas'),
-        u('Enquanto você pensa: ele estava com um disco novo quase pronto. Aí apagou as letras.', 'Tim estava gravando'),
-        u('Pôs outras no lugar, sobre um livro que dizia que viemos de outro planeta.', 'Tim estava gravando', 'Era "Universo'),
-        u('A gravadora ouviu aquilo e dispensou o cantor.', 'A gravadora ouviu'),
-        u('Ele comprou as fitas e abriu a própria gravadora. Levava os discos às lojas com as próprias mãos.', 'Tim comprou as fitas', 'Ele e os músicos'),
-        u('Quase ninguém comprou.', 'Quase ninguém'),
-        u('E Seroma, achou? Sebastião Rodrigues Maia. Junte o começo de cada nome.', 'Tim comprou as fitas')], pergunta='Que nome teria a sua gravadora?',
+        u('Achou? Sebastião Rodrigues Maia. Junte o começo de cada nome.', 'Tim comprou as fitas')], pergunta='Que nome teria a sua gravadora?',
       capa=dict(foto='estudio', titulo='SE + RO + MA', faixa='o código de Tim Maia'),
       yt=['O nome escondido na gravadora de Tim Maia', 'Dispensado, Tim Maia abriu a própria gravadora'],
       desc='A gravadora dispensou Tim Maia. Ele comprou as fitas e abriu a Seroma.', tags='Seroma, gravadora independente, Tim Maia Racional, 1975'),
