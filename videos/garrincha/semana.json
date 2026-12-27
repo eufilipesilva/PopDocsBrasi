@@ -50,6 +50,10 @@
    "voz": [
     [
      "longo",
+     7
+    ],
+    [
+     "longo",
      9
     ],
     [
@@ -76,6 +80,10 @@
    "desc": "Expulso contra o Chile, Garrincha foi liberado para a final depois que a única testemunha não apareceu.",
    "tags": "Copa de 1962, Chile, expulsão, bicampeão, Tchecoslováquia",
    "voz": [
+    [
+     "longo",
+     18
+    ],
     [
      "longo",
      19
@@ -107,6 +115,11 @@
     [
      "longo",
      18
+    ],
+    [
+     "longo",
+     19,
+     "Garrincha jogou a final"
     ]
    ],
    "abre": {
@@ -135,6 +148,10 @@
     [
      "longo",
      22
+    ],
+    [
+     "longo",
+     23
     ]
    ],
    "abre": {
@@ -156,6 +173,14 @@
    "desc": "No Jogo da Gratidão, em 1973, 131.555 pessoas pagaram para ajudar e aplaudir Garrincha.",
    "tags": "Jogo da Gratidão, Maracanã, 1973, Armando Marques, despedida",
    "voz": [
+    [
+     "longo",
+     26
+    ],
+    [
+     "longo",
+     28
+    ],
     [
      "longo",
      34

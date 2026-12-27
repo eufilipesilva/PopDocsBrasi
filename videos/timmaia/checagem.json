@@ -728,13 +728,13 @@
   "conferido": false
  },
  {
-  "frase": "Tim Maia não queria que você ouvisse este disco.",
+  "frase": "Tim Maia não queria que você ouvisse este disco. É da época em que ele esperava um disco voador.",
   "situacao": "Confirmado",
   "fonte": "Tom Cardoso, BBC News Brasil, no Correio Braziliense (3/4/2025)",
   "links": [
-   "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html#:~:text=passou%20a%20renegar%2C%20at%C3%A9%20o%20fim%20da%20vida"
+   "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html#:~:text=ca%C3%ADssem%20no%20esquecimento"
   ],
-  "trecho": "BBC: \"passou a renegar, até o fim da vida, tudo que remetesse a essa fase\".",
+  "trecho": "BBC: \"fez com que Tim Maia fizesse de tudo para que os dois álbuns caíssem no esquecimento\"; \"o cantor percebeu que os discos voadores jamais pousariam\".",
   "obs": "(Short racional)",
   "conferido": false
  },
@@ -751,24 +751,25 @@
   "conferido": false
  },
  {
-  "frase": "Tim Maia apareceu nu na janela? Depende de quem conta.",
+  "frase": "Tim Maia esperou um disco voador que nunca veio. Aí apareceu nu na janela? Depende de quem conta.",
   "situacao": "Atribuído à fonte",
-  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+  "fonte": "Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025); Tom Cardoso, BBC News Brasil, no Correio Braziliense (3/4/2025)",
   "links": [
-   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=Mas%20ele%20estava%20vestido"
+   "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/#:~:text=Mas%20ele%20estava%20vestido",
+   "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html"
   ],
-  "trecho": "ESH: \"o cantor surgiu pelado na janela\"; \"Mas ele estava vestido\".",
+  "trecho": "ESH: \"o cantor surgiu pelado na janela\"; \"Mas ele estava vestido\". BBC: \"o cantor percebeu que os discos voadores jamais pousariam\".",
   "obs": "(Short janela)",
   "conferido": false
  },
  {
-  "frase": "A palavra Seroma esconde um nome.",
+  "frase": "A palavra Seroma esconde um nome. Tim Maia a criou quando seguia um grupo que falava em discos voadores.",
   "situacao": "Confirmado",
   "fonte": "Tom Cardoso, BBC News Brasil, no Correio Braziliense (3/4/2025)",
   "links": [
-   "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html#:~:text=abrevia%C3%A7%C3%A3o%20de%20seu%20nome"
+   "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html#:~:text=fundou%20a%20pr%C3%B3pria%20gravadora"
   ],
-  "trecho": "BBC: \"a Seroma — abreviação de seu nome, Sebastião Rodrigues Maia\".",
+  "trecho": "BBC: \"fundou a própria gravadora\"; \"o cantor percebeu que os discos voadores jamais pousariam\".",
   "obs": "(Short seroma)",
   "conferido": false
  },

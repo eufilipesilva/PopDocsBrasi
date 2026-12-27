@@ -64,10 +64,10 @@ Longo: 41 cenas, 5796 caracteres, cerca de 7 minutos. Shorts: 0, 0 caracteres de
 
 Abertura nova de cada um; o resto usa a voz do vídeo longo.
 
-- **racional**: Tim Maia não queria que você ouvisse este disco.
+- **racional**: Tim Maia não queria que você ouvisse este disco. É da época em que ele esperava um disco voador.
 - **discovoador**: Um livro em cima da mesa fez Tim Maia esperar um disco voador.
-- **janela**: Tim Maia apareceu nu na janela? Depende de quem conta.
-- **seroma**: A palavra Seroma esconde um nome.
+- **janela**: Tim Maia esperou um disco voador que nunca veio. Aí apareceu nu na janela? Depende de quem conta.
+- **seroma**: A palavra Seroma esconde um nome. Tim Maia a criou quando seguia um grupo que falava em discos voadores.
 - **jim**: Antes de ser Tim Maia, ele foi Jim. E foi deportado.
 - **amigos**: Tim Maia e Roberto Carlos já dividiram o mesmo grupo.
 - **ultimo**: O último show de Tim Maia não chegou ao fim da primeira música.

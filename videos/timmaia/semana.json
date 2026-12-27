@@ -30,7 +30,7 @@
     ]
    ],
    "abre": {
-    "diz": "Tim Maia não queria que você ouvisse este disco."
+    "diz": "Tim Maia não queria que você ouvisse este disco. É da época em que ele esperava um disco voador."
    },
    "capa": {
     "foto": "vinil",
@@ -78,6 +78,10 @@
    "voz": [
     [
      "longo",
+     27
+    ],
+    [
+     "longo",
      28
     ],
     [
@@ -86,7 +90,7 @@
     ]
    ],
    "abre": {
-    "diz": "Tim Maia apareceu nu na janela? Depende de quem conta."
+    "diz": "Tim Maia esperou um disco voador que nunca veio. Aí apareceu nu na janela? Depende de quem conta."
    },
    "capa": {
     "foto": "janela",
@@ -111,10 +115,14 @@
     [
      "longo",
      24
+    ],
+    [
+     "longo",
+     25
     ]
    ],
    "abre": {
-    "diz": "A palavra Seroma esconde um nome."
+    "diz": "A palavra Seroma esconde um nome. Tim Maia a criou quando seguia um grupo que falava em discos voadores."
    },
    "capa": {
     "foto": "estudio",
@@ -196,6 +204,10 @@
    "desc": "Em 8 de março de 1998, em Niterói, Tim Maia não terminou os primeiros versos e saiu do palco.",
    "tags": "Niterói, Teatro Municipal, 1998, síndico do Brasil, Jorge Ben Jor",
    "voz": [
+    [
+     "longo",
+     36
+    ],
     [
      "longo",
      37
