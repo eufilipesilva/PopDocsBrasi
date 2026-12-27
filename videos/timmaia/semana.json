@@ -23,10 +23,6 @@
     [
      "longo",
      33
-    ],
-    [
-     "longo",
-     34
     ]
    ],
    "abre": {
@@ -83,10 +79,6 @@
     [
      "longo",
      28
-    ],
-    [
-     "longo",
-     29
     ]
    ],
    "abre": {
@@ -110,15 +102,18 @@
    "voz": [
     [
      "longo",
-     23
+     23,
+     "Tim estava",
+     "sobre o livro."
+    ],
+    [
+     "longo",
+     23,
+     "A gravadora ouviu"
     ],
     [
      "longo",
      24
-    ],
-    [
-     "longo",
-     25
     ]
    ],
    "abre": {
@@ -147,10 +142,6 @@
     [
      "longo",
      10
-    ],
-    [
-     "longo",
-     11
     ]
    ],
    "abre": {
@@ -182,7 +173,9 @@
     ],
     [
      "longo",
-     14
+     14,
+     "Em 1970",
+     "paradas do Rio."
     ]
    ],
    "abre": {
@@ -206,7 +199,9 @@
    "voz": [
     [
      "longo",
-     36
+     36,
+     "Depois da",
+     "pelo som."
     ],
     [
      "longo",

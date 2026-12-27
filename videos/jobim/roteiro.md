@@ -67,7 +67,7 @@ Abertura nova de cada um; o resto usa a voz do vídeo longo.
 
 - **vaia**: Ganhou o primeiro lugar e chorou sozinho no carro.
 - **sinatra**: Dizem que o telefone tocou num bar do Rio, e era Frank Sinatra.
-- **astrud**: Ela cantou o maior sucesso do Brasil no mundo e recebeu 120 dólares.
+- **astrud**: Astrud Gilberto cantou o maior sucesso do Brasil no mundo e recebeu 120 dólares.
 - **garota**: Garota de Ipanema tinha outro nome.
 - **aguas**: Um clássico do Brasil foi escrito em papel de pão.
 - **elis**: No meio do disco com Tom Jobim, Elis Regina quis largar tudo.

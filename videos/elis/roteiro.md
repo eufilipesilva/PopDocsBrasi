@@ -65,7 +65,7 @@ Abertura nova de cada um; o resto usa a voz do vídeo longo.
 
 - **tumulo**: Num desenho, enterraram Elis Regina dez anos antes de ela morrer.
 - **vaia**: A maior cantora do Brasil foi vaiada. Um homem gritou por ela.
-- **hino**: Num desenho, Henfil enterrou Elis Regina. Em outro, mostrou o perdão. Entre os dois, houve uma canção.
+- **hino**: Num desenho, Henfil enterrou Elis Regina. Em outro, mostrou o perdão.
 - **guitarra**: Teve gente na rua contra a guitarra elétrica. Elis Regina era uma das líderes.
 - **guri**: Na primeira chance de cantar no rádio, Elis Regina se recusou.
 - **brilhante**: Podia pedir um carro. Pediu um disco com Tom Jobim.

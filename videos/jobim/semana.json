@@ -18,7 +18,9 @@
    "voz": [
     [
      "longo",
-     27
+     27,
+     "Em setembro",
+     "Chico Buarque."
     ],
     [
      "longo",
@@ -26,7 +28,8 @@
     ],
     [
      "longo",
-     29
+     29,
+     "Tom foi embora"
     ]
    ],
    "abre": {
@@ -54,11 +57,9 @@
     ],
     [
      "longo",
-     24
-    ],
-    [
-     "longo",
-     25
+     25,
+     "O disco foi gravado",
+     "laringite."
     ]
    ],
    "abre": {
@@ -87,14 +88,10 @@
     [
      "longo",
      20
-    ],
-    [
-     "longo",
-     21
     ]
    ],
    "abre": {
-    "diz": "Ela cantou o maior sucesso do Brasil no mundo e recebeu 120 dólares."
+    "diz": "Astrud Gilberto cantou o maior sucesso do Brasil no mundo e recebeu 120 dólares."
    },
    "capa": {
     "foto": "estudio",
@@ -118,7 +115,9 @@
     ],
     [
      "longo",
-     15
+     15,
+     "Só que",
+     "Au Bon Gourmet."
     ],
     [
      "longo",
@@ -181,8 +180,7 @@
     [
      "longo",
      32,
-     "No fim de um dia",
-     "Águas de Março\"."
+     "Era \"Águas"
     ],
     [
      "longo",
@@ -210,11 +208,8 @@
    "voz": [
     [
      "longo",
-     38
-    ],
-    [
-     "longo",
-     39
+     38,
+     "Nos papéis"
     ]
    ],
    "abre": {

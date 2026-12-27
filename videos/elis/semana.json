@@ -55,7 +55,9 @@
     ],
     [
      "longo",
-     23
+     23,
+     "Três meses",
+     "Paraná."
     ]
    ],
    "abre": {
@@ -85,15 +87,19 @@
     ],
     [
      "longo",
-     30
+     30,
+     "O disco saiu",
+     "hino da anistia."
     ],
     [
      "longo",
-     31
+     31,
+     "Ainda em",
+     "viveu a música."
     ]
    ],
    "abre": {
-    "diz": "Num desenho, Henfil enterrou Elis Regina. Em outro, mostrou o perdão. Entre os dois, houve uma canção."
+    "diz": "Num desenho, Henfil enterrou Elis Regina. Em outro, mostrou o perdão."
    },
    "capa": {
     "foto": "elis_1979",
@@ -113,7 +119,9 @@
    "voz": [
     [
      "longo",
-     13
+     13,
+     "Em 1967",
+     "música brasileira."
     ],
     [
      "longo",
@@ -146,10 +154,6 @@
     [
      "longo",
      6
-    ],
-    [
-     "longo",
-     10
     ]
    ],
    "abre": {
@@ -177,7 +181,15 @@
     ],
     [
      "longo",
-     26
+     26,
+     "Em dezembro",
+     "\"Falso Brilhante\"."
+    ],
+    [
+     "longo",
+     26,
+     "Foram 257",
+     "assistiram."
     ]
    ],
    "abre": {
@@ -199,12 +211,6 @@
    "desc": "No velório, Elis vestia uma camiseta com a bandeira do Brasil e o nome dela no lugar de \"Ordem e Progresso\".",
    "tags": "Saudade do Brasil, Teatro Bandeirantes, 1982, bandeira do Brasil",
    "voz": [
-    [
-     "longo",
-     35,
-     "Elis Regina morreu",
-     "Tinha 36 anos."
-    ],
     [
      "longo",
      36

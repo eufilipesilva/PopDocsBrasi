@@ -73,3 +73,5 @@ Rascunho de pesquisa para revisão (27/12/2026). Slug: `garrincha`. Publicação
 ## Limites desta pesquisa
 
 - Falta a leitura de Ruy Castro para dinheiro, contratos e o acidente.
+
+**Fora da lista de fevereiro de 2027 (decisão do Filipe, 27/12/2026).** O texto e a pesquisa ficam guardados.

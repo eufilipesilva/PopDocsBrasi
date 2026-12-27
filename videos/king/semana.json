@@ -19,10 +19,6 @@
     [
      "longo",
      31
-    ],
-    [
-     "longo",
-     32
     ]
    ],
    "abre": {
@@ -102,7 +98,14 @@
    "voz": [
     [
      "longo",
-     19
+     19,
+     "Em 1964, aos",
+     "ao movimento."
+    ],
+    [
+     "longo",
+     19,
+     "Só que, no mesmo ano"
     ],
     [
      "longo",
@@ -130,11 +133,19 @@
    "voz": [
     [
      "longo",
-     8
+     8,
+     "Em primeiro",
+     "passageiro branco."
     ],
     [
      "longo",
-     9
+     8,
+     "Quatro dias depois"
+    ],
+    [
+     "longo",
+     9,
+     "E o povo"
     ]
    ],
    "abre": {
@@ -158,11 +169,20 @@
    "voz": [
     [
      "longo",
-     27
+     27,
+     "Em 4 de abril",
+     "um único tiro."
     ],
     [
      "longo",
-     28
+     28,
+     "James Earl Ray",
+     "voltou atrás."
+    ],
+    [
+     "longo",
+     28,
+     "Parentes de King"
     ]
    ],
    "abre": {
@@ -190,7 +210,9 @@
     ],
     [
      "longo",
-     6
+     6,
+     "Estudou em",
+     "avô materno."
     ]
    ],
    "abre": {

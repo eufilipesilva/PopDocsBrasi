@@ -18,7 +18,9 @@
    "voz": [
     [
      "longo",
-     30
+     30,
+     "Benjamin",
+     "levava uma câmera."
     ],
     [
      "longo",
@@ -50,15 +52,26 @@
    "voz": [
     [
      "longo",
-     18
+     18,
+     "Junho",
+     "ele ataca."
     ],
     [
      "longo",
-     19
+     18,
+     "O prefeito não",
+     "não pagou."
     ],
     [
      "longo",
-     20
+     19,
+     "Em vez de"
+    ],
+    [
+     "longo",
+     20,
+     "No dia",
+     "em retirada."
     ]
    ],
    "abre": {
@@ -82,7 +95,9 @@
    "voz": [
     [
      "longo",
-     13
+     13,
+     "Em março",
+     "o prendeu."
     ],
     [
      "longo",
@@ -90,7 +105,9 @@
     ],
     [
      "longo",
-     15
+     15,
+     "Bastou",
+     "ao crime."
     ]
    ],
    "abre": {
@@ -119,12 +136,14 @@
     [
      "longo",
      23,
-     "Agora, o outro lado.",
-     "já tinham se rendido."
+     "Agora",
+     "uma estrada."
     ],
     [
      "longo",
-     24
+     24,
+     "Por que",
+     "abria caminho."
     ]
    ],
    "abre": {
@@ -152,7 +171,9 @@
     ],
     [
      "longo",
-     7
+     7,
+     "Em 1918",
+     "do sertão."
     ],
     [
      "longo",
@@ -185,10 +206,6 @@
     [
      "longo",
      27
-    ],
-    [
-     "longo",
-     28
     ]
    ],
    "abre": {
@@ -220,7 +237,9 @@
     ],
     [
      "longo",
-     36
+     36,
+     "Os soldados",
+     "em Salvador."
     ]
    ],
    "abre": {

@@ -1,6 +1,6 @@
 # Roteiro: Martin Luther King: o segredo do FBI trancado por 50 anos
 
-Longo: 36 cenas, 6550 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de voz nova.
+Longo: 36 cenas, 6546 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de voz nova.
 
 **1.** Há cinquenta anos, a Justiça americana trancou as gravações que o FBI fez espionando este homem. O prazo vence em 2027. O governo diz que é em janeiro. A organização que King liderava diz que é em outubro.  
 **2.** O mundo o conhece por um discurso. Só que a frase mais famosa não estava no papel. E ele quase não chegou vivo até lá: cinco anos antes, um espirro teria bastado para matá-lo.  
@@ -25,7 +25,7 @@ Longo: 36 cenas, 6550 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de
 ## 04. A frase do sonho estava no papel?
 
 **15.** Em abril de 1963, King foi preso em Birmingham, uma cidade que resistia ao fim da segregação. Sozinho na cela, ele começou a escrever uma carta nas margens de um jornal. Semanas depois, a televisão mostrou a polícia atacando jovens manifestantes com cães e jatos de água. O mundo se revoltou.  
-**16.** Em 28 de agosto daquele ano, cerca de 250 mil pessoas foram a Washington. Antes dele, cantou Mahalia Jackson, a rainha do gospel. King escreveu a ela que já subiu para falar feliz. Ele tinha terminado o texto do discurso às três e meia da madrugada.  
+**16.** Em 28 de agosto de 1963, cerca de 250 mil pessoas foram a Washington. Antes dele, cantou Mahalia Jackson, a rainha do gospel. King escreveu a ela que já subiu para falar feliz. Ele tinha terminado o texto do discurso às três e meia da madrugada.  
 **17.** Ele começou lendo. A multidão respondia. E, de repente, veio uma ideia que já tinha usado em outros discursos. Eu tenho um sonho. King contou depois que largou o papel ali mesmo e não voltou mais a ele.  
 
 ## 05. Por que o FBI espionava King?
