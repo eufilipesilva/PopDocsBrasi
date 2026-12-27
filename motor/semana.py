@@ -55,6 +55,16 @@ def desce(q, n):
     r = np.empty_like(q); r[:] = TIP.PRETO; f = np.clip(np.arange(H - n) / 190, 0, 1)[:, None, None] ** 1.4; r[n:] = (q[:H - n] * f + r[n:] * (1 - f)).astype(np.uint8); return r
 
 
+def ouvinte(nome):
+    """reconhecimento de fala na placa de vídeo quando há memória livre (muito mais rápido); senão, no processador"""
+    from faster_whisper import WhisperModel
+    try:
+        import torch
+        if torch.cuda.is_available() and torch.cuda.mem_get_info()[0] > (1.2e9 if nome == "small" else 2.6e9): return WhisperModel(nome, device="cuda", compute_type="int8_float16")
+    except Exception as e: print(f"   voz no processador: {str(e)[:80]}", flush=True)
+    return WhisperModel(nome, device="cpu", compute_type="int8", cpu_threads=6)
+
+
 def le_som(f, ritmo=1):
     return np.frombuffer(subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", f, *(["-af", f"atempo={ritmo}"] if ritmo != 1 else []), "-f", "f32le", "-ac", "1", "-ar", "48000", "-"], capture_output=True, check=True).stdout, np.float32)
 
@@ -117,7 +127,7 @@ class Dossie:
             from faster_whisper import WhisperModel
             som = cv2.resize(s[None], (len(s) // 3, 1), interpolation=cv2.INTER_AREA)[0]; tk = [w for w in n.split() if norm(w)]; d = len(s) / 48000; M = self.__dict__.setdefault("wh", {}); pq = "x"
             for nome, dica in (("small", n[:700]), ("small", None), (tempos.MODELO, None)):      # o pequeno resolve quase tudo; quando ele tropeça, ouve de novo com o grande
-                if nome not in M: M[nome] = WhisperModel(nome, device="cpu", compute_type="int8", cpu_threads=6)
+                if nome not in M: M[nome] = ouvinte(nome)
                 S, _ = M[nome].transcribe(som, language="pt", word_timestamps=True, initial_prompt=dica, condition_on_previous_text=False); ws, ok = tempos.casa(tk, [(w.start, w.end, w.word.strip()) for x in S for w in x.words], 0, d); pq = tempos.suspeita(ws, d + 1) or (f"{ok} de {len(tk)} palavras ouvidas" if ok < .7 * len(tk) else None)
                 if not pq: break
             else: print(f'   olhar os tempos de "{n[:46]}": {pq}', flush=True)

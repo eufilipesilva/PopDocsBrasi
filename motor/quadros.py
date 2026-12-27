@@ -25,7 +25,7 @@ def quadro(c, q, kick="", faixas=(), data=None, gente=None, itens=(), trans="cor
     n = len(faixas); larg = 760 if data and n == 1 else {1: 980, 2: 780, 3: 520, 4: 385}.get(n, 385)
     for i, (fx, tx, qd) in enumerate(faixas):
         x = 1290 if data and n == 1 else 960 if n == 1 else 960 + (i - (n - 1) / 2) * (1920 - 200) / n * (1 if n > 2 else .92)
-        p["placas"].append({"faixa": fx, "tx": tx, "x": x, "topo": topo or (360 if not gente else 660), "alt": 124 if gente else {1: 150 if data else 176, 2: 136, 3: 92, 4: 80}[n], "tam": 44 if n < 3 and not gente else 34, "larg": larg, "q": [c, qd]})
+        p["placas"].append({"faixa": fx, "tx": tx, "x": x, "topo": topo or (360 if not gente else 630), "alt": 124 if gente else {1: 150 if data else 176, 2: 136, 3: 92, 4: 80}[n], "tam": 44 if n < 3 and not gente else 34, "larg": larg, "q": [c, qd]})
     return p
 
 

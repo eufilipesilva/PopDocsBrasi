@@ -267,9 +267,9 @@
   "placas": [
    {
     "faixa": "9 EM CADA 10",
-    "tx": "moradores negros não pegaram ônibus",
+    "tx": "não pegaram ônibus",
     "x": 960,
-    "topo": 660,
+    "topo": 630,
     "alt": 124,
     "tam": 34,
     "larg": 980,
@@ -1245,9 +1245,9 @@
    "placas": [
     {
      "faixa": "SÓ 2 EM CADA 100",
-     "tx": "moradores negros estavam na lista de eleitores",
+     "tx": "negros na lista de eleitores",
      "x": 960,
-     "topo": 660,
+     "topo": 630,
      "alt": 124,
      "tam": 34,
      "larg": 980,
