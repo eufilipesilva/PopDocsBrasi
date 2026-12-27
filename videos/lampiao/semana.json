@@ -1,0 +1,222 @@
+{
+ "assunto": "Lampião",
+ "comeca": "2027-02-02",
+ "chamada": [
+  "diz",
+  "O dossiê completo está no canal PopDocsBrasil. Te vejo lá!"
+ ],
+ "shorts": [
+  {
+   "nome": "exclusividade",
+   "pergunta": "Vaidade ou propaganda?",
+   "yt": [
+    "Lampião deu exclusividade a um cineasta",
+    "O homem que filmou Lampião"
+   ],
+   "desc": "Em 1936, o mascate Benjamin Abrahão filmou o bando de Lampião e ganhou um bilhete de exclusividade.",
+   "tags": "Benjamin Abrahão, cangaço, Maria Bonita, Aba Film, 1936",
+   "voz": [
+    [
+     "longo",
+     30
+    ],
+    [
+     "longo",
+     31
+    ],
+    [
+     "longo",
+     32
+    ]
+   ],
+   "abre": {
+    "diz": "Lampião assinou um papel dando exclusividade a um cineasta."
+   },
+   "capa": {
+    "foto": "lampiao_abrahao_1936",
+    "titulo": "FILME|EXCLUSIVO",
+    "faixa": "assinado por Lampião"
+   }
+  },
+  {
+   "nome": "mossoro",
+   "pergunta": "Você pagaria?",
+   "yt": [
+    "A cidade que botou Lampião para correr",
+    "O bilhete de Lampião a Mossoró"
+   ],
+   "desc": "Em junho de 1927, Lampião cobrou 400 contos de Mossoró. A cidade se armou e o derrotou.",
+   "tags": "Mossoró, Rio Grande do Norte, Rodolfo Fernandes, cangaço, 1927",
+   "voz": [
+    [
+     "longo",
+     18
+    ],
+    [
+     "longo",
+     19
+    ],
+    [
+     "longo",
+     20
+    ]
+   ],
+   "abre": {
+    "diz": "Quatrocentos contos ou guerra. Uma cidade respondeu não a Lampião."
+   },
+   "capa": {
+    "foto": "mossoro",
+    "titulo": "A CIDADE|QUE DISSE NÃO",
+    "faixa": "Mossoró, 1927"
+   }
+  },
+  {
+   "nome": "capitao",
+   "pergunta": "Quem enganou quem?",
+   "yt": [
+    "A patente de capitão de Lampião não valia nada",
+    "Quando o governo chamou Lampião"
+   ],
+   "desc": "Em 1926, Lampião foi chamado a combater a Coluna Prestes em troca de perdão e de uma patente que não valia nada.",
+   "tags": "Padre Cícero, Juazeiro do Norte, Coluna Prestes, cangaço, 1926",
+   "voz": [
+    [
+     "longo",
+     13
+    ],
+    [
+     "longo",
+     14
+    ],
+    [
+     "longo",
+     15
+    ]
+   ],
+   "abre": {
+    "diz": "Lampião foi convidado a lutar do lado do governo."
+   },
+   "capa": {
+    "foto": "padre_cicero_1924",
+    "titulo": "LAMPIÃO,|CAPITÃO",
+    "faixa": "Juazeiro do Norte, 1926"
+   }
+  },
+  {
+   "nome": "robinhood",
+   "pergunta": "Por que a lenda venceu?",
+   "yt": [
+    "Lampião era o Robin Hood do sertão?",
+    "Lampião e o medo das estradas"
+   ],
+   "desc": "O New York Times comparou Lampião a Robin Hood. Os registros contam outra história.",
+   "tags": "Robin Hood, New York Times, cangaço, sertão, história do Brasil",
+   "voz": [
+    [
+     "longo",
+     22
+    ],
+    [
+     "longo",
+     24
+    ]
+   ],
+   "abre": {
+    "diz": "Lampião não era Robin Hood."
+   },
+   "capa": {
+    "foto": "lampiao_1936",
+    "titulo": "ROBIN HOOD?|NÃO",
+    "faixa": "a lenda de Lampião"
+   }
+  },
+  {
+   "nome": "vinganca",
+   "pergunta": "Você acreditava nessa versão?",
+   "yt": [
+    "Lampião entrou no cangaço para vingar o pai?",
+    "A vingança de Lampião nunca aconteceu"
+   ],
+   "desc": "Lampião dizia que virou cangaceiro para vingar o pai. As fontes mostram outra ordem.",
+   "tags": "cangaço, Virgolino Ferreira, sertão, Pernambuco, história do Brasil",
+   "voz": [
+    [
+     "longo",
+     10
+    ],
+    [
+     "longo",
+     11
+    ]
+   ],
+   "abre": {
+    "diz": "A vingança que fez a fama de Lampião nunca aconteceu."
+   },
+   "capa": {
+    "foto": "lampiao_1927",
+    "titulo": "A VINGANÇA|QUE NÃO HOUVE",
+    "faixa": "Lampião"
+   }
+  },
+  {
+   "nome": "maria",
+   "pergunta": "Qual outra data você acha boa demais?",
+   "yt": [
+    "O aniversário de Maria Bonita estava errado",
+    "Maria Bonita não nasceu no Dia da Mulher"
+   ],
+   "desc": "O registro de batismo de Maria Bonita mostra que ela nasceu em 17 de janeiro de 1910, e não em 8 de março de 1911.",
+   "tags": "Maria Bonita, Dia da Mulher, Jeremoabo, Bahia, cangaço",
+   "voz": [
+    [
+     "longo",
+     26
+    ],
+    [
+     "longo",
+     27
+    ]
+   ],
+   "abre": {
+    "diz": "O aniversário de Maria Bonita estava errado."
+   },
+   "capa": {
+    "foto": "maria_bonita_1936",
+    "titulo": "A DATA|ERRADA",
+    "faixa": "o batismo de Maria Bonita"
+   }
+  },
+  {
+   "nome": "oito",
+   "pergunta": "A que notícia falsa você já deu crédito?",
+   "yt": [
+    "Lampião morreu 8 vezes antes de morrer",
+    "O fim de Lampião e os 31 anos sem enterro"
+   ],
+   "desc": "Os jornais deram Lampião como morto pelo menos oito vezes antes de 28 de julho de 1938.",
+   "tags": "Angico, Sergipe, 1938, cangaço, notícias falsas",
+   "voz": [
+    [
+     "longo",
+     34
+    ],
+    [
+     "longo",
+     35
+    ],
+    [
+     "longo",
+     36
+    ]
+   ],
+   "abre": {
+    "diz": "Oito vezes os jornais mataram Lampião. Ele estava vivo."
+   },
+   "capa": {
+    "foto": "lampiao_1927",
+    "titulo": "MORTO|8 VEZES",
+    "faixa": "as notícias falsas de Lampião"
+   }
+  }
+ ]
+}
