@@ -56,6 +56,28 @@ Cada plano tem um número na prancha: 13.2 é o segundo plano da cena 13.
 
 Depois, rodar o passo 3 de novo. As opções dos dois arquivos estão no começo do `diretor.py`. O `filme.json` é gerado: não se edita à mão.
 
+## Infográficos nos Shorts
+
+No `fotos` do `semana.json`, um pedido que começa com `@` põe um infográfico no lugar da imagem:
+
+```json
+"fotos": {"Mossoró, 1927": "@mapa Mossoró|1927", "teve de correr": "@pessoa cangaceiro foge", "Pega 99": "@grades person"}
+```
+
+- **Tipos:** mapa, rota, ano, período, data, relógio, linha do tempo, contagem, barras, ranking, placar, medidor, pontos, árvore, ciclo, ícone, documento, balão, pessoa e outros. A lista completa, com um exemplo de cada, está no começo do `graficos.py`.
+- **Estilo:** desenho chapado, sem rosto e sem cenário, em creme e dourado sobre o preto. Só os bonecos levam um ou dois elementos coloridos, para dizer quem são (o chapéu de couro do cangaceiro, o quepe do policial). O Filipe testou desenho detalhado e colorido em 30/12/2026 e não quis: descaracteriza o canal.
+- **Texto:** a legenda já escreve o que a voz diz. O gráfico mostra a coisa, e rótulo só entra quando acrescenta algo.
+- **Foto ou infográfico:** foto só quando mostra o que a frase diz (a pessoa citada, o documento, o lugar). Foto genérica atrapalha: troque por um gráfico. Antes do render, confira fala e imagem lado a lado na folha de `previas/semana-<nome>.jpg`.
+- **Rosto coberto:** no `semana.json`, `"papel": ["chave"]` mostra a foto inteira num cartão, `"desce": {"chave": 240}` baixa a foto para a tarja não cobrir o rosto e `"focos": {"chave": [x, y]}` aponta o assunto.
+- **Fatos:** número, data e lugar do gráfico têm de estar na fonte, como qualquer frase.
+
+```
+python motor/graficos.py folha.jpg "@mapa Mossoró|1927" "@icone gavel"     cada gráfico em 4 momentos
+python motor/graficos.py filme amostra.mp4 "@pessoa mulher canta"          em movimento
+python motor/graficos.py sugere "Em 1927, ele foi preso em Mossoró."       sugestões para uma frase
+python motor/graficos.py desenhos music                                    procura um desenho pelo nome
+```
+
 ## Onde fica cada coisa
 
 | Arquivo | O que é |
@@ -77,6 +99,8 @@ As fotos de `img/acervo/` e a prancha não vão para o Git: o passo 3 baixa e es
 | `diretor.py` | escolhe planos, câmera e passagens |
 | `olhar.py` | acha rostos, nitidez e texto impresso nas imagens |
 | `filme.py`, `mesa.py`, `tipografia.py` | desenham, conferem e montam |
+| `graficos.py`, `palco.py` | os infográficos animados e a base em que eles são desenhados |
+| `gente.py` | os bonecos articulados do `@pessoa` |
 
 ## Limites de hoje
 

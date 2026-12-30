@@ -119,9 +119,9 @@
   ],
   "arquivo": "Vinicius de Moraes, 1973.tif",
   "recorte": [
-   0.17,
+   0.175,
    0.02,
-   0.82,
+   0.79,
    0.76
   ]
  },
@@ -222,7 +222,7 @@
   "arquivo": "Frank Sinatra laughing.jpg"
  },
  "sinatra_1962": {
-  "cap": "Frank Sinatra, à esquerda, com Laurence Harvey num filme",
+  "cap": "Frank Sinatra, à direita, com Laurence Harvey num filme",
   "cenas": [
    24
   ],

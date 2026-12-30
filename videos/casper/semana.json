@@ -95,6 +95,11 @@
    },
    "capa": {
     "titulo": "ELE CORREU|DE CHUTEIRA"
+   },
+   "fotos": {
+    "No começo chegou": "@icone soccer-ball+sneaker",
+    "ele liderou": "@pessoa jogador corre",
+    "Depois disse": "@icone medal"
    }
   },
   {
@@ -134,15 +139,16 @@
     "faixa": "o entregador da São Silvestre"
    },
    "fotos": {
-    "Na última noite": "paulista_70b",
+    "Na última noite": "@icone package",
     "uma entrega": "paulista_70a",
-    "Um policial": "#1973|PASSAGEM FECHADA",
     "por ali": "sp_aerea71",
-    "Ele não sabia": "paulista_1968",
+    "Ele não sabia": "@pessoa homem corre",
     "Em 1980": "paulista_1988",
-    "Fazia 34": "#1946 A 1980|34 ANOS",
     "Nas palavras": "sp_1971",
-    "Foi como": "sp_bento70"
+    "Foi como": "sp_bento70",
+    "Um policial": "@icone barricade",
+    "Fazia 34": "@periodo 1946-1980",
+    "Em 1980 ele": "@icone trophy"
    },
    "epocas": {
     "Sete anos": 1980
@@ -187,12 +193,14 @@
    },
    "fotos": {
     "A corrida começou": "trianon_1923",
-    "A prova feminina": "#1975|PROVA FEMININA",
-    "no Ano Internacional": "sp_bento70",
-    "E uma brasileira": "paulista_94b",
-    "Carmem de": "#4 VEZES|VICE",
+    "no Ano Internacional": "@icone gender-female",
+    "E uma brasileira": "@pessoa mulher corre",
     "Em 1995": "paulista_94a",
-    "Em 2025": "ss_mulheres"
+    "Em 2025": "ss_mulheres",
+    "A prova feminina": "@periodo 1925-1975",
+    "Carmem de": "@gente 4/4 medal",
+    "Em 1995 ela": "@icone trophy",
+    "Em 2025 as": "@pontos 47"
    },
    "epocas": {
     "Por cinquenta": 1925,
@@ -240,10 +248,10 @@
     "A corrida era à noite": "paulista_1988",
     "Assim era": "paulista_1968",
     "A corrida era": "paulista_1988",
-    "A largada era": "#23:30|A LARGADA",
     "Foi assim": "paulista_88b",
-    "Em 1989": "paulista_94a",
-    "E a corrida de manhã": "ss_multidao"
+    "Em 1989": "@icone sun",
+    "E a corrida de manhã": "ss_multidao",
+    "A largada era": "@relogio 23:30"
    },
    "abre": {
     "voz": [
@@ -300,14 +308,15 @@
     "foto": "jorge_ben72"
    },
    "fotos": {
-    "Naquele tempo": "sp_bento70",
+    "Naquele tempo": "@icone clipboard-text",
     "Quem não": "roelants_2",
     "Conta a": "paulista_70b",
-    "foram 700": "#700 ATLETAS|250 VAGAS",
     "O cantor": "jorge_ben71",
     "O percurso": "paulista_70a",
     "E no dia 31": "roelants_3",
-    "Roelants pela": "roelants_1"
+    "Roelants pela": "roelants_1",
+    "foram 700": "@barras Correram 700|Vagas 250|SÃO SILVESTRE",
+    "O percurso tinha": "@icone road-horizon"
    },
    "epocas": {
     "conseguiu": 1968
@@ -358,8 +367,13 @@
     ]
    },
    "fotos": {
-    "Em 1964": "#1964|5 ATLETAS INDÍGENAS",
-    "formaram uma": "paulista_1968"
+    "formaram uma": "paulista_1968",
+    "Em 1964": "@gente 5/5",
+    "A partir de 1945": "@icone globe-hemisphere-west",
+    "Em 1953": "zatopek",
+    "Emil Zátopek": "zatopek_2",
+    "No começo só": "@bandeira 1925",
+    "Um deles": "@gente 2/2 trophy"
    }
   }
  ],
@@ -368,5 +382,6 @@
    0.24,
    0.42
   ]
- }
+ },
+ "legenda": "faixa"
 }

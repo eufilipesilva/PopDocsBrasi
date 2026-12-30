@@ -219,7 +219,7 @@
    "alt": 1534
   },
   "sinatra_1962": {
-   "cap": "Frank Sinatra, à esquerda, com Laurence Harvey num filme",
+   "cap": "Frank Sinatra, à direita, com Laurence Harvey num filme",
    "date": "1962",
    "credit": "New York World-Telegram and the Sun staff photographer: \"Stanziola, / Wikimedia Commons · domínio público",
    "license": "Public domain",
@@ -350,9 +350,9 @@
   },
   "vinicius_1973": {
    "recorte": [
-    0.17,
+    0.175,
     0.02,
-    0.82,
+    0.79,
     0.76
    ]
   },
@@ -2541,7 +2541,7 @@
      "foto": "vinicius_1973",
      "x": 960,
      "y": 538,
-     "w": 474,
+     "w": 448,
      "giro": -0.8
     }
    ],

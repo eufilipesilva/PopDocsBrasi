@@ -5,6 +5,21 @@
   "diz",
   "O dossiê completo está no canal PopDocsBrasil. Te vejo lá!"
  ],
+ "ritmo": 1.06,
+ "reserva": [
+  "tim_1972",
+  "tim_1970",
+  "tim_1972b"
+ ],
+ "desce": {
+  "tim_1972b": 240,
+  "tim_1972": 150
+ },
+ "legenda": "faixa",
+ "focos": {},
+ "papel": [
+  "teatro_niteroi"
+ ],
  "shorts": [
   {
    "nome": "racional",
@@ -42,13 +57,15 @@
    ],
    "fotos": {
     "As músicas falavam": "tim_1972",
-    "E o livro": "tim_1970",
-    "planeta.": "#OUTRO|PLANETA",
     "Tim acreditou": "tim_1972b",
-    "Aí ele quis": "#APAGAR|TUDO",
-    "Vinte anos": "#20 ANOS DEPOIS|MARISA MONTE PEDE",
     "Só que o plano": "tim_1972",
-    "Sabe o maior": "#RACIONAIS|O NOME VEM DAÍ"
+    "E o livro": "@icone book-open",
+    "planeta.": "@icone planet",
+    "E ficou esperando": "@icone flying-saucer",
+    "Aí ele quis": "@icone vinyl-record>trash",
+    "Vinte anos": "@icone hourglass",
+    "mais o disco": "@icone vinyl-record>coins",
+    "Sabe o maior": "@icone microphone-stage"
    }
   },
   {
@@ -86,18 +103,18 @@
     "ESH"
    ],
    "fotos": {
-    "Tudo começou": "#UM|BANHO",
     "É uma das": "tim_1973",
     "O amigo entra": "tim_1973",
-    "Em cima": "#UM LIVRO|NA MESA",
-    "O livro diz": "#VIEMOS DE|OUTRO PLANETA",
     "E Tim": "tim_1972b",
-    "Para de": "#SEM BEBER|SEM FUMAR",
-    "Só se veste": "#SÓ DE|BRANCO",
-    "Lá se vão": "#FOGÃO, GELADEIRA|E CARPETE",
     "Só uma coisa": "tim_1972",
-    "a cama enorme": "#A CAMA|FICOU",
-    "Dormir": "tim_1970"
+    "Dormir": "tim_1970",
+    "Tudo começou": "@icone shower",
+    "Em cima": "@icone book",
+    "O livro diz": "@icone planet",
+    "Para de": "@icone x:wine+x:cigarette",
+    "Só se veste": "@icone t-shirt",
+    "Lá se vão": "@icone oven>trash",
+    "a cama enorme": "@icone bed"
    }
   },
   {
@@ -136,16 +153,17 @@
    ],
    "fotos": {
     "Ele tinha largado": "tim_1972b",
-    "O tempo passou": "#E|NADA",
     "Um músico": "tim_1973",
-    "cadê o disco": "#CADÊ O|DISCO VOADOR?",
-    "E um livro": "#NO LIVRO|ELE ESTAVA NU",
-    "Só que tinha": "#UMA|TESTEMUNHA",
     "O guitarrista dele": "tim_1973",
-    "Tim gritou": "tim_1972",
-    "Mas estava": "#ESTAVA|VESTIDO",
     "Tinha gente": "tim_bateria",
-    "Em quem": "tim_1970"
+    "Em quem": "tim_1970",
+    "O tempo passou": "@icone hourglass",
+    "cadê o disco": "@icone flying-saucer",
+    "E um livro": "@icone book-open",
+    "Só que tinha": "@icone eye",
+    "Tim gritou": "@icone megaphone",
+    "Mas estava": "@icone t-shirt",
+    "Em quem você": "@icone book-open?guitar"
    },
    "epocas": {
     "Ele tinha": 0
@@ -266,18 +284,20 @@
     "BRJ"
    ],
    "fotos": {
-    "1959.": "#1959|PERTO DE NOVA YORK",
-    "O rapaz da": "sputniks",
-    "Ninguém consegue": "#NINGUÉM ACERTAVA|O NOME",
-    "Vira Jim": "#VIRA|JIM",
     "Um colega": "tim_1970",
     "E que foi": "tim_1972b",
-    "Entrou num": "#THE IDEALS|O GRUPO",
     "E se meteu": "tim_1972",
-    "Preso": "#PRESO|E DEPORTADO",
     "Voltou sem": "tim_1970",
     "Mas trouxe": "tim_bateria",
-    "a soul": "#SOUL|MUSIC"
+    "1959.": "@ano 1959",
+    "O rapaz da": "@rota Rio de Janeiro>Nova York",
+    "Ninguém consegue": "@icone x:identification-card",
+    "Vira Jim": "@troca SEBASTIÃO>JIM",
+    "aos sábados": "@icone church",
+    "Entrou num": "@icone microphone-stage",
+    "Preso": "@grades person",
+    "Deportado": "@icone airplane-takeoff",
+    "O som na": "@icone brain+music-notes"
    },
    "epocas": {
     "O rapaz": 0,
@@ -324,18 +344,19 @@
     "CRAVO"
    ],
    "fotos": {
-    "Rio, 1957": "#1957|RIO DE JANEIRO",
     "Os dois cantam": "sputniks",
     "O nome é": "sputnik_1957",
-    "Tim vai": "tim_1970",
     "Quando volta": "roberto_1970",
     "Dizia que": "tim_1972b",
     "por Roberto": "erasmo_1972",
-    "Aos poucos": "tim_1972",
     "O próprio": "roberto_1970",
     "Em 1970": "tim_1970",
-    "Ficou 24": "#24 SEMANAS|NAS PARADAS DO RIO",
-    "Agora eram": "sputniks"
+    "Agora eram": "sputniks",
+    "Rio, 1957": "@mapa Rio|1957",
+    "Tim vai": "@rota Rio de Janeiro>Nova York|1959",
+    "os velhos amigos": "@icone television",
+    "Aos poucos": "@icone door-open",
+    "Ficou 24": "@conta 24||calendar"
    },
    "epocas": {
     "Tim vai": 0,
@@ -381,16 +402,16 @@
     "EBIO"
    ],
    "fotos": {
-    "Niterói, 1998": "#8 DE MARÇO|DE 1998",
     "As câmeras": "teatro_niteroi",
-    "Tim era famoso": "tim_1987",
-    "Naquela noite": "#NAQUELA NOITE|ELE FOI",
     "Começa a": "tim_1987",
-    "E não consegue": "#OS PRIMEIROS|VERSOS",
     "Pede com": "tim_1987",
     "Quem conhecia": "tim_1972",
-    "Ele não voltou": "#NÃO|VOLTOU",
-    "Uma semana": "#15 DE MARÇO|TINHA 55 ANOS"
+    "Niterói, 1998": "@mapa Niterói|1998",
+    "Tim era famoso": "@icone x:microphone-stage",
+    "E não consegue": "@icone microphone-slash",
+    "Pede com as": "@icone hand-palm",
+    "Uma semana": "@data 15 março 1998",
+    "Tinha 55": "@periodo 1942-1998"
    },
    "epocas": {
     "As câmeras": 0,
@@ -398,16 +419,5 @@
     "Quem conhecia": 0
    }
   }
- ],
- "ritmo": 1.06,
- "reserva": [
-  "tim_1972",
-  "tim_1970",
-  "tim_1972b"
- ],
- "desce": {
-  "tim_1972b": 240
- },
- "legenda": "faixa",
- "focos": {}
+ ]
 }

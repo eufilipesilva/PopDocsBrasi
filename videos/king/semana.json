@@ -47,14 +47,15 @@
    ],
    "fotos": {
     "Quem gravou foi": "hoover",
-    "Em 1977,": "#1977|TRANCADO 50 ANOS",
-    "Em 2025,": "#240 MIL|PÁGINAS",
-    "Só que uma parte": "arquivo_nacional",
     "O que tem lá": "hoover_1953",
     "A filha dele": "king_nyw",
-    "Ou que seja": "#FECHADO OU|DESTRUÍDO",
-    "E o prazo": "#2027|O PRAZO VENCE",
-    "Se dependesse": "king_ahmann"
+    "Se dependesse": "king_ahmann",
+    "páginas": "arquivo_nacional",
+    "Em 1977,": "@icone microphone>lock-key",
+    "Em 2025,": "@conta 240000||files",
+    "Só que uma parte": "@icone files>lock-key",
+    "Ou que seja": "@icone lock-key?fire",
+    "E o prazo": "@periodo 1977-2027|50 ANOS"
    },
    "epocas": {
     "O que tem lá": 0,
@@ -96,14 +97,16 @@
     "NOBEL"
    ],
    "fotos": {
-    "Ele só terminou": "#3H30|DA MADRUGADA",
     "Horas depois,": "marcha_espelho",
     "A multidão respondia": "marcha_multidao",
     "E aí ele fez": "king_washington",
     "O que saiu": "king_discurso",
     "Eu tenho um sonho": "#EU TENHO|UM SONHO",
     "Naquele dia,": "marcha_washington",
-    "E o texto": "king_ahmann"
+    "E o texto": "king_ahmann",
+    "Ele só terminou": "@relogio 3:30",
+    "largou o papel": "@icone x:file-text",
+    "E o texto que": "@icone scroll"
    }
   },
   {
@@ -140,13 +143,16 @@
     "IZO"
    ],
    "fotos": {
-    "Nova York, 1958": "#1958|NOVA YORK",
-    "Ela tem um": "#ABRIDOR|DE CARTAS",
-    "A lâmina para": "king_1964b",
-    "São mais de": "#2 HORAS|DE CIRURGIA",
+    "A lâmina para": "@icone heartbeat",
     "O discurso do sonho": "king_discurso",
     "Quase não existiu": "marcha_espelho",
-    "E o que ele": "king_nyw"
+    "E o que ele": "king_nyw",
+    "Nova York, 1958": "@mapa Nova York|1958",
+    "Ela tem um": "@icone envelope-open",
+    "São mais de": "@relogio 2:00",
+    "Ainda faltavam": "@periodo 1958-1963",
+    "E crava no": "@icone knife",
+    "Um espirro": "@icone wind"
    }
   },
   {
@@ -184,14 +190,15 @@
     "NOBEL"
    ],
    "fotos": {
-    "O ano é": "#1964|NOBEL DA PAZ",
     "Nessa época": "king_ahmann",
-    "Junto,": "king_nyw",
-    "Sem assinatura": "#SEM|ASSINATURA",
     "Quem leu,": "king_1964",
     "O FBI.": "hoover",
-    "Fazia anos": "hoover_1953",
-    "Prova,": "#PROVA?|NUNCA ACHARAM"
+    "Fazia anos": "@icone binoculars",
+    "O ano é": "@ano 1964",
+    "Junto,": "@icone envelope",
+    "Sem assinatura": "@icone x:signature",
+    "Prova,": "@icone x:magnifying-glass",
+    "chega uma gravação": "@icone cassette-tape"
    }
   },
   {
@@ -232,14 +239,19 @@
     "O nome dela": "rosa_parks2",
     "Queriam o lugar": "segregacao",
     "Ela não deu,": "rosa_ficha",
-    "Quatro dias depois,": "#9 EM|CADA 10",
+    "Quatro dias depois,": "@gente 9/10",
     "Faltava alguém": "rosa_parks",
-    "Escolheram um": "#26 ANOS|UM PASTOR",
-    "Jogaram uma": "#UMA BOMBA|NA CASA DELE",
-    "E o povo": "#A PÉ|TODO DIA",
-    "Eles aguentaram": "#MAIS DE|UM ANO",
-    "Até a Suprema": "rosa_onibus",
-    "E o tal pastor": "king_nyw"
+    "Escolheram um": "king_tribunal",
+    "novo na cidade": "@mapa Montgomery|1955",
+    "Jogaram uma": "@cai bomb+house",
+    "Ele foi preso": "@grades person",
+    "E o povo": "@pessoa homem anda|mulher anda|homem anda",
+    "Quanto tempo": "rosa_parks2",
+    "Eles aguentaram": "@periodo 1955-1956",
+    "Até a Suprema": "@icone gavel",
+    "com a separação": "rosa_onibus",
+    "E o tal pastor": "king_tribunal",
+    "negros não pegaram": "@icone x:bus"
    }
   },
   {
@@ -281,17 +293,18 @@
     "MOR"
    ],
    "fotos": {
-    "Memphis, 1968": "#1968|MEMPHIS",
     "King sai": "king_1964b",
-    "Um único tiro": "#UM ÚNICO|TIRO",
     "James Earl Ray,": "ray_1968",
-    "Pega 99": "#99 ANOS|DE PRISÃO",
     "Pouco depois,": "fbi_cartaz",
-    "Um comitê": "#PODIA TER|CÚMPLICES",
     "Mas não acha": "king_nyw",
-    "Parentes dele": "#UM NOVO|JULGAMENTO?",
-    "E, em 2000,": "#2000|SEM PROVAS",
-    "E você,": "king_1964"
+    "E você,": "king_1964",
+    "Memphis, 1968": "@mapa Memphis|1968",
+    "Um único tiro": "@icone crosshair",
+    "Pega 99": "@grades person",
+    "Um comitê": "@icone person?users-three",
+    "Parentes dele": "@icone gavel",
+    "E, em 2000,": "@ano 2000",
+    "não há provas": "@icone x:file-text"
    },
    "epocas": {
     "para reabrir": 0
@@ -333,15 +346,15 @@
     "SON"
    ],
    "fotos": {
-    "Quando ele nasceu": "#1929|MICHAEL",
     "Igual ao": "king_1964b",
-    "Aí o pai": "#UMA VIAGEM|À EUROPA",
-    "E voltou com": "#OUTRO NOME|NA CABEÇA",
     "Era o de": "lutero",
-    "O pai trocou": "#MICHAEL|VIRA MARTIN",
     "E trocou o": "king_ahmann",
     "O menino cresceu": "segregacao",
-    "E, anos depois,": "marcha_espelho"
+    "E, anos depois,": "marcha_espelho",
+    "Quando ele nasceu": "@ano 1929",
+    "Aí o pai": "@icone globe-hemisphere-east",
+    "E voltou com": "@icone identification-card",
+    "O pai trocou": "@troca MICHAEL>MARTIN"
    },
    "epocas": {
     "o nome era": 0,

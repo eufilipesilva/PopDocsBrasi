@@ -20,7 +20,8 @@ Canal de documentários no YouTube, estilo dossiê, sem rosto. Um vídeo por sem
 - A chave da ElevenLabs fica só em `~/.popdocs/elevenlabs.txt`. Nunca pedir, mostrar ou copiar a chave.
 - Narração gasta créditos: só mudar o texto `n` de uma cena quando for preciso.
 - Orçamento do canal: R$200 por mês.
-- Nenhum efeito nos capítulos do vídeo longo. Todo Short abre com a capa. Toda foto de época diferente da narrada leva o ano na tela.
+- Nenhum efeito nos capítulos do vídeo longo. Todo Short abre com a capa. Toda foto de época diferente da narrada leva o ano na tela, sempre como "FOTO DE 1964": o ano sozinho parece a data do fato narrado. Nos Shorts, nunca cortar a pausa pela hora aproximada da palavra: o fim dos anos falados ("1967") sumia; o corte é no maior silêncio entre as duas palavras, `inteira()` em `motor/semana.py`.
+- Infográficos (`motor/graficos.py`, pedidos com `@` no `semana.json`): simples e chapados, creme e dourado, sem rosto nem cenário; só os bonecos levam um ou dois elementos coloridos. O que está escrito na tela nunca repete a legenda.
 - Entrega sempre completa: vídeo, capa, título, descrição, tags e comentário com as fontes, para o longo e para cada Short.
 - Nunca começar um vídeo ou Short com som de "s": a voz sai com chiado.
 - Nome que não pode aparecer sozinho (ex.: "cacique Raoni") vai em `SEMPRE` no roteiro.py; fato que pode mudar até a publicação vai em `RECONFERIR`.

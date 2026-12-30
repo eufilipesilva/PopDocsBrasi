@@ -83,13 +83,15 @@ class Diretor:
         for c, a in self.E.get("_anos", {}).items(): self.C[int(c)].ano = a
 
     # ---------- as imagens
+    dos_shorts = set()
+
     def banco(self):
         arq = f"{self.V}/img/olhar.json"; vi = J(arq, {}); B = {}; mudou = False; self.pc.bases = {k: {"recorte": e["recorte"]} for k, e in self.E.items() if e.get("recorte")}
         for k, f in self.pc.F.items():
             try: a = self.pc.arquivo(k)
             except SystemExit: continue
             e = self.E.get(k, {}); tam = os.path.getsize(a); rec = e.get("recorte")
-            if e.get("usa") is False: continue
+            if e.get("usa") is False and k not in self.dos_shorts: continue      # fora do vídeo longo; um Short ainda pode pedir a foto pelo nome
             if k.startswith("capa_") and any(o != k and g.get("file") and g.get("file") == f.get("file") for o, g in self.pc.F.items()): continue      # cópia feita para a miniatura
             if vi.get(k, {}).get("tam") != tam or vi[k].get("rec") != rec or "media" not in vi[k]: im = self.pc.imagem(k); vi[k] = {"tam": tam, "rec": rec, "w": im.shape[1], "h": im.shape[0], "cor": O.colorida(im), "luz": [round(float(v)) for v in np.percentile(im[::8, ::8].mean(2), (1.5, 98.5))], "media": round(float(im[::8, ::8].mean())), "rostos": [[round(v, 4) for v in r] for r in O.rostos(im)[:40]], "foco": [round(v, 3) for v in O.assunto(im)], "nit": O.nitidez(im)}; mudou = True
             elif "nit" not in vi[k]: vi[k]["nit"] = O.nitidez(self.pc.imagem(k)); mudou = True

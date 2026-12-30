@@ -5,6 +5,11 @@
   "diz",
   "O dossiê completo está no canal PopDocsBrasil. Te vejo lá!"
  ],
+ "papel": [
+  "chaplin_1918",
+  "edu_1967",
+  "protesto_1968"
+ ],
  "shorts": [
   {
    "nome": "tumulo",
@@ -45,13 +50,14 @@
     "E enterrava ali": "henfil_1971b",
     "chegavam perto": "tanques_1968",
     "O que Elis": "elis_1972b",
-    "Cantado na": "#1972|OLIMPÍADA DO EXÉRCITO",
-    "Primeiro, ele": "#REGENTE|DE MORTOS-VIVOS",
-    "Na edição": "#NA EDIÇÃO SEGUINTE|O TÚMULO",
     "Por que ela": "elis_1971",
-    "Ela disse que": "#POR MEDO|DISSE ELIS",
-    "Um ex-empresário": "#PELO DINHEIRO|DISSE O EX-EMPRESÁRIO",
-    "E você": "elis_1972"
+    "E você": "elis_1972",
+    "Cantado na": "@ano 1972",
+    "Primeiro, ele": "@gente 9/9 skull",
+    "Na edição": "@icone cross",
+    "Ela disse que": "@icone smiley-nervous",
+    "Um ex-empresário": "@icone money",
+    "E você, em": "@icone smiley-nervous?money"
    },
    "epocas": {
     "chegavam perto": 0
@@ -92,18 +98,18 @@
     "CRAVO"
    ],
    "fotos": {
-    "São Paulo, 1973": "#1973|PHONO 73",
-    "vai cantar na": "#O GRITO|DA PLATEIA",
     "Um ano antes": "elis_1972",
     "O público não": "censura_1968",
     "Aí, no meio": "elis_1972b",
-    "Pede respeito": "#RESPEITO|À MAIOR CANTORA",
     "Quem era?": "caetano_1968",
     "E o dia ainda": "chico_1968",
-    "Cortaram os": "#MICROFONES|CORTADOS",
     "e Gilberto Gil": "gil_1972",
     "E Elis?": "elis_1971",
-    "36 dias": "#36 DIAS|EM UNIVERSIDADES"
+    "São Paulo, 1973": "@mapa São Paulo|1973",
+    "vai cantar na": "@icone megaphone",
+    "Pede respeito": "@icone hand-palm",
+    "Cortaram os": "@icone x:microphone-stage",
+    "36 dias": "@dias 36"
    },
    "epocas": {
     "O público não": 0,
@@ -148,17 +154,17 @@
    ],
    "fotos": {
     "O que aconteceu": "elis_1979",
-    "Natal de 1977": "#1977|MORRE CHAPLIN",
     "Morre Charlie": "chaplin_1918",
     "Dali sai": "chaplin_1918b",
-    "Aldir Blanc": "#ALDIR BLANC|ESCREVE A LETRA",
     "Elis escuta": "elis_1979",
     "Era O bêbado": "#O BÊBADO|E A EQUILIBRISTA",
     "Virou o hino": "protesto_1968b",
-    "E um dos": "#BETINHO|IRMÃO DE HENFIL",
     "Do Henfil": "henfil_1971b",
     "Ele desenhou": "henfil_1971b",
-    "E, desta vez": "elis_1979"
+    "E, desta vez": "elis_1979",
+    "Natal de 1977": "@data 25 dezembro 1977",
+    "Aldir Blanc": "@icone pencil",
+    "E um dos": "@icone airplane-takeoff>house"
    },
    "epocas": {
     "Morre Charlie": 0,
@@ -203,17 +209,17 @@
     "UEM"
    ],
    "fotos": {
-    "São Paulo, 1967": "#1967|A PASSEATA",
     "Uma das líderes": "elis_1965",
     "Ao lado dela": "gil_1967",
-    "O que a guitarra": "elis_praia",
-    "Ela era só": "#SÓ UM|SÍMBOLO",
     "A briga era": "edu_1967",
-    "Agora pula": "#1974|LOS ANGELES",
-    "Elis vai aos": "elis_1974",
     "E quem reclama": "elis_1971",
     "Ele.": "jobim_1972",
-    "Sete anos depois": "elis_1974"
+    "Sete anos depois": "elis_1974",
+    "São Paulo, 1967": "@mapa São Paulo|1967",
+    "O que a guitarra": "@icone guitarra",
+    "Ela era só": "@icone x:guitarra",
+    "Agora pula": "@periodo 1967-1974",
+    "Elis vai aos": "@mapa Los Angeles|1974"
    }
   },
   {
@@ -251,17 +257,18 @@
     "ECO"
    ],
    "fotos": {
-    "Porto Alegre.": "porto_alegre_50",
-    "Ela tem sete": "#7 ANOS|NO RÁDIO",
-    "Chega a hora": "elis_1965",
     "Podia ter": "casa_infancia",
-    "Em 1956": "#1956|ELA VOLTA",
     "Fica no elenco": "porto_alegre_50",
     "E desta vez canta": "elis_1965",
     "A mãe deixa": "porto_alegre_50",
-    "Ainda no colégio": "#NOTA BOA|A CONDIÇÃO DA MÃE",
-    "E aos vinte": "elis_1965",
-    "A menina que": "elis_jair"
+    "A menina que": "elis_jair",
+    "Porto Alegre.": "@mapa Porto Alegre",
+    "Ela tem sete": "@icone radio",
+    "Chega a hora": "@icone x:microphone-stage",
+    "Em 1956": "@ano 1956",
+    "Ainda no colégio": "@icone graduation-cap>signature",
+    "com uma condição": "@icone exam",
+    "E aos vinte": "@icone television"
    },
    "epocas": {
     "Ela tem": 0,
@@ -306,17 +313,20 @@
    ],
    "fotos": {
     "Elis Regina fazia": "elis_1972",
-    "Outros artistas": "#CARRO|OU DINHEIRO",
     "Ela pediu um": "elis_1974",
     "Com Tom": "jobim_1972",
-    "Foram gravar": "#1974|LOS ANGELES",
     "E o presente": "elis_1974",
     "Ficou.": "jobim_1972",
-    "E nasceu": "#ELIS E TOM|O DISCO",
     "No ano seguinte": "elis_1971",
     "Falso Brilhante": "#FALSO|BRILHANTE",
-    "280 mil": "#280 MIL|PESSOAS",
-    "Quem ia": "elis_1972b"
+    "Quem ia": "elis_1972b",
+    "Outros artistas": "@icone car-profile?money",
+    "Foram gravar": "@mapa Los Angeles|1974",
+    "e ela quis": "@icone suitcase-rolling",
+    "E nasceu": "@icone vinyl-record",
+    "juntou música": "@icone music-notes+mask-happy",
+    "280 mil": "@multidao",
+    "Quem ia querer": "@icone x:car-profile"
    }
   },
   {
@@ -354,14 +364,14 @@
     "OPOVO"
    ],
    "fotos": {
-    "Era uma camiseta": "elis_1979",
-    "Era a bandeira": "#A BANDEIRA|DO BRASIL",
-    "No lugar de": "#ELIS REGINA|NO LUGAR DO LEMA",
     "Ela quis usar": "elis_1979",
-    "Não pôde": "#NÃO|PÔDE",
-    "Dois anos depois": "#1982|ELA TINHA 36 ANOS",
-    "Milhares de": "#MILHARES|NAS RUAS",
-    "E ali": "elis_praia"
+    "E ali": "elis_praia",
+    "Era uma camiseta": "@icone t-shirt",
+    "Era a bandeira": "@bandeira ORDEM E PROGRESSO",
+    "No lugar de": "@bandeira ELIS REGINA",
+    "Não pôde": "@icone x:t-shirt",
+    "Dois anos depois": "@data 19 janeiro 1982",
+    "Milhares de": "@gente 40/40"
    }
   }
  ],

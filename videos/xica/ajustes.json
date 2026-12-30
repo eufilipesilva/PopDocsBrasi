@@ -1,0 +1,3714 @@
+{
+ "0": [
+  {
+   "q": [
+    0,
+    0
+   ],
+   "peca": {
+    "doc": "sao_francisco",
+    "w": 2335,
+    "c": 0,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    0,
+    "Um livro",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O QUE ESCREVERAM DELA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 0,
+    "semente": 20,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "SEM BELEZA",
+     "tx": "segundo um livro de 1868",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      0,
+      0.3
+     ]
+    },
+    {
+     "faixa": "CRUEL",
+     "tx": "segundo um romance",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      0,
+      "mulher cruel"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "1": [
+  {
+   "q": [
+    1,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "12 DE NOVEMBRO DE 1770",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 1,
+    "semente": 21,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "O TESTAMENTO",
+     "tx": "quatro folhas, linha vermelha e lacre",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      1,
+      "um testamento"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "5": [
+  {
+   "q": [
+    5,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "NOS DOCUMENTOS",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 5,
+    "semente": 25,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "FRANCISCA",
+     "tx": "da Silva de Oliveira",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      5,
+      "Francisca"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    5,
+    "Xica da Silva é",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O APELIDO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 5,
+    "semente": 25,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "XICA DA SILVA",
+     "tx": "aparece num livro de 1868",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      5,
+      "1868"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "6": [
+  {
+   "q": [
+    6,
+    0
+   ],
+   "peca": {
+    "doc": "milho_verde",
+    "w": 2501,
+    "c": 6,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.9193333333333333
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.8549800000000001
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    6,
+    "A mãe",
+    -0.12
+   ],
+   "peca": {
+    "doc": "mulheres2",
+    "w": 2010,
+    "c": 6,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "mulheres2",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "DA ÁFRICA",
+     "tx": "de onde a mãe foi trazida, escravizada",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      6,
+      "África"
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    6,
+    "O pai era",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O PAI",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 6,
+    "semente": 26,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "NUNCA RECONHECEU",
+     "tx": "era um militar branco",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      6,
+      "nunca"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    6,
+    "Da mãe",
+    -0.12
+   ],
+   "peca": {
+    "doc": "milho_capela",
+    "w": 2335,
+    "c": 6,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8
+  }
+ ],
+ "7": [
+  {
+   "q": [
+    7,
+    0
+   ],
+   "peca": {
+    "doc": "itambe",
+    "w": 2501,
+    "c": 7,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.9193333333333333
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.8549800000000001
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    7,
+    "No século",
+    -0.12
+   ],
+   "peca": {
+    "doc": "diamantes1",
+    "w": 2010,
+    "c": 7,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "diamantes1",
+     "x": 590,
+     "y": 530,
+     "w": 476,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "DIAMANTES",
+     "tx": "um dos maiores centros do mundo",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      7,
+      "maiores centros"
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    7,
+    "Ainda adolescente",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O PRIMEIRO FILHO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 7,
+    "semente": 27,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "SIMÃO",
+     "tx": "filho de um dos donos dela, um médico português",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      7,
+      "Simão"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    7,
+    "Uma historiadora",
+    -0.12
+   ],
+   "peca": {
+    "doc": "museu",
+    "w": 2335,
+    "c": 7,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42119718309859155,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "museu",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ]
+  }
+ ],
+ "9": [
+  {
+   "q": [
+    9,
+    0
+   ],
+   "peca": {
+    "doc": "diamantina",
+    "w": 2335,
+    "c": 9,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    9,
+    "João Fernandes de Oliveira",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "AGOSTO DE 1753",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 9,
+    "semente": 29,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "JOÃO FERNANDES",
+     "tx": "26 anos, formado em Coimbra",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      9,
+      0.3
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    9,
+    "João Fernandes comprou",
+    -0.12
+   ],
+   "peca": {
+    "doc": "pessoas",
+    "w": 2010,
+    "c": 9,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "pessoas",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ]
+  }
+ ],
+ "10": [
+  {
+   "q": [
+    10,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A CARTA DE ALFORRIA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 10,
+    "semente": 30,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "LIVRE",
+     "tx": "25 de dezembro de 1753",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      10,
+      "a liberdade"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    10,
+    "Naquele tempo",
+    -0.12
+   ],
+   "peca": {
+    "doc": "mulheres",
+    "w": 2737,
+    "c": 10,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4975,
+     0.723359375
+    ],
+    [
+     null,
+     0.5,
+     0.4630250000000001,
+     0.6727242187500001
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "mulheres",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    10,
+    "Em abril",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "ABRIL DE 1754",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 10,
+    "semente": 30,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "A PRIMEIRA FILHA",
+     "tx": "dos dois",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      10,
+      "primeira filha"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "12": [
+  {
+   "q": [
+    12,
+    0
+   ],
+   "peca": {
+    "doc": "casa_2024",
+    "w": 2304,
+    "c": 12,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45961538461538465,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42779230769230775,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "casa_2024",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    12,
+    "Tiveram treze",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A FAMÍLIA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 12,
+    "semente": 32,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "9 MENINAS",
+     "tx": "",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      12,
+      "nove meninas"
+     ]
+    },
+    {
+     "faixa": "4 MENINOS",
+     "tx": "",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      12,
+      "quatro meninos"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    12,
+    "E ele reconheceu",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "JOÃO FERNANDES",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 12,
+    "semente": 32,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "RECONHECEU TODOS",
+     "tx": "os treze filhos",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      12,
+      0.3
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "13": [
+  {
+   "q": [
+    13,
+    0
+   ],
+   "peca": {
+    "doc": "casa_2014",
+    "w": 2335,
+    "c": 13,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    13,
+    "No censo",
+    -0.12
+   ],
+   "peca": {
+    "doc": "casa2",
+    "w": 2304,
+    "c": 13,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "casa2",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "A DONA",
+     "tx": "no censo de 1774",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      13,
+      "dona registrada"
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    13,
+    "Na chácara",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "NA CHÁCARA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 13,
+    "semente": 33,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "TEATRO",
+     "tx": "",
+     "x": 386.66666666666663,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      13,
+      "teatro"
+     ]
+    },
+    {
+     "faixa": "ÓPERA",
+     "tx": "",
+     "x": 960.0,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      13,
+      "ópera"
+     ]
+    },
+    {
+     "faixa": "BANDA",
+     "tx": "de músicos",
+     "x": 1533.3333333333335,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      13,
+      "banda"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    13,
+    "Ela entrou",
+    -0.12
+   ],
+   "peca": {
+    "doc": "sao_francisco2",
+    "w": 2335,
+    "c": 13,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8
+  }
+ ],
+ "14": [
+  {
+   "q": [
+    14,
+    0
+   ],
+   "peca": {
+    "doc": "carmo",
+    "w": 2335,
+    "c": 14,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42119718309859155,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.4,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    14,
+    "Não se",
+    -0.12
+   ],
+   "peca": {
+    "doc": "carmo2",
+    "w": 2335,
+    "c": 14,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42217647058823526,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "carmo2",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    14,
+    "A casa ficava",
+    -0.12
+   ],
+   "peca": {
+    "doc": "casa_quintal",
+    "w": 2335,
+    "c": 14,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "casa_quintal",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ]
+  }
+ ],
+ "16": [
+  {
+   "q": [
+    16,
+    0
+   ],
+   "peca": {
+    "doc": "mulheres",
+    "w": 2737,
+    "c": 16,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4975,
+     0.723359375
+    ],
+    [
+     null,
+     0.5,
+     0.4630250000000001,
+     0.6727242187500001
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "mulheres",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "9 FILHAS",
+     "tx": "todas alfabetizadas",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      16,
+      "alfabetizadas"
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    16,
+    "Elas viveram",
+    -0.12
+   ],
+   "peca": {
+    "doc": "macaubas",
+    "w": 2335,
+    "c": 16,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4975,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.463025,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "macaubas",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "MACAÚBAS",
+     "tx": "o principal colégio da época para moças",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      16,
+      "Macaúbas"
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    16,
+    "E, para visitar",
+    -0.12
+   ],
+   "peca": {
+    "doc": "macaubas2",
+    "w": 2703,
+    "c": 16,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4975,
+     0.7323657407407407
+    ],
+    [
+     null,
+     0.5,
+     0.463025,
+     0.6811001388888889
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "macaubas2",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "UMA CASA",
+     "tx": "bem ao lado do colégio",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      16,
+      "uma casa"
+     ]
+    }
+   ]
+  }
+ ],
+ "17": [
+  {
+   "q": [
+    17,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "SETEMBRO DE 1770",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 17,
+    "semente": 37,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "PORTUGAL",
+     "tx": "uma herança para disputar",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      17,
+      "Portugal"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    17,
+    "Levou três",
+    -0.12
+   ],
+   "peca": {
+    "doc": "soldado",
+    "w": 2010,
+    "c": 17,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "soldado",
+     "x": 960,
+     "y": 530,
+     "w": 462,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    17,
+    "E levou também",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "JOÃO FERNANDES LEVOU",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 17,
+    "semente": 37,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "SIMÃO",
+     "tx": "que não era filho dele",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      17,
+      "Simão"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    17,
+    "Para a historiadora",
+    -0.12
+   ],
+   "peca": {
+    "doc": "pessoas",
+    "w": 2010,
+    "c": 17,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "pessoas",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    17,
+    "João Fernandes não",
+    -0.12
+   ],
+   "peca": {
+    "doc": "lisboa",
+    "w": 2428,
+    "c": 17,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4975,
+     0.815193972246536
+    ],
+    [
+     null,
+     0.5,
+     0.463025,
+     0.7581303941892785
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "lisboa",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "1779",
+     "tx": "ele morre sem reencontrar Francisca",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      17,
+      "1779"
+     ]
+    }
+   ]
+  }
+ ],
+ "19": [
+  {
+   "q": [
+    19,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "12 DE NOVEMBRO DE 1770",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 19,
+    "semente": 39,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "ELA DITA",
+     "tx": "o testamento",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      19,
+      0.4
+     ]
+    },
+    {
+     "faixa": "“NUNCA FUI CASADA”",
+     "tx": "está escrito nele",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      19,
+      "nunca foi"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    19,
+    "deu o nome",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A HERANÇA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 19,
+    "semente": 39,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "14 FILHOS",
+     "tx": "pelo nome",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      19,
+      0.1
+     ]
+    },
+    {
+     "faixa": "PARTES IGUAIS",
+     "tx": "sem diferença alguma",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      19,
+      "partes iguais"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    19,
+    "Às filhas",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "TAMBÉM DEIXOU",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 19,
+    "semente": 39,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "JOIAS E OURO",
+     "tx": "para as filhas",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      19,
+      "joias"
+     ]
+    },
+    {
+     "faixa": "UMA CASA",
+     "tx": "para Simão",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      19,
+      "uma casa"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "20": [
+  {
+   "q": [
+    20,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "PARA A MÃE",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 20,
+    "semente": 40,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "300 OITAVAS DE OURO",
+     "tx": "“por estar muito pobre”",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      20,
+      "trezentas"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    20,
+    "Muita gente",
+    -0.12
+   ],
+   "peca": {
+    "doc": "mulheres2",
+    "w": 2010,
+    "c": 20,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "mulheres2",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    20,
+    "O testamento mostra",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "NO TESTAMENTO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 20,
+    "semente": 40,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "JOIAS",
+     "tx": "",
+     "x": 386.66666666666663,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      20,
+      "joias"
+     ]
+    },
+    {
+     "faixa": "CASAS",
+     "tx": "",
+     "x": 960.0,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      20,
+      "casas"
+     ]
+    },
+    {
+     "faixa": "PESSOAS",
+     "tx": "escravizadas",
+     "x": 1533.3333333333335,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      20,
+      "pessoas"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "22": [
+  {
+   "q": [
+    22,
+    0
+   ],
+   "peca": {
+    "doc": "mawe_1822",
+    "w": 2010,
+    "c": 22,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "mawe_1822",
+     "x": 960,
+     "y": 530,
+     "w": 443,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    22,
+    "O testamento diz",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "NO TESTAMENTO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 22,
+    "semente": 42,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "“A MAIOR PARTE”",
+     "tx": "dos bens dela",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      22,
+      "maior parte"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    22,
+    "Ao longo",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "AO LONGO DA VIDA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 22,
+    "semente": 42,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "104 PESSOAS",
+     "tx": "pelo menos",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      22,
+      "104"
+     ]
+    },
+    {
+     "faixa": "POUCAS",
+     "tx": "ela libertou",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      22,
+      "poucas"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "23": [
+  {
+   "q": [
+    23,
+    0
+   ],
+   "peca": {
+    "doc": "diamantes2",
+    "w": 2010,
+    "c": 23,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "diamantes2",
+     "x": 960,
+     "y": 530,
+     "w": 476,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    23,
+    "Isso explica",
+    -0.12
+   ],
+   "peca": {
+    "doc": "diamantes3",
+    "w": 2010,
+    "c": 23,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "diamantes3",
+     "x": 960,
+     "y": 530,
+     "w": 476,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    23,
+    "Em 1774",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "TEJUCO, 1774",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 23,
+    "semente": 43,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "METADE DAS CASAS",
+     "tx": "chefiada por mulheres que não eram brancas",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      23,
+      "metade"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    23,
+    "O historiador",
+    -0.12
+   ],
+   "peca": {
+    "doc": "mulheres",
+    "w": 2737,
+    "c": 23,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4975,
+     0.723359375
+    ],
+    [
+     null,
+     0.5,
+     0.4630250000000001,
+     0.6727242187500001
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "mulheres",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "“MUITAS CHICAS”",
+     "tx": "ela foi a mais conhecida",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      23,
+      "são muitas"
+     ]
+    }
+   ]
+  }
+ ],
+ "25": [
+  {
+   "q": [
+    25,
+    0
+   ],
+   "peca": {
+    "doc": "sao_francisco2",
+    "w": 2335,
+    "c": 25,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    25,
+    "Foi enterrada",
+    -0.12
+   ],
+   "peca": {
+    "doc": "sao_francisco",
+    "w": 2335,
+    "c": 25,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8
+  }
+ ],
+ "26": [
+  {
+   "q": [
+    26,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "1868, O LIVRO DE JOAQUIM FELÍCIO DOS SANTOS",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 26,
+    "semente": 46,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "DUAS PÁGINAS",
+     "tx": "sobre Xica da Silva",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      26,
+      "duas páginas"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    26,
+    "Escreveu que",
+    -0.12
+   ],
+   "peca": {
+    "doc": "riedel_1869",
+    "w": 2010,
+    "c": 26,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "riedel_1869",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    26,
+    "Segundo Júnia",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "JÚNIA FURTADO, HISTORIADORA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 26,
+    "semente": 46,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "SEM DOCUMENTOS",
+     "tx": "o livro não se baseou neles",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      26,
+      "não se baseou"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    26,
+    "Em 1966",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "1966, O ROMANCE",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 26,
+    "semente": 46,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "CHICA QUE MANDA",
+     "tx": "de Agripa Vasconcelos",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      26,
+      "Chica que"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "27": [
+  {
+   "q": [
+    27,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O ROMANCE DE 1966",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 27,
+    "semente": 47,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "OS DENTES NA BANDEJA",
+     "tx": "uma cena de ficção",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      27,
+      "dentes"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    27,
+    "A cena foi",
+    -0.12
+   ],
+   "peca": {
+    "doc": "mulheres2",
+    "w": 2010,
+    "c": 27,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "mulheres2",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "INVENTADA",
+     "tx": "pelo escritor",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      27,
+      "inventada"
+     ]
+    }
+   ]
+  }
+ ],
+ "29": [
+  {
+   "q": [
+    29,
+    0
+   ],
+   "peca": {
+    "doc": "salg_1965",
+    "w": 2010,
+    "c": 29,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "salg_1965",
+     "x": 590,
+     "y": 530,
+     "w": 495,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "SALGUEIRO",
+     "tx": "com Xica da Silva, em 1963",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      29,
+      "Salgueiro"
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    29,
+    "Isabel Valença",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "ISABEL VALENÇA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 29,
+    "semente": 49,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "+ DE 1 METRO",
+     "tx": "a peruca",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      29,
+      "peruca"
+     ]
+    },
+    {
+     "faixa": "7 METROS",
+     "tx": "a cauda",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      29,
+      "cauda"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    29,
+    "E a escola",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "SALGUEIRO, 1963",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 29,
+    "semente": 49,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "CAMPEÃ",
+     "tx": "o primeiro título só dela",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      29,
+      "primeiro"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    29,
+    "Depois vieram",
+    -0.12
+   ],
+   "peca": {
+    "doc": "zeze_2025",
+    "w": 2010,
+    "c": 29,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "zeze_2025",
+     "x": 590,
+     "y": 530,
+     "w": 502,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "ZEZÉ MOTTA",
+     "tx": "a Xica do cinema",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      29,
+      "Zezé"
+     ]
+    }
+   ]
+  }
+ ],
+ "30": [
+  {
+   "q": [
+    30,
+    0
+   ],
+   "peca": {
+    "doc": "serro",
+    "w": 2335,
+    "c": 30,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    30,
+    "O testamento, ela",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O TESTAMENTO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 30,
+    "semente": 50,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "NÃO ENCONTROU",
+     "tx": "a historiadora procurou",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      30,
+      "não encontrou"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    30,
+    "Quem achou",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "ANOS 1980",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 30,
+    "semente": 50,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "JOÃO BOSCO",
+     "tx": "tabelião",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      30,
+      "João Bosco"
+     ]
+    },
+    {
+     "faixa": "MARIA EREMITA",
+     "tx": "professora",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      30,
+      "Maria Eremita"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    30,
+    "Durante anos",
+    -0.12
+   ],
+   "peca": {
+    "doc": "serro2",
+    "w": 2335,
+    "c": 30,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.47256329113924056,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8
+  },
+  {
+   "q": [
+    30,
+    "Depois, com medo",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "COM MEDO DE QUE SUMISSE",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 30,
+    "semente": 50,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "UM COFRE",
+     "tx": "em casa",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      30,
+      "cofre"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    30,
+    "Em 2023",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "TRIBUNAL DE JUSTIÇA DE MINAS GERAIS",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 30,
+    "semente": 50,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "2023",
+     "tx": "a descoberta é anunciada",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      30,
+      0.3
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "31": [
+  {
+   "q": [
+    31,
+    0
+   ],
+   "peca": {
+    "doc": "salgueiro1",
+    "w": 2010,
+    "c": 31,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "salgueiro1",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "XICA DE NOVO",
+     "tx": "no Carnaval de 2027",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      31,
+      "outra vez"
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    31,
+    "Agora",
+    -0.12
+   ],
+   "peca": {
+    "doc": "salgueiro2",
+    "w": 2335,
+    "c": 31,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8
+  }
+ ],
+ "32": [
+  {
+   "q": [
+    32,
+    0
+   ],
+   "peca": {
+    "doc": "diamantina",
+    "w": 2335,
+    "c": 32,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    32,
+    "No testamento",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O TESTAMENTO, 1770",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 32,
+    "semente": 52,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "“SEM DIFERENÇA ALGUMA”",
+     "tx": "quem fala é ela",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      32,
+      0.4
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "3": [
+  {
+   "q": [
+    3,
+    0
+   ],
+   "peca": {
+    "doc": "casa_2014",
+    "w": 2280,
+    "c": 3,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5355,
+     0.5713,
+     0.8582
+    ],
+    [
+     null,
+     0.5075,
+     0.5784,
+     0.985
+    ]
+   ],
+   "sobre": [
+    {
+     "titulo": "A MULHER QUE A LENDA ESCONDEU",
+     "kick": "POPDOCSBRASIL · DOSSIÊ",
+     "mi": "",
+     "y": 640,
+     "q": [
+      3,
+      0.5
+     ],
+     "alt": 170
+    }
+   ],
+   "dur": 1.2,
+   "trans": "fusao",
+   "pq": "fundo do título",
+   "cards": [],
+   "mao": 1
+  }
+ ]
+}

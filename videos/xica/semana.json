@@ -22,16 +22,41 @@
     ]
    ],
    "abre": {
-    "diz": "O testamento de Xica da Silva ficou fechado por quase 26 anos. O que tinha lá dentro?"
+    "diz": "O testamento de Xica da Silva ficou fechado por quase 26 anos. O que tinha lá dentro?",
+    "socos": [
+     {
+      "em": "O que tinha",
+      "texto": "O QUE TINHA|LÁ DENTRO?",
+      "foto": "casa2"
+     }
+    ]
    },
    "capa": {
-    "foto": "papel_antigo",
+    "foto": "casa_2014",
     "titulo": "O TESTAMENTO|DE XICA",
     "faixa": "o que ela deixou escrito"
    },
    "fontes_fala": [
     "TEST"
-   ]
+   ],
+   "fotos": {
+    "Primeira surpresa": "mulheres2",
+    "E não esquece": "mulheres",
+    "Agora, o que": "casa_interna",
+    "Diziam que": "soldado",
+    "Quatro folhas": "@documento lacre",
+    "Ela ditou": "@ano 1770",
+    "E dá o nome": "@gente 14/14",
+    "Manda dividir": "@gente 14/14 coin",
+    "Ela tinha": "@icone diamond+coins+house"
+   },
+   "epocas": {
+    "Primeira surpresa": 0,
+    "E não esquece": 0,
+    "Agora, o que": 0,
+    "Diziam que": 0,
+    "Ela tinha": 0
+   }
   },
   {
    "nome": "dentes",
@@ -49,17 +74,43 @@
     ]
    ],
    "abre": {
-    "diz": "Contam que Xica da Silva mandou arrancar os dentes de uma mulher. Por ciúme."
+    "diz": "Contam que Xica da Silva mandou arrancar os dentes de uma mulher. Por ciúme.",
+    "socos": [
+     {
+      "em": "Por ciúme",
+      "texto": "POR|CIÚME?",
+      "foto": "mulheres"
+     }
+    ]
    },
    "capa": {
-    "foto": "livro_antigo",
+    "foto": "mulheres2",
     "titulo": "ISSO NUNCA|ACONTECEU",
     "faixa": "a lenda da Xica cruel"
    },
    "fontes_fala": [
     "MITO",
     "TEST"
-   ]
+   ],
+   "fotos": {
+    "Muita gente": "casa_2024",
+    "O escritor": "mulheres",
+    "Quando ele": "sao_francisco",
+    "Ela não": "casa_2014",
+    "E que mandou": "@icone tooth",
+    "Pois ela": "@ano 1966",
+    "chamado Chica": "@icone book",
+    "E o livro": "@icone book>brain",
+    "já tinha": "@periodo 1796-1966",
+    "Mas deixou": "@icone scroll"
+   },
+   "epocas": {
+    "Muita gente": 0,
+    "O escritor": 0,
+    "Quando ele": 0,
+    "Ela não": 0,
+    "Mas deixou": 0
+   }
   },
   {
    "nome": "alforria",
@@ -77,10 +128,17 @@
     ]
    ],
    "abre": {
-    "diz": "Um homem comprou Xica da Silva. E fez o que quase nenhum fazia."
+    "diz": "Um homem comprou Xica da Silva. E fez o que quase nenhum fazia.",
+    "socos": [
+     {
+      "em": "E fez o que",
+      "texto": "O QUE QUASE|NENHUM FAZIA",
+      "foto": "pessoas"
+     }
+    ]
    },
    "capa": {
-    "foto": "tejuco",
+    "foto": "pessoas",
     "titulo": "COMPRADA|E LIBERTADA",
     "faixa": "Xica da Silva, 1753"
    },
@@ -89,7 +147,31 @@
     "FAP",
     "CTX",
     "TEST"
-   ]
+   ],
+   "fotos": {
+    "João Fernandes": "diamantes1",
+    "Poucos meses": "casa_2014",
+    "O que tem": "mulheres2",
+    "Segundo a": "mulheres",
+    "Os dois": "casa_2024",
+    "E a carta": "diamantina",
+    "Minas Gerais, 1753": "@mapa Arraial do Tejuco|1753",
+    "para comandar": "@icone diamond",
+    "Tem 26": "@gente 2/2",
+    "ele dá": "@icone lock-key-open",
+    "os homens costumavam": "@icone scroll",
+    "por cerca": "@periodo 1753-1770",
+    "Tiveram": "@gente 13/13",
+    "o Natal": "@data 25 dezembro 1753"
+   },
+   "epocas": {
+    "João Fernandes": 0,
+    "Poucos meses": 0,
+    "O que tem": 0,
+    "Segundo a": 0,
+    "Os dois": 0,
+    "E a carta": 0
+   }
   },
   {
    "nome": "filhas",
@@ -107,7 +189,14 @@
     ]
    ],
    "abre": {
-    "diz": "No século dezoito, uma mulher que nasceu escravizada pôs as nove filhas para estudar."
+    "diz": "No século dezoito, uma mulher que nasceu escravizada pôs as nove filhas para estudar.",
+    "socos": [
+     {
+      "em": "pôs as nove",
+      "texto": "NOVE FILHAS|PARA ESTUDAR",
+      "foto": "mulheres"
+     }
+    ]
    },
    "capa": {
     "foto": "macaubas",
@@ -117,7 +206,26 @@
    "fontes_fala": [
     "DESC",
     "CTX"
-   ]
+   ],
+   "fotos": {
+    "Hoje parece": "mulheres2",
+    "O nome dela": "casa_2014",
+    "Ela não quis": "macaubas2",
+    "O companheiro": "soldado",
+    "Para a historiadora": "pessoas",
+    "E as meninas": "@gente 9/9 student",
+    "O casal": "@icone house+house",
+    "E os meninos": "@gente 4/4",
+    "O companheiro dela": "@rota Diamantina>Portugal",
+    "Levou também": "@icone user-plus"
+   },
+   "epocas": {
+    "Hoje parece": 0,
+    "O nome dela": 0,
+    "Ela não quis": 0,
+    "O companheiro": 0,
+    "Para a historiadora": 0
+   }
   },
   {
    "nome": "cofre",
@@ -135,7 +243,14 @@
     ]
    ],
    "abre": {
-    "diz": "Um homem guardou o testamento de Xica da Silva num cofre. Dentro de casa."
+    "diz": "Um homem guardou o testamento de Xica da Silva num cofre. Dentro de casa.",
+    "socos": [
+     {
+      "em": "num cofre",
+      "texto": "NUM COFRE.|EM CASA.",
+      "foto": "serro2"
+     }
+    ]
    },
    "capa": {
     "foto": "serro",
@@ -146,7 +261,30 @@
     "TEST",
     "DESC",
     "TJ25"
-   ]
+   ],
+   "fotos": {
+    "Nos anos 1980": "serro2",
+    "João Bosco": "serro",
+    "achou o documento": "casarao",
+    "Até a biógrafa": "casa_2014",
+    "Ele mostrava": "serro",
+    "Foi aí": "casa_2024",
+    "Mais tarde": "serro2",
+    "Ladrão?": "@icone detective?stamp",
+    "E não encontrou": "@icone x:magnifying-glass",
+    "Mas começou": "@icone smiley-nervous",
+    "Foi aí que": "@icone vault",
+    "E, em 2023": "@ano 2023"
+   },
+   "epocas": {
+    "Nos anos 1980": 0,
+    "João Bosco": 0,
+    "achou o documento": 0,
+    "Até a biógrafa": 0,
+    "Ele mostrava": 0,
+    "Foi aí": 0,
+    "Mais tarde": 0
+   }
   },
   {
    "nome": "torre",
@@ -167,12 +305,45 @@
     ]
    ],
    "abre": {
-    "diz": "Uma igreja de Diamantina tem a torre no lugar errado. E puseram a culpa em Xica da Silva."
+    "diz": "Uma igreja de Diamantina tem a torre no lugar errado. E puseram a culpa em Xica da Silva.",
+    "socos": [
+     {
+      "em": "E puseram",
+      "texto": "A CULPA|FOI PARA XICA",
+      "foto": "casa_2014"
+     }
+    ]
    },
    "capa": {
-    "foto": "igreja_carmo",
+    "foto": "carmo",
     "titulo": "A TORRE NO|LUGAR ERRADO",
-    "faixa": "e a culpa foi para Xica"
+    "faixa": "e a culpa foi para Xica",
+    "foco": [
+     0.74,
+     0.5
+    ]
+   },
+   "fotos": {
+    "Ela fica": "carmo2",
+    "Então ela": "carmo",
+    "Boas histórias": "casa_2024",
+    "o sino": "carmo2",
+    "E ela já": "sao_francisco2",
+    "Então por": "carmo",
+    "A primeira": "@icone x:bell",
+    "A segunda": "@icone prohibit",
+    "Só que não": "@icone x:book-open",
+    "A casa dela": "@icone house+church",
+    "Isso a nossa": "@icone question"
+   },
+   "epocas": {
+    "Ela fica": 0,
+    "Então ela": 0,
+    "Boas histórias": 0,
+    "A casa dela": 0,
+    "o sino": 0,
+    "E ela já": 0,
+    "Então por": 0
    }
   },
   {
@@ -191,10 +362,22 @@
     ]
    ],
    "abre": {
-    "diz": "Uma peruca de mais de um metro. Uma cauda de sete. E uma escola que nunca tinha ganhado sozinha."
+    "diz": "Uma peruca de mais de um metro. Uma cauda de sete. E uma escola que nunca tinha ganhado sozinha.",
+    "socos": [
+     {
+      "em": "Uma cauda",
+      "texto": "UMA CAUDA|DE 7 METROS",
+      "foto": "salg_1965b"
+     },
+     {
+      "em": "E uma escola",
+      "texto": "UM TÍTULO|SÓ DELA",
+      "foto": "salg_1965"
+     }
+    ]
    },
    "capa": {
-    "foto": "carnaval",
+    "foto": "salg_1965",
     "titulo": "XICA CAMPEÃ|DO CARNAVAL",
     "faixa": "Salgueiro, 1963"
    },
@@ -204,9 +387,46 @@
     "MITO",
     "DESC",
     "TEST"
-   ]
+   ],
+   "fotos": {
+    "O Salgueiro entra": "salg_1965b",
+    "com Zezé": "zeze_2025",
+    "Só que essa": "mulheres2",
+    "A de verdade": "casa_2014",
+    "Desta vez": "salgueiro1",
+    "Carnaval de 1963": "@ano 1963",
+    "Quem veste": "@icone crown",
+    "E a escola": "@icone trophy",
+    "Dali, Xica": "@icone film-slate",
+    "E para a novela": "@icone television",
+    "E, para o": "@ano 2027"
+   },
+   "epocas": {
+    "O Salgueiro entra": 0,
+    "Dali, Xica": 0,
+    "com Zezé": 0,
+    "Só que essa": 0,
+    "A de verdade": 0,
+    "Desta vez": 0
+   }
   }
  ],
  "ritmo": 1.06,
- "legenda": "faixa"
+ "legenda": "faixa",
+ "reserva": [
+  "casa_2014",
+  "casa2",
+  "casa_2024",
+  "mulheres2"
+ ],
+ "focos": {
+  "carmo": [
+   0.7,
+   0.45
+  ],
+  "carmo2": [
+   0.8,
+   0.45
+  ]
+ }
 }

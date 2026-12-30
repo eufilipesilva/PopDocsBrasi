@@ -5,6 +5,23 @@
   "diz",
   "O dossiê completo está no canal PopDocsBrasil. Te vejo lá!"
  ],
+ "ritmo": 1.06,
+ "legenda": "faixa",
+ "reserva": [
+  "carmen_1935",
+  "noite_1941",
+  "carmen_1944",
+  "argentina_1940"
+ ],
+ "focos": {
+  "carmen_1930": [
+   0.6,
+   0.45
+  ]
+ },
+ "desce": {
+  "carmen_1935": 210
+ },
  "shorts": [
   {
    "nome": "ultima",
@@ -43,16 +60,18 @@
     "ENCY"
    ],
    "fotos": {
-    "É agosto de": "#AGOSTO DE 1955|NA TV",
     "de repente": "scena_1955",
-    "O apresentador": "#“NÃO CONSIGO|RESPIRAR”",
     "E continua": "carmen_1944",
     "Volta para casa": "assis_1954",
     "lembra coisas": "carmen_1935",
-    "De madrugada": "#46|ANOS",
     "Anos antes": "urca",
     "Quando o corpo": "cortejo_1955",
-    "fala-se em": "#MEIO MILHÃO|DE PESSOAS"
+    "É agosto de": "@ano 1955",
+    "Ela grava um": "@icone television",
+    "Não consigo respirar": "#“NÃO CONSIGO|RESPIRAR”",
+    "De madrugada": "@icone moon-stars",
+    "Carmen tinha": "@periodo 1909-1955",
+    "fala-se em": "@multidao"
    },
    "epocas": {
     "Volta para": 0,
@@ -98,16 +117,15 @@
    ],
    "fotos": {
     "Ela ia cantar": "ary_1939",
-    "Ele deu o": "#CARO|DEMAIS",
     "Carmen se lembrou": "carmen_1935",
     "Um tal de": "caymmi_1938",
     "A música perguntava": "#O QUE É QUE|A BAIANA TEM?",
     "E ela se": "argentina_1940b",
-    "Turbante de": "#3 QUILOS|NA CABEÇA",
-    "Salto de": "sapato",
-    "As lojas": "carmen_1939",
     "Só que aquela": "argentina_1940c",
-    "as mulheres negras": "#AS MULHERES|NEGRAS DA BAHIA"
+    "Ele deu o": "@icone money",
+    "Turbante de": "@icone barbell",
+    "Salto de": "@icone high-heel+ruler",
+    "As lojas": "@icone storefront"
    },
    "epocas": {
     "Ela ia": 0
@@ -149,19 +167,19 @@
     "CRAVO"
    ],
    "fotos": {
-    "Julho de 1940": "#1940|A VOLTA",
     "Ela volta dos": "carmen_1939",
     "e o povo": "av_rio_branco",
     "Dias depois": "urca",
     "Fala em": "argentina_1940",
-    "E a plateia": "#A PLATEIA|GELA",
     "Diziam que": "carmen_1939",
     "Uma biografia": "argentina_1940b",
     "Agora vem": "urca",
-    "Com um samba": "#UM SAMBA|NOVO",
     "O título": "argentina_1940c",
     "Foi um sucesso": "argentina_1940",
-    "Mas doeu": "#14 ANOS|LONGE DO BRASIL"
+    "Julho de 1940": "@ano 1940",
+    "E a plateia": "@icone snowflake",
+    "Com um samba": "@pessoa baiana canta",
+    "Mas doeu": "@periodo 1940-1954"
    },
    "epocas": {
     "Agora vem": 0
@@ -204,15 +222,16 @@
    ],
    "fotos": {
     "Uma revista": "carmen_1944",
-    "201 mil": "#201 MIL|DÓLARES EM 1944",
-    "Só que existe": "#LISTA OFICIAL|DE 1945",
     "E o nome": "ginger_1941",
-    "292 mil": "#292 MIL|DÓLARES",
     "E tem mais": "noite_1941",
-    "metade do que": "#50%|PARA O EMPRESÁRIO",
     "Em 1942": "carmen_1943",
     "Então o certo": "noite_1941b",
-    "E ainda teve": "carmen_1941"
+    "201 mil": "@conta 201000|US$|money",
+    "Só que existe": "@icone list-numbers",
+    "292 mil": "@barras Carmen 1944 201|Ginger 1945 292|MIL US$",
+    "metade do que": "@fatia 50",
+    "Em 1942,": "@icone money>signature",
+    "E ainda teve": "@icone lock-key-open"
    },
    "epocas": {
     "E tem mais": 0
@@ -254,18 +273,19 @@
     "ENCY"
    ],
    "fotos": {
-    "Rio, 1939": "#1939|RIO DE JANEIRO",
     "Um empresário": "urca",
-    "Só para ela": "#SÓ PARA|ELA",
     "E os meus": "bando_1934",
     "Não posso": "carmen_1939",
-    "sem eles": "#SEM ELES,|NÃO VOU",
     "Quem você": "carmen_1939",
     "Em maio": "bando_1934",
-    "Com quatro": "bando_1942",
     "Cantava em": "argentina_1940",
-    "não entendem": "#“NÃO ENTENDEM|PATAVINAS”",
-    "Mesmo assim": "argentina_1940b"
+    "Mesmo assim": "argentina_1940b",
+    "Rio, 1939": "@mapa Rio|1939",
+    "Só para ela": "@pessoa baiana parado",
+    "sem eles": "@icone x:airplane-takeoff",
+    "Em maio,": "@rota Rio de Janeiro>Nova York|1939",
+    "Com quatro": "@gente 4/4",
+    "não entendem": "@icone x:ear"
    }
   },
   {
@@ -305,17 +325,18 @@
     "ENCY"
    ],
    "fotos": {
-    "O nome dela": "#MARIA|DO CARMO",
-    "Tinha nascido": "marco_canaveses",
     "e veio para": "av_rio_branco",
-    "O pai era": "#O PAI|BARBEIRO",
-    "E não podia": "carmen_1930",
-    "Um tio": "#CARMEN|COMO NA ÓPERA",
     "Foi com ele": "carmen_1930",
     "O plano deu": "estudantes_1935",
-    "Até o dia": "#ELE|DESCOBRIU",
     "Mas já era": "carmen_1935b",
-    "E o disfarce": "carmen_1935"
+    "E o disfarce": "carmen_1935",
+    "O nome dela": "@icone identification-card",
+    "Tinha nascido": "@rota Portugal>Rio de Janeiro",
+    "O pai era": "@icone scissors",
+    "E não podia": "@icone radio",
+    "Um tio": "@troca MARIA DO CARMO>CARMEN",
+    "Até o dia": "@icone ear",
+    "Ficou furioso": "@icone smiley-angry"
    },
    "epocas": {
     "O nome": 0,
@@ -358,30 +379,21 @@
     "CRAVO"
    ],
    "fotos": {
-    "Janeiro de 1930": "#1930|A GRAVAÇÃO",
     "Uma moça": "carmen_1930",
-    "No disco": "#PRA VOCÊ|GOSTAR DE MIM",
-    "Mas o povo": "#“TAÍ”",
-    "Em um mês": "#35 MIL|DISCOS",
     "Para a época": "carmen_1930",
     "Ela virou": "estudantes_1935b",
     "E que tamanho": "carmen_1935b",
-    "Um metro": "#1,50 M|E POUCOS",
     "Daí o apelido": "alo_1935",
-    "a Pequena": "carmen_1935"
+    "a Pequena": "carmen_1935",
+    "Janeiro de 1930": "@ano 1930",
+    "No disco": "@icone vinyl-record",
+    "Mas o povo": "@troca PRA VOCÊ GOSTAR DE MIM>TAÍ",
+    "Em um mês": "@conta 35000||vinyl-record",
+    "Um metro": "@altura 1,50"
    },
    "epocas": {
     "Ela virou": 0
    }
   }
- ],
- "ritmo": 1.06,
- "legenda": "faixa",
- "reserva": [
-  "carmen_1935",
-  "noite_1941",
-  "carmen_1944",
-  "argentina_1940"
- ],
- "focos": {}
+ ]
 }

@@ -1,0 +1,515 @@
+{
+ "sao_francisco": {
+  "cap": "Igreja de São Francisco de Assis, em Diamantina",
+  "cenas": [
+   0,
+   25
+  ],
+  "chama": [
+   "Uma mulher",
+   "Foi enterrada"
+  ],
+  "arquivo": "Igreja de São Francisco de Assis (Diamantina, Minas Gerais).jpg"
+ },
+ "sao_francisco2": {
+  "cap": "Igreja de São Francisco de Assis, em Diamantina",
+  "cenas": [
+   13,
+   25
+  ],
+  "chama": [
+   "Uma delas",
+   "Francisca morreu"
+  ],
+  "arquivo": "Igreja de São Francisco de Assis, Diamantina, MG.JPG"
+ },
+ "casa_2014": {
+  "cap": "A casa de Xica da Silva, em Diamantina",
+  "cenas": [
+   2,
+   13
+  ],
+  "chama": [
+   "Este é",
+   "A casa da"
+  ],
+  "arquivo": "Casa de Chica da Silva, Diamantina, Minas Gerais.jpg",
+  "recorte": [
+   0,
+   0.05,
+   0.83,
+   1
+  ]
+ },
+ "casa2": {
+  "cap": "A casa de Xica da Silva, em Diamantina",
+  "cenas": [
+   13
+  ],
+  "chama": [
+   "No censo"
+  ],
+  "arquivo": "Casa de Chica da Silva.JPG",
+  "recorte": [
+   0,
+   0,
+   0.6,
+   1
+  ]
+ },
+ "casa_2024": {
+  "cap": "A casa de Xica da Silva, em Diamantina",
+  "cenas": [
+   12,
+   32
+  ],
+  "chama": [
+   "Os dois nunca",
+   "No testamento"
+  ],
+  "arquivo": "Casa de Chica da Silva em Diamantina.jpg",
+  "recorte": [
+   0,
+   0.35,
+   0.6,
+   1
+  ]
+ },
+ "casa_janela": {
+  "cap": "Janelas da casa de Xica da Silva",
+  "cenas": [],
+  "chama": [],
+  "arquivo": "Janelas Chica da Silva, diapositivo de Antônio Luiz Dias de Andrade (Janjão), Centro de Memória - Unicamp (ALA 1.1.3.2.09.034).tif",
+  "usa": false
+ },
+ "casa": {
+  "cap": "Por dentro da casa de Xica da Silva, hoje",
+  "cenas": [
+   13
+  ],
+  "chama": [
+   "capela particular"
+  ],
+  "arquivo": "PedroVilela Casa de Chica da Silva Diamantina MG (26995783168).jpg"
+ },
+ "casa3": {
+  "cap": "Por dentro da casa de Xica da Silva, hoje",
+  "cenas": [],
+  "chama": [],
+  "arquivo": "PedroVilela Casa de Chica da Silva Diamantina MG (39056298090).jpg",
+  "usa": false
+ },
+ "casa_quintal": {
+  "cap": "O quintal da casa de Xica da Silva",
+  "cenas": [
+   13
+  ],
+  "chama": [
+   "Na chácara"
+  ],
+  "arquivo": "Quintal da Casa de Chica da Silva.jpg"
+ },
+ "casa_interna": {
+  "cap": "O pátio da casa de Xica da Silva",
+  "cenas": [
+   14
+  ],
+  "chama": [
+   "A casa ficava"
+  ],
+  "arquivo": "Área interna da Casa de Chica da Silva.jpg"
+ },
+ "carmo": {
+  "cap": "Igreja do Carmo, em Diamantina",
+  "cenas": [
+   14
+  ],
+  "chama": [
+   "Existe uma"
+  ],
+  "arquivo": "Igreja da Ordem Terceira de Nossa Senhora do Monte do Carmo.JPG"
+ },
+ "carmo2": {
+  "cap": "Igreja do Carmo, em Diamantina",
+  "cenas": [
+   14
+  ],
+  "chama": [
+   "Não se sustenta"
+  ],
+  "arquivo": "PedroVilela Igreja N.S. do Carmo Diamantina MG (40157643384).jpg"
+ },
+ "milho_verde": {
+  "cap": "Milho Verde, no Serro, Minas Gerais",
+  "cenas": [
+   6
+  ],
+  "chama": [
+   "Ela nasceu"
+  ],
+  "arquivo": "Milho Verde, Serro MG Brasil - Vista do povoado á partir da estrada de Capivari - panoramio.jpg",
+  "recorte": [
+   0,
+   0.1,
+   1,
+   0.8
+  ],
+  "niveis": [
+   10,
+   190
+  ]
+ },
+ "milho_capela": {
+  "cap": "Capela do Rosário, em Milho Verde",
+  "cenas": [
+   6
+  ],
+  "chama": [
+   "Da mãe"
+  ],
+  "arquivo": "Milho Verde, Serro MG Brasil - Capela do Rosário - panoramio.jpg",
+  "recorte": [
+   0,
+   0,
+   1,
+   0.8
+  ]
+ },
+ "itambe": {
+  "cap": "Pico do Itambé, visto de Milho Verde",
+  "cenas": [
+   7
+  ],
+  "chama": [
+   "Perto dali"
+  ],
+  "arquivo": "Milho Verde, Serro MG Brasil - Pico do Itambé, visto da estrada para Capivari - panoramio.jpg",
+  "recorte": [
+   0,
+   0.1,
+   1,
+   0.8
+  ],
+  "niveis": [
+   10,
+   190
+  ]
+ },
+ "serro": {
+  "cap": "Igreja matriz do Serro, Minas Gerais",
+  "cenas": [
+   30
+  ],
+  "chama": [
+   "Júnia Furtado"
+  ],
+  "arquivo": "Igreja de Nossa Senhora da Conceição (Matriz).jpg"
+ },
+ "serro2": {
+  "cap": "Igreja matriz do Serro, Minas Gerais",
+  "cenas": [
+   30
+  ],
+  "chama": [
+   "Durante anos"
+  ],
+  "arquivo": "Serro MG Brasil - Igreja Matriz N. S. da Conceição, vista anterior - panoramio.jpg",
+  "recorte": [
+   0,
+   0.05,
+   1,
+   0.84
+  ]
+ },
+ "diamantes1": {
+  "cap": "Mineração de diamantes no Serro, desenho de Carlos Julião",
+  "cenas": [
+   7
+  ],
+  "chama": [
+   "No século"
+  ],
+  "arquivo": "Juliao05.JPG",
+  "date": "c. 1770"
+ },
+ "diamantes2": {
+  "cap": "Mineração de diamantes no Serro, desenho de Carlos Julião",
+  "cenas": [
+   23
+  ],
+  "chama": [
+   "A historiadora"
+  ],
+  "arquivo": "Juliao06.JPG",
+  "date": "c. 1770"
+ },
+ "diamantes3": {
+  "cap": "Mineração de diamantes no Serro, desenho de Carlos Julião",
+  "cenas": [
+   22
+  ],
+  "chama": [
+   "O testamento"
+  ],
+  "arquivo": "Juliao13.JPG",
+  "date": "c. 1770"
+ },
+ "diamantes4": {
+  "cap": "Mineração de diamantes no Serro, desenho de Carlos Julião",
+  "cenas": [
+   22
+  ],
+  "chama": [
+   "Ao longo"
+  ],
+  "arquivo": "Juliao14.JPG",
+  "date": "c. 1770"
+ },
+ "mulheres": {
+  "cap": "Mulheres no Brasil, desenho de Carlos Julião",
+  "cenas": [
+   23
+  ],
+  "chama": [
+   "Em 1774"
+  ],
+  "arquivo": "Trajes das mulheres do Brasil. Obra de Carlos Julião.png",
+  "date": "c. 1770"
+ },
+ "mulheres2": {
+  "cap": "Mulheres no Rio de Janeiro, desenho de Carlos Julião",
+  "cenas": [
+   6
+  ],
+  "chama": [
+   "A mãe, Maria"
+  ],
+  "arquivo": "Negras Mucamas. Obra de Carlos Julião.png",
+  "date": "c. 1770"
+ },
+ "pessoas": {
+  "cap": "Mulher e homem no Rio de Janeiro, desenho de Carlos Julião",
+  "cenas": [
+   12
+  ],
+  "chama": [
+   "mas viveram"
+  ],
+  "arquivo": "Mulher e homem do Brasil colonial. Obra de Carlos Julião.png",
+  "date": "c. 1770"
+ },
+ "soldado": {
+  "cap": "Soldado se despede de uma moça, desenho de Carlos Julião",
+  "cenas": [
+   17
+  ],
+  "chama": [
+   "Levou três"
+  ],
+  "arquivo": "Soldado se despede da moça. Obra de Carlos Julião.jpg",
+  "date": "c. 1770",
+  "recorte": [
+   0.12,
+   0.3,
+   0.88,
+   0.78
+  ]
+ },
+ "mawe_1822": {
+  "cap": "Escravizados procuram diamantes, gravura do livro de John Mawe",
+  "cenas": [
+   22
+  ],
+  "chama": [
+   "Depois de livre"
+  ],
+  "arquivo": "Escravos procurando diamantes e ouro no Brasil Mawe 1822 (page 346 crop).jpg",
+  "date": "1822",
+  "recorte": [
+   0.03,
+   0.02,
+   0.97,
+   0.95
+  ]
+ },
+ "riedel_1869": {
+  "cap": "Mineração de diamantes em Minas, foto de Augusto Riedel",
+  "cenas": [
+   26
+  ],
+  "chama": [
+   "Em 1868"
+  ],
+  "arquivo": "Mining of Diamonds of Mr. Felisberto D'Andrade Brant WDL2019.png",
+  "date": "1869",
+  "recorte": [
+   0.25,
+   0.21,
+   0.745,
+   0.66
+  ]
+ },
+ "museu": {
+  "cap": "Museu do Diamante, em Diamantina",
+  "cenas": [
+   7
+  ],
+  "chama": [
+   "Uma historiadora"
+  ],
+  "arquivo": "PedroVilela Museu do Diamante Diamantina MG (40157650194).jpg"
+ },
+ "passadico": {
+  "cap": "Passadiço da Casa da Glória, em Diamantina",
+  "cenas": [
+   9
+  ],
+  "chama": [
+   "Em agosto"
+  ],
+  "arquivo": "Passadiço, Diamantina MG.jpg"
+ },
+ "casarao": {
+  "cap": "Diamantina, o antigo arraial do Tejuco",
+  "cenas": [
+   9
+  ],
+  "chama": [
+   "um homem"
+  ],
+  "arquivo": "DSC 0834 Vista de Casarões.jpg"
+ },
+ "lisboa": {
+  "cap": "O porto de Lisboa, gravura francesa do século 18",
+  "cenas": [
+   17
+  ],
+  "chama": [
+   "João Fernandes não"
+  ],
+  "arquivo": "Vue du port de Lisbonne, vue de l'embouchure du Tage et du port de Lisbonne (gravura francesa, séc. XVIII).png",
+  "date": "séc. 18",
+  "recorte": [
+   0.01,
+   0.05,
+   0.99,
+   0.88
+  ]
+ },
+ "diamantina": {
+  "cap": "Diamantina, o antigo arraial do Tejuco",
+  "cenas": [
+   23,
+   32
+  ],
+  "chama": [
+   "O historiador",
+   "Por mais"
+  ],
+  "arquivo": "Diamantina vista do Cruzeiro.jpg"
+ },
+ "salg_1965": {
+  "cap": "Desfile do Salgueiro, no Rio",
+  "cenas": [
+   29
+  ],
+  "chama": [
+   "No Carnaval"
+  ],
+  "arquivo": "Acadêmicos do Salgueiro, Carnaval do Rio de Janeiro, 1965.jpg"
+ },
+ "salg_1965b": {
+  "cap": "Desfile do Salgueiro, no Rio",
+  "cenas": [
+   29
+  ],
+  "chama": [
+   "E a escola"
+  ],
+  "arquivo": "Acadêmicos do Salgueiro, 1965 (2).jpg"
+ },
+ "salg_1965c": {
+  "cap": "Carnaval no Rio",
+  "cenas": [],
+  "chama": [],
+  "arquivo": "Carnival 1965.jpg",
+  "usa": false
+ },
+ "salg_1968": {
+  "cap": "Desfile do Salgueiro, no Rio",
+  "cenas": [],
+  "chama": [],
+  "arquivo": "Acadêmicos do Salgueiro, Carnaval do Rio de Janeiro, 1968.jpg",
+  "usa": false
+ },
+ "salgueiro1": {
+  "cap": "Desfile do Salgueiro, no Rio",
+  "cenas": [
+   31
+  ],
+  "chama": [
+   "E o Salgueiro"
+  ],
+  "arquivo": "Desfile do Salgueiro no Carnaval de 2024, Rio de Janeiro, Brasil 01.jpg"
+ },
+ "salgueiro2": {
+  "cap": "Desfile do Salgueiro, no Rio",
+  "cenas": [
+   31
+  ],
+  "chama": [
+   "Agora"
+  ],
+  "arquivo": "Desfile do Salgueiro no Carnaval de 2024, Rio de Janeiro, Brasil 08.jpg"
+ },
+ "salgueiro3": {
+  "cap": "Desfile do Salgueiro, no Rio",
+  "cenas": [],
+  "chama": [],
+  "arquivo": "Desfile da Salgueiro de 2024. (53559061689).jpg"
+ },
+ "macaubas": {
+  "cap": "O antigo Recolhimento de Macaúbas, em Santa Luzia",
+  "cenas": [
+   16
+  ],
+  "chama": [
+   "Elas viveram"
+  ],
+  "arquivo": "Convento Macaubas.jpg"
+ },
+ "macaubas2": {
+  "cap": "O antigo Recolhimento de Macaúbas, em Santa Luzia",
+  "cenas": [
+   16
+  ],
+  "chama": [
+   "E, para visitar"
+  ],
+  "arquivo": "Entra Convento macaubas.jpg",
+  "niveis": [
+   5,
+   190
+  ]
+ },
+ "macaubas3": {
+  "cap": "O pátio do antigo Recolhimento de Macaúbas",
+  "cenas": [],
+  "chama": [],
+  "arquivo": "Patio Convento Macaubas.jpg",
+  "niveis": [
+   5,
+   190
+  ]
+ },
+ "zeze_2025": {
+  "cap": "Zezé Motta",
+  "cenas": [
+   29
+  ],
+  "chama": [
+   "com Zezé"
+  ],
+  "arquivo": "20.05.2025 - Cerimônia de Entrega da Ordem do Mérito Cultural (54534551801) (Zezé Motta).jpg"
+ }
+}

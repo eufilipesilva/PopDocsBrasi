@@ -5,6 +5,10 @@
   "diz",
   "O dossiê completo está no canal PopDocsBrasil. Te vejo lá!"
  ],
+ "desce": {
+  "astrud_1970": 260,
+  "sinatra_1962": 230
+ },
  "shorts": [
   {
    "nome": "vaia",
@@ -40,19 +44,19 @@
     "CORREIO"
    ],
    "fotos": {
-    "Rio, 1968": "#1968|O FESTIVAL",
     "Tom Jobim vai": "jobim_1965b",
     "Tanta certeza": "vinicius_1973",
-    "Se ganhasse": "#A APOSTA|UMA CAIXA DE UÍSQUE",
     "O público já": "vandre_1968",
     "uma música que": "vandre_1968b",
     "Só que o júri": "jobim_chico_fic",
-    "Por três pontos": "#3 PONTOS|DE DIFERENÇA",
-    "E o ginásio": "#VAIAS|NO GINÁSIO",
-    "Tom foi embora": "#SOZINHO|NO FUSCA",
     "Dentro do túnel": "tunel",
     "Ganhou o festival": "jobim_1965b",
-    "E perdeu": "vinicius_1973"
+    "Rio, 1968": "@mapa Rio|1968",
+    "Se ganhasse": "@icone trophy>brandy",
+    "Por três pontos": "@icone trophy|+3",
+    "E o ginásio": "@icone megaphone",
+    "Tom foi embora": "@passa car-profile",
+    "E perdeu": "@icone x:brandy"
    }
   },
   {
@@ -90,19 +94,19 @@
     "UDIS"
    ],
    "fotos": {
-    "Parece mentira": "#PARECE|MENTIRA",
-    "e a história pode": "#LENDA|OU VERDADE?",
+    "e a história pode": "@icone question",
     "Ele procurava": "jobim_1972",
     "Tom Jobim.": "jobim_1965",
     "Queria gravar": "sinatra_1964",
     "O pessoal da": "joao_getz",
     "Sinatra cantava": "sinatra_1962",
     "E aí, o que": "jobim_1965b",
-    "Cantou quase": "#QUASE|SUSSURRANDO",
     "Ele mesmo brincou": "sinatra_1960",
     "desde que tive": "sinatra_1964",
-    "O disco ficou": "#28 SEMANAS|NA PARADA AMERICANA",
-    "Tudo por causa": "jobim_1972"
+    "barulhenta": "@som alto",
+    "Cantou quase": "@som baixo",
+    "O disco ficou": "@conta 28||calendar",
+    "Tudo por causa": "@icone phone"
    },
    "epocas": {
     "Ele procurava": 0
@@ -145,19 +149,19 @@
     "GRAMMY"
    ],
    "fotos": {
-    "Nova York, 1963": "#1963|NOVA YORK",
     "Astrud Gilberto está": "astrud_1966",
     "com Tom Jobim": "jobim_1965",
     "Ela contava": "astrud_1970",
-    "Garota de Ipanema.": "#GAROTA|DE IPANEMA",
     "Segundo ela": "getz_1959",
     "esta canção": "astrud_1970",
     "Acertou em cheio": "getz_1958",
-    "O disco vendeu": "#MILHÕES|DE CÓPIAS",
-    "e a gravação": "#UM|GRAMMY",
     "E o pagamento": "astrud_1966",
-    "120 dólares": "#120|DÓLARES",
-    "E o nome dela": "astrud_1970"
+    "E o nome dela": "astrud_1970",
+    "Nova York, 1963": "@mapa Nova York|1963",
+    "Garota de Ipanema.": "@icone music-notes",
+    "O disco vendeu": "@icone vinyl-record>users-three",
+    "e a gravação": "@icone trophy",
+    "120 dólares": "@conta 120|US$|money"
    }
   },
   {
@@ -197,15 +201,15 @@
    "fotos": {
     "Os amigos eram": "jobim_1965b",
     "Vinicius de Moraes": "vinicius_1960",
-    "A moça era": "#HELOÍSA|A MOÇA DO BAIRRO",
-    "Só que o título": "#NÃO ERA|GAROTA DE IPANEMA",
     "Era Menina": "#MENINA|QUE PASSA",
-    "Agora imagina": "astrud_1966",
-    "O nome mudou": "jobim_1965",
-    "E a estreia": "#1962|A ESTREIA",
-    "Em 2023,": "#2023|442 GRAVAÇÕES",
     "já eram": "astrud_1970",
-    "E ela só": "jobim_1965b"
+    "E ela só": "jobim_1965b",
+    "viam uma moça": "@pessoa mulher anda",
+    "A moça era": "@mapa Ipanema",
+    "Agora imagina": "@icone globe-hemisphere-west",
+    "O nome mudou": "@troca MENINA QUE PASSA>GAROTA DE IPANEMA",
+    "E a estreia": "@ano 1962",
+    "Em 2023,": "@conta 442||vinyl-record"
    },
    "epocas": {
     "Agora imagina": 0,
@@ -249,16 +253,16 @@
     "UEM"
    ],
    "fotos": {
-    "1972.": "#1972|NUM SÍTIO",
     "Tom Jobim está": "jobim_1972",
-    "No fim de": "#LETRA E MELODIA|DE UMA VEZ",
-    "E ele escreve": "#NO PAPEL|DE PÃO",
     "Chico Buarque chegou": "jobim_chico_fic",
     "Águas de Março": "#ÁGUAS|DE MARÇO",
     "E sabe onde": "jobim_1972",
-    "Dentro de um": "#DENTRO DE|UM JORNAL",
     "Dois anos depois": "elis_1970",
-    "E aí ninguém": "jobim_1972"
+    "E aí ninguém": "jobim_1972",
+    "1972.": "@ano 1972",
+    "No fim de": "@icone lightbulb",
+    "E ele escreve": "@icone pencil+scroll",
+    "Dentro de um": "@icone newspaper+vinyl-record"
    },
    "epocas": {
     "E aí ninguém": 0
@@ -299,15 +303,17 @@
     "RS"
    ],
    "fotos": {
-    "Los Angeles, 1974": "#1974|LOS ANGELES",
     "No estúdio, nada": "jobim_1972",
     "Implica com": "jobim_1965",
-    "Só tem um": "#O ARRANJADOR|É O MARIDO",
-    "Ela pensa": "elis_1970",
-    "Não voltou": "#ELA|FICOU",
     "Os dois se": "jobim_1972",
     "Na próxima vez": "elis_praia",
-    "Lá no finalzinho": "#A RISADA|DE ELIS"
+    "Los Angeles, 1974": "@mapa Los Angeles|1974",
+    "Tom implica": "@icone x:piano-keys",
+    "Implica com a guitarra": "@icone x:guitarra",
+    "Só tem um": "@icone user+heart+user",
+    "Ela pensa": "@icone airplane-takeoff",
+    "Não voltou": "@icone x:airplane-takeoff",
+    "Lá no finalzinho": "@icone ear"
    }
   },
   {
@@ -346,16 +352,16 @@
     "POVO94"
    ],
    "fotos": {
-    "Ele morreu em": "#1994|TOM MORRE",
     "E um pesquisador": "jobim_1965",
     "Gabriel Gonzaga foi": "jobim_1972",
-    "Comparou cada": "#DISCO|POR DISCO",
-    "Comparou com": "#PARTITURA|POR PARTITURA",
-    "Doze não": "#12|MÚSICAS",
-    "Estima-se": "#ANOS 50|ANTES DA BOSSA NOVA",
-    "Ou seja": "#QUASE 70|ANOS NO PAPEL",
-    "O livro com": "estatua",
-    "O ano em": "#2027|100 ANOS DE TOM"
+    "Ele morreu em": "@ano 1994",
+    "Comparou cada": "@icone file-text>vinyl-record",
+    "Comparou com": "@icone file-text>books",
+    "Doze não": "@gente 12/12 music-notes",
+    "Estima-se": "@periodo 1950-1959",
+    "Ou seja": "@icone hourglass",
+    "O livro com": "@icone book-open",
+    "O ano em": "@periodo 1927-2027|CENTENÁRIO"
    },
    "epocas": {
     "E um pesquisador": 0,

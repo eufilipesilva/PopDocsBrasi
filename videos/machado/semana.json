@@ -53,9 +53,23 @@
     "otelo_3"
    ],
    "fotos": {
-    "Capitu.": "moca_livro",
-    "Helen Caldwell": "leitura",
-    "Em Dom Casmurro,": "dc_titulo"
+    "Capitu traiu": "@icone heart?heart-break",
+    "Em Dom Casmurro,": "dc_titulo",
+    "quem conta a história": "@pessoa terno escreve",
+    "A prova dele": "@icone magnifying-glass",
+    "vai ficando": "@pessoa homem parado|homem parado",
+    "Até a voz": "@som alto",
+    "Bento assiste": "@palco mask-sad",
+    "a peça do marido": "otelo_2",
+    "E pensa": "@icone scales",
+    "Logo depois": "@icone gavel",
+    "Em 1960,": "@ano 1960",
+    "Helen Caldwell": "@pessoa mulher le",
+    "que o narrador": "@icone x:seal-check",
+    "Quem está sob": "@icone magnifying-glass>user",
+    "Só existe a": "dc_titulo",
+    "A resposta": "machado_1904",
+    "Mas tem um": "@icone eye"
    },
    "abre": {
     "diz": "Capitu devia morrer. Quem pensou isso foi o marido dela.",
@@ -101,9 +115,24 @@
     "rio_1889b"
    ],
    "fotos": {
-    "Rubião enlouquece": "napoleao",
-    "O personagem": "filosofo",
-    "imagine um campo": "qb_batatas"
+    "Você sabe": "@balao “AS BATATAS!”",
+    "É de Quincas": "qb_titulo",
+    "O personagem é": "@pessoa terno pensa",
+    "que inventou": "@icone lightbulb",
+    "Ele explica": "qb_rubiao",
+    "imagine um campo": "@gente 15 batata",
+    "e duas tribos": "@icone users-three+users-three",
+    "Se dividirem": "@quebra batata",
+    "as duas morrem": "@icone skull+skull",
+    "Então uma": "@pessoa agricultor luta|vaqueiro luta",
+    "Ao vencido": "@pessoa homem chora",
+    "Agora o fim": "@icone book-open",
+    "Rubião enlouquece": "@pessoa rei discursa",
+    "e repete a": "@balao “AS BATATAS!”|crown",
+    "A frase que": "napoleao",
+    "de 1891": "@ano 1891",
+    "as batatas Agora": "@icone trophy>batata",
+    "ao vencedor as batatas A": "@chuva batata"
    },
    "abre": {
     "diz": "Ao vencedor, as batatas. Quem grita isso é um homem derrotado.",
@@ -144,14 +173,28 @@
     "hospicio_b",
     "itaguai_graham"
    ],
-   "fotos": {},
+   "fotos": {
+    "É O Alienista": "pa_inicio",
+    "O doutor Simão": "@pessoa medico anda",
+    "a Casa Verde": "@mapa Itaguaí",
+    "A teoria dele": "@icone brain",
+    "E ele começa": "@icone island>globe-hemisphere-west",
+    "Até que conclui": "@icone lightbulb",
+    "solta todo mundo": "@icone lock-open",
+    "passa a internar": "@icone scales>house",
+    "No fim ele": "@pessoa medico pensa",
+    "E se interna": "@pessoa medico preso",
+    "E fica a": "hospicio_1856",
+    "era uma ilha": "@icone island",
+    "perdida no oceano": "@icone waves"
+   },
    "abre": {
     "diz": "Ele internou quatro em cada cinco moradores da cidade. Quem era o louco?",
     "socos": [
      {
       "em": "Quem era",
       "texto": "QUEM ERA|O LOUCO?",
-      "foto": "hospicio_b"
+      "foto": "hospicio_a"
      }
     ]
    },
@@ -204,6 +247,21 @@
    },
    "epocas": {
     "virou febre": 2020
+   },
+   "fotos": {
+    "Em 2020 uma": "@icone book-open>translate",
+    "feita por Flora": "@pessoa mulher escreve",
+    "esgotou em um": "@icone x:books",
+    "Em 2024 uma": "@pessoa mulher filma",
+    "livro de cada": "@icone book-open+globe-hemisphere-west",
+    "disse que Brás": "bc_titulo",
+    "O vídeo dela": "@icone video-camera>trend-up",
+    "segundo lugar": "@icone number-circle-two",
+    "Em 1881": "machado_1896",
+    "Memórias Póstumas": "bc_titulo",
+    "Logo no começo": "bc_defunto",
+    "não é um autor": "@icone skull+pen-nib",
+    "da literatura": "@icone books"
    }
   },
   {
@@ -234,7 +292,14 @@
     "machado_1890"
    ],
    "fotos": {
-    "uma revista infantil": "ticotico"
+    "O pai pintor": "@icone paint-brush-broad",
+    "era filho de": "@icone link-break",
+    "Em 1908": "machado_nabuco",
+    "o Machado para": "machado_1896",
+    "Em 1939": "@ano 1939",
+    "uma revista infantil": "ticotico",
+    "Para a historiadora": "@pessoa mulher le",
+    "houve um processo": "machado_1890"
    },
    "abre": {
     "diz": "Machado de Assis era neto de escravizados. Morreu registrado como branco.",
@@ -275,8 +340,19 @@
     "sao_joao_batista"
    ],
    "fotos": {
+    "Em 1881": "bc_titulo",
+    "Logo no começo": "bc_defunto",
+    "não é um autor": "@icone skull+pen-nib",
+    "E por que": "@icone question",
+    "a franqueza é": "bc_franqueza",
+    "Morto ele não": "@icone x:mask-happy",
+    "Pode contar": "@pessoa terno discursa",
+    "No último capítulo": "@icone scales",
+    "não foi ministro": "@icone x:briefcase",
+    "não conheceu": "@icone x:heart",
+    "Mas acha": "@icone coins",
     "não teve filhos": "bc_miseria",
-    "No último capítulo": "machado_1890"
+    "não transmitiu": "@icone skull+book-open"
    },
    "abre": {
     "diz": "Quem conta esta história já morreu.",
@@ -313,7 +389,14 @@
     "real_gabinete"
    ],
    "fotos": {
-    "Neto de escravizados": "machado_1890"
+    "Machado de Assis foi": "gamboa",
+    "Neto de escravizados": "machado_1890",
+    "estudou como": "@pessoa estudante le",
+    "Aos quinze": "per_soneto",
+    "Depois foi": "imprensa",
+    "revisor e jornalista": "@icone pencil+newspaper",
+    "Em 1897": "silogeu",
+    "Para ela": "machado_1896"
    },
    "abre": {
     "voz": [
@@ -332,5 +415,6 @@
     "titulo": "SEM ESCOLA|REGULAR"
    }
   }
- ]
+ ],
+ "legenda": "faixa"
 }

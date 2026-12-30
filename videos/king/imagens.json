@@ -456,5 +456,13 @@
   "27": [
    "lorraine"
   ]
+ },
+ "king_tribunal": {
+  "cap": "King sai do tribunal, em Montgomery",
+  "cenas": [
+   9
+  ],
+  "chama": [],
+  "arquivo": "Martin Luther King Jr. is welcomed with a kiss from his wife, Coretta Scott King, after leaving court in Montgomery, AL, on March 22, 1956.jpg"
  }
 }

@@ -46,14 +46,14 @@
     "E quem acha": "abrahao_1937",
     "Benjamin Abrahão não": "maria_abrahao",
     "Levou óculos": "lampiao_1936",
-    "cartões com": "#CARTÕES|COM A FOTO DELE",
     "Vaidade funciona": "casal_1936",
     "O bando rezou": "grupo_1936",
-    "E Lampião assinou": "lampiao_abrahao",
-    "ninguém mais": "#SÓ ELE|PODIA FILMAR",
-    "O filme foi": "#FILME|PROIBIDO",
     "E o cineasta": "abrahao_1937",
-    "Do que ele": "casal_1936b"
+    "Do que ele": "casal_1936b",
+    "cartões com": "@icone identification-card",
+    "E Lampião assinou": "@icone signature",
+    "ninguém mais": "@icone lock-key+video-camera",
+    "O filme foi": "@icone x:film-reel"
    },
    "epocas": {
     "A polícia": 0
@@ -94,17 +94,18 @@
     "TN"
    ],
    "fotos": {
-    "Mossoró, 1927": "#1927|MOSSORÓ",
-    "Um refém": "lampiao_mossoro",
-    "O prefeito não": "#O PREFEITO|NÃO PAGA",
     "Aí o próprio": "lampiao_1927b",
-    "se o dinheiro": "lampiao_1927c",
-    "Sabe qual": "#A RESPOSTA|DA CIDADE",
-    "Atirador na": "#ATIRADORES|NAS IGREJAS",
+    "se o dinheiro": "@icone money?fire",
     "No mercado": "limoeiro_1927",
-    "No dia 13": "#13 DE JUNHO|O ATAQUE",
     "E deu de cara": "lampiao_mossoro",
-    "O homem que": "lampiao_1927"
+    "O homem que": "lampiao_1927",
+    "Mossoró, 1927": "@mapa Mossoró|1927",
+    "Um refém": "@icone envelope",
+    "O prefeito não": "@icone x:money",
+    "Atirador na": "@icone church+storefront+house",
+    "No dia 13": "@data 13 junho 1927",
+    "teve de correr": "@pessoa cangaceiro foge",
+    "E deu de": "@pessoa trabalhador atira|vaqueiro atira"
    }
   },
   {
@@ -143,18 +144,18 @@
     "FENIX"
    ],
    "fotos": {
-    "Ceará, 1926": "#1926|JUAZEIRO DO NORTE",
-    "Quatro mil": "#4 MIL|PESSOAS",
     "Por que tanta": "lampiao_1927c",
     "O governo precisava": "patriotas_1926",
     "uma marcha": "malho_1926",
-    "A oferta": "#PERDÃO|E PATENTE",
     "Parecia bom": "lampiao_1927",
-    "Foi pisar": "lampiao_mossoro",
-    "O papel": "#O PAPEL|NÃO VALIA NADA",
+    "Foi pisar": "@pessoa cangaceiro corre|policial corre",
     "Ele voltou": "limoeiro_1927",
     "Mas gostou": "lampiao_1936",
-    "dez anos": "#DEZ ANOS DEPOIS|“CAPITÃO”"
+    "Ceará, 1926": "@mapa Juazeiro do Norte|1926",
+    "Quatro mil": "@multidao",
+    "A oferta": "@icone scroll+medal",
+    "O papel": "@icone x:scroll",
+    "dez anos": "@periodo 1926-1936"
    },
    "epocas": {
     "Mas gostou": 0,
@@ -198,15 +199,16 @@
     "Ele dava esmola": "lampiao_1936",
     "Com plateia": "lampiao_abrahao",
     "Agora, a parte": "grupo_1936",
-    "Em 1925": "#1925|7 MORTOS",
     "Uma era": "bando_1922",
-    "Quatro anos": "#9 MORTOS|OS TRABALHADORES",
-    "Abriam uma": "#ABRIAM|UMA ESTRADA",
     "Por que uma": "lampiao_1927",
-    "Porque ela": "limoeiro_1927",
+    "Porque ela": "@pessoa policial marcha|policial marcha",
     "O isolamento": "trio_1936",
-    "Robin Hood não": "#ESTAÇÃO|QUEIMADA",
-    "Lampião queimava": "lampiao_1936"
+    "Lampião queimava": "lampiao_1936",
+    "Ele dava": "@icone hand-coins",
+    "Em 1925": "@gente 7/7",
+    "Quatro anos": "@gente 9/9",
+    "Abriam uma": "@icone shovel+road-horizon",
+    "Robin Hood não": "@icone train+fire"
    },
    "epocas": {
     "Por que uma": 0,
@@ -248,15 +250,15 @@
    ],
    "fotos": {
     "A versão dele": "lampiao_1936",
-    "O pai foi": "#O PAI|FOI MESMO MORTO",
     "Mas a briga": "bando_1922",
-    "Já havia": "#ANTES DISSO|JÁ HAVIA TIROTEIO",
     "E os irmãos": "casal_1936",
     "E a vingança": "lampiao_1927c",
-    "Ela nunca": "#NUNCA|ACONTECEU",
-    "Os homens": "#DÉCADAS|A MAIS DE VIDA",
     "Mas a história": "lampiao_jornal",
-    "E muita gente": "lampiao_1936"
+    "E muita gente": "lampiao_1936",
+    "O pai foi": "@icone cross",
+    "Já havia": "@icone cow",
+    "Ela nunca": "@icone x:crosshair",
+    "Os homens": "@icone hourglass"
    },
    "epocas": {
     "A versão": 0
@@ -298,17 +300,17 @@
     "POVO20"
    ],
    "fotos": {
-    "A data era 8": "#8 DE MARÇO|DIA DA MULHER",
     "Perfeita demais": "trio_1936",
-    "Aí apareceu": "#REGISTRO|DE BATISMO",
     "Pesquisadores": "maria_1936",
-    "E a data": "#17 DE JANEIRO|DE 1910",
     "Tem mais": "casal_1936b",
     "No bando": "grupo_1936",
     "ou a mulher": "maria_abrahao",
-    "E Lampião e": "#UMA FILHA|EM SEGREDO",
     "Data errada": "trio_1936",
-    "O que mais": "maria_1936"
+    "O que mais": "maria_1936",
+    "A data era 8": "@data 8 março",
+    "Aí apareceu": "@icone scroll",
+    "E a data": "@data 17 janeiro 1910",
+    "E Lampião e": "@icone eye-slash"
    }
   },
   {
@@ -348,17 +350,17 @@
     "CNN"
    ],
    "fotos": {
-    "Em janeiro": "#JANEIRO DE 1938|“TUBERCULOSE”",
     "Ele estava": "lampiao_1936",
-    "Seis meses": "#JULHO DE 1938|DE NOVO",
     "Quem ia": "casal_1936",
     "Só que era": "grupo_1936",
-    "A polícia tinha": "#GROTA DO ANGICO|SERGIPE",
-    "Morreram": "maria_abrahao",
     "Desta vez": "trio_1936",
-    "Os soldados": "#SEM|ENTERRO",
-    "As dos dois": "casal_1936b",
-    "A família": "#31 ANOS|PARA ENTERRAR"
+    "Em janeiro": "@icone newspaper",
+    "Ele estava vivo": "@icone heartbeat",
+    "Seis meses": "@data 28 julho 1938",
+    "A polícia tinha": "@mapa Grota do Angico|1938",
+    "Morreram": "@gente 11/11",
+    "As dos dois": "@icone bank",
+    "A família": "@periodo 1938-1969"
    },
    "epocas": {
     "Ele estava": 0,
