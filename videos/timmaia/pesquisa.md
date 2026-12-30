@@ -82,3 +82,23 @@ Rascunho de pesquisa para revisão (27/12/2026). Slug: `timmaia`. Publicação p
 
 - A prisão nos EUA só apareceu em fontes de apoio. Buscar no livro de Motta.
 - Os relatos da seita são memória de músicos, não documento.
+
+## Imagens usadas no vídeo
+
+| Arquivo | O que é | Crédito e licença |
+| --- | --- | --- |
+| [Tim Maia em 1970.png](https://commons.wikimedia.org/wiki/File:Tim_Maia_em_1970.png) | Tim Maia | Luís Fernandes / Wikimedia Commons · domínio público |
+| [Tim Maia no Teatro Opinião (cropped).tif](https://commons.wikimedia.org/wiki/File:Tim_Maia_no_Teatro_Opini%C3%A3o_(cropped).tif) | Tim Maia no Teatro Opinião | Lukas Henrique / Wikimedia Commons · domínio público |
+| [Tim Maia (1972).tif](https://commons.wikimedia.org/wiki/File:Tim_Maia_(1972).tif) | Tim Maia | autor desconhecido / Wikimedia Commons · domínio público |
+| [Tim Maia tocando bateria no Teatro Opinião.jpg](https://commons.wikimedia.org/wiki/File:Tim_Maia_tocando_bateria_no_Teatro_Opini%C3%A3o.jpg) | Tim Maia toca bateria no Teatro Opinião | autor desconhecido / Wikimedia Commons · domínio público |
+| [Tim Maia e amigos 1973.jpg](https://commons.wikimedia.org/wiki/File:Tim_Maia_e_amigos_1973.jpg) | Tim Maia com amigos | autor desconhecido / Wikimedia Commons · domínio público |
+| [TIM MAIA SONIA D'ALMEIDA 1987.jpg](https://commons.wikimedia.org/wiki/File:TIM_MAIA_SONIA_D%27ALMEIDA_1987.jpg) | Tim Maia | Sonia D'Almeida / Wikimedia Commons · CC BY-SA 3.0 |
+| [The Sputniks circa 1957–1958, colour.jpg](https://commons.wikimedia.org/wiki/File:The_Sputniks_circa_1957%E2%80%931958,_colour.jpg) | Os Sputniks | autor desconhecido / Wikimedia Commons · domínio público |
+| [Sputnik 191378-full.jpg](https://commons.wikimedia.org/wiki/File:Sputnik_191378-full.jpg) | O satélite Sputnik 1 | NASA / Wikimedia Commons · domínio público |
+| [Teatro Municipal de Niterói.jpg](https://commons.wikimedia.org/wiki/File:Teatro_Municipal_de_Niter%C3%B3i.jpg) | Teatro Municipal de Niterói | Emir Zar / Wikimedia Commons · CC BY-SA 3.0 |
+| [Scully 280 4-track tape recorder, Ardent Studios.jpg](https://commons.wikimedia.org/wiki/File:Scully_280_4-track_tape_recorder,_Ardent_Studios.jpg) | Gravador de fita de estúdio | Katie / Wikimedia Commons · CC BY-SA 2.0 |
+| [Erasmo Carlos 02, sem data.tif](https://commons.wikimedia.org/wiki/File:Erasmo_Carlos_02,_sem_data.tif) | Erasmo Carlos, Roberto Carlos e Wanderléa | autor desconhecido / Wikimedia Commons · domínio público |
+| [Roberto Carlos, Erasmo Carlos e Wanderléa durante a gravação do filme Roberto Carlos e o Diamante Cor de Rosa.tif](https://commons.wikimedia.org/wiki/File:Roberto_Carlos,_Erasmo_Carlos_e_Wanderl%C3%A9a_durante_a_grava%C3%A7%C3%A3o_do_filme_Roberto_Carlos_e_o_Diamante_Cor_de_Rosa.tif) | Roberto Carlos, Erasmo Carlos e Wanderléa | autor desconhecido / Wikimedia Commons · domínio público |
+| [Elis Regina no Teatro da Praia.tif](https://commons.wikimedia.org/wiki/File:Elis_Regina_no_Teatro_da_Praia.tif) | Elis Regina no Teatro da Praia | autor desconhecido / Wikimedia Commons · domínio público |
+| [Jackson do Pandeiro, 1972.tif](https://commons.wikimedia.org/wiki/File:Jackson_do_Pandeiro,_1972.tif) | Jackson do Pandeiro | autor desconhecido / Wikimedia Commons · domínio público |
+| [Jackson do Pandeiro e Almira, 1956.tif](https://commons.wikimedia.org/wiki/File:Jackson_do_Pandeiro_e_Almira,_1956.tif) | Jackson do Pandeiro e Almira | autor desconhecido / Wikimedia Commons · domínio público |

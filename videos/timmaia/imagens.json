@@ -1,20 +1,198 @@
 {
  "tim_1970": {
-  "arquivo": "Tim Maia em 1970.png",
   "cap": "Tim Maia",
-  "cenas": [],
-  "jeito": "cheia"
+  "cenas": [
+   2,
+   11,
+   14,
+   24
+  ],
+  "chama": [
+   "Este é",
+   "Voltou sem",
+   "Em 1970",
+   "Tim comprou"
+  ],
+  "arquivo": "Tim Maia em 1970.png"
  },
  "tim_1972": {
-  "arquivo": "Tim Maia no Teatro Opinião (cropped).tif",
   "cap": "Tim Maia no Teatro Opinião",
-  "cenas": [],
-  "jeito": "cheia"
+  "cenas": [
+   0,
+   15,
+   23,
+   38
+  ],
+  "chama": [
+   "Tim Maia gravou",
+   "Até 1974",
+   "cantou outras",
+   "Hoje os"
+  ],
+  "arquivo": "Tim Maia no Teatro Opinião (cropped).tif"
  },
  "tim_1972b": {
-  "arquivo": "Tim Maia (1972).tif",
   "cap": "Tim Maia",
-  "cenas": [],
-  "jeito": "cheia"
+  "cenas": [
+   0,
+   19,
+   28,
+   32
+  ],
+  "chama": [
+   "ele largou",
+   "Tim se",
+   "Tim gritou",
+   "Tim não"
+  ],
+  "arquivo": "Tim Maia (1972).tif"
+ },
+ "tim_bateria": {
+  "cap": "Tim Maia toca bateria no Teatro Opinião",
+  "cenas": [
+   7,
+   16
+  ],
+  "chama": [
+   "já tocava",
+   "Antes de lançar"
+  ],
+  "arquivo": "Tim Maia tocando bateria no Teatro Opinião.jpg"
+ },
+ "tim_1973": {
+  "cap": "Tim Maia com amigos",
+  "cenas": [
+   20,
+   27
+  ],
+  "chama": [
+   "A banda",
+   "O tempo"
+  ],
+  "arquivo": "Tim Maia e amigos 1973.jpg"
+ },
+ "tim_1987": {
+  "cap": "Tim Maia",
+  "cenas": [
+   36,
+   37
+  ],
+  "chama": [
+   "Depois da",
+   "Tim Maia subiu"
+  ],
+  "arquivo": "TIM MAIA SONIA D'ALMEIDA 1987.jpg"
+ },
+ "sputniks": {
+  "cap": "Os Sputniks",
+  "cenas": [
+   6
+  ],
+  "chama": [
+   "montou um"
+  ],
+  "arquivo": "The Sputniks circa 1957–1958, colour.jpg",
+  "date": "c. 1957"
+ },
+ "sputnik_1957": {
+  "cap": "O satélite Sputnik 1",
+  "cenas": [
+   6
+  ],
+  "chama": [
+   "com o nome"
+  ],
+  "arquivo": "Sputnik 191378-full.jpg",
+  "recorte": [
+   0,
+   0,
+   0.6,
+   1
+  ]
+ },
+ "teatro_niteroi": {
+  "cap": "Teatro Municipal de Niterói",
+  "cenas": [
+   37
+  ],
+  "chama": [
+   "Em 8 de"
+  ],
+  "arquivo": "Teatro Municipal de Niterói.jpg"
+ },
+ "gravador": {
+  "cap": "Gravador de fita de estúdio",
+  "cenas": [
+   23,
+   25,
+   34
+  ],
+  "chama": [
+   "O instrumental",
+   "para continuar",
+   "as fitas"
+  ],
+  "arquivo": "Scully 280 4-track tape recorder, Ardent Studios.jpg"
+ },
+ "erasmo_1972": {
+  "cap": "Erasmo Carlos, Roberto Carlos e Wanderléa",
+  "cenas": [
+   13
+  ],
+  "chama": [
+   "e Erasmo"
+  ],
+  "arquivo": "Erasmo Carlos 02, sem data.tif"
+ },
+ "roberto_1970": {
+  "cap": "Roberto Carlos, Erasmo Carlos e Wanderléa",
+  "cenas": [
+   13
+  ],
+  "chama": [
+   "No Brasil"
+  ],
+  "arquivo": "Roberto Carlos, Erasmo Carlos e Wanderléa durante a gravação do filme Roberto Carlos e o Diamante Cor de Rosa.tif"
+ },
+ "elis_1969": {
+  "cap": "Elis Regina no Teatro da Praia",
+  "cenas": [
+   13
+  ],
+  "chama": [
+   "E ele foi"
+  ],
+  "arquivo": "Elis Regina no Teatro da Praia.tif"
+ },
+ "jackson_1972": {
+  "cap": "Jackson do Pandeiro",
+  "cenas": [
+   30
+  ],
+  "chama": [
+   "Tim tentou"
+  ],
+  "arquivo": "Jackson do Pandeiro, 1972.tif"
+ },
+ "jackson_1956": {
+  "cap": "Jackson do Pandeiro e Almira",
+  "cenas": [
+   30
+  ],
+  "chama": [
+   "Jackson não"
+  ],
+  "arquivo": "Jackson do Pandeiro e Almira, 1956.tif"
+ },
+ "marisa_2006": {
+  "cap": "Marisa Monte",
+  "cenas": [
+   32
+  ],
+  "chama": [
+   "Vinte anos"
+  ],
+  "arquivo": "MarisaMonte.jpg",
+  "usa": false
  }
 }

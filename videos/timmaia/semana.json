@@ -42,11 +42,11 @@
    ],
    "fotos": {
     "As músicas falavam": "tim_1972",
-    "E o livro dizia": "tim_1970",
+    "E o livro": "tim_1970",
     "planeta.": "#OUTRO|PLANETA",
-    "Tim acreditou.": "tim_1972",
+    "Tim acreditou": "tim_1972b",
     "Aí ele quis": "#APAGAR|TUDO",
-    "Vinte anos depois,": "#20 ANOS|DEPOIS",
+    "Vinte anos": "#20 ANOS DEPOIS|MARISA MONTE PEDE",
     "Só que o plano": "tim_1972",
     "Sabe o maior": "#RACIONAIS|O NOME VEM DAÍ"
    }
@@ -67,17 +67,38 @@
     ]
    ],
    "abre": {
-    "diz": "Tim Maia jogou fora a geladeira e ficou esperando um disco voador."
+    "diz": "Tim Maia jogou fora a geladeira e ficou esperando um disco voador.",
+    "socos": [
+     {
+      "em": "ficou esperando",
+      "texto": "À ESPERA DO|DISCO VOADOR",
+      "foto": "tim_1970"
+     }
+    ]
    },
    "capa": {
-    "foto": "disco_voador",
+    "foto": "tim_1972b",
     "titulo": "À ESPERA DO|DISCO VOADOR",
     "faixa": "Tim Maia, 1974"
    },
    "fontes_fala": [
     "BBC",
     "ESH"
-   ]
+   ],
+   "fotos": {
+    "Tudo começou": "#UM|BANHO",
+    "É uma das": "tim_1973",
+    "O amigo entra": "tim_1973",
+    "Em cima": "#UM LIVRO|NA MESA",
+    "O livro diz": "#VIEMOS DE|OUTRO PLANETA",
+    "E Tim": "tim_1972b",
+    "Para de": "#SEM BEBER|SEM FUMAR",
+    "Só se veste": "#SÓ DE|BRANCO",
+    "Lá se vão": "#FOGÃO, GELADEIRA|E CARPETE",
+    "Só uma coisa": "tim_1972",
+    "a cama enorme": "#A CAMA|FICOU",
+    "Dormir": "tim_1970"
+   }
   },
   {
    "nome": "janela",
@@ -95,17 +116,40 @@
     ]
    ],
    "abre": {
-    "diz": "Tim Maia apareceu nu na janela, gritando. Será?"
+    "diz": "Tim Maia apareceu nu na janela, gritando. Será?",
+    "socos": [
+     {
+      "em": "gritando",
+      "texto": "GRITANDO.|SERÁ?",
+      "foto": "tim_1972"
+     }
+    ]
    },
    "capa": {
-    "foto": "janela",
+    "foto": "tim_1970",
     "titulo": "LENDA OU|VERDADE?",
     "faixa": "as histórias de Tim Maia"
    },
    "fontes_fala": [
     "ESH",
     "BBC"
-   ]
+   ],
+   "fotos": {
+    "Ele tinha largado": "tim_1972b",
+    "O tempo passou": "#E|NADA",
+    "Um músico": "tim_1973",
+    "cadê o disco": "#CADÊ O|DISCO VOADOR?",
+    "E um livro": "#NO LIVRO|ELE ESTAVA NU",
+    "Só que tinha": "#UMA|TESTEMUNHA",
+    "O guitarrista dele": "tim_1973",
+    "Tim gritou": "tim_1972",
+    "Mas estava": "#ESTAVA|VESTIDO",
+    "Tinha gente": "tim_bateria",
+    "Em quem": "tim_1970"
+   },
+   "epocas": {
+    "Ele tinha": 0
+   }
   },
   {
    "nome": "seroma",
@@ -123,17 +167,69 @@
     ]
    ],
    "abre": {
-    "diz": "Tim Maia escondeu o próprio nome numa palavra: Seroma. Tente achar."
+    "diz": "Tim Maia escondeu o próprio nome numa palavra: Seroma. Tente achar.",
+    "socos": [
+     {
+      "em": "Seroma",
+      "texto": "SEROMA",
+      "foto": "tim_1972"
+     }
+    ]
    },
    "capa": {
-    "foto": "estudio",
+    "foto": "tim_1972",
     "titulo": "SE + RO + MA",
     "faixa": "o código de Tim Maia"
    },
    "fontes_fala": [
     "BBC",
     "ESH"
-   ]
+   ],
+   "fotos": {},
+   "pergunta_resposta": {
+    "pensa": 3.0,
+    "titulo": [
+     "TIM MAIA ESCONDEU",
+     "O PRÓPRIO NOME AQUI"
+    ],
+    "palavra": "SEROMA",
+    "soma": "SE + RO + MA",
+    "partes": [
+     [
+      "SE",
+      "BASTIÃO",
+      "Sebastião"
+     ],
+     [
+      "RO",
+      "DRIGUES",
+      "Rodrigues"
+     ],
+     [
+      "MA",
+      "IA",
+      "Maia"
+     ]
+    ],
+    "soma_em": "Junte",
+    "fotos": [
+     [
+      "tim_1972",
+      130,
+      62,
+      1600,
+      215
+     ],
+     [
+      "tim_1970",
+      100,
+      130,
+      1000,
+      60
+     ]
+    ],
+    "fonte": "BBC News Brasil, 2025"
+   }
   },
   {
    "nome": "jim",
@@ -151,17 +247,46 @@
     ]
    ],
    "abre": {
-    "diz": "Tim Maia já foi expulso dos Estados Unidos. E lá ele nem se chamava Tim."
+    "diz": "Tim Maia já foi expulso dos Estados Unidos. E lá ele nem se chamava Tim.",
+    "socos": [
+     {
+      "em": "E lá ele",
+      "texto": "ELE NEM SE|CHAMAVA TIM",
+      "foto": "tim_1972"
+     }
+    ]
    },
    "capa": {
-    "foto": "tarrytown",
+    "foto": "tim_1970",
     "titulo": "ELE ERA|O JIM",
     "faixa": "Tim Maia nos Estados Unidos"
    },
    "fontes_fala": [
     "EBIO",
     "BRJ"
-   ]
+   ],
+   "fotos": {
+    "1959.": "#1959|PERTO DE NOVA YORK",
+    "O rapaz da": "sputniks",
+    "Ninguém consegue": "#NINGUÉM ACERTAVA|O NOME",
+    "Vira Jim": "#VIRA|JIM",
+    "Um colega": "tim_1970",
+    "E que foi": "tim_1972b",
+    "Entrou num": "#THE IDEALS|O GRUPO",
+    "E se meteu": "tim_1972",
+    "Preso": "#PRESO|E DEPORTADO",
+    "Voltou sem": "tim_1970",
+    "Mas trouxe": "tim_bateria",
+    "a soul": "#SOUL|MUSIC"
+   },
+   "epocas": {
+    "O rapaz": 0,
+    "Um colega": 0,
+    "E que foi": 0,
+    "E se meteu": 0,
+    "Voltou sem": 0,
+    "Mas trouxe": 0
+   }
   },
   {
    "nome": "amigos",
@@ -179,10 +304,17 @@
     ]
    ],
    "abre": {
-    "diz": "Tim Maia e Roberto Carlos começaram no mesmo grupo. Aí a fama chegou só para um."
+    "diz": "Tim Maia e Roberto Carlos começaram no mesmo grupo. Aí a fama chegou só para um.",
+    "socos": [
+     {
+      "em": "Aí a fama",
+      "texto": "A FAMA CHEGOU|SÓ PARA UM",
+      "foto": "roberto_1970"
+     }
+    ]
    },
    "capa": {
-    "foto": "roberto_1960",
+    "foto": "sputniks",
     "titulo": "ANTES|DA FAMA",
     "faixa": "Tim Maia e Roberto Carlos"
    },
@@ -190,7 +322,28 @@
     "BRJ",
     "EBIO",
     "CRAVO"
-   ]
+   ],
+   "fotos": {
+    "Rio, 1957": "#1957|RIO DE JANEIRO",
+    "Os dois cantam": "sputniks",
+    "O nome é": "sputnik_1957",
+    "Tim vai": "tim_1970",
+    "Quando volta": "roberto_1970",
+    "Dizia que": "tim_1972b",
+    "por Roberto": "erasmo_1972",
+    "Aos poucos": "tim_1972",
+    "O próprio": "roberto_1970",
+    "Em 1970": "tim_1970",
+    "Ficou 24": "#24 SEMANAS|NAS PARADAS DO RIO",
+    "Agora eram": "sputniks"
+   },
+   "epocas": {
+    "Tim vai": 0,
+    "Quando volta": 0,
+    "Dizia que": 0,
+    "Aos poucos": 0,
+    "Agora eram": 0
+   }
   },
   {
    "nome": "ultimo",
@@ -208,10 +361,17 @@
     ]
    ],
    "abre": {
-    "diz": "Tim Maia subiu ao palco, fez um sinal com as mãos e saiu. Para sempre."
+    "diz": "Tim Maia subiu ao palco, fez um sinal com as mãos e saiu. Para sempre.",
+    "socos": [
+     {
+      "em": "e saiu",
+      "texto": "E SAIU.|PARA SEMPRE",
+      "foto": "tim_1987"
+     }
+    ]
    },
    "capa": {
-    "foto": "teatro_niteroi",
+    "foto": "tim_1987",
     "titulo": "O ÚLTIMO|SHOW",
     "faixa": "Tim Maia, 8 de março de 1998"
    },
@@ -219,16 +379,35 @@
     "NOVA",
     "BRJ",
     "EBIO"
-   ]
+   ],
+   "fotos": {
+    "Niterói, 1998": "#8 DE MARÇO|DE 1998",
+    "As câmeras": "teatro_niteroi",
+    "Tim era famoso": "tim_1987",
+    "Naquela noite": "#NAQUELA NOITE|ELE FOI",
+    "Começa a": "tim_1987",
+    "E não consegue": "#OS PRIMEIROS|VERSOS",
+    "Pede com": "tim_1987",
+    "Quem conhecia": "tim_1972",
+    "Ele não voltou": "#NÃO|VOLTOU",
+    "Uma semana": "#15 DE MARÇO|TINHA 55 ANOS"
+   },
+   "epocas": {
+    "As câmeras": 0,
+    "Tim era": 0,
+    "Quem conhecia": 0
+   }
   }
  ],
  "ritmo": 1.06,
  "reserva": [
   "tim_1972",
-  "tim_1970"
+  "tim_1970",
+  "tim_1972b"
  ],
  "desce": {
   "tim_1972b": 240
  },
- "legenda": "faixa"
+ "legenda": "faixa",
+ "focos": {}
 }

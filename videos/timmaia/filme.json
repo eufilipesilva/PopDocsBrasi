@@ -1,0 +1,4280 @@
+{
+ "feito_por": "diretor.py",
+ "ate": 40,
+ "fotos": {
+  "tim_1970": {
+   "cap": "Tim Maia",
+   "date": "1970",
+   "credit": "Luís Fernandes / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tim_Maia_em_1970.png",
+   "pagina": 176534680,
+   "obs": "The brazilian singer Tim Maia in 1970. Photo by Luís Fernandes.",
+   "file": "Tim Maia em 1970.png",
+   "larg": 1200,
+   "alt": 1802
+  },
+  "tim_1972": {
+   "cap": "Tim Maia no Teatro Opinião",
+   "date": "1972",
+   "credit": "Lukas Henrique / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tim_Maia_no_Teatro_Opini%C3%A3o_(cropped).tif",
+   "pagina": 133802256,
+   "obs": "Tim Maia no Teatro Opinião. Fundo documental: Correio da Manhã",
+   "file": "Tim Maia no Teatro Opinião (cropped).tif",
+   "larg": 1920,
+   "alt": 2487
+  },
+  "tim_1972b": {
+   "cap": "Tim Maia",
+   "date": "1972",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tim_Maia_(1972).tif",
+   "pagina": 73407839,
+   "obs": "Imagem do Fundo Correio da Manhã.",
+   "file": "Tim Maia (1972).tif",
+   "larg": 1920,
+   "alt": 2540
+  },
+  "tim_bateria": {
+   "cap": "Tim Maia toca bateria no Teatro Opinião",
+   "date": "1972",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tim_Maia_tocando_bateria_no_Teatro_Opini%C3%A3o.jpg",
+   "pagina": 196807845,
+   "obs": "Tim Maia tocando bateria no Teatro Opinião. Fundo documental: Correio da Manhã",
+   "file": "Tim Maia tocando bateria no Teatro Opinião.jpg",
+   "larg": 735,
+   "alt": 1005
+  },
+  "tim_1973": {
+   "cap": "Tim Maia com amigos",
+   "date": "1973",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tim_Maia_e_amigos_1973.jpg",
+   "pagina": 196808263,
+   "obs": "Tim Maia e amigos, 1973",
+   "file": "Tim Maia e amigos 1973.jpg",
+   "larg": 2208,
+   "alt": 2872
+  },
+  "tim_1987": {
+   "cap": "Tim Maia",
+   "date": "1987",
+   "credit": "Sonia D'Almeida / Wikimedia Commons · CC BY-SA 3.0",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:TIM_MAIA_SONIA_D%27ALMEIDA_1987.jpg",
+   "pagina": 27896897,
+   "obs": "TIM MAIA",
+   "file": "TIM MAIA SONIA D'ALMEIDA 1987.jpg",
+   "larg": 2048,
+   "alt": 1330
+  },
+  "sputniks": {
+   "cap": "Os Sputniks",
+   "date": "c. 1957",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Sputniks_circa_1957%E2%80%931958,_colour.jpg",
+   "pagina": 200371499,
+   "obs": "A banda The Sputniks por volta de 1957/1958. Da esquerda para a direita: Tim Maia, Wellington Oliveira, Arlênio Lívio Gomes e Roberto Carlos.",
+   "file": "The Sputniks circa 1957–1958, colour.jpg",
+   "larg": 1200,
+   "alt": 675
+  },
+  "sputnik_1957": {
+   "cap": "O satélite Sputnik 1",
+   "date": "1957",
+   "credit": "NASA / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Sputnik_191378-full.jpg",
+   "pagina": 2857904,
+   "obs": "On Oct. 4, 1957, the Soviet Union launched Sputnik, humanity's first artificial satellite, thereby ushering in the Space Age.",
+   "file": "Sputnik 191378-full.jpg",
+   "larg": 3000,
+   "alt": 1911
+  },
+  "teatro_niteroi": {
+   "cap": "Teatro Municipal de Niterói",
+   "date": "2011",
+   "credit": "Emir Zar / Wikimedia Commons · CC BY-SA 3.0",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Teatro_Municipal_de_Niter%C3%B3i.jpg",
+   "pagina": 18172895,
+   "obs": "Teatro Municipal de Niterói",
+   "file": "Teatro Municipal de Niterói.jpg",
+   "larg": 2048,
+   "alt": 1536
+  },
+  "gravador": {
+   "cap": "Gravador de fita de estúdio",
+   "date": "2013",
+   "credit": "Katie / Wikimedia Commons · CC BY-SA 2.0",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Scully_280_4-track_tape_recorder,_Ardent_Studios.jpg",
+   "pagina": 27477650,
+   "obs": "Scully 280 4-track tape recorder, Ardent Studio References Scully Recording Instruments Corporation . Reel to Reel Recorder Manufacturers . Museum of Magnetic Sound Recording, Phantom Productions, Inc..",
+   "file": "Scully 280 4-track tape recorder, Ardent Studios.jpg",
+   "larg": 3840,
+   "alt": 2880
+  },
+  "erasmo_1972": {
+   "cap": "Erasmo Carlos, Roberto Carlos e Wanderléa",
+   "date": "1972",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Erasmo_Carlos_02,_sem_data.tif",
+   "pagina": 72425130,
+   "obs": "Imagem do Fundo Correio da Manhã.",
+   "file": "Erasmo Carlos 02, sem data.tif",
+   "larg": 1920,
+   "alt": 1290
+  },
+  "roberto_1970": {
+   "cap": "Roberto Carlos, Erasmo Carlos e Wanderléa",
+   "date": "1970",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Roberto_Carlos,_Erasmo_Carlos_e_Wanderl%C3%A9a_durante_a_grava%C3%A7%C3%A3o_do_filme_Roberto_Carlos_e_o_Diamante_Cor_de_Rosa.tif",
+   "pagina": 68737356,
+   "obs": "Fundo Correio da Manhã.",
+   "file": "Roberto Carlos, Erasmo Carlos e Wanderléa durante a gravação do filme Roberto Carlos e o Diamante Cor de Rosa.tif",
+   "larg": 3840,
+   "alt": 2574
+  },
+  "elis_1969": {
+   "cap": "Elis Regina no Teatro da Praia",
+   "date": "1969",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Elis_Regina_no_Teatro_da_Praia.tif",
+   "pagina": 68392955,
+   "obs": "Elis Regina no Teatro da Praia. Fundo documental: Correio da Manhã",
+   "file": "Elis Regina no Teatro da Praia.tif",
+   "larg": 1920,
+   "alt": 1197
+  },
+  "jackson_1972": {
+   "cap": "Jackson do Pandeiro",
+   "date": "1972",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Jackson_do_Pandeiro,_1972.tif",
+   "pagina": 72667209,
+   "obs": "Imagem do Fundo Correio da Manhã.",
+   "file": "Jackson do Pandeiro, 1972.tif",
+   "larg": 500,
+   "alt": 827
+  },
+  "jackson_1956": {
+   "cap": "Jackson do Pandeiro e Almira",
+   "date": "1956",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Jackson_do_Pandeiro_e_Almira,_1956.tif",
+   "pagina": 72667223,
+   "obs": "Imagem do Fundo Correio da Manhã.",
+   "file": "Jackson do Pandeiro e Almira, 1956.tif",
+   "larg": 960,
+   "alt": 1442
+  },
+  "marisa_2006": {
+   "cap": "Marisa Monte",
+   "date": "2006",
+   "credit": "Andréa Farias Farias / Wikimedia Commons · CC BY-SA 2.0",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:MarisaMonte.jpg",
+   "pagina": 5577408,
+   "obs": "Marisa Monte",
+   "file": "MarisaMonte.jpg",
+   "larg": 1500,
+   "alt": 1000
+  }
+ },
+ "bases": {
+  "sputnik_1957": {
+   "recorte": [
+    0,
+    0,
+    0.6,
+    1
+   ]
+  }
+ },
+ "planos": [
+  {
+   "q": [
+    0,
+    0
+   ],
+   "peca": {
+    "doc": "tim_1972",
+    "w": 2010,
+    "c": 0,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Tim Maia\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "tim_1972",
+     "x": 590,
+     "y": 530,
+     "w": 517,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "DOIS DISCOS",
+     "tx": "que ele quis apagar",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      0,
+      "dois discos"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    0,
+    "Na época",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A ESPERA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 0,
+    "semente": 20,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "SEM BEBIDA",
+     "tx": "ele largou",
+     "x": 386.66666666666663,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      0,
+      "largou a"
+     ]
+    },
+    {
+     "faixa": "SEM GELADEIRA",
+     "tx": "jogou fora",
+     "x": 960.0,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      0,
+      "jogou fora"
+     ]
+    },
+    {
+     "faixa": "DISCO VOADOR",
+     "tx": "ficou à espera",
+     "x": 1533.3333333333335,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      0,
+      "à espera"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    1,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O QUE ACONTECEU",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 1,
+    "semente": 21,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "NÃO VEIO",
+     "tx": "o disco voador",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      1,
+      "não veio"
+     ]
+    },
+    {
+     "faixa": "UM TESOURO",
+     "tx": "os discos que ele quis apagar",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      1,
+      "um tesouro"
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    2,
+    0
+   ],
+   "peca": {
+    "doc": "tim_1972",
+    "w": 3072,
+    "c": 2,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "tim_1970",
+     "recorte": [
+      0.2486,
+      0.1373,
+      0.7037,
+      0.5161
+     ],
+     "x": 590,
+     "y": 520,
+     "w": 544,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "TIM MAIA",
+     "tx": "Cantor e compositor · 1942-1998",
+     "x": 1345,
+     "y": 510,
+     "alt": 118,
+     "tam": 34,
+     "larg": 880,
+     "q": [
+      2,
+      "Tim Maia"
+     ]
+    }
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fundo do retrato"
+  },
+  {
+   "q": [
+    3,
+    0
+   ],
+   "peca": {
+    "doc": "tim_1970",
+    "w": 2000,
+    "c": 3,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [],
+   "sobre": [
+    {
+     "titulo": "O DISCO QUE ELE QUIS APAGAR",
+     "kick": "POPDOCSBRASIL · DOSSIÊ",
+     "mi": "",
+     "y": 640,
+     "q": [
+      3,
+      0.5
+     ],
+     "alt": 165
+    }
+   ],
+   "dur": 1.2,
+   "trans": "fusao",
+   "pq": "fundo do título",
+   "mao": 1
+  },
+  {
+   "q": [
+    4,
+    0
+   ],
+   "capitulo": 4,
+   "pq": ""
+  },
+  {
+   "q": [
+    5,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "TIJUCA, RIO DE JANEIRO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 5,
+    "semente": 25,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "SEBASTIÃO",
+     "tx": "Rodrigues Maia",
+     "x": 1290,
+     "topo": 360,
+     "alt": 150,
+     "tam": 44,
+     "larg": 760,
+     "q": [
+      5,
+      "Sebastião"
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "sobre": [
+    {
+     "data": "28/9/1942",
+     "x": 560,
+     "y": 450,
+     "q": [
+      5,
+      0.2
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    5,
+    "Veio de",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "QUANDO CRIANÇA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 5,
+    "semente": 25,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "MARMITAS",
+     "tx": "ele entregava, para ajudar em casa",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      5,
+      "entregando"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    6,
+    0
+   ],
+   "peca": {
+    "doc": "sputnik_1957",
+    "w": 2010,
+    "c": 6,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"montou um\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    6,
+    "os Sputniks",
+    -0.12
+   ],
+   "peca": {
+    "doc": "sputniks",
+    "w": 2010,
+    "c": 6,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4975,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.463025,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "sputniks",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "OS SPUTNIKS",
+     "tx": "o grupo vocal de bairro",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      6,
+      0.2
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    6,
+    "Um dos",
+    -0.12
+   ],
+   "peca": {
+    "doc": "sputniks",
+    "w": 2010,
+    "c": 6,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4975,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.463025,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    7,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "NA TIJUCA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 7,
+    "semente": 27,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "CORAL DA IGREJA",
+     "tx": "aos 8 anos",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      7,
+      "coral"
+     ]
+    },
+    {
+     "faixa": "BATERIA",
+     "tx": "aos 14, nos Tijucanos do Ritmo",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      7,
+      "já tocava"
+     ]
+    }
+   ],
+   "pq": "fala em \"já tocava\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    7,
+    "num conjunto",
+    -0.12
+   ],
+   "peca": {
+    "doc": "tim_bateria",
+    "w": 2010,
+    "c": 7,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "tim_bateria",
+     "x": 960,
+     "y": 530,
+     "w": 490,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    8,
+    0
+   ],
+   "capitulo": 8,
+   "pq": ""
+  },
+  {
+   "q": [
+    9,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "1959",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 9,
+    "semente": 29,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "ESTADOS UNIDOS",
+     "tx": "Tarrytown, perto de Nova York",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      9,
+      "Estados Unidos"
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    9,
+    "Ninguém",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "EM TARRYTOWN",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 9,
+    "semente": 29,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "JIM",
+     "tx": "ninguém conseguia falar o nome dele",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      9,
+      "Virou Jim"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    10,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "AOS SÁBADOS",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 10,
+    "semente": 30,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "NA IGREJA",
+     "tx": "ele aprendeu o jeito de cantar",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      10,
+      "aprendeu"
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    10,
+    "Entrou num",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A PRIMEIRA GRAVAÇÃO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 10,
+    "semente": 30,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "THE IDEALS",
+     "tx": "o grupo dele nos Estados Unidos",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      10,
+      "os Ideals"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    10,
+    "Mas também",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "ESTADOS UNIDOS",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 10,
+    "semente": 30,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "PRESO",
+     "tx": "",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      10,
+      0.8
+     ]
+    },
+    {
+     "faixa": "DEPORTADO",
+     "tx": "em 1964",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      10,
+      "deportado"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    11,
+    0
+   ],
+   "peca": {
+    "doc": "tim_1970",
+    "w": 2010,
+    "c": 11,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Voltou sem\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "tim_1970",
+     "x": 590,
+     "y": 530,
+     "w": 446,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "SOUL MUSIC",
+     "tx": "a música negra americana",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      11,
+      "soul music"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    12,
+    0
+   ],
+   "capitulo": 12,
+   "pq": ""
+  },
+  {
+   "q": [
+    13,
+    0
+   ],
+   "peca": {
+    "doc": "roberto_1970",
+    "w": 2335,
+    "c": 13,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4182867132867133,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.3893566433566434,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"No Brasil\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    13,
+    "Tim dizia",
+    -0.12
+   ],
+   "peca": {
+    "doc": "erasmo_1972",
+    "w": 2010,
+    "c": 13,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "erasmo_1972",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    13,
+    "Aos poucos",
+    -0.12
+   ],
+   "peca": {
+    "doc": "tim_1970",
+    "w": 2010,
+    "c": 13,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "detalhe da mesma imagem",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "tim_1970",
+     "x": 960,
+     "y": 530,
+     "w": 446,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    13,
+    "E ele foi",
+    -0.12
+   ],
+   "peca": {
+    "doc": "elis_1969",
+    "w": 2010,
+    "c": 13,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.44936090225563907,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.4182556390977444,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"E ele\"",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    14,
+    0
+   ],
+   "peca": {
+    "doc": "tim_1970",
+    "w": 2010,
+    "c": 14,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Em 1970\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "tim_1970",
+     "x": 590,
+     "y": 530,
+     "w": 446,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "24 SEMANAS",
+     "tx": "nas paradas do Rio",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      14,
+      "24 semanas"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    14,
+    "Ele misturava",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A MISTURA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 14,
+    "semente": 34,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "SOUL",
+     "tx": "",
+     "x": 386.66666666666663,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      14,
+      "soul"
+     ]
+    },
+    {
+     "faixa": "SAMBA",
+     "tx": "",
+     "x": 960.0,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      14,
+      "samba"
+     ]
+    },
+    {
+     "faixa": "BAIÃO",
+     "tx": "e forró",
+     "x": 1533.3333333333335,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      14,
+      "forró"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    15,
+    0
+   ],
+   "peca": {
+    "doc": "tim_1972",
+    "w": 2010,
+    "c": 15,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Até 1974\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "tim_1972",
+     "x": 960,
+     "y": 530,
+     "w": 517,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    15,
+    "Também era",
+    -0.12
+   ],
+   "peca": {
+    "doc": "tim_1972b",
+    "w": 2010,
+    "c": 15,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "tim_1972b",
+     "x": 590,
+     "y": 530,
+     "w": 506,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "EXCESSOS",
+     "tx": "bebida e drogas",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      15,
+      "excessos"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    16,
+    0
+   ],
+   "peca": {
+    "doc": "tim_bateria",
+    "w": 2010,
+    "c": 16,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Antes de\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "tim_bateria",
+     "x": 960,
+     "y": 530,
+     "w": 490,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    16,
+    "Há quem",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "EDUARDO ARAÚJO, COM PRODUÇÃO DE TIM",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 16,
+    "semente": 36,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "O PRIMEIRO",
+     "tx": "disco de soul do Brasil, para muitos",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      16,
+      "primeiro"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    17,
+    0
+   ],
+   "capitulo": 17,
+   "pq": ""
+  },
+  {
+   "q": [
+    18,
+    0
+   ],
+   "peca": {
+    "doc": "tim_1973",
+    "w": 2208,
+    "c": 18,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "tim_1973",
+     "x": 960,
+     "y": 530,
+     "w": 515,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    18,
+    "Em cima da",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "NA MESA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 18,
+    "semente": 38,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "UM LIVRO",
+     "tx": "“Universo em Desencanto”",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      18,
+      0.3
+     ]
+    },
+    {
+     "faixa": "CULTURA RACIONAL",
+     "tx": "o grupo por trás dele",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      18,
+      "da Cultura"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    18,
+    "um grupo que",
+    -0.12
+   ],
+   "peca": {
+    "doc": "tim_1972b",
+    "w": 2010,
+    "c": 18,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "tim_1972b",
+     "x": 960,
+     "y": 530,
+     "w": 506,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    19,
+    0
+   ],
+   "peca": {
+    "doc": "tim_1972b",
+    "w": 2010,
+    "c": 19,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "painel",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "tim_1972b",
+     "x": 960,
+     "y": 530,
+     "w": 506,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    19,
+    "Parou de",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A NOVA VIDA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 19,
+    "semente": 39,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "BEBIDA",
+     "tx": "",
+     "x": 386.66666666666663,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      19,
+      "beber"
+     ]
+    },
+    {
+     "faixa": "CIGARRO",
+     "tx": "",
+     "x": 960.0,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      19,
+      "fumar"
+     ]
+    },
+    {
+     "faixa": "DROGAS",
+     "tx": "",
+     "x": 1533.3333333333335,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      19,
+      "drogas"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    19,
+    "Só se",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "PARA FORA DE CASA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 19,
+    "semente": 39,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "FOGÃO",
+     "tx": "",
+     "x": 386.66666666666663,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      19,
+      "fogão"
+     ]
+    },
+    {
+     "faixa": "GELADEIRA",
+     "tx": "",
+     "x": 960.0,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      19,
+      "geladeira"
+     ]
+    },
+    {
+     "faixa": "CARPETE",
+     "tx": "",
+     "x": 1533.3333333333335,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      19,
+      "carpete"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    19,
+    "Só a",
+    -0.12
+   ],
+   "peca": {
+    "doc": "tim_1970",
+    "w": 2010,
+    "c": 19,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "abre a cena",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "tim_1970",
+     "x": 590,
+     "y": 530,
+     "w": 446,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "A CAMA FICOU",
+     "tx": "dormir no chão já era demais",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      19,
+      "escapou"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    20,
+    0
+   ],
+   "peca": {
+    "doc": "tim_1973",
+    "w": 3264,
+    "c": 20,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "tim_1973",
+     "x": 1486,
+     "y": 538,
+     "w": 476,
+     "giro": -0.8
+    }
+   ],
+   "sobre": [
+    {
+     "aspas": "A gente comprava o livro, botava debaixo do braço, mas era só para mostrar a ele.",
+     "quem": "Paulinho Trompete, músico da banda",
+     "esq": 90,
+     "base": 872,
+     "q": [
+      20,
+      "Um dos",
+      0.2
+     ],
+     "larg": 1000
+    }
+   ],
+   "pq": "fala em \"A banda\""
+  },
+  {
+   "q": [
+    20,
+    "Na saída",
+    -0.12
+   ],
+   "peca": {
+    "doc": "tim_1973",
+    "w": 2000,
+    "c": 20,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.4925,
+     0.6402,
+     0.985
+    ],
+    [
+     null,
+     0.4925,
+     0.5768,
+     0.985
+    ]
+   ],
+   "sobre": [
+    {
+     "aspas": "A gente comprava o livro, botava debaixo do braço, mas era só para mostrar a ele.",
+     "quem": "Paulinho Trompete, músico da banda",
+     "esq": 90,
+     "base": 872,
+     "fixo": 1
+    }
+   ],
+   "pq": "detalhe da mesma imagem"
+  },
+  {
+   "q": [
+    21,
+    0
+   ],
+   "peca": {
+    "doc": "tim_1972b",
+    "w": 2010,
+    "c": 21,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "tim_1972b",
+     "x": 960,
+     "y": 530,
+     "w": 506,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    21,
+    "Para ele",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "PAULINHO GUITARRA, GUITARRISTA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 21,
+    "semente": 41,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "OS EXTRATERRESTRES",
+     "tx": "e não a salvação",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      21,
+      "por causa"
+     ]
+    }
+   ],
+   "pq": "detalhe da mesma imagem",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    21,
+    "Foram conhecer",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "MANOEL JACINTHO COELHO, LÍDER DO GRUPO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 21,
+    "semente": 41,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "ATÉ QUASE 6 DA MANHÃ",
+     "tx": "livros, camisetas e adesivos",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      21,
+      "quase às"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    22,
+    0
+   ],
+   "capitulo": 22,
+   "pq": ""
+  },
+  {
+   "q": [
+    23,
+    0
+   ],
+   "peca": {
+    "doc": "gravador",
+    "w": 2335,
+    "c": 23,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"O instrumental\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    23,
+    "Ele apagou",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O DISCO NOVO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 23,
+    "semente": 43,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "LETRAS APAGADAS",
+     "tx": "e outras no lugar, sobre o livro",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      23,
+      "apagou"
+     ]
+    }
+   ],
+   "pq": "fala em \"cantou outras\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    23,
+    "Sem cigarro",
+    -0.12
+   ],
+   "peca": {
+    "doc": "tim_1972",
+    "w": 2010,
+    "c": 23,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "tim_1972",
+     "x": 590,
+     "y": 530,
+     "w": 517,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "A VOZ",
+     "tx": "nunca soou tão limpa",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      23,
+      "a voz"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    23,
+    "A gravadora",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A GRAVADORA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 23,
+    "semente": 43,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "DISPENSADO",
+     "tx": "quando ouviram as músicas",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      23,
+      "dispensou"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    24,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A GRAVADORA DELE",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 24,
+    "semente": 44,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "SEROMA",
+     "tx": "o começo de cada nome",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      24,
+      0.4
+     ]
+    }
+   ],
+   "pq": "fala em \"Tim comprou\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    24,
+    "Sebastião, Rodrigues",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "SEROMA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 24,
+    "semente": 44,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "SE",
+     "tx": "Sebastião",
+     "x": 386.66666666666663,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      24,
+      0.1
+     ]
+    },
+    {
+     "faixa": "RO",
+     "tx": "Rodrigues",
+     "x": 960.0,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      24,
+      "Rodrigues"
+     ]
+    },
+    {
+     "faixa": "MA",
+     "tx": "Maia",
+     "x": 1533.3333333333335,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      24,
+      "Maia"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    24,
+    "Ele e os",
+    -0.12
+   ],
+   "peca": {
+    "doc": "tim_1973",
+    "w": 2208,
+    "c": 24,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "tim_1973",
+     "x": 960,
+     "y": 530,
+     "w": 515,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    24,
+    "Quase ninguém",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O RESULTADO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 24,
+    "semente": 44,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "QUASE NINGUÉM COMPROU",
+     "tx": "e os shows sumiram",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      24,
+      0.3
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    25,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "NO ESTÚDIO CARO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 25,
+    "semente": 45,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "O TRUQUE",
+     "tx": "mostrar só uma música",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      25,
+      0.3
+     ]
+    }
+   ],
+   "pq": "fala em \"para continuar\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    25,
+    "Era essa",
+    -0.12
+   ],
+   "peca": {
+    "doc": "tim_1970",
+    "w": 2010,
+    "c": 25,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "detalhe da mesma imagem",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "tim_1970",
+     "x": 960,
+     "y": 530,
+     "w": 446,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    26,
+    0
+   ],
+   "capitulo": 26,
+   "pq": ""
+  },
+  {
+   "q": [
+    27,
+    0
+   ],
+   "peca": {
+    "doc": "tim_1973",
+    "w": 2208,
+    "c": 27,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"O tempo\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "tim_1973",
+     "x": 960,
+     "y": 530,
+     "w": 515,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    27,
+    "Segundo o",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "NA SEDE DO GRUPO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 27,
+    "semente": 47,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "CADÊ O DISCO VOADOR?",
+     "tx": "o grito, segundo Serginho Trombone",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      27,
+      "cadê"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    28,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O LIVRO DE NELSON MOTTA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 28,
+    "semente": 48,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "ELE ESTAVA NU",
+     "tx": "na janela, segundo a biografia",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      28,
+      "nu"
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    28,
+    "O guitarrista",
+    -0.12
+   ],
+   "peca": {
+    "doc": "tim_1973",
+    "w": 2208,
+    "c": 28,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "tim_1973",
+     "x": 960,
+     "y": 530,
+     "w": 515,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    28,
+    "Tim gritou",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "PAULINHO GUITARRA, QUE ESTAVA LÁ",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 28,
+    "semente": 48,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "ESTAVA VESTIDO",
+     "tx": "e a família dele estava lá",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      28,
+      "vestido"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    29,
+    0
+   ],
+   "peca": {
+    "doc": "tim_bateria",
+    "w": 2010,
+    "c": 29,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "tim_bateria",
+     "x": 960,
+     "y": 530,
+     "w": 490,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    29,
+    "Serginho Trombone",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "INSTRUMENTOS PINTADOS DE BRANCO?",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 29,
+    "semente": 49,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "TODOS",
+     "tx": "Serginho Trombone",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      29,
+      0.4
+     ]
+    },
+    {
+     "faixa": "SÓ ALGUNS",
+     "tx": "Paulinho Guitarra",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      29,
+      "Paulinho"
+     ]
+    }
+   ],
+   "pq": "painel",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    30,
+    0
+   ],
+   "peca": {
+    "doc": "jackson_1972",
+    "w": 2010,
+    "c": 30,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Tim tentou\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "jackson_1972",
+     "x": 590,
+     "y": 530,
+     "w": 405,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "JACKSON DO PANDEIRO",
+     "tx": "gigante da música nordestina",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      30,
+      "Jackson do"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    30,
+    "Jackson não",
+    -0.12
+   ],
+   "peca": {
+    "doc": "jackson_1956",
+    "w": 2010,
+    "c": 30,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Jackson não\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "jackson_1956",
+     "x": 590,
+     "y": 530,
+     "w": 446,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "4 MÚSICAS",
+     "tx": "sobre o grupo",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      30,
+      "quatro"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    31,
+    0
+   ],
+   "capitulo": 31,
+   "pq": ""
+  },
+  {
+   "q": [
+    32,
+    0
+   ],
+   "peca": {
+    "doc": "tim_1972b",
+    "w": 2010,
+    "c": 32,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "tim_1972b",
+     "x": 960,
+     "y": 530,
+     "w": 506,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    32,
+    "Vinte anos",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "20 ANOS DEPOIS",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 32,
+    "semente": 52,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "MARISA MONTE",
+     "tx": "pediu para gravar",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      32,
+      "Marisa"
+     ]
+    },
+    {
+     "faixa": "“DEIXA ISSO PARA LÁ”",
+     "tx": "a resposta dele, segundo ela",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      32,
+      "esquecer"
+     ]
+    }
+   ],
+   "pq": "detalhe da mesma imagem",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    33,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "ENTRE COLECIONADORES",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 33,
+    "semente": 53,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "FORTUNAS",
+     "tx": "pelos poucos discos que sobraram",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      33,
+      "fortunas"
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    33,
+    "O disco inspirou",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O NOME VEM DAÍ",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 33,
+    "semente": 53,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "RACIONAIS",
+     "tx": "o maior grupo de rap do país",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      33,
+      "os Racionais"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    34,
+    0
+   ],
+   "peca": {
+    "doc": "gravador",
+    "w": 2335,
+    "c": 34,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"as fitas\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    34,
+    "Tiveram de",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "2006",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 34,
+    "semente": 54,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "FITAS PERDIDAS",
+     "tx": "o som saiu de uma cópia",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      34,
+      "perdidas"
+     ]
+    }
+   ],
+   "pq": "detalhe da mesma imagem",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    35,
+    0
+   ],
+   "capitulo": 35,
+   "pq": ""
+  },
+  {
+   "q": [
+    36,
+    0
+   ],
+   "peca": {
+    "doc": "tim_1987",
+    "w": 2048,
+    "c": 36,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4315864661654135,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Depois da\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "tim_1987",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    36,
+    "Jorge Ben",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A MÚSICA DE JORGE BEN JOR",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 36,
+    "semente": 56,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "SÍNDICO DO BRASIL",
+     "tx": "e ele já tinha sido síndico mesmo",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      36,
+      "síndico"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    37,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "TEATRO MUNICIPAL DE NITERÓI",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 37,
+    "semente": 57,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "O ÚLTIMO SHOW",
+     "tx": "com as câmeras de TV gravando",
+     "x": 1290,
+     "topo": 360,
+     "alt": 150,
+     "tam": 44,
+     "larg": 760,
+     "q": [
+      37,
+      "As câmeras"
+     ]
+    }
+   ],
+   "pq": "fala em \"Em 8\"",
+   "trans": "corte",
+   "sobre": [
+    {
+     "data": "8/3/1998",
+     "x": 560,
+     "y": 450,
+     "q": [
+      37,
+      0.2
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    37,
+    "Fez um",
+    -0.12
+   ],
+   "peca": {
+    "doc": "tim_1987",
+    "w": 2048,
+    "c": 37,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4315864661654135,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "tim_1987",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    37,
+    "Morreu uma",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "15 DE MARÇO DE 1998",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 37,
+    "semente": 57,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "55 ANOS",
+     "tx": "uma semana depois do show",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      37,
+      "aos 55"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    38,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "HOJE",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 38,
+    "semente": 58,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "OS DOIS DISCOS",
+     "tx": "para qualquer pessoa ouvir",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      38,
+      0.4
+     ]
+    }
+   ],
+   "pq": "fala em \"Hoje os\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    38,
+    "Tim Maia procurou",
+    -0.12
+   ],
+   "peca": {
+    "doc": "tim_1972",
+    "w": 2010,
+    "c": 38,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "tim_1972",
+     "x": 960,
+     "y": 530,
+     "w": 517,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    39,
+    0
+   ],
+   "peca": {
+    "mural": [
+     "tim_1972",
+     "tim_bateria",
+     "tim_1972b",
+     "tim_1970",
+     "sputnik_1957",
+     "sputniks",
+     "roberto_1970",
+     "erasmo_1972",
+     "elis_1969",
+     "tim_1973",
+     "gravador",
+     "jackson_1972",
+     "jackson_1956",
+     "tim_1987",
+     "teatro_niteroi"
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.44,
+     0.3,
+     0.6
+    ],
+    [
+     null,
+     0.56,
+     0.46,
+     0.6
+    ]
+   ],
+   "placas": [
+    {
+     "faixa": "FONTES NO COMENTÁRIO FIXADO",
+     "mi": "",
+     "x": 960,
+     "y": 500,
+     "alt": 92,
+     "tam": 34,
+     "q": [
+      39,
+      0.8
+     ]
+    }
+   ],
+   "dur": 1.2,
+   "trans": "fusao",
+   "pq": ""
+  },
+  {
+   "q": [
+    40,
+    0
+   ],
+   "peca": {
+    "mural": [
+     "tim_1972",
+     "tim_bateria",
+     "tim_1972b",
+     "tim_1970",
+     "sputnik_1957",
+     "sputniks",
+     "roberto_1970",
+     "erasmo_1972",
+     "elis_1969",
+     "tim_1973",
+     "gravador",
+     "jackson_1972",
+     "jackson_1956",
+     "tim_1987",
+     "teatro_niteroi"
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.56,
+     0.46,
+     0.6
+    ],
+    [
+     null,
+     0.44,
+     0.62,
+     0.6
+    ]
+   ],
+   "placas": [
+    {
+     "faixa": "TODA SEMANA, UM NOVO DOSSIÊ",
+     "tx": "Música: “Gnossienne nº 1” e “Gymnopédie nº 1”, Erik Satie, gravações de La Pianista e Robin Alciatore (Musopen), domínio público, via Wikimedia Commons. Fotos: créditos na tela e na descrição.",
+     "x": 960,
+     "topo": 330,
+     "alt": 84,
+     "tam": 25,
+     "larg": 1180,
+     "q": [
+      40,
+      0.6
+     ]
+    }
+   ],
+   "dur": 1.2,
+   "trans": "fusao",
+   "pq": ""
+  }
+ ]
+}
