@@ -22,16 +22,40 @@
     ]
    ],
    "abre": {
-    "diz": "Em 1972, enterraram Elis Regina viva. Num cemitério de papel."
+    "diz": "Em 1972, enterraram Elis Regina viva. Num cemitério de papel.",
+    "socos": [
+     {
+      "em": "Num cemitério",
+      "texto": "NUM CEMITÉRIO|DE PAPEL",
+      "foto": "henfil_1971b"
+     }
+    ]
    },
    "capa": {
-    "foto": "elis_1972",
+    "foto": "elis_1971",
     "titulo": "ENTERRADA|VIVA",
     "faixa": "num desenho, em 1972"
    },
    "fontes_fala": [
     "UFU"
-   ]
+   ],
+   "fotos": {
+    "O coveiro era": "henfil_1971b",
+    "Ele tinha um": "#CABÔCO|MAMADÔ",
+    "E enterrava ali": "henfil_1971b",
+    "chegavam perto": "tanques_1968",
+    "O que Elis": "elis_1972b",
+    "Cantado na": "#1972|OLIMPÍADA DO EXÉRCITO",
+    "Primeiro, ele": "#REGENTE|DE MORTOS-VIVOS",
+    "Na edição": "#NA EDIÇÃO SEGUINTE|O TÚMULO",
+    "Por que ela": "elis_1971",
+    "Ela disse que": "#POR MEDO|DISSE ELIS",
+    "Um ex-empresário": "#PELO DINHEIRO|DISSE O EX-EMPRESÁRIO",
+    "E você": "elis_1972"
+   },
+   "epocas": {
+    "chegavam perto": 0
+   }
   },
   {
    "nome": "vaia",
@@ -49,17 +73,43 @@
     ]
    ],
    "abre": {
-    "diz": "A maior cantora do Brasil entra no palco. E recebe uma vaia."
+    "diz": "A maior cantora do Brasil entra no palco. E recebe uma vaia.",
+    "socos": [
+     {
+      "em": "E recebe",
+      "texto": "E RECEBE|UMA VAIA",
+      "foto": "elis_1972"
+     }
+    ]
    },
    "capa": {
-    "foto": "elis_1972",
+    "foto": "elis_1972b",
     "titulo": "VAIARAM|ELIS REGINA",
     "faixa": "e Caetano respondeu"
    },
    "fontes_fala": [
     "UFU",
     "CRAVO"
-   ]
+   ],
+   "fotos": {
+    "São Paulo, 1973": "#1973|PHONO 73",
+    "vai cantar na": "#O GRITO|DA PLATEIA",
+    "Um ano antes": "elis_1972",
+    "O público não": "censura_1968",
+    "Aí, no meio": "elis_1972b",
+    "Pede respeito": "#RESPEITO|À MAIOR CANTORA",
+    "Quem era?": "caetano_1968",
+    "E o dia ainda": "chico_1968",
+    "Cortaram os": "#MICROFONES|CORTADOS",
+    "e Gilberto Gil": "gil_1972",
+    "E Elis?": "elis_1971",
+    "36 dias": "#36 DIAS|EM UNIVERSIDADES"
+   },
+   "epocas": {
+    "O público não": 0,
+    "Quem era": 0,
+    "E o dia": 0
+   }
   },
   {
    "nome": "hino",
@@ -77,18 +127,45 @@
     ]
    ],
    "abre": {
-    "diz": "Um cartunista enterrou Elis Regina num desenho. Sete anos depois, desenhou o perdão."
+    "diz": "Um cartunista enterrou Elis Regina num desenho. Sete anos depois, desenhou o perdão.",
+    "socos": [
+     {
+      "em": "Sete anos",
+      "texto": "DEPOIS,|O PERDÃO",
+      "foto": "henfil_1971b"
+     }
+    ]
    },
    "capa": {
-    "foto": "elis_1979",
+    "foto": "elis_praia",
     "titulo": "O HINO|DA ANISTIA",
-    "faixa": "Elis Regina, 1979"
+    "faixa": "na voz de Elis Regina"
    },
    "fontes_fala": [
     "UFU",
     "BOSCO",
     "CRAVO"
-   ]
+   ],
+   "fotos": {
+    "O que aconteceu": "elis_1979",
+    "Natal de 1977": "#1977|MORRE CHAPLIN",
+    "Morre Charlie": "chaplin_1918",
+    "Dali sai": "chaplin_1918b",
+    "Aldir Blanc": "#ALDIR BLANC|ESCREVE A LETRA",
+    "Elis escuta": "elis_1979",
+    "Era O bêbado": "#O BÊBADO|E A EQUILIBRISTA",
+    "Virou o hino": "protesto_1968b",
+    "E um dos": "#BETINHO|IRMÃO DE HENFIL",
+    "Do Henfil": "henfil_1971b",
+    "Ele desenhou": "henfil_1971b",
+    "E, desta vez": "elis_1979"
+   },
+   "epocas": {
+    "Morre Charlie": 0,
+    "Dali sai": 0,
+    "Virou o hino": 0,
+    "E um dos": 0
+   }
   },
   {
    "nome": "guitarra",
@@ -106,10 +183,17 @@
     ]
    ],
    "abre": {
-    "diz": "Já teve passeata contra a guitarra elétrica no Brasil. E olha quem estava na frente."
+    "diz": "Já teve passeata contra a guitarra elétrica no Brasil. E olha quem estava na frente.",
+    "socos": [
+     {
+      "em": "E olha",
+      "texto": "OLHA QUEM|ESTAVA LÁ",
+      "foto": "elis_1965"
+     }
+    ]
    },
    "capa": {
-    "foto": "passeata_1967",
+    "foto": "elis_1972",
     "titulo": "CONTRA A|GUITARRA",
     "faixa": "a marcha de 1967"
    },
@@ -117,7 +201,20 @@
     "UFU",
     "CRAVO",
     "UEM"
-   ]
+   ],
+   "fotos": {
+    "São Paulo, 1967": "#1967|A PASSEATA",
+    "Uma das líderes": "elis_1965",
+    "Ao lado dela": "gil_1967",
+    "O que a guitarra": "elis_praia",
+    "Ela era só": "#SÓ UM|SÍMBOLO",
+    "A briga era": "edu_1967",
+    "Agora pula": "#1974|LOS ANGELES",
+    "Elis vai aos": "elis_1974",
+    "E quem reclama": "elis_1971",
+    "Ele.": "jobim_1972",
+    "Sete anos depois": "elis_1974"
+   }
   },
   {
    "nome": "guri",
@@ -135,7 +232,14 @@
     ]
    ],
    "abre": {
-    "diz": "Na primeira vez no rádio, Elis Regina não cantou."
+    "diz": "Na primeira vez no rádio, Elis Regina não cantou.",
+    "socos": [
+     {
+      "em": "Elis Regina",
+      "texto": "ELA NÃO|CANTOU",
+      "foto": "elis_1965"
+     }
+    ]
    },
    "capa": {
     "foto": "elis_1965",
@@ -145,7 +249,25 @@
    "fontes_fala": [
     "CRAVO",
     "ECO"
-   ]
+   ],
+   "fotos": {
+    "Porto Alegre.": "porto_alegre_50",
+    "Ela tem sete": "#7 ANOS|NO RÁDIO",
+    "Chega a hora": "elis_1965",
+    "Podia ter": "casa_infancia",
+    "Em 1956": "#1956|ELA VOLTA",
+    "Fica no elenco": "porto_alegre_50",
+    "E desta vez canta": "elis_1965",
+    "A mãe deixa": "porto_alegre_50",
+    "Ainda no colégio": "#NOTA BOA|A CONDIÇÃO DA MÃE",
+    "E aos vinte": "elis_1965",
+    "A menina que": "elis_jair"
+   },
+   "epocas": {
+    "Ela tem": 0,
+    "Podia": 0,
+    "E aos": 0
+   }
   },
   {
    "nome": "brilhante",
@@ -163,10 +285,17 @@
     ]
    ],
    "abre": {
-    "diz": "Ela podia pedir um carro de presente. Pediu uma coisa que ninguém pedia."
+    "diz": "Ela podia pedir um carro de presente. Pediu uma coisa que ninguém pedia.",
+    "socos": [
+     {
+      "em": "Pediu uma",
+      "texto": "PEDIU OUTRA|COISA",
+      "foto": "elis_1974"
+     }
+    ]
    },
    "capa": {
-    "foto": "elis_1972",
+    "foto": "elis_1970",
     "titulo": "O PRESENTE|DE ELIS",
     "faixa": "um disco com Tom Jobim"
    },
@@ -174,7 +303,21 @@
     "BOSCO",
     "CRAVO",
     "UEM"
-   ]
+   ],
+   "fotos": {
+    "Elis Regina fazia": "elis_1972",
+    "Outros artistas": "#CARRO|OU DINHEIRO",
+    "Ela pediu um": "elis_1974",
+    "Com Tom": "jobim_1972",
+    "Foram gravar": "#1974|LOS ANGELES",
+    "E o presente": "elis_1974",
+    "Ficou.": "jobim_1972",
+    "E nasceu": "#ELIS E TOM|O DISCO",
+    "No ano seguinte": "elis_1971",
+    "Falso Brilhante": "#FALSO|BRILHANTE",
+    "280 mil": "#280 MIL|PESSOAS",
+    "Quem ia": "elis_1972b"
+   }
   },
   {
    "nome": "camiseta",
@@ -192,19 +335,44 @@
     ]
    ],
    "abre": {
-    "diz": "Elis Regina foi velada com uma roupa que não pôde usar no palco."
+    "diz": "Elis Regina foi velada com uma roupa que não pôde usar no palco.",
+    "socos": [
+     {
+      "em": "com uma roupa",
+      "texto": "A ROUPA|PROIBIDA",
+      "foto": "elis_1972b"
+     }
+    ]
    },
    "capa": {
-    "foto": "bandeira",
+    "foto": "elis_1979",
     "titulo": "A CAMISETA|DE ELIS",
     "faixa": "a despedida, em 1982"
    },
    "fontes_fala": [
     "CRAVO",
     "OPOVO"
-   ]
+   ],
+   "fotos": {
+    "Era uma camiseta": "elis_1979",
+    "Era a bandeira": "#A BANDEIRA|DO BRASIL",
+    "No lugar de": "#ELIS REGINA|NO LUGAR DO LEMA",
+    "Ela quis usar": "elis_1979",
+    "Não pôde": "#NÃO|PÔDE",
+    "Dois anos depois": "#1982|ELA TINHA 36 ANOS",
+    "Milhares de": "#MILHARES|NAS RUAS",
+    "E ali": "elis_praia"
+   }
   }
  ],
  "ritmo": 1.06,
- "legenda": "faixa"
+ "legenda": "faixa",
+ "reserva": [
+  "elis_1972",
+  "elis_1972b",
+  "elis_1970",
+  "elis_praia",
+  "elis_1971"
+ ],
+ "focos": {}
 }

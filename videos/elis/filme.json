@@ -1,0 +1,4818 @@
+{
+ "feito_por": "diretor.py",
+ "ate": 39,
+ "fotos": {
+  "elis_1972": {
+   "cap": "Elis Regina",
+   "date": "1972",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Elis_Regina_1972.tif",
+   "pagina": 192556369,
+   "obs": "Imagem do Fundo Correio da Manhã.",
+   "file": "Elis Regina 1972.tif",
+   "larg": 1280,
+   "alt": 1612
+  },
+  "elis_1972b": {
+   "cap": "Elis Regina",
+   "date": "1972",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:ElisRegina(1972).tif",
+   "pagina": 191025810,
+   "obs": "Imagem do Fundo Correio da Manhã.",
+   "file": "ElisRegina(1972).tif",
+   "larg": 1280,
+   "alt": 1280
+  },
+  "elis_1965": {
+   "cap": "Elis Regina",
+   "date": "1965",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Elis_Regina_(1965).tif",
+   "pagina": 73412925,
+   "obs": "Regina em 1965",
+   "file": "Elis Regina (1965).tif",
+   "larg": 1280,
+   "alt": 1658
+  },
+  "elis_1970": {
+   "cap": "Elis Regina",
+   "date": "1970",
+   "credit": "Revista Boom (Rosario, Argentina). Nº 20. Abril de 1970 / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Elis_Regina_en_1970.png",
+   "pagina": 190720630,
+   "obs": "Elis Regina en 1970",
+   "file": "Elis Regina en 1970.png",
+   "larg": 1109,
+   "alt": 684
+  },
+  "elis_1971": {
+   "cap": "Elis Regina",
+   "date": "1971",
+   "credit": "Huytbcv / Wikimedia Commons · CC0",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Elis_Regina_em_1971.jpg",
+   "pagina": 182210216,
+   "obs": "Elis Regina em 1971",
+   "file": "Elis Regina em 1971.jpg",
+   "larg": 736,
+   "alt": 973
+  },
+  "elis_praia": {
+   "cap": "Elis Regina no Teatro da Praia",
+   "date": "1969",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Elis_Regina_no_Teatro_da_Praia.tif",
+   "pagina": 68392955,
+   "obs": "Elis Regina no Teatro da Praia. Fundo documental: Correio da Manhã",
+   "file": "Elis Regina no Teatro da Praia.tif",
+   "larg": 1920,
+   "alt": 1197
+  },
+  "elis_1974": {
+   "cap": "Elis Regina",
+   "date": "1974",
+   "credit": "autor desconhecido / Wikimedia Commons · CC0",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Elis_Regina_1974.jpg",
+   "pagina": 184251179,
+   "obs": "Elis Regina em 1974",
+   "file": "Elis Regina 1974.jpg",
+   "larg": 401,
+   "alt": 593
+  },
+  "elis_1979": {
+   "cap": "Elis Regina",
+   "date": "1979",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:ElisBA1979.jpg",
+   "pagina": 16017227,
+   "obs": "Foto de Elis Regina durante una entrevista con Klaudio Kleiman (Revista Expreso Imaginario). Buenos Aires, diciembre de 1979.",
+   "file": "ElisBA1979.jpg",
+   "larg": 634,
+   "alt": 626
+  },
+  "elis_boscoli": {
+   "cap": "Elis Regina e Ronaldo Bôscoli",
+   "date": "1970",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Ronaldo_Boscoli_e_Elis_Regina,_1970.tif",
+   "pagina": 72420926,
+   "obs": "Imagem do Fundo Correio da Manhã.",
+   "file": "Ronaldo Boscoli e Elis Regina, 1970.tif",
+   "larg": 3840,
+   "alt": 3229
+  },
+  "elis_jair": {
+   "cap": "Elis Regina e Jair Rodrigues",
+   "date": "",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Elis_Regina_e_Jair_Rodrigues.tif",
+   "pagina": 68738918,
+   "obs": "Fundo Correio da Manhã.",
+   "file": "Elis Regina e Jair Rodrigues.tif",
+   "larg": 3840,
+   "alt": 2525
+  },
+  "jair_1971": {
+   "cap": "Jair Rodrigues",
+   "date": "1971",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Jair_Rodrigues_(1971).tif",
+   "pagina": 73413639,
+   "obs": "Imagem do Fundo Correio da Manhã.",
+   "file": "Jair Rodrigues (1971).tif",
+   "larg": 3840,
+   "alt": 5327
+  },
+  "edu_1967": {
+   "cap": "Edu Lobo",
+   "date": "1967",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Edu_Lobo_(1967).tif",
+   "pagina": 73135235,
+   "obs": "Imagem do Fundo Correio da Manhã.",
+   "file": "Edu Lobo (1967).tif",
+   "larg": 3840,
+   "alt": 4933
+  },
+  "vinicius_1960": {
+   "cap": "Vinicius de Moraes",
+   "date": "1960",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Vinicius_de_Moraes,_1960.tif",
+   "pagina": 69211323,
+   "obs": "Vinicius de Moraes, 1960. Fundo documental: Correio da Manhã",
+   "file": "Vinicius de Moraes, 1960.tif",
+   "larg": 500,
+   "alt": 703
+  },
+  "olympia_1968": {
+   "cap": "Cartaz de Elis Regina no Olympia, em Paris",
+   "date": "1968",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Cartaz_da_Elis_Regina_no_Olympia.tif",
+   "pagina": 68738432,
+   "obs": "Fundo Correio da Manhã.",
+   "file": "Cartaz da Elis Regina no Olympia.tif",
+   "larg": 1920,
+   "alt": 1445
+  },
+  "henfil_1971": {
+   "cap": "Henfil, cartunista",
+   "date": "1971",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Henfil_(1971).tif",
+   "pagina": 72859922,
+   "obs": "Imagem do Fundo Correio da Manhã.",
+   "file": "Henfil (1971).tif",
+   "larg": 1280,
+   "alt": 1906
+  },
+  "henfil_1971b": {
+   "cap": "Henfil, cartunista",
+   "date": "1971",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Henfil_2_(1971).tif",
+   "pagina": 72870310,
+   "obs": "Imagem do Fundo Correio da Manhã.",
+   "file": "Henfil 2 (1971).tif",
+   "larg": 1920,
+   "alt": 2360
+  },
+  "protesto_1968": {
+   "cap": "Protesto contra a ditadura, no Rio",
+   "date": "1968",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Manifesta%C3%A7%C3%A3o_estudantil_contra_a_Ditadura_Militar_627.tif",
+   "pagina": 74342485,
+   "obs": "Imagem do Fundo Correio da Manhã.",
+   "file": "Manifestação estudantil contra a Ditadura Militar 627.tif",
+   "larg": 1920,
+   "alt": 1466
+  },
+  "protesto_1968b": {
+   "cap": "Protesto contra a ditadura, no Rio",
+   "date": "1968",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Manifesta%C3%A7%C3%A3o_estudantil_contra_a_Ditadura_Militar_595.tif",
+   "pagina": 74342083,
+   "obs": "Imagem do Fundo Correio da Manhã.",
+   "file": "Manifestação estudantil contra a Ditadura Militar 595.tif",
+   "larg": 1920,
+   "alt": 1025
+  },
+  "tanques_1968": {
+   "cap": "Tanques na avenida Presidente Vargas, no Rio",
+   "date": "1968",
+   "credit": "Correio da Manhã / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tanques_ocupam_a_Avenida_Presidente_Vargas,_1968-04-04.jpg",
+   "pagina": 46203962,
+   "obs": "April 4, 1968, Rio de Janeiro : Brazilian troops occupy Presidente Vargas Ave for a requiem mass in memory of Edson Luís , murdered by gendarmes seven days earlier. These events were part of a series of building-up tensions between the people against the regime that led to a further toughening of re",
+   "file": "Tanques ocupam a Avenida Presidente Vargas, 1968-04-04.jpg",
+   "larg": 646,
+   "alt": 499
+  },
+  "jobim_1972": {
+   "cap": "Tom Jobim",
+   "date": "1972",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tom_Jobim,_1972.tif",
+   "pagina": 69213289,
+   "obs": "Tom Jobim, 1972. Fundo documental: Correio da Manhã",
+   "file": "Tom Jobim, 1972.tif",
+   "larg": 960,
+   "alt": 816
+  },
+  "chico_1968": {
+   "cap": "Chico Buarque e Tom Jobim no Festival Internacional da Canção",
+   "date": "1968",
+   "credit": "autor desconhecido , Restoration by Wilfredor / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tom_Jobim_e_Chico_Buarque_no_Festival_Internacional_da_Can%C3%A7%C3%A3o_(FIC)_restored.jpg",
+   "pagina": 180993469,
+   "obs": "Tom Jobim e Chico Buarque no Festival Internacional da Canção (FIC). Fundo documental: Correio da Manhã",
+   "file": "Tom Jobim e Chico Buarque no Festival Internacional da Canção (FIC) restored.jpg",
+   "larg": 3840,
+   "alt": 3704
+  },
+  "chaplin_1918": {
+   "cap": "Charlie Chaplin em \"Vida de Cachorro\"",
+   "date": "1918",
+   "credit": "Charles Chaplin, A Dog's Life, A, 1918, First National Pictures (US) / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Still_from_Charles_Chaplin_-_A_Dog%27s_Life_-_1918_-_First_National_Pictures_-_EYE_FOT291515.jpg",
+   "pagina": 37363856,
+   "obs": "Film still \"La Revue de Charlot\" Repro: United Artists (US)",
+   "file": "Still from Charles Chaplin - A Dog's Life - 1918 - First National Pictures - EYE FOT291515.jpg",
+   "larg": 3639,
+   "alt": 2879
+  },
+  "chaplin_1918b": {
+   "cap": "Charlie Chaplin em \"Vida de Cachorro\"",
+   "date": "1918",
+   "credit": "First National Studios / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Chaplin_A_Dogs_Life.jpg",
+   "pagina": 19357093,
+   "obs": "Promotional image for the 1918 Charlie Chaplin film A Dog's Life",
+   "file": "Chaplin A Dogs Life.jpg",
+   "larg": 2076,
+   "alt": 2785
+  },
+  "caetano_1968": {
+   "cap": "Caetano Veloso",
+   "date": "sem data",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Caetano_Veloso,_Fundo_Correio_da_Manh%C3%A3_-_2.tif",
+   "pagina": 73970331,
+   "obs": "Imagem do Fundo Correio da Manhã.",
+   "file": "Caetano Veloso, Fundo Correio da Manhã - 2.tif",
+   "larg": 1920,
+   "alt": 1901
+  },
+  "gil_1967": {
+   "cap": "Gilberto Gil e Nana Caymmi no Festival da Record",
+   "date": "1967",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Gilberto_Gil_e_Nana_Caymmi_no_III_Festival_da_M%C3%BAsica_Popular.tif",
+   "pagina": 68405864,
+   "obs": "Gilberto Gil e Nana Caymmi no III Festival da Música Popular. Fundo documental: Correio da Manhã",
+   "file": "Gilberto Gil e Nana Caymmi no III Festival da Música Popular.tif",
+   "larg": 3840,
+   "alt": 2487
+  },
+  "gil_1972": {
+   "cap": "Gilberto Gil",
+   "date": "1972",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Gilberto_Gil_outubro_de_1972.jpg",
+   "pagina": 197558307,
+   "obs": "Na imagem, Gilberto Gil, outubro de 1972. Arquivo Nacional. Fundo Correio da Manhã.",
+   "file": "Gilberto Gil outubro de 1972.jpg",
+   "larg": 1386,
+   "alt": 1778
+  },
+  "censura_1968": {
+   "cap": "Artistas protestam contra a censura",
+   "date": "sem data",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Classe_teatral_protesta_contra_a_censura.tif",
+   "pagina": 74827042,
+   "obs": "Classe teatral protesta contra a censura. Fundo documental: Correio da Manhã .",
+   "file": "Classe teatral protesta contra a censura.tif",
+   "larg": 3840,
+   "alt": 2084
+  },
+  "belchior_1971": {
+   "cap": "Belchior no Festival Universitário",
+   "date": "1971",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Belchior_no_4%C2%BA_Festival_Universit%C3%A1rio,_1971.tif",
+   "pagina": 70507260,
+   "obs": "Fundo Correio da Manhã.",
+   "file": "Belchior no 4º Festival Universitário, 1971.tif",
+   "larg": 1920,
+   "alt": 2012
+  },
+  "porto_alegre_50": {
+   "cap": "Porto Alegre",
+   "date": "anos 1950",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Porto_Alegre_Av_Farrapos_conflu%C3%AAncia_Rua_da_Concei%C3%A7%C3%A3o_Rua_Volunt%C3%A1rios_da_P%C3%A1tria_d%C3%A9c1950.jpg",
+   "pagina": 149052645,
+   "obs": "Imagem antiga da cidade Porto Alegre, Rio Grande do Sul, Brasil",
+   "file": "Porto Alegre Av Farrapos confluência Rua da Conceição Rua Voluntários da Pátria déc1950.jpg",
+   "larg": 764,
+   "alt": 800
+  },
+  "casa_infancia": {
+   "cap": "A casa onde Elis Regina passou a infância, em Porto Alegre",
+   "date": "2011",
+   "credit": "Obirici / Wikimedia Commons · CC BY-SA 3.0",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Casa_de_inf%C3%A2ncia_de_Elis_Regina.jpg",
+   "pagina": 17575561,
+   "obs": "Childhood home of Brazilian singer Elis Regina (1945-1982), in Porto Alegre, Rio Grande do Sul.",
+   "file": "Casa de infância de Elis Regina.jpg",
+   "larg": 2592,
+   "alt": 1944
+  },
+  "estatua_elis": {
+   "cap": "Estátua de Elis Regina em Porto Alegre",
+   "date": "2013",
+   "credit": "Lechatjaune / Wikimedia Commons · CC BY-SA 3.0",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Est%C3%A1tua_Elis_Regina.JPG",
+   "pagina": 24023934,
+   "obs": "Estátua da Elis Regina de de autoria do artista plástico José Pereira Passos",
+   "file": "Estátua Elis Regina.JPG",
+   "larg": 3840,
+   "alt": 2554
+  }
+ },
+ "bases": {
+  "elis_1974": {
+   "recorte": [
+    0.12,
+    0,
+    1,
+    0.84
+   ]
+  },
+  "henfil_1971b": {
+   "recorte": [
+    0.14,
+    0.34,
+    0.8,
+    0.86
+   ]
+  },
+  "chaplin_1918": {
+   "recorte": [
+    0.03,
+    0.03,
+    0.78,
+    0.77
+   ]
+  },
+  "caetano_1968": {
+   "recorte": [
+    0.24,
+    0.04,
+    0.82,
+    0.74
+   ]
+  },
+  "vinicius_1960": {
+   "niveis": [
+    35,
+    206
+   ]
+  }
+ },
+ "planos": [
+  {
+   "q": [
+    0,
+    0
+   ],
+   "peca": {
+    "doc": "elis_1972",
+    "w": 2010,
+    "c": 0,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"O autor\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "elis_1972",
+     "x": 590,
+     "y": 530,
+     "w": 532,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "ENTERRADA VIVA",
+     "tx": "num desenho",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      0,
+      "enterrada viva"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    0,
+    "O autor",
+    -0.12
+   ],
+   "peca": {
+    "doc": "henfil_1971b",
+    "w": 2010,
+    "c": 0,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "do mesmo capítulo",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "henfil_1971b",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "HENFIL",
+     "tx": "o cartunista",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      0,
+      "Henfil"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    0,
+    "ela tinha",
+    -0.12
+   ],
+   "peca": {
+    "doc": "tanques_1968",
+    "w": 2010,
+    "c": 0,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "tanques_1968",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "PARA O EXÉRCITO",
+     "tx": "em plena ditadura",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      0,
+      "para o Exército"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    1,
+    0
+   ],
+   "peca": {
+    "doc": "elis_1979",
+    "w": 2000,
+    "c": 1,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "elis_1979",
+     "x": 960,
+     "y": 538,
+     "w": 672,
+     "giro": -0.8
+    }
+   ],
+   "pq": "fala em \"Sete anos\""
+  },
+  {
+   "q": [
+    1,
+    "E o",
+    -0.12
+   ],
+   "peca": {
+    "doc": "henfil_1971b",
+    "w": 2000,
+    "c": 1,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.4925,
+     0.4055,
+     0.985
+    ],
+    [
+     null,
+     0.4925,
+     0.3211,
+     0.985
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"o mesmo\""
+  },
+  {
+   "q": [
+    2,
+    0
+   ],
+   "peca": {
+    "doc": "censura_1968",
+    "w": 2212,
+    "c": 2,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.4426,
+     0.4587,
+     0.8851
+    ],
+    [
+     null,
+     0.4752,
+     0.4925,
+     0.9503
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "elis_1965",
+     "recorte": [
+      0.2642,
+      0.1326,
+      0.7062,
+      0.5591
+     ],
+     "x": 590,
+     "y": 520,
+     "w": 544,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "ELIS REGINA",
+     "tx": "Cantora · 1945-1982",
+     "x": 1345,
+     "y": 510,
+     "alt": 118,
+     "tam": 34,
+     "larg": 880,
+     "q": [
+      2,
+      "Elis Regina"
+     ]
+    }
+   ],
+   "pq": "fundo do retrato"
+  },
+  {
+   "q": [
+    3,
+    0
+   ],
+   "peca": {
+    "doc": "elis_1965",
+    "w": 2048,
+    "c": 3,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [],
+   "sobre": [
+    {
+     "titulo": "DO TÚMULO AO HINO",
+     "kick": "POPDOCSBRASIL · DOSSIÊ",
+     "mi": "",
+     "y": 640,
+     "q": [
+      3,
+      0.5
+     ]
+    }
+   ],
+   "dur": 1.2,
+   "trans": "fusao",
+   "pq": "fundo do título",
+   "mao": 1
+  },
+  {
+   "q": [
+    4,
+    0
+   ],
+   "capitulo": 4,
+   "pq": ""
+  },
+  {
+   "q": [
+    5,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "PORTO ALEGRE",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 5,
+    "semente": 25,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "PORTO ALEGRE",
+     "tx": "onde Elis nasceu",
+     "x": 1290,
+     "topo": 360,
+     "alt": 150,
+     "tam": 44,
+     "larg": 760,
+     "q": [
+      5,
+      0.3
+     ]
+    }
+   ],
+   "pq": "fala em \"nasceu em\"",
+   "trans": "corte",
+   "sobre": [
+    {
+     "data": "17/3/1945",
+     "x": 560,
+     "y": 450,
+     "q": [
+      5,
+      0.2
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    5,
+    "Aos sete",
+    -0.12
+   ],
+   "peca": {
+    "doc": "casa_infancia",
+    "w": 2335,
+    "c": 5,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Aos sete\"",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    5,
+    "Na hora",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "CLUBE DO GURI, PROGRAMA DE RÁDIO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 5,
+    "semente": 25,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "NÃO CANTOU",
+     "tx": "aos sete anos",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      5,
+      "se recusou"
+     ]
+    },
+    {
+     "faixa": "VOLTOU",
+     "tx": "e ficou no elenco fixo",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      5,
+      "Voltou em 1956"
+     ]
+    }
+   ],
+   "pq": "detalhe da mesma imagem",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    5,
+    "Recebia",
+    -0.12
+   ],
+   "peca": {
+    "doc": "porto_alegre_50",
+    "w": 2010,
+    "c": 5,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    6,
+    0
+   ],
+   "peca": {
+    "doc": "casa_infancia",
+    "w": 2162,
+    "c": 6,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.4529,
+     0.5,
+     0.9057
+    ],
+    [
+     null,
+     0.4925,
+     0.5,
+     0.985
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "preto",
+   "pq": "abre a cena"
+  },
+  {
+   "q": [
+    6,
+    "A mãe",
+    -0.12
+   ],
+   "peca": {
+    "doc": "casa_infancia",
+    "w": 3376,
+    "c": 6,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.3833,
+     0.5,
+     0.58
+    ],
+    [
+     null,
+     0.4869,
+     0.5,
+     0.58
+    ]
+   ],
+   "placas": [
+    {
+     "faixa": "BOAS NOTAS",
+     "tx": "a condição da mãe para o contrato com a Rádio Gaúcha",
+     "esq": 90,
+     "base": 872,
+     "alt": 66,
+     "tam": 29,
+     "larg": 820,
+     "lado": 1,
+     "q": [
+      6,
+      "boas notas",
+      0.1
+     ]
+    }
+   ],
+   "pq": "detalhe da mesma imagem"
+  },
+  {
+   "q": [
+    7,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "NO PROGRAMA DE RÁDIO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 7,
+    "semente": 27,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "SECRETÁRIA",
+     "tx": "lia recados e apresentava os candidatos",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      7,
+      "secretária"
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    7,
+    "E em 1961",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "1961",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 7,
+    "semente": 27,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "VIVA A BROTOLÂNDIA",
+     "tx": "o primeiro LP",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      7,
+      "\"Viva"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    8,
+    0
+   ],
+   "capitulo": 8,
+   "pq": ""
+  },
+  {
+   "q": [
+    9,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "MARÇO DE 1964",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 9,
+    "semente": 29,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "RIO DE JANEIRO",
+     "tx": "a mudança",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      9,
+      "Rio de"
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    9,
+    "Um ano depois",
+    -0.12
+   ],
+   "peca": {
+    "doc": "elis_1965",
+    "w": 2010,
+    "c": 9,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "detalhe da mesma imagem",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "elis_1965",
+     "x": 960,
+     "y": 530,
+     "w": 517,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    10,
+    0
+   ],
+   "peca": {
+    "doc": "elis_1965",
+    "w": 2010,
+    "c": 10,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Em 1965\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "elis_1965",
+     "x": 590,
+     "y": 530,
+     "w": 517,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "ARRASTÃO",
+     "tx": "a música vencedora do festival",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      10,
+      "\"Arrastão\""
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    10,
+    "de Edu",
+    -0.12
+   ],
+   "peca": {
+    "doc": "edu_1967",
+    "w": 2335,
+    "c": 10,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"de Edu\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "edu_1967",
+     "x": 590,
+     "y": 530,
+     "w": 521,
+     "giro": 1.0
+    },
+    {
+     "foto": "vinicius_1960",
+     "x": 1230,
+     "y": 530,
+     "w": 476,
+     "giro": -0.8
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    10,
+    "Foi Vinicius",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O APELIDO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 10,
+    "semente": 30,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "PIMENTINHA",
+     "tx": "quem deu foi Vinicius de Moraes",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      10,
+      "Pimentinha"
+     ]
+    }
+   ],
+   "pq": "fala em \"de Edu\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    11,
+    0
+   ],
+   "peca": {
+    "doc": "elis_jair",
+    "w": 2335,
+    "c": 11,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4263069306930693,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.4,
+     0.91605
+    ]
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    11,
+    "O show virou",
+    -0.12
+   ],
+   "peca": {
+    "doc": "jair_1971",
+    "w": 2335,
+    "c": 11,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "jair_1971",
+     "x": 960,
+     "y": 530,
+     "w": 482,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    11,
+    "Era ",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "TV RECORD",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 11,
+    "semente": 31,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "O FINO DA BOSSA",
+     "tx": "programa semanal de música brasileira",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      11,
+      "\"O Fino"
+     ]
+    }
+   ],
+   "pq": "detalhe da mesma imagem",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    11,
+    "Elis tinha",
+    -0.12
+   ],
+   "peca": {
+    "doc": "elis_1965",
+    "w": 2010,
+    "c": 11,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "elis_1965",
+     "x": 590,
+     "y": 530,
+     "w": 517,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "20 ANOS",
+     "tx": "e um programa toda semana",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      11,
+      "20 anos"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    12,
+    0
+   ],
+   "capitulo": 12,
+   "pq": ""
+  },
+  {
+   "q": [
+    13,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "SÃO PAULO, 1967",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 13,
+    "semente": 33,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "CONTRA A GUITARRA",
+     "tx": "a marcha",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      13,
+      "a marcha"
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    13,
+    "A guitarra era",
+    -0.12
+   ],
+   "peca": {
+    "doc": "elis_praia",
+    "w": 2010,
+    "c": 13,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.44936090225563907,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "do mesmo capítulo",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "elis_praia",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    13,
+    "Ao lado dela",
+    -0.12
+   ],
+   "peca": {
+    "doc": "gil_1967",
+    "w": 2335,
+    "c": 13,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.43274427020506634,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.4028021712907117,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Ao lado\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    13,
+    "e Edu Lobo",
+    -0.12
+   ],
+   "peca": {
+    "doc": "edu_1967",
+    "w": 2335,
+    "c": 13,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "edu_1967",
+     "x": 960,
+     "y": 530,
+     "w": 521,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    14,
+    0
+   ],
+   "peca": {
+    "doc": "olympia_1968",
+    "w": 2010,
+    "c": 14,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Em março\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    15,
+    0
+   ],
+   "peca": {
+    "doc": "elis_1970",
+    "w": 2010,
+    "c": 15,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.454163240131579,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42272181332236847,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"ela falou\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    15,
+    "Atribuíram",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "UMA ENTREVISTA DE 1969",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 15,
+    "semente": 35,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "“GORILAS”",
+     "tx": "era quem governava o Brasil, na frase atribuída a ela",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      15,
+      "gorilas"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    15,
+    "No fim de",
+    -0.12
+   ],
+   "peca": {
+    "doc": "elis_1971",
+    "w": 2010,
+    "c": 15,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "elis_1971",
+     "x": 590,
+     "y": 530,
+     "w": 506,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "ELA NEGOU",
+     "tx": "por escrito, ao Exército",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      15,
+      "Ela negou"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    16,
+    0
+   ],
+   "capitulo": 16,
+   "pq": ""
+  },
+  {
+   "q": [
+    17,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "OLIMPÍADA DO EXÉRCITO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 17,
+    "semente": 37,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "PORTO ALEGRE",
+     "tx": "no ginásio do Grêmio",
+     "x": 1290,
+     "topo": 360,
+     "alt": 150,
+     "tam": 44,
+     "larg": 760,
+     "q": [
+      17,
+      "Porto Alegre"
+     ]
+    }
+   ],
+   "pq": "fala em \"Em maio\"",
+   "trans": "corte",
+   "sobre": [
+    {
+     "data": "2/5/1972",
+     "x": 560,
+     "y": 450,
+     "q": [
+      17,
+      0.2
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    17,
+    "Também tinha",
+    -0.12
+   ],
+   "peca": {
+    "doc": "elis_1972b",
+    "w": 2010,
+    "c": 17,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.35,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.35,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    18,
+    0
+   ],
+   "peca": {
+    "doc": "henfil_1971b",
+    "w": 2010,
+    "c": 18,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Henfil tinha\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "henfil_1971b",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "CABÔCO MAMADÔ",
+     "tx": "dono de um cemitério",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      18,
+      "o Cabôco"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    18,
+    "Primeiro, por",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O PRIMEIRO DESENHO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 18,
+    "semente": 38,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "MORTOS-VIVOS",
+     "tx": "Elis rege o coral",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      18,
+      "regendo"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    18,
+    "Na edição",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "NA EDIÇÃO SEGUINTE",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 18,
+    "semente": 38,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "NO TÚMULO",
+     "tx": "depois do show para o Exército",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      18,
+      "já estava"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    19,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "linha",
+      628.0,
+      452,
+      1292.0,
+      452,
+      {
+       "q": 14.18,
+       "cor": "ouro",
+       "esp": 9,
+       "dur": 0.6,
+       "c": 19
+      }
+     ],
+     [
+      "txt",
+      130,
+      104,
+      "POR QUE ELA ACEITOU?",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "tam": [
+     1920,
+     1080
+    ],
+    "c": 19,
+    "semente": 39,
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "ELIS, EM 1978",
+     "tx": "Por medo",
+     "x": 628,
+     "topo": 400,
+     "alt": 112,
+     "tam": 40,
+     "larg": 600,
+     "q": [
+      19,
+      0.55
+     ]
+    },
+    {
+     "faixa": "O EX-EMPRESÁRIO, EM 1993",
+     "tx": "Pelo cachê",
+     "x": 1292,
+     "topo": 400,
+     "alt": 112,
+     "tam": 40,
+     "larg": 600,
+     "q": [
+      19,
+      14.43
+     ]
+    }
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "painel"
+  },
+  {
+   "q": [
+    20,
+    0
+   ],
+   "capitulo": 20,
+   "pq": ""
+  },
+  {
+   "q": [
+    21,
+    0
+   ],
+   "peca": {
+    "doc": "elis_1972",
+    "w": 2010,
+    "c": 21,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Elis foi\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "elis_1972",
+     "x": 960,
+     "y": 530,
+     "w": 532,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    21,
+    "Em maio",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "SÃO PAULO, MAIO DE 1973",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 21,
+    "semente": 41,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "PHONO 73",
+     "tx": "o festival da gravadora",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      21,
+      "o Phono"
+     ]
+    }
+   ],
+   "pq": "detalhe da mesma imagem",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    21,
+    "Alguém gritou",
+    -0.12
+   ],
+   "peca": {
+    "doc": "elis_praia",
+    "w": 2010,
+    "c": 21,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.44936090225563907,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.4182556390977444,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    22,
+    0
+   ],
+   "peca": {
+    "doc": "caetano_1968",
+    "w": 2010,
+    "c": 22,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"de Chico\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "caetano_1968",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "CAETANO VELOSO",
+     "tx": "“Respeitem a maior cantora desta terra!”",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      22,
+      "Caetano Veloso"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    22,
+    "Foi no",
+    -0.12
+   ],
+   "peca": {
+    "doc": "chico_1968",
+    "w": 2335,
+    "c": 22,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.35,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.35,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    22,
+    "e Gilberto",
+    -0.12
+   ],
+   "peca": {
+    "doc": "gil_1972",
+    "w": 2010,
+    "c": 22,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "gil_1972",
+     "x": 590,
+     "y": 530,
+     "w": 522,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "CÁLICE",
+     "tx": "com os microfones cortados",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      22,
+      "que cantavam"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    23,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "TRÊS MESES DEPOIS DA VAIA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 23,
+    "semente": 43,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "36 DIAS",
+     "tx": "de shows em universidades",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      23,
+      "36 dias"
+     ]
+    }
+   ],
+   "pq": "fala em \"Elis pegou\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    23,
+    "Na volta",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O NOVO EMPRESÁRIO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 23,
+    "semente": 43,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "ROBERTO DE OLIVEIRA",
+     "tx": "quem ela contratou",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      23,
+      "Roberto de"
+     ]
+    }
+   ],
+   "pq": "fala em \"Na volta\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    23,
+    "resumiu",
+    -0.12
+   ],
+   "peca": {
+    "doc": "elis_1974",
+    "w": 2010,
+    "c": 23,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "elis_1974",
+     "x": 590,
+     "y": 530,
+     "w": 453,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "SEM PRESTÍGIO",
+     "tx": "só talento e sucesso",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      23,
+      "não tinha"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    24,
+    0
+   ],
+   "capitulo": 24,
+   "pq": ""
+  },
+  {
+   "q": [
+    25,
+    0
+   ],
+   "peca": {
+    "doc": "elis_1974",
+    "w": 2010,
+    "c": 25,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Ela pediu\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "elis_1974",
+     "x": 960,
+     "y": 530,
+     "w": 453,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    25,
+    "Outros artistas",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O PRESENTE DE DEZ ANOS",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 25,
+    "semente": 45,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "CARRO",
+     "tx": "ou dinheiro: o que os outros pediam",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      25,
+      0.3
+     ]
+    },
+    {
+     "faixa": "UM DISCO",
+     "tx": "com Tom Jobim: o que ela pediu",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      25,
+      "Ela pediu"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    25,
+    "\"Elis e Tom\"",
+    -0.12
+   ],
+   "peca": {
+    "doc": "jobim_1972",
+    "w": 2010,
+    "c": 25,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "jobim_1972",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "LOS ANGELES",
+     "tx": "1974",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      25,
+      "Los Angeles"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    25,
+    "Houve",
+    -0.12
+   ],
+   "peca": {
+    "doc": "elis_1974",
+    "w": 2010,
+    "c": 25,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "elis_1974",
+     "x": 960,
+     "y": 530,
+     "w": 453,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    26,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "SÃO PAULO, DEZEMBRO DE 1975",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 26,
+    "semente": 46,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "MÚSICA E TEATRO",
+     "tx": "num espetáculo só",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      26,
+      "juntava"
+     ]
+    },
+    {
+     "faixa": "FALSO BRILHANTE",
+     "tx": "o nome dele",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      26,
+      "\"Falso"
+     ]
+    }
+   ],
+   "pq": "fala em \"No repertório\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    26,
+    "Ela e os",
+    -0.12
+   ],
+   "peca": {
+    "doc": "elis_1974",
+    "w": 2010,
+    "c": 26,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "elis_1974",
+     "x": 960,
+     "y": 530,
+     "w": 453,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    26,
+    "Foram 257",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "FALSO BRILHANTE",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 26,
+    "semente": 46,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "257 APRESENTAÇÕES",
+     "tx": "em 14 meses",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      26,
+      0.2
+     ]
+    },
+    {
+     "faixa": "280 MIL PESSOAS",
+     "tx": "na plateia",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      26,
+      "280 mil"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    26,
+    "No repertório",
+    -0.12
+   ],
+   "peca": {
+    "doc": "belchior_1971",
+    "w": 2010,
+    "c": 26,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "belchior_1971",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "BELCHIOR",
+     "tx": "ainda desconhecido",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      26,
+      "Belchior"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    27,
+    0
+   ],
+   "peca": {
+    "doc": "elis_1970",
+    "w": 2010,
+    "c": 27,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.454163240131579,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42272181332236847,
+     0.91605
+    ]
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    27,
+    "A censura",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "ARGENTINA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 27,
+    "semente": 47,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "PROIBIDO",
+     "tx": "o disco de “Falso Brilhante”",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      27,
+      "proibiu"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    27,
+    "Convidada",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "BUENOS AIRES",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 27,
+    "semente": 47,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "ELA NÃO FOI",
+     "tx": "enquanto o disco continuasse proibido",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      27,
+      "ela recusou"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    28,
+    0
+   ],
+   "capitulo": 28,
+   "pq": ""
+  },
+  {
+   "q": [
+    29,
+    0
+   ],
+   "peca": {
+    "doc": "chaplin_1918b",
+    "w": 2076,
+    "c": 29,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.3,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.3,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"No Natal\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    29,
+    "Em Minas",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "DE “SMILE” NASCE OUTRA CANÇÃO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 29,
+    "semente": 49,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "JOÃO BOSCO",
+     "tx": "a melodia",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      29,
+      "João Bosco"
+     ]
+    },
+    {
+     "faixa": "ALDIR BLANC",
+     "tx": "a letra",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      29,
+      "Aldir Blanc"
+     ]
+    }
+   ],
+   "pq": "detalhe da mesma imagem",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    29,
+    "\"O bêbado",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A CANÇÃO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 29,
+    "semente": 49,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "O BÊBADO E A EQUILIBRISTA",
+     "tx": "de João Bosco e Aldir Blanc",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      29,
+      0.2
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    29,
+    "Em janeiro",
+    -0.12
+   ],
+   "peca": {
+    "doc": "elis_1979",
+    "w": 2010,
+    "c": 29,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Em janeiro\"",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "elis_1979",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    30,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "linha",
+      385.3333333333334,
+      452,
+      960.0000000000001,
+      452,
+      {
+       "q": 12.88,
+       "cor": "ouro",
+       "esp": 9,
+       "dur": 0.6,
+       "c": 30
+      }
+     ],
+     [
+      "linha",
+      960.0000000000002,
+      452,
+      1534.666666666667,
+      452,
+      {
+       "q": 15.89,
+       "cor": "ouro",
+       "esp": 9,
+       "dur": 0.6,
+       "c": 30
+      }
+     ],
+     [
+      "txt",
+      130,
+      104,
+      "1979",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "tam": [
+     1920,
+     1080
+    ],
+    "c": 30,
+    "semente": 50,
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "MAIO",
+     "tx": "Sai o compacto",
+     "x": 385,
+     "topo": 400,
+     "alt": 112,
+     "tam": 40,
+     "larg": 510,
+     "q": [
+      30,
+      0.55
+     ]
+    },
+    {
+     "faixa": "AGOSTO",
+     "tx": "Lei da Anistia",
+     "x": 960,
+     "topo": 400,
+     "alt": 112,
+     "tam": 40,
+     "larg": 510,
+     "q": [
+      30,
+      13.13
+     ]
+    },
+    {
+     "faixa": "DEPOIS",
+     "tx": "Voltam os exilados",
+     "x": 1535,
+     "topo": 400,
+     "alt": 112,
+     "tam": 40,
+     "larg": 510,
+     "q": [
+      30,
+      16.14
+     ]
+    }
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "painel",
+   "mao": 1
+  },
+  {
+   "q": [
+    30,
+    "Um dos",
+    -0.12
+   ],
+   "peca": {
+    "doc": "protesto_1968b",
+    "w": 2118,
+    "c": 30,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.934837962962963
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.8693993055555556
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    31,
+    0
+   ],
+   "peca": {
+    "doc": "elis_1979",
+    "w": 2010,
+    "c": 31,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "elis_1979",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    31,
+    "Henfil",
+    -0.12
+   ],
+   "peca": {
+    "doc": "henfil_1971b",
+    "w": 2010,
+    "c": 31,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Henfil fez\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "henfil_1971b",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    31,
+    "Um deles",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O OUTRO CARTUM DE HENFIL",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 31,
+    "semente": 51,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "“ELIS SABE O QUE ESTÁ CANTANDO”",
+     "tx": "ela viveu a música",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      31,
+      "Elis sabe"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    31,
+    "O homem",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "HENFIL, 1979",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 31,
+    "semente": 51,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "O PERDÃO",
+     "tx": "do mesmo jeito: desenhando",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      31,
+      "o perdão"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    32,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "SÃO BERNARDO DO CAMPO, 1979",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 32,
+    "semente": 52,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "FUNDO DE GREVE",
+     "tx": "o show para os metalúrgicos",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      32,
+      "num show"
+     ]
+    }
+   ],
+   "pq": "fala em \"o palco\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    32,
+    "Sete anos",
+    -0.12
+   ],
+   "peca": {
+    "doc": "elis_1972",
+    "w": 2010,
+    "c": 32,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "elis_1972",
+     "x": 590,
+     "y": 530,
+     "w": 532,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "1972",
+     "tx": "o palco do Exército",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      32,
+      "o palco"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    33,
+    0
+   ],
+   "capitulo": 33,
+   "pq": ""
+  },
+  {
+   "q": [
+    34,
+    0
+   ],
+   "peca": {
+    "doc": "elis_1979",
+    "w": 2000,
+    "c": 34,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "elis_1979",
+     "x": 960,
+     "y": 538,
+     "w": 672,
+     "giro": -0.8
+    }
+   ],
+   "pq": "abre a cena"
+  },
+  {
+   "q": [
+    34,
+    "a plateia",
+    -0.12
+   ],
+   "peca": {
+    "doc": "elis_praia",
+    "w": 2000,
+    "c": 34,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.4981,
+     0.5223,
+     0.985
+    ],
+    [
+     null,
+     0.4981,
+     0.5223,
+     0.985
+    ]
+   ],
+   "pq": "fala em \"a plateia\""
+  },
+  {
+   "q": [
+    35,
+    0
+   ],
+   "peca": {
+    "doc": "elis_1971",
+    "w": 2010,
+    "c": 35,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Dois anos\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "elis_1971",
+     "x": 590,
+     "y": 530,
+     "w": 506,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "1945 – 1982",
+     "tx": "morreu aos 36 anos",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      35,
+      "Elis Regina"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    35,
+    "O laudo",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O LAUDO OFICIAL",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 35,
+    "semente": 55,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "INTOXICAÇÃO",
+     "tx": "por álcool e cocaína",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      35,
+      "uma intoxicação"
+     ]
+    },
+    {
+     "faixa": "RITA LEE",
+     "tx": "escreveu que desconfiava dessa versão",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      35,
+      "Rita Lee"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    36,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "SÃO PAULO, JANEIRO DE 1982",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 36,
+    "semente": 56,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "TEATRO BANDEIRANTES",
+     "tx": "o mesmo palco de “Falso Brilhante”",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      36,
+      0.3
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    36,
+    "Milhares",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O CORTEJO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 36,
+    "semente": 56,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "MILHARES",
+     "tx": "a pé, de carro ou de moto",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      36,
+      0.2
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    37,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A CAMISETA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 37,
+    "semente": 57,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "PROIBIDA NO PALCO",
+     "tx": "dois anos antes",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      37,
+      "não pôde"
+     ]
+    }
+   ],
+   "pq": "fala em \"Em 1972\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    37,
+    "Era a bandeira",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A BANDEIRA NA CAMISETA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 37,
+    "semente": 57,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "ELIS REGINA",
+     "tx": "no lugar de “Ordem e Progresso”",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      37,
+      "o nome"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    37,
+    "Em 1972",
+    -0.12
+   ],
+   "peca": {
+    "doc": "elis_1972",
+    "w": 2010,
+    "c": 37,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "elis_1972",
+     "x": 590,
+     "y": 530,
+     "w": 532,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "1972",
+     "tx": "um desenho enterrou Elis",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      37,
+      "um desenho"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    37,
+    "Em 1982",
+    -0.12
+   ],
+   "peca": {
+    "doc": "elis_praia",
+    "w": 2010,
+    "c": 37,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.44936090225563907,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.4182556390977444,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    38,
+    0
+   ],
+   "peca": {
+    "mural": [
+     "henfil_1971b",
+     "elis_1972",
+     "censura_1968",
+     "elis_1979",
+     "elis_1965",
+     "porto_alegre_50",
+     "casa_infancia",
+     "edu_1967",
+     "vinicius_1960",
+     "jair_1971",
+     "elis_jair",
+     "gil_1967",
+     "olympia_1968",
+     "elis_1970",
+     "elis_1971",
+     "elis_1972b",
+     "tanques_1968",
+     "elis_praia",
+     "chico_1968",
+     "caetano_1968",
+     "gil_1972",
+     "elis_boscoli",
+     "jobim_1972",
+     "elis_1974",
+     "belchior_1971",
+     "chaplin_1918",
+     "chaplin_1918b"
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.44,
+     0.3,
+     0.6
+    ],
+    [
+     null,
+     0.56,
+     0.46,
+     0.6
+    ]
+   ],
+   "placas": [
+    {
+     "faixa": "FONTES NO COMENTÁRIO FIXADO",
+     "mi": "",
+     "x": 960,
+     "y": 500,
+     "alt": 92,
+     "tam": 34,
+     "q": [
+      38,
+      0.8
+     ]
+    }
+   ],
+   "dur": 1.2,
+   "trans": "fusao",
+   "pq": ""
+  },
+  {
+   "q": [
+    39,
+    0
+   ],
+   "peca": {
+    "mural": [
+     "henfil_1971b",
+     "elis_1972",
+     "censura_1968",
+     "elis_1979",
+     "elis_1965",
+     "porto_alegre_50",
+     "casa_infancia",
+     "edu_1967",
+     "vinicius_1960",
+     "jair_1971",
+     "elis_jair",
+     "gil_1967",
+     "olympia_1968",
+     "elis_1970",
+     "elis_1971",
+     "elis_1972b",
+     "tanques_1968",
+     "elis_praia",
+     "chico_1968",
+     "caetano_1968",
+     "gil_1972",
+     "elis_boscoli",
+     "jobim_1972",
+     "elis_1974",
+     "belchior_1971",
+     "chaplin_1918",
+     "chaplin_1918b"
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.56,
+     0.46,
+     0.6
+    ],
+    [
+     null,
+     0.44,
+     0.62,
+     0.6
+    ]
+   ],
+   "placas": [
+    {
+     "faixa": "TODA SEMANA, UM NOVO DOSSIÊ",
+     "tx": "Música: “Gnossienne nº 1” e “Gymnopédie nº 1”, Erik Satie, gravações de La Pianista e Robin Alciatore (Musopen), domínio público, via Wikimedia Commons. Fotos: créditos na tela e na descrição.",
+     "x": 960,
+     "topo": 330,
+     "alt": 84,
+     "tam": 25,
+     "larg": 1180,
+     "q": [
+      39,
+      0.6
+     ]
+    }
+   ],
+   "dur": 1.2,
+   "trans": "fusao",
+   "pq": ""
+  }
+ ]
+}

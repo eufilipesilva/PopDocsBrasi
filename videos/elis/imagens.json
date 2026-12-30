@@ -1,0 +1,363 @@
+{
+ "elis_1972": {
+  "cap": "Elis Regina",
+  "cenas": [
+   0,
+   18
+  ],
+  "chama": [
+   "Em 1972",
+   "Elis surgiu"
+  ],
+  "arquivo": "Elis Regina 1972.tif"
+ },
+ "elis_1972b": {
+  "cap": "Elis Regina",
+  "cenas": [
+   17,
+   37
+  ],
+  "chama": [
+   "Em maio",
+   "Em 1972"
+  ],
+  "arquivo": "ElisRegina(1972).tif"
+ },
+ "elis_1965": {
+  "cap": "Elis Regina",
+  "cenas": [
+   2,
+   10
+  ],
+  "chama": [
+   "Este é",
+   "Em 1965"
+  ],
+  "arquivo": "Elis Regina (1965).tif"
+ },
+ "elis_1970": {
+  "cap": "Elis Regina",
+  "cenas": [
+   15,
+   23
+  ],
+  "chama": [
+   "ela falou",
+   "Elis pegou"
+  ],
+  "arquivo": "Elis Regina en 1970.png"
+ },
+ "elis_1971": {
+  "cap": "Elis Regina",
+  "cenas": [
+   15,
+   19
+  ],
+  "chama": [
+   "No fim de",
+   "Em 1978"
+  ],
+  "arquivo": "Elis Regina em 1971.jpg"
+ },
+ "elis_praia": {
+  "cap": "Elis Regina no Teatro da Praia",
+  "cenas": [
+   21,
+   34
+  ],
+  "chama": [
+   "Elis foi",
+   "a plateia"
+  ],
+  "arquivo": "Elis Regina no Teatro da Praia.tif"
+ },
+ "elis_1974": {
+  "cap": "Elis Regina",
+  "cenas": [
+   25,
+   27
+  ],
+  "chama": [
+   "Quando completou",
+   "A Elis de"
+  ],
+  "arquivo": "Elis Regina 1974.jpg",
+  "recorte": [
+   0.12,
+   0,
+   1,
+   0.84
+  ]
+ },
+ "elis_1979": {
+  "cap": "Elis Regina",
+  "cenas": [
+   1,
+   29,
+   35
+  ],
+  "chama": [
+   "Sete anos",
+   "Em janeiro",
+   "Dois anos"
+  ],
+  "arquivo": "ElisBA1979.jpg"
+ },
+ "elis_boscoli": {
+  "cap": "Elis Regina e Ronaldo Bôscoli",
+  "cenas": [
+   23
+  ],
+  "chama": [
+   "Na volta"
+  ],
+  "arquivo": "Ronaldo Boscoli e Elis Regina, 1970.tif"
+ },
+ "elis_jair": {
+  "cap": "Elis Regina e Jair Rodrigues",
+  "cenas": [
+   11
+  ],
+  "chama": [
+   "estreou um"
+  ],
+  "arquivo": "Elis Regina e Jair Rodrigues.tif",
+  "date": ""
+ },
+ "jair_1971": {
+  "cap": "Jair Rodrigues",
+  "cenas": [
+   11
+  ],
+  "chama": [
+   "Jair Rodrigues"
+  ],
+  "arquivo": "Jair Rodrigues (1971).tif"
+ },
+ "edu_1967": {
+  "cap": "Edu Lobo",
+  "cenas": [
+   10,
+   13
+  ],
+  "chama": [
+   "de Edu Lobo",
+   "Ao lado"
+  ],
+  "arquivo": "Edu Lobo (1967).tif"
+ },
+ "vinicius_1960": {
+  "cap": "Vinicius de Moraes",
+  "cenas": [
+   10
+  ],
+  "chama": [
+   "Foi Vinicius"
+  ],
+  "arquivo": "Vinicius de Moraes, 1960.tif"
+ },
+ "olympia_1968": {
+  "cap": "Cartaz de Elis Regina no Olympia, em Paris",
+  "cenas": [
+   14
+  ],
+  "chama": [
+   "Em março"
+  ],
+  "arquivo": "Cartaz da Elis Regina no Olympia.tif"
+ },
+ "henfil_1971": {
+  "cap": "Henfil, cartunista",
+  "cenas": [],
+  "chama": [],
+  "arquivo": "Henfil (1971).tif",
+  "usa": false
+ },
+ "henfil_1971b": {
+  "cap": "Henfil, cartunista",
+  "cenas": [
+   0,
+   1,
+   18,
+   31
+  ],
+  "chama": [
+   "O autor",
+   "o mesmo Henfil",
+   "Henfil tinha",
+   "Henfil fez"
+  ],
+  "arquivo": "Henfil 2 (1971).tif",
+  "recorte": [
+   0.14,
+   0.34,
+   0.8,
+   0.86
+  ]
+ },
+ "protesto_1968": {
+  "cap": "Protesto contra a ditadura, no Rio",
+  "cenas": [
+   30
+  ],
+  "chama": [
+   "no meio"
+  ],
+  "arquivo": "Manifestação estudantil contra a Ditadura Militar 627.tif"
+ },
+ "protesto_1968b": {
+  "cap": "Protesto contra a ditadura, no Rio",
+  "cenas": [
+   30
+  ],
+  "chama": [
+   "A lei"
+  ],
+  "arquivo": "Manifestação estudantil contra a Ditadura Militar 595.tif"
+ },
+ "tanques_1968": {
+  "cap": "Tanques na avenida Presidente Vargas, no Rio",
+  "cenas": [
+   17,
+   32
+  ],
+  "chama": [
+   "numa festa",
+   "o palco do"
+  ],
+  "arquivo": "Tanques ocupam a Avenida Presidente Vargas, 1968-04-04.jpg"
+ },
+ "jobim_1972": {
+  "cap": "Tom Jobim",
+  "cenas": [
+   25
+  ],
+  "chama": [
+   "Ela pediu"
+  ],
+  "arquivo": "Tom Jobim, 1972.tif"
+ },
+ "chico_1968": {
+  "cap": "Chico Buarque e Tom Jobim no Festival Internacional da Canção",
+  "cenas": [
+   22
+  ],
+  "chama": [
+   "de Chico"
+  ],
+  "arquivo": "Tom Jobim e Chico Buarque no Festival Internacional da Canção (FIC) restored.jpg"
+ },
+ "chaplin_1918": {
+  "cap": "Charlie Chaplin em \"Vida de Cachorro\"",
+  "cenas": [
+   29
+  ],
+  "chama": [
+   "No Natal"
+  ],
+  "arquivo": "Still from Charles Chaplin - A Dog's Life - 1918 - First National Pictures - EYE FOT291515.jpg",
+  "recorte": [
+   0.03,
+   0.03,
+   0.78,
+   0.77
+  ]
+ },
+ "chaplin_1918b": {
+  "cap": "Charlie Chaplin em \"Vida de Cachorro\"",
+  "cenas": [
+   29
+  ],
+  "chama": [
+   "Dali saiu"
+  ],
+  "arquivo": "Chaplin A Dogs Life.jpg"
+ },
+ "caetano_1968": {
+  "cap": "Caetano Veloso",
+  "cenas": [
+   22
+  ],
+  "chama": [
+   "Era Caetano"
+  ],
+  "arquivo": "Caetano Veloso, Fundo Correio da Manhã - 2.tif",
+  "recorte": [
+   0.24,
+   0.04,
+   0.82,
+   0.74
+  ]
+ },
+ "gil_1967": {
+  "cap": "Gilberto Gil e Nana Caymmi no Festival da Record",
+  "cenas": [
+   13
+  ],
+  "chama": [
+   "marcharam Gilberto"
+  ],
+  "arquivo": "Gilberto Gil e Nana Caymmi no III Festival da Música Popular.tif"
+ },
+ "gil_1972": {
+  "cap": "Gilberto Gil",
+  "cenas": [
+   22
+  ],
+  "chama": [
+   "e Gilberto"
+  ],
+  "arquivo": "Gilberto Gil outubro de 1972.jpg"
+ },
+ "censura_1968": {
+  "cap": "Artistas protestam contra a censura",
+  "cenas": [
+   0
+  ],
+  "chama": [
+   "em plena"
+  ],
+  "arquivo": "Classe teatral protesta contra a censura.tif"
+ },
+ "belchior_1971": {
+  "cap": "Belchior no Festival Universitário",
+  "cenas": [
+   26
+  ],
+  "chama": [
+   "No repertório"
+  ],
+  "arquivo": "Belchior no 4º Festival Universitário, 1971.tif"
+ },
+ "porto_alegre_50": {
+  "cap": "Porto Alegre",
+  "cenas": [
+   5
+  ],
+  "chama": [
+   "nasceu em"
+  ],
+  "arquivo": "Porto Alegre Av Farrapos confluência Rua da Conceição Rua Voluntários da Pátria déc1950.jpg",
+  "date": "anos 1950"
+ },
+ "casa_infancia": {
+  "cap": "A casa onde Elis Regina passou a infância, em Porto Alegre",
+  "cenas": [
+   5
+  ],
+  "chama": [
+   "Aos sete"
+  ],
+  "arquivo": "Casa de infância de Elis Regina.jpg"
+ },
+ "estatua_elis": {
+  "cap": "Estátua de Elis Regina em Porto Alegre",
+  "cenas": [
+   39
+  ],
+  "chama": [
+   "Se esta"
+  ],
+  "arquivo": "Estátua Elis Regina.JPG"
+ }
+}

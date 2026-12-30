@@ -15,7 +15,7 @@ O site limita os pedidos: um por vez, com pausa, e espera o tempo que ele mandar
 import html, json, os, re, shutil, sys, time, urllib.error, urllib.parse, urllib.request
 UA = {"User-Agent": "pesquisa-imagens/1.0"}
 API = "https://commons.wikimedia.org/w/api.php?"
-PAUSA, MAIOR = 5.0, 3840
+PAUSA, MAIOR = 12.0, 3840        # com 5 s o site mandava parar 10 minutos a cada 25 arquivos
 LIVRES = re.compile(r"^(public domain|pd\b|cc0|cc[ -]by(-sa)?[ -]\d|cc[ -]by(-sa)?$|no restrictions|no known copyright|licence ouverte|open licence)", re.I)
 _ult = [0.0]
 

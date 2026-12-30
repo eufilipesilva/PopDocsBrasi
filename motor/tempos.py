@@ -50,11 +50,23 @@ def ouve(som, a0, b0):
     S, _ = _m[0].transcribe(som[int(max(0, a0 - .1) * 16000):int((b0 + .1) * 16000)], language="pt", word_timestamps=True, condition_on_previous_text=False, beam_size=5, vad_filter=False); return [(max(0, a0 - .1) + w.start, max(0, a0 - .1) + w.end, w.word.strip()) for s in S for w in s.words]
 
 
+def por_texto(P, palavras):
+    """as palavras de cada cena contadas pelo texto dela, e não pela hora: quando o reconhecimento erra a hora, elas não vão parar na cena vizinha. None se a conta não fechar"""
+    from mesa import norm
+    N = [sum(1 for s in p.get("subs", []) for w in s[2].split() if norm(w)) for p in P]; L = [w for w in palavras if norm(w[2])]; i = 0; C = []
+    for p, n in zip(P, N):
+        C.append(L[i:i + n]); i += n
+        if [norm(w[2]) for w in C[-1]] != [norm(w) for s in p.get("subs", []) for w in s[2].split() if norm(w)]: return None
+    return C if i == len(L) else None
+
+
 def corrige(WD, wav, P, palavras, avisa=print):
     """as palavras de dinamico.palavras, com as cenas suspeitas medidas de novo"""
     arq = f"{WD}/dinamico/tempos.json"; c = json.load(open(arq, encoding="utf-8")) if os.path.exists(arq) else {}; out = []; som = None; mudou = False
+    C = por_texto(P, palavras)
     for n, p in enumerate(P):
-        a0, b0 = p["start"], p["start"] + p["dur"]; ws = [w for w in palavras if a0 <= (w[0] + w[1]) / 2 < b0]; pq = suspeita(ws, b0)
+        a0, b0 = p["start"], p["start"] + p["dur"]; ws = C[n] if C else [w for w in palavras if a0 <= (w[0] + w[1]) / 2 < b0]; fora = sum(not a0 <= (w[0] + w[1]) / 2 < b0 for w in ws)
+        pq = f"{fora} palavras caíram em outra cena" if fora else suspeita(ws, b0)
         if not pq: out += ws; continue
         k = f"{n}:{a0:.2f}:{hash_(' '.join(w[2] for w in ws))}"
         if k not in c:
