@@ -70,7 +70,7 @@ class Acervo(MS.Pecas):
         c = super().credito(k, cena); a, cap = c["ano"], c["cap"]; m = re.search(r"\d{1,2}º? de [\wç]+ de (\d{4})$", a); a = m[1] if m else a
         if not a and (m := re.match(r"(.+), ((?:c\. |anos |cerca de )?\d{4}(?:[-–]\d+)?)$", cap)): cap, a = m[1], m[2]
         elif a and cap.endswith(", " + a): cap = cap[:-len(a) - 2]
-        return {**c, "ano": "" if a == "sem data" else a, "cap": cap}
+        c = {**c, "ano": "" if a == "sem data" else a, "cap": cap}; return {**c, "oque": TIP.oque(c, k in getattr(self, "paginas", ()))}
 
     def nova(self, d, t0): return self.mural(d, t0) if "mural" in d else super().nova(d, t0)
 
@@ -267,6 +267,7 @@ class Filme(MS.Video):
     def __init__(self, pasta, direcao="filme.json"):
         MS.MESA = "mesa_cartaz.json"; super().__init__(pasta); E = direcao if isinstance(direcao, dict) else json.load(open(f"{self.V}/{direcao}", encoding="utf-8")); self.E = E; self.tempos(); self.fala.__class__ = Calma; self.pecas.__class__ = Acervo
         for f in sorted(glob.glob(f"{self.V}/img/*/acervo.json")): self.pecas.F = {**json.load(open(f, encoding="utf-8")), **self.pecas.F}
+        im = f"{self.V}/imagens.json"; self.pecas.paginas = {k for k, e in json.load(open(im, encoding="utf-8")).items() if isinstance(e, dict) and (e.get("jeito") == "pagina" or e.get("desenho"))} if os.path.exists(im) else set()
         self.pecas.F.update(E.get("fotos", {})); self.pecas.bases = E.get("bases", {}); self.pecas.anos.update(E.get("anos", {})); self.pecas.D = {**self.pecas.D, **{k: E[k] for k in ("capitulos", "papel") if k in E}}; self.ate_cena = E.get("ate", len(self.S) - 1); L = E["planos"]; ts = [self.quando(p["q"], p) for p in L]; self.fim = self.fala.fim(self.ate_cena); self.L = [(p, a, b) for p, a, b in zip(L, ts, ts[1:] + [self.fim])]
         ruim = [f'{L[i]["q"]} ({ts[i]:.1f} s) vem depois de {L[i + 1]["q"]} ({ts[i + 1]:.1f} s)' for i in range(len(ts) - 1) if ts[i] > ts[i + 1]]
         if ruim: raise SystemExit("planos fora de ordem: " + "; ".join(ruim))
@@ -275,7 +276,7 @@ class Filme(MS.Video):
 
     def desce(self, x0, x1, s):
         """quantos pixels a linha da fonte desce para não encostar na tarja, quando a tarja de alguma imagem da cena é comprida"""
-        ks = {k for p, a, b in self.L if a < x1 and b > x0 for k in [p.get("peca", {}).get("doc"), *(c["foto"] for c in p.get("cards", []))] if k}; return 14 if any(c["credito"] and 64 + TIP.etiqueta_larg(c["ano"], c["cap"], c["credito"]) > W - 48 - TIP.fonte_larg(s) for c in map(self.pecas.credito, ks)) else 0
+        ks = {k for p, a, b in self.L if a < x1 and b > x0 for k in [p.get("peca", {}).get("doc"), *(c["foto"] for c in p.get("cards", []))] if k}; return 14 if any(c["credito"] and 64 + TIP.etiqueta_larg(c["ano"], c["cap"], c["credito"], c["oque"]) > W - 48 - TIP.fonte_larg(s) for c in map(self.pecas.credito, ks)) else 0
 
     def tempos(self):
         """os tempos das palavras, com as cenas em que o reconhecimento tropeçou medidas de novo (tempos.py)"""
@@ -300,7 +301,16 @@ class Filme(MS.Video):
 
     def tarja(self, P, a, b, dur):
         """[(de, até, crédito)] da imagem que está em evidência"""
-        C = [(a, P.cr)] + sorted([(k.t, k.cred) for k in P.cards if k.cred] + [(k.ate, P.cr) for k in P.cards if k.cred and k.ate], key=lambda x: x[0]); at = max(a + dur * .5, 0); C = [(max(x, at), c) for x, c in C if c and c["credito"]]; return [(x, C[j + 1][0] if j + 1 < len(C) else b + 9, c) for j, (x, c) in enumerate(C)]
+        C = [(a, P.cr)] + sorted([(k.t, k.cred) for k in P.cards if k.cred] + [(k.ate, P.cr) for k in P.cards if k.cred and k.ate], key=lambda x: x[0]); at = max(a + dur * .5, 0); C = [(max(x, at), self.cabe(P, c)) for x, c in C if c and c["credito"]]; return [(x, C[j + 1][0] if j + 1 < len(C) else b + 9, c) for j, (x, c) in enumerate(C)]
+
+    @staticmethod
+    def rotulo(P):
+        """onde começa, na tela, o rótulo do canto direito do quadro ("OS PRIMEIROS ROMANCES"); sem rótulo, a tela inteira"""
+        T = [y for v in P.d.get("peca", {}).values() if isinstance(v, list) for y in v if isinstance(y, list) and len(y) > 3 and y[0] == "txt" and y[1] == 1736]; f = TIP.tipo("mono", 200); b = f.getbbox("H"); return min([1736 - f.getlength(y[3]) * y[4] / (b[3] - b[1]) for y in T], default=W)
+
+    def cabe(self, P, c):
+        """a tarja que encostaria no rótulo do quadro perde o "/ Wikimedia Commons" (o endereço completo vai no comentário fixado); a licença fica"""
+        return {**c, "credito": c["credito"].replace(" / Wikimedia Commons", "")} if 60 + TIP.etiqueta_larg(c["ano"], c["cap"], c["credito"], c["oque"]) > self.rotulo(P) else c
 
     def quadro(self, tela, t, n):
         i = max(0, sum(a <= t + 1e-6 for _, a, _ in self.L) - 1); p, a, b = self.L[i]
@@ -316,7 +326,7 @@ class Filme(MS.Video):
         if P != "cap":
             r = r + tela.gr[n % 10][..., None]
             for x0, x1, k in reversed(self.tarja(P, a, b, dur)):
-                if x0 <= t: r = tela._sobre(r, ("c", k["ano"], k["cap"], k["credito"], False), min(1, (t - x0) / .35, (x1 - t) / .2)); break
+                if x0 <= t: r = tela._sobre(r, ("c", k["ano"], k["cap"], k["credito"], False, k["oque"]), min(1, (t - x0) / .35, (x1 - t) / .2)); break
         for x0, x1, s, dy in self.fontes:
             if x0 <= t < x1: r = tela._sobre(r, ("f", s, dy), min(1, (t - x0) / .35, (x1 - t) / .2))
         for x0, x1, s in self.leg:
@@ -391,7 +401,8 @@ class Filme(MS.Video):
                 if c is not None and not c["credito"]: diz(2, f'imagem sem crédito ({c["cap"] or "?"})')
             for k in P.cards:
                 if isinstance(k, Card) and k.amplia > 2.2: diz(1, f'retrato "{k.d["foto"]}" ampliado {k.amplia:.1f}x')
-            cx = [(k, *k.caixa()) for k in P.cards]; tj = [(x0, x1, 44, 34, 60 + TIP.etiqueta_larg(c["ano"], c["cap"], c["credito"]), 152) for x0, x1, c in self.tarja(P, a, b, dur)]
+            cx = [(k, *k.caixa()) for k in P.cards]; tj = [(x0, x1, 44, 34, 60 + TIP.etiqueta_larg(c["ano"], c["cap"], c["credito"], c["oque"]), 152) for x0, x1, c in self.tarja(P, a, b, dur)]
+            if any(u1 > self.rotulo(P) for *_, u1, _ in tj): diz(2, "a tarja encosta no rótulo do quadro")
             if any(u1 > 1750 for *_, u1, _ in tj): diz(2, "tarja comprida demais: chega no selo PD (encurte a legenda da imagem)")
             for n, (k, x0, y0, x1, y1) in enumerate(cx):
                 t0, t1 = max(a, k.t), min(b, k.ate or b); toca = lambda u0, v0, u1, v1, f=6: min(x1, u1) - max(x0, u0) > f and min(y1, v1) - max(y0, v0) > f; nome = k.d.get("foto") or k.d.get("faixa") or k.d.get("data") or (k.d.get("aspas") or k.d.get("titulo"))[:24]
@@ -433,7 +444,7 @@ def _palavras(x):
 
 def _sobre(s, r, k, al, pc):
     if al <= 0: return r
-    if k not in s.capas: im, y = (TIP.selo(W) if k[0] == "s" else TIP.fonte(k[1], W) if k[0] == "f" else TIP.legenda(k[1], W, H) if k[0] == "l" else TIP.etiqueta(*k[1:], W, H, pc.papel_base())); s.capas[k] = (s.T.from_numpy(np.array(im)).cuda().float(), y + (k[2] if k[0] == "f" else 0))
+    if k not in s.capas: im, y = (TIP.selo(W) if k[0] == "s" else TIP.fonte(k[1], W) if k[0] == "f" else TIP.legenda(k[1], W, H) if k[0] == "l" else TIP.etiqueta(*k[1:5], W, H, pc.papel_base(), *k[5:])); s.capas[k] = (s.T.from_numpy(np.array(im)).cuda().float(), y + (k[2] if k[0] == "f" else 0))
     g, y = s.capas[k]; h = g.shape[0]; a = g[..., 3:] / 255 * al; r = r.clone(); r[y:y + h] = r[y:y + h] * (1 - a) + g[..., :3] * a; return r
 
 

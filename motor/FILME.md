@@ -68,7 +68,9 @@ No `fotos` do `semana.json`, um pedido que começa com `@` põe um infográfico 
 - **Estilo:** desenho chapado, sem rosto e sem cenário, em creme e dourado sobre o preto. Só os bonecos levam um ou dois elementos coloridos, para dizer quem são (o chapéu de couro do cangaceiro, o quepe do policial). O Filipe testou desenho detalhado e colorido em 30/12/2026 e não quis: descaracteriza o canal.
 - **Texto:** a legenda já escreve o que a voz diz. O gráfico mostra a coisa, e rótulo só entra quando acrescenta algo.
 - **Foto ou infográfico:** foto só quando mostra o que a frase diz (a pessoa citada, o documento, o lugar). Foto genérica atrapalha: troque por um gráfico. Antes do render, confira fala e imagem lado a lado na folha de `previas/semana-<nome>.jpg`.
-- **Rosto coberto:** no `semana.json`, `"papel": ["chave"]` mostra a foto inteira num cartão, `"desce": {"chave": 240}` baixa a foto para a tarja não cobrir o rosto e `"focos": {"chave": [x, y]}` aponta o assunto.
+- **Rosto coberto:** no `semana.json`, `"papel": ["chave"]` mostra a foto inteira num cartão, `"desce": {"chave": 240}` baixa a foto para a tarja não cobrir o rosto e `"focos": {"chave": [x, y]}` aponta o assunto. No vídeo longo, `ajustes.json` troca o enquadramento (`cam`) ou põe a foto inteira num cartão (`cards`) no plano indicado, por exemplo `"14.4"`.
+- **"FOTO DE" na tarja (longo e Shorts):** entra sozinho, `oque()` em `tipografia.py`. Quadro, livro, mapa e cartaz levam "IMAGEM DE". Gravura ou litografia que a legenda não denuncia: `"desenho": 1` na imagem, no `imagens.json`.
+- **Olhar todos os planos do longo antes de publicar:** a conferência automática não percebe pessoa errada em destaque nem foto sem as cabeças.
 - **Fatos:** número, data e lugar do gráfico têm de estar na fonte, como qualquer frase.
 
 ```
@@ -117,6 +119,7 @@ Todo Short da semana abre com o fato mais forte nos 3 primeiros segundos: corte 
 
 - No `semana.json`: `"abre": {"diz": "frase nova"}` ou `{"voz": [...]}` (trecho já gravado), com `"socos": [{"em": "palavras na voz", "texto": "LINHA|LINHA", "foto": "chave"}]`.
 - `python motor/voz_semana.py videos/<slug>` mostra as frases sem voz e o custo; com `--gravar`, grava. Roda na nuvem, onde está a chave.
+- **Voz do canal desde 30/12/2026:** a mesma voz no Eleven v4, com `"voice_tag": "[serious] "` e estabilidade 0,35 no `video.json` (escolha do Filipe). `python motor/regrava.py videos/<slug> ... --gravar` grava na nuvem tudo o que falta, longo e Shorts, conferindo saldo e teto antes. O acabamento do som (`ACABAMENTO` em `motor.py`) entra sozinho no longo.
 - `python motor/semana.py videos/<slug> --final --teste` monta no PC com voz grátis, sem tocar nos arquivos finais.
 
 ## Pasta para publicar

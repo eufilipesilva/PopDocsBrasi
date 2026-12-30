@@ -28,7 +28,7 @@ import numpy as np, soundfile as sf
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from comum import H, ENV, run, limpo, work_dir, voz, chave_narracao, chave_teste, achar_narracao, eleven_key, voz_gratis, nvenc, VOZ_TESTE  # noqa: E402
+from comum import H, ENV, run, limpo, work_dir, voz, chave_narracao, chave_teste, achar_narracao, eleven_key, eleven_grava, voz_gratis, nvenc, VOZ_TESTE  # noqa: E402
 from clips import find_bg, still, treat, IMG_EXT, VID_EXT  # noqa: E402
 from deftrans import CORES_PADRAO, default_transitions  # noqa: E402
 from align import build_plan  # noqa: E402
@@ -145,11 +145,8 @@ class Video:
 
     def eleven(self, texto, mp3, i):
         """Generates one narration with ElevenLabs (spends credits) and saves it as `mp3`."""
-        voice, model, vs = voz(self.cfg); k = eleven_key()
-        body = json.dumps({"text": texto, "model_id": model, "voice_settings": vs}).encode()
-        r = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{voice}?output_format=mp3_44100_128",
-                                   data=body, headers={"Content-Type": "application/json", **({"xi-api-key": k} if k else {})})
-        try: data = urllib.request.urlopen(r, timeout=180).read()
+        k = eleven_key()
+        try: data = eleven_grava(texto, self.cfg)
         except urllib.error.HTTPError as e:
             if e.code in (401, 403):
                 sys.exit(f'  ! A ElevenLabs recusou a narração da cena {i + 1} (erro {e.code}). '
@@ -243,10 +240,28 @@ class Video:
         return out
 
     # ---------- 6. final mix ----------
+    # the finish Filipe chose on 30/12/2026 (sample B): less boom, a little presence, soft compression and a brake on the "s"
+    ACABAMENTO = ("highpass=f=70,equalizer=f=260:t=q:w=1.1:g=-1.2,equalizer=f=3200:t=q:w=1.0:g=1,"
+                  "acompressor=threshold=-20dB:ratio=1.8:attack=15:release=180,equalizer=f=7000:t=q:w=1.1:g=-4")
+
+    def voz_final(self, P):
+        """The narration at 48 kHz straight from the recorded mp3s, with the finish, in narr48.wav. narr.wav stays at 24 kHz: it only times the words
+        (it used to go into the video too, and lost everything above 12 kHz)."""
+        from align import pads
+        R = 48000; som = np.zeros(int(round((P[-1]['start'] + P[-1]['dur']) * R)) + R, np.float32)
+        for i, s in enumerate(self.S):
+            if not s.get('n'): continue
+            if self.teste: mp3 = f"{self.V}/audio-teste/{chave_teste(s['n'], self.cfg.get('voz_teste', VOZ_TESTE))}.mp3"
+            else: mp3 = achar_narracao(chave_narracao(s['n'], self.cfg), [self.V, self.B], self.B if self.B != self.V else None)
+            x = np.frombuffer(subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-i', mp3, '-f', 'f32le', '-ac', '1', '-ar', str(R), '-'], capture_output=True, check=True).stdout, np.float32)
+            a = int(round((P[i]['start'] + pads(s)[0]) * R)); b = min(a + len(x), int(round((P[i]['start'] + P[i]['dur']) * R)), len(som)); som[a:b] = x[:b - a]
+        sf.write(self.w('narr48c.wav'), som[:-R], R, subtype='FLOAT')
+        run(['ffmpeg', '-loglevel', 'error', '-y', '-i', self.w('narr48c.wav'), '-af', self.ACABAMENTO, '-ar', str(R), '-c:a', 'pcm_f32le', self.w('narr48.wav')]); os.remove(self.w('narr48c.wav'))
+
     def ganho_voz(self):
         """One fixed gain (dB) that brings the whole narration to the target loudness. The old one-pass loudnorm changed the gain
         along the way: it started too loud, hit the ceiling and made the first seconds of every video sound harsh."""
-        t = subprocess.run(['ffmpeg', '-nostdin', '-hide_banner', '-i', self.w('narr.wav'), '-af', 'loudnorm=print_format=json', '-f', 'null', '-'], capture_output=True, text=True, encoding='utf-8', errors='replace').stderr
+        t = subprocess.run(['ffmpeg', '-nostdin', '-hide_banner', '-i', self.w('narr48.wav'), '-af', 'loudnorm=print_format=json', '-f', 'null', '-'], capture_output=True, text=True, encoding='utf-8', errors='replace').stderr
         return round(float(self.cfg.get('lufs', -14)) - float(json.loads(t[t.rindex('{'):t.rindex('}') + 1])['input_i']), 2)
 
     def som(self):
@@ -258,7 +273,7 @@ class Video:
         out = f"{self.V}/saidas/{self.out}" + ('-som.wav' if so_som else '.mp4'); segs = self.cfg.get('musicas') or [dict(self.cfg['music'], cena=1)]
         chave = H(P, segs, self.cfg.get('music_volume'), self.cfg.get('lufs'), fhash(self.w('narr.wav')), [fhash(m['file'] if os.path.isabs(m['file']) else f"{self.B}/{m['file']}") for m in segs],
               None if so_som else [self.hashes.get(f'tr{i:02d}') for i in range(len(self.S))], [fhash(self.bgpath(s['bg'])) for s in self.S if s['t'] == 'clip' and s.get('bg')],
-              [inspect.getsource(f) for f in (Video.mix, Video.music_loop, Video.ganho_voz, Video.cite_track)])
+              [inspect.getsource(f) for f in (Video.mix, Video.music_loop, Video.ganho_voz, Video.cite_track, Video.voz_final)], Video.ACABAMENTO)
         if os.path.exists(out) and self.hashes.get('som' if so_som else 'mix') == chave: print('  nada mudou:', out); return
         if not so_som: open(self.w('trans', 'list.txt'), 'w').write(''.join(f"file '{i:02d}.mp4'\n" for i in range(len(self.S))))
         if not so_som: run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', self.w('trans', 'list.txt'), '-c', 'copy', self.w('video.mp4')])
@@ -277,8 +292,8 @@ class Video:
         run(['ffmpeg', '-loglevel', 'error', '-y', *ins, '-filter_complex', fc, '-map', '[m]', '-ar', '48000', '-ac', '2', self.w('music_bed.wav')])
         cites = self.cite_track(P, total)   # original sound of 'clip' scenes; music goes to zero under them
         vol = self.cfg.get('music_volume', 0.20)
-        limpo(out)
-        run(['ffmpeg', '-loglevel', 'error', '-y', *(['-f', 'lavfi', '-i', 'anullsrc'] if so_som else ['-i', self.w('video.mp4')]), '-i', self.w('narr.wav'), '-i', self.w('music_bed.wav'), *(['-i', cites] if cites else []), '-filter_complex',
+        limpo(out); self.voz_final(P)
+        run(['ffmpeg', '-loglevel', 'error', '-y', *(['-f', 'lavfi', '-i', 'anullsrc'] if so_som else ['-i', self.w('video.mp4')]), '-i', self.w('narr48.wav'), '-i', self.w('music_bed.wav'), *(['-i', cites] if cites else []), '-filter_complex',
              f"[1:a]aresample=48000,volume={self.ganho_voz()}dB,alimiter=limit=0.89:attack=5:release=250:asc=1:level=false,aformat=channel_layouts=stereo,apad,asplit=2[n][sc];[2:a]volume={vol}[mu];"
              "[mu][sc]sidechaincompress=threshold=0.02:ratio=5:attack=40:release=700:makeup=1[duck];"
              + ("[3:a]aformat=sample_rates=48000:channel_layouts=stereo,apad[ct];[n][duck][ct]amix=inputs=3:normalize=0:duration=first,alimiter=limit=0.89:attack=5:release=250:asc=1:level=false[a]" if cites else

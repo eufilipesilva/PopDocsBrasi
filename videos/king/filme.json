@@ -457,6 +457,18 @@
    "file": "Lyndon Johnson signing Civil Rights Act, July 2, 1964.jpg",
    "larg": 3840,
    "alt": 2571
+  },
+  "king_tribunal": {
+   "cap": "King sai do tribunal, em Montgomery",
+   "date": "1956",
+   "credit": "Gene Herrick / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Martin_Luther_King_Jr._is_welcomed_with_a_kiss_from_his_wife,_Coretta_Scott_King,_after_leaving_court_in_Montgomery,_AL,_on_March_22,_1956.jpg",
+   "pagina": 158752084,
+   "obs": "Martin Luther King Jr. is welcomed with a kiss from his wife, Coretta Scott King, after leaving court in Montgomery, AL, on March 22, 1956.",
+   "file": "Martin Luther King Jr. is welcomed with a kiss from his wife, Coretta Scott King, after leaving court in Montgomery, AL, on March 22, 1956.jpg",
+   "larg": 2997,
+   "alt": 2311
   }
  },
  "bases": {
@@ -644,17 +656,18 @@
    "cam": [
     [
      null,
-     0.5075,
-     0.6345,
+     0.5,
+     0.31,
      0.985
     ],
     [
      null,
-     0.5075,
-     0.6884,
-     0.985
+     0.5,
+     0.31,
+     0.91605
     ]
    ],
+   "mao": 1,
    "dur": 0.8,
    "trans": "fusao",
    "pq": "fala em \"Só que\""
@@ -1445,12 +1458,58 @@
      ]
     }
    ],
+   "mao": 1,
    "pq": "detalhe da mesma imagem"
   },
   {
    "q": [
     9,
     0
+   ],
+   "peca": {
+    "doc": "king_tribunal",
+    "w": 2448,
+    "c": 9,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "king_tribunal",
+     "x": 960,
+     "y": 530,
+     "w": 860,
+     "giro": 0.8
+    }
+   ],
+   "mao": 1,
+   "dur": 0.8,
+   "trans": "preto",
+   "pq": "abre a cena"
+  },
+  {
+   "q": [
+    9,
+    "E o",
+    -0.12
    ],
    "peca": {
     "doc": "mia_panfleto",
@@ -1467,48 +1526,13 @@
     [
      null,
      0.4925,
-     0.3411,
+     0.2626,
      0.985
     ],
     [
      null,
      0.4925,
-     0.2721,
-     0.985
-    ]
-   ],
-   "dur": 0.8,
-   "trans": "preto",
-   "pq": "abre a cena"
-  },
-  {
-   "q": [
-    9,
-    "E o",
-    -0.12
-   ],
-   "peca": {
-    "doc": "rosa_onibus",
-    "w": 2000,
-    "c": 9,
-    "lapis": [],
-    "tom": [
-     214,
-     207,
-     192
-    ]
-   },
-   "cam": [
-    [
-     null,
-     0.5075,
-     0.2921,
-     0.985
-    ],
-    [
-     null,
-     0.5075,
-     0.417,
+     0.3475,
      0.985
     ]
    ],
@@ -1527,7 +1551,7 @@
    ],
    "dur": 0.8,
    "trans": "fusao",
-   "pq": "do mesmo capítulo"
+   "pq": "descansa o plano longo"
   },
   {
    "q": [
@@ -1678,7 +1702,7 @@
      0.91605
     ]
    ],
-   "pq": "detalhe da mesma imagem",
+   "pq": "",
    "trans": "fusao",
    "dur": 0.8,
    "cards": [
@@ -2013,19 +2037,28 @@
     [
      null,
      0.5,
-     0.42,
-     0.985
+     0.4,
+     0.96
     ],
     [
      null,
      0.5,
-     0.42,
-     0.91605
+     0.5,
+     0.9
     ]
    ],
    "pq": "fala em \"a polícia\"",
    "trans": "corte",
-   "mao": 1
+   "mao": 1,
+   "cards": [
+    {
+     "foto": "birmingham_1963",
+     "x": 960,
+     "y": 538,
+     "w": 1000,
+     "giro": -0.8
+    }
+   ]
   },
   {
    "q": [
@@ -2230,17 +2263,18 @@
    "cam": [
     [
      null,
-     0.5075,
-     0.6669,
-     0.985
+     0.5,
+     0.31,
+     0.91605
     ],
     [
      null,
-     0.5075,
-     0.6669,
+     0.5,
+     0.31,
      0.985
     ]
    ],
+   "mao": 1,
    "pq": "fala em \"Ele começou\""
   },
   {
@@ -3117,20 +3151,29 @@
     [
      null,
      0.5,
-     0.5,
-     0.985
+     0.4,
+     0.96
     ],
     [
      null,
      0.5,
      0.5,
-     0.91605
+     0.9
     ]
    ],
    "pq": "",
    "trans": "fusao",
    "dur": 0.8,
-   "mao": 1
+   "mao": 1,
+   "cards": [
+    {
+     "foto": "selma_1965",
+     "x": 960,
+     "y": 538,
+     "w": 1010,
+     "giro": 0.8
+    }
+   ]
   },
   {
    "q": [
@@ -3310,17 +3353,27 @@
    "cam": [
     [
      null,
-     0.3732,
      0.5,
-     0.58
+     0.4,
+     0.96
     ],
     [
      null,
-     0.2924,
      0.5,
-     0.58
+     0.5,
+     0.9
     ]
    ],
+   "cards": [
+    {
+     "foto": "king_johnson66",
+     "x": 960,
+     "y": 538,
+     "w": 1020,
+     "giro": 0.8
+    }
+   ],
+   "mao": 1,
    "pq": "detalhe da mesma imagem"
   },
   {
@@ -3857,7 +3910,7 @@
    ],
    "peca": {
     "doc": "coretta",
-    "w": 2000,
+    "w": 2448,
     "c": 30,
     "lapis": [],
     "grade": 1
@@ -3865,15 +3918,15 @@
    "cam": [
     [
      null,
-     0.5075,
-     0.5812,
-     0.985
+     0.494,
+     0.5959,
+     0.8
     ],
     [
      null,
-     0.5075,
-     0.5812,
-     0.985
+     0.6,
+     0.5959,
+     0.8
     ]
    ],
    "pq": "fala em \"Quatro dias\""
@@ -3886,7 +3939,7 @@
    ],
    "peca": {
     "doc": "feriado_reagan",
-    "w": 2448,
+    "w": 2000,
     "c": 30,
     "lapis": [],
     "grade": 1
@@ -3894,15 +3947,15 @@
    "cam": [
     [
      null,
-     0.4269,
-     0.366,
-     0.8
+     0.4925,
+     0.4093,
+     0.985
     ],
     [
      null,
-     0.5045,
-     0.366,
-     0.8
+     0.4925,
+     0.4093,
+     0.985
     ]
    ],
    "dur": 0.8,
@@ -3925,15 +3978,15 @@
    "cam": [
     [
      null,
-     0.5025,
-     0.241,
-     0.58
+     0.4525,
+     0.5969,
+     0.62
     ],
     [
      null,
-     0.3577,
-     0.241,
-     0.58
+     0.4432,
+     0.2266,
+     0.5453
     ]
    ],
    "pq": "detalhe da mesma imagem"
@@ -4083,7 +4136,7 @@
    ],
    "peca": {
     "doc": "arquivo_nacional",
-    "w": 2242,
+    "w": 2448,
     "c": 32,
     "lapis": [],
     "grade": 1
@@ -4091,15 +4144,15 @@
    "cam": [
     [
      null,
-     0.4925,
-     0.5307,
-     0.985
+     0.5332,
+     0.5476,
+     0.8
     ],
     [
      null,
-     0.4684,
-     0.5503,
-     0.8734
+     0.4,
+     0.5476,
+     0.8
     ]
    ],
    "placas": [
@@ -4128,7 +4181,7 @@
    ],
    "peca": {
     "doc": "arquivo_nacional",
-    "w": 3376,
+    "w": 3478,
     "c": 32,
     "lapis": [],
     "grade": 1
@@ -4136,15 +4189,15 @@
    "cam": [
     [
      null,
-     0.4384,
-     0.5447,
-     0.58
+     0.5,
+     0.5464,
+     0.5629
     ],
     [
      null,
-     0.5378,
-     0.5447,
-     0.58
+     0.4525,
+     0.5409,
+     0.62
     ]
    ],
    "pq": "detalhe da mesma imagem"
@@ -4251,7 +4304,7 @@
      "rosa_ficha",
      "rosa_parks2",
      "onibus_2857",
-     "capa_king",
+     "king_tribunal",
      "mia_panfleto",
      "rosa_onibus",
      "mahalia",
@@ -4327,7 +4380,7 @@
      "rosa_ficha",
      "rosa_parks2",
      "onibus_2857",
-     "capa_king",
+     "king_tribunal",
      "mia_panfleto",
      "rosa_onibus",
      "mahalia",

@@ -1,6 +1,6 @@
 # PopDocsBrasil
 
-Canal de documentários no YouTube, estilo dossiê, sem rosto. Um vídeo por semana. Narração da ElevenLabs com a voz do vídeo do Diesel (`UNBIyLbtFB9k7FKW8wJv`) em todo vídeo e Short novo, por decisão do Filipe em 22/12/2026. Os episódios Eastman, Kellogg, Ponzi, Habsburgo, SL-1 e Jensen foram gravados com a voz Leonardo (`4XmhZ74tBbUVCXIYNMMo`).
+Canal de documentários no YouTube, estilo dossiê, sem rosto. Um vídeo por semana. Narração da ElevenLabs com a voz do vídeo do Diesel (`UNBIyLbtFB9k7FKW8wJv`) em todo vídeo e Short novo, por decisão do Filipe em 22/12/2026. Desde 30/12/2026, no modelo Eleven v4, versão expressiva (`motor/regrava.py`). Os episódios Eastman, Kellogg, Ponzi, Habsburgo, SL-1 e Jensen foram gravados com a voz Leonardo (`4XmhZ74tBbUVCXIYNMMo`).
 
 - O fluxo completo (pesquisa → roteiro → checagem → voz → render → Short → publicação) e o mapa das pastas estão em `LEIA-ME.md`.
 - **Motor oficial desde 26/12/2026: `produz.py` (vídeo longo) e `semana.py` (7 Shorts), com o manual em `motor/FILME.md`.** O antigo foi aposentado (zip em `motor/aposentado/`): não usar `motor.py ... tudo`, `shorts` nem `capas` em dossiê com `roteiro.py`.

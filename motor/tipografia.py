@@ -358,13 +358,22 @@ def selo(W, H=1080):
     """PD na caixinha, no mesmo canto das miniaturas"""
     im = Image.new("RGBA", (W, 84), (0, 0, 0, 0)); d = ImageDraw.Draw(im); x = W - 48 - 108; d.rectangle([x, 0, x + 107, 83], fill=(*PRETO, 205), outline=(*CREME, 255), width=5); d.text((x + 54, 41), "PD", font=tipo("titulo", 50), fill=(*CREME, 255), anchor="mm"); return im, 40
 
-def etiqueta(ano, cap, cred, baixo, W, H, base=None):
-    """ano na faixa dourada inclinada, o que é a imagem e de quem é"""
-    fa, fc, fm = tipo("titulo", 58), tipo("titulo", 38), tipo("mono", 21); g = 3; h = 118; im = Image.new("RGBA", (W * g, h * g), (0, 0, 0, 0)); d = ImageDraw.Draw(im); G = lambda f: tipo({id(fa): "titulo", id(fc): "titulo", id(fm): "mono"}[id(f)], f.size * g); x = 44; wa = fa.getlength(ano) + 40 if ano else 0; w = max(fc.getlength(cap), fm.getlength(cred)) + 44; d.rectangle([(x + wa - 14) * g, 10 * g, (x + wa + w) * g, 104 * g], fill=(*PRETO, 232)); d.text(((x + wa + 18) * g, 40 * g), cap, font=G(fc), fill=(*CREME, 255), anchor="lm"); d.text(((x + wa + 18) * g, 82 * g), cred, font=G(fm), fill=(196, 184, 156, 255), anchor="lm")
-    if ano: k = math.tan(math.radians(1.6)) * wa / 2; d.polygon([(x * g, (6 + k) * g), ((x + wa) * g, (6 - k) * g), ((x + wa) * g, (106 - k) * g), (x * g, (106 + k) * g)], fill=(*OURO, 255)); z = Image.new("RGBA", im.size, (0, 0, 0, 0)); ImageDraw.Draw(z).text(((x + wa / 2) * g, 56 * g), ano, font=G(fa), fill=(*PRETO, 255), anchor="mm"); im.alpha_composite(z.rotate(1.6, center=((x + wa / 2) * g, 56 * g), resample=Image.BICUBIC))
+SEM_FOTO = re.compile(r"\b(desenho|gravura|pintura|quadro|óleo|aquarela|litografia|ilustração|charge|caricatura|mapa|planta|cartaz|panfleto|(?<!lê )jornal|revista|periódico|livro|página|manuscrito|carta|documento|selo|partitura|soneto|capa|atlas|cédula|edição|tomo)\b", re.I)
+
+def oque(c, pagina=False):
+    """o que vai antes do ano na tarja. Só o ano parecia ser a data do fato narrado: "FOTO DE 1964"; quadro, livro, mapa e o que é de antes da fotografia levam "IMAGEM DE" """
+    ano = str(c["ano"]); foto = re.search(r"\bfoto", c["cap"], re.I)
+    n = "IMAGEM" if pagina or not foto and (SEM_FOTO.search(c["cap"]) or re.search(r"\bpor [A-ZÉ]", c["cap"]) and "foto" not in c["credito"].lower()) or re.match(r"1[5-7]|18[0-4]", re.sub(r"\D", "", ano)) else "FOTO"
+    return n + (" DOS" if ano.startswith("anos") else " DO" if ano.startswith("séc") else "" if ano.startswith("antes") else " DE")
+
+def etiqueta(ano, cap, cred, baixo, W, H, base=None, oque=""):
+    """ano na faixa dourada inclinada (com "FOTO DE" em cima, quando "oque" vem), o que é a imagem e de quem é"""
+    fa, fc, fm = tipo("titulo", 58), tipo("titulo", 38), tipo("mono", 21); g = 3; h = 118; im = Image.new("RGBA", (W * g, h * g), (0, 0, 0, 0)); d = ImageDraw.Draw(im); G = lambda f: tipo({id(fa): "titulo", id(fc): "titulo", id(fm): "mono"}[id(f)], f.size * g); x = 44; wa = _faixa_larg(ano, oque); w = max(fc.getlength(cap), fm.getlength(cred)) + 44; d.rectangle([(x + wa - 14) * g, 10 * g, (x + wa + w) * g, 104 * g], fill=(*PRETO, 232)); d.text(((x + wa + 18) * g, 40 * g), cap, font=G(fc), fill=(*CREME, 255), anchor="lm"); d.text(((x + wa + 18) * g, 82 * g), cred, font=G(fm), fill=(196, 184, 156, 255), anchor="lm")
+    if ano: k = math.tan(math.radians(1.6)) * wa / 2; d.polygon([(x * g, (6 + k) * g), ((x + wa) * g, (6 - k) * g), ((x + wa) * g, (106 - k) * g), (x * g, (106 + k) * g)], fill=(*OURO, 255)); z = Image.new("RGBA", im.size, (0, 0, 0, 0)); [ImageDraw.Draw(z).text(((x + wa / 2) * g, y * g), s, font=tipo("titulo", t * g), fill=(*PRETO, 255), anchor="mm") for s, y, t in ([(oque, 28, 27), (ano, 71, 47)] if oque else [(ano, 56, 58)])]; im.alpha_composite(z.rotate(1.6, center=((x + wa / 2) * g, 56 * g), resample=Image.BICUBIC))
     return im.resize((W, h), Image.LANCZOS), H - 30 - h if baixo else 34
 
-def etiqueta_larg(ano, cap, cred): f = tipo("titulo", 58); return int((f.getlength(ano) + 40 if ano else 0) + max(tipo("titulo", 38).getlength(cap), tipo("mono", 21).getlength(cred)) + 44)
+def _faixa_larg(ano, oque=""): return 0 if not ano else max(tipo("titulo", 47).getlength(ano), tipo("titulo", 27).getlength(oque)) + 40 if oque else tipo("titulo", 58).getlength(ano) + 40
+def etiqueta_larg(ano, cap, cred, oque=""): return int(_faixa_larg(ano, oque) + max(tipo("titulo", 38).getlength(cap), tipo("mono", 21).getlength(cred)) + 44)
 def fonte_larg(s): return int(tipo("mono", 21).getlength("FONTE  " + s) + 28)
 def fonte(s, W):
     """de onde veio o fato que está sendo contado: uma linha miúda embaixo do selo PD"""

@@ -1,4 +1,7 @@
 {
+ "paula_brito": {
+  "desenho": 1
+ },
  "rio_1874": {
   "cenas": [
    13
@@ -8,6 +11,7 @@
   ]
  },
  "faustino": {
+  "desenho": 1,
   "arquivo": "Faustino Xavier de Novaes.jpg",
   "cap": "Faustino Xavier de Novais",
   "cenas": [
@@ -541,6 +545,7 @@
   "jeito": "pequena"
  },
  "hospicio_1856": {
+  "desenho": 1,
   "arquivo": "Bertichem 1856 hospicio pedro ii praia vermelha.jpg",
   "cap": "Hospício Pedro II, Rio de Janeiro",
   "date": "1856",

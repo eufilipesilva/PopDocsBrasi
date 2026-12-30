@@ -350,9 +350,6 @@ def viva_img(L, n, modo):
     return np.asarray(im.resize((W, im.height // g), Image.LANCZOS)).astype(np.float32)
 
 
-SEM_FOTO = re.compile(r"\b(desenho|gravura|pintura|quadro|óleo|aquarela|litografia|ilustração|charge|caricatura|mapa|planta|cartaz|panfleto|jornal|revista|livro|página|manuscrito|carta|documento|selo|partitura|capa|por Lucas)\b", re.I)
-
-
 def tarja_img(c, larg=W - 44 - 48 - 108 - 22, oque="FOTO DE"):
     """na faixa dourada, "FOTO DE" e o ano (só o ano parecia ser a data do fato narrado); depois, o que é a imagem e de quem é; a legenda comprida ocupa duas linhas"""
     g = 2; fa, fp, fm = TIP.tipo("titulo", 42 * g), TIP.tipo("titulo", 26 * g), TIP.tipo("mono", 19 * g); ano, cap, cr = c["ano"], c["cap"], c["credito"]; wa = max(fa.getlength(ano), fp.getlength(oque)) + 30 * g if ano else 0; lw = larg * g - wa - 34 * g; t = 34; L = [cap]
@@ -422,7 +419,7 @@ class Pintor:
         T = self.textura(k); th, tw = T.shape[:2]; x, y, l = [p + (q - p) * u for p, q in zip(*K)]; s = w / (l * tw); return cv2.warpAffine(T, np.float32([[s, 0, w / 2 - x * tw * s], [0, s, h / 2 - y * th * s]]), (w, h), flags=cv2.INTER_LINEAR if s > .6 else cv2.INTER_AREA, borderMode=cv2.BORDER_REPLICATE)
 
     def credito(self, k):
-        if ("t", k) not in self.tx: self.tx["t", k] = tarja_img(self.X.pc.credito(k), oque="IMAGEM DE" if self.X.B[k]["jeito"] == "pagina" or SEM_FOTO.search(self.X.pc.credito(k)["cap"]) or re.match(r"1[5-7]|18[0-4]", re.sub(r"\D", "", str(self.X.pc.credito(k)["ano"]))) else "FOTO DE")
+        if ("t", k) not in self.tx: self.tx["t", k] = tarja_img(self.X.pc.credito(k), oque=TIP.oque(self.X.pc.credito(k), self.X.B[k]["jeito"] == "pagina" or self.X.E.get(k, {}).get("desenho")))
         return self.tx["t", k]
 
     def fundo(self, k):

@@ -4520,7 +4520,7 @@
      ]
     }
    ],
-   "pq": "fala em \"Em 1972\"",
+   "pq": "fala em \"bandeira do\"",
    "trans": "corte",
    "mao": 1
   },
@@ -4578,7 +4578,7 @@
      ]
     }
    ],
-   "pq": "",
+   "pq": "detalhe da mesma imagem",
    "trans": "corte",
    "mao": 1
   },
@@ -4613,7 +4613,7 @@
      0.91605
     ]
    ],
-   "pq": "",
+   "pq": "fala em \"Em 1972\"",
    "trans": "corte",
    "cards": [
     {
@@ -4710,7 +4710,8 @@
      "elis_1974",
      "belchior_1971",
      "chaplin_1918",
-     "chaplin_1918b"
+     "chaplin_1918b",
+     "bandeira"
     ]
    },
    "cam": [
@@ -4778,7 +4779,8 @@
      "elis_1974",
      "belchior_1971",
      "chaplin_1918",
-     "chaplin_1918b"
+     "chaplin_1918b",
+     "bandeira"
     ]
    },
    "cam": [

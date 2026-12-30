@@ -80,7 +80,7 @@ def voz(cfg):
 
 def chave_narracao(texto, cfg):
     """Nome (sem .mp3) da narracao final de um texto: muda quando o texto ou a voz mudam."""
-    return H(texto, *voz(cfg))
+    return H(texto, *voz(cfg), *([cfg["voice_tag"]] if cfg.get("voice_tag") else []))
 
 
 def chave_teste(texto, voz_teste):
@@ -106,6 +106,14 @@ def eleven_key():
     p = os.path.join(os.path.expanduser('~'), '.popdocs', 'elevenlabs.txt')
     if not k and os.path.exists(p): k = open(p, encoding='utf-8').read().strip()
     return k or None
+
+
+def eleven_grava(texto, cfg):
+    """O mp3 (bytes) de uma fala na ElevenLabs. Gasta credito. "voice_tag" do video.json ("[serious] ") vai antes do texto e nao e falada."""
+    import urllib.request
+    v, m, aj = voz(cfg); c = eleven_key()
+    r = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{v}?output_format=mp3_44100_128", data=json.dumps({"text": cfg.get("voice_tag", "") + texto, "model_id": m, "voice_settings": aj}).encode(), headers={"Content-Type": "application/json", **({"xi-api-key": c} if c else {})})
+    return urllib.request.urlopen(r, timeout=180).read()
 
 
 def voz_gratis(texto, voz_teste, mp3):

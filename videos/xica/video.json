@@ -10,9 +10,10 @@
  "endCredits": "Música: “Gnossienne nº 1” e “Gymnopédie nº 1”, Erik Satie, gravações de La Pianista e Robin Alciatore (Musopen), domínio público, via Wikimedia Commons. Fotos: créditos na tela e na descrição.",
  "photoTag": "IMAGEM DE ARQUIVO",
  "voice_id": "UNBIyLbtFB9k7FKW8wJv",
- "voice_model": "eleven_multilingual_v2",
+ "voice_model": "eleven_v4",
+ "voice_tag": "[serious] ",
  "voice_settings": {
-  "stability": 0.5,
+  "stability": 0.35,
   "similarity_boost": 0.75
  },
  "music": {
