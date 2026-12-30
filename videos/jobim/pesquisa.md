@@ -121,3 +121,34 @@ Há também as categorias do [túmulo](https://commons.wikimedia.org/wiki/Catego
 - Não li as biografias de Helena Jobim e de Sérgio Cabral nem a entrevista do Roda Viva. Elas são as fontes principais para a infância e para as falas dele.
 - O NYT foi lido numa cópia de blog, não no site do jornal.
 - O site do Instituto (jobim.org) não foi aberto nesta rodada.
+
+## Imagens usadas no vídeo
+
+| Arquivo | O que é | Crédito e licença |
+| --- | --- | --- |
+| [Tom Jobim e Chico Buarque no Festival Internacional da Canção (FIC) restored.jpg](https://commons.wikimedia.org/wiki/File:Tom_Jobim_e_Chico_Buarque_no_Festival_Internacional_da_Can%C3%A7%C3%A3o_(FIC)_restored.jpg) | Tom Jobim e Chico Buarque no Festival Internacional da Canção | autor desconhecido , Restoration by Wilfredor / Wikimedia Commons · domínio público |
+| [Tom Jobim, 1965.jpg](https://commons.wikimedia.org/wiki/File:Tom_Jobim,_1965.jpg) | Tom Jobim | autor desconhecido / Wikimedia Commons · domínio público |
+| [Antônio Carlos Jobim.jpg](https://commons.wikimedia.org/wiki/File:Ant%C3%B4nio_Carlos_Jobim.jpg) | Tom Jobim | autor desconhecido / Wikimedia Commons · domínio público |
+| [Tom Jobim, 1972.tif](https://commons.wikimedia.org/wiki/File:Tom_Jobim,_1972.tif) | Tom Jobim | autor desconhecido / Wikimedia Commons · domínio público |
+| [Jorge Jobim, por M. J. Garnier.jpg](https://commons.wikimedia.org/wiki/File:Jorge_Jobim,_por_M._J._Garnier.jpg) | Jorge Jobim, o pai de Tom | M. J. Garnier / Wikimedia Commons · domínio público |
+| [Vinicius de Moraes, 1960.tif](https://commons.wikimedia.org/wiki/File:Vinicius_de_Moraes,_1960.tif) | Vinicius de Moraes | autor desconhecido / Wikimedia Commons · domínio público |
+| [Vinicius de Moraes, 1973.tif](https://commons.wikimedia.org/wiki/File:Vinicius_de_Moraes,_1973.tif) | Vinicius de Moraes | autor desconhecido / Wikimedia Commons · domínio público |
+| [Elizeth Cardoso (1960).tif](https://commons.wikimedia.org/wiki/File:Elizeth_Cardoso_(1960).tif) | Elizeth Cardoso | autor desconhecido / Wikimedia Commons · domínio público |
+| [Elizeth Cardoso durante a gravação de seu LP com Moacyr Silva.tif](https://commons.wikimedia.org/wiki/File:Elizeth_Cardoso_durante_a_grava%C3%A7%C3%A3o_de_seu_LP_com_Moacyr_Silva.tif) | Elizeth Cardoso no estúdio | autor desconhecido / Wikimedia Commons · domínio público |
+| [João Gilberto e Stan Getz em Nova York (1972).tif](https://commons.wikimedia.org/wiki/File:Jo%C3%A3o_Gilberto_e_Stan_Getz_em_Nova_York_(1972).tif) | João Gilberto e Stan Getz em Nova York | autor desconhecido / Wikimedia Commons · domínio público |
+| [Stan Getz, tenor saxophonist at Kastrup Airport CPH, Copenhagen.jpg](https://commons.wikimedia.org/wiki/File:Stan_Getz,_tenor_saxophonist_at_Kastrup_Airport_CPH,_Copenhagen.jpg) | Stan Getz, saxofonista | SAS Scandinavian Airlines / Wikimedia Commons · domínio público |
+| [Optreden van Jazz at the Philharmonica in het concertgebouw. Stan Getz, tenors, Bestanddeelnr 910-2886.jpg](https://commons.wikimedia.org/wiki/File:Optreden_van_Jazz_at_the_Philharmonica_in_het_concertgebouw._Stan_Getz,_tenors,_Bestanddeelnr_910-2886.jpg) | Stan Getz no palco, em Amsterdã | Wim van Rossem for Anefo / Wikimedia Commons · CC0 |
+| [Astrud Gilberto 1966.jpg](https://commons.wikimedia.org/wiki/File:Astrud_Gilberto_1966.jpg) | Astrud Gilberto canta na Holanda | Kroon, Ron / Anefo / Wikimedia Commons · CC0 |
+| [Astrude Gilberto (1970).jpg](https://commons.wikimedia.org/wiki/File:Astrude_Gilberto_(1970).jpg) | Astrud Gilberto | autor desconhecido / Wikimedia Commons · domínio público |
+| [Frank Sinatra (1964 Reprise publicity photo).jpg](https://commons.wikimedia.org/wiki/File:Frank_Sinatra_(1964_Reprise_publicity_photo).jpg) | Frank Sinatra | Distributed by Reprise Records. Photo taken by Ed Thrasher , who went / Wikimedia Commons · domínio público |
+| [Frank Sinatra laughing.jpg](https://commons.wikimedia.org/wiki/File:Frank_Sinatra_laughing.jpg) | Frank Sinatra | autor desconhecido / Wikimedia Commons · domínio público |
+| [Sinatra and Harvey in Manchurian Candidate NYWTS.jpg](https://commons.wikimedia.org/wiki/File:Sinatra_and_Harvey_in_Manchurian_Candidate_NYWTS.jpg) | Frank Sinatra, à esquerda, com Laurence Harvey num filme | New York World-Telegram and the Sun staff photographer: "Stanziola, / Wikimedia Commons · domínio público |
+| [Geraldo Vandré, Fundo Correio da Manhã - 2.tif](https://commons.wikimedia.org/wiki/File:Geraldo_Vandr%C3%A9,_Fundo_Correio_da_Manh%C3%A3_-_2.tif) | Geraldo Vandré | autor desconhecido / Wikimedia Commons · domínio público |
+| [Geraldo Vandré, Fundo Correio da Manhã.tif](https://commons.wikimedia.org/wiki/File:Geraldo_Vandr%C3%A9,_Fundo_Correio_da_Manh%C3%A3.tif) | Geraldo Vandré | autor desconhecido / Wikimedia Commons · domínio público |
+| [Poster for the Festival Internacional da Canção I (1966).jpg](https://commons.wikimedia.org/wiki/File:Poster_for_the_Festival_Internacional_da_Can%C3%A7%C3%A3o_I_(1966).jpg) | Cartaz do primeiro Festival Internacional da Canção | Secretaria de Tourismo do Estado da Guanabara / Wikimedia Commons · domínio público |
+| [Elis Regina en 1970.png](https://commons.wikimedia.org/wiki/File:Elis_Regina_en_1970.png) | Elis Regina | Revista Boom (Rosario, Argentina). Nº 20. Abril de 1970 / Wikimedia Commons · domínio público |
+| [Elis Regina no Teatro da Praia.tif](https://commons.wikimedia.org/wiki/File:Elis_Regina_no_Teatro_da_Praia.tif) | Elis Regina no Teatro da Praia | autor desconhecido / Wikimedia Commons · domínio público |
+| [Desfile da Escola de Samba Estação Primeira de Mangueira - Sambódromo da Marquês de Sapucaí, 1992 (2).jpg](https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD,_1992_(2).jpg) | Desfile da Mangueira em homenagem a Tom Jobim | Armando Borges / Wikimedia Commons · CC BY-SA 2.0 |
+| [Rio de Janeiro (state)-Galeão - Antônio Carlos Jobim International Airport 00001 02.jpg](https://commons.wikimedia.org/wiki/File:Rio_de_Janeiro_(state)-Gale%C3%A3o_-_Ant%C3%B4nio_Carlos_Jobim_International_Airport_00001_02.jpg) | Aeroporto Tom Jobim, o Galeão | Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons · CC0 |
+| [Obras do Túnel Rebouças (Década de 1960).jpg](https://commons.wikimedia.org/wiki/File:Obras_do_T%C3%BAnel_Rebou%C3%A7as_(D%C3%A9cada_de_1960).jpg) | Obras do Túnel Rebouças | Fernando Bueno, Teleplan S/A (à serviço do governo do estado da / Wikimedia Commons · domínio público |
+| [Estatua de Tom Jobim, Río de Janeiro, Brasil (31067573973).jpg](https://commons.wikimedia.org/wiki/File:Estatua_de_Tom_Jobim,_R%C3%ADo_de_Janeiro,_Brasil_(31067573973).jpg) | Estátua de Tom Jobim em Ipanema | Edgardo W. Olivera / Wikimedia Commons · CC BY 2.0 |

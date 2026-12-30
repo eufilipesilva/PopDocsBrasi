@@ -74,3 +74,41 @@ Quase toda fonte repete que ela foi a mulher mais bem paga dos Estados Unidos em
 ## Limites desta pesquisa
 
 - O valor de US$ 201 mil não foi visto no documento do Tesouro.
+
+## Imagens usadas no vídeo
+
+| Arquivo | O que é | Crédito e licença |
+| --- | --- | --- |
+| [Carmen Miranda,1930.jpg](https://commons.wikimedia.org/wiki/File:Carmen_Miranda,1930.jpg) | Carmen Miranda | autor desconhecido / Wikimedia Commons · domínio público |
+| [Carmen Miranda, 1935.jpg](https://commons.wikimedia.org/wiki/File:Carmen_Miranda,_1935.jpg) | Carmen Miranda | Autor da Foto Desconhecido, publicado em: A Scena Muda, 1935 (nr. 724) / Wikimedia Commons · domínio público |
+| [Carmen Miranda 1935.jpg](https://commons.wikimedia.org/wiki/File:Carmen_Miranda_1935.jpg) | Carmen Miranda | Annemarie Heinrich / Wikimedia Commons · domínio público |
+| [Carmen Miranda, Estudantes 1935.jpg](https://commons.wikimedia.org/wiki/File:Carmen_Miranda,_Estudantes_1935.jpg) | Carmen Miranda no filme "Estudantes" | Desconhecido (Produção: Adhemar Gonzaga e Wallace Downey) / Wikimedia Commons · domínio público |
+| [Carmen Miranda em Estudantes - 1935.jpg](https://commons.wikimedia.org/wiki/File:Carmen_Miranda_em_Estudantes_-_1935.jpg) | Carmen Miranda no filme "Estudantes" | Desconhecido (Produção: Adhemar Gonzaga e Wallace Downey) / Wikimedia Commons · domínio público |
+| [Carmen Miranda no filme Alô, Alô Carnava (1935).jpg](https://commons.wikimedia.org/wiki/File:Carmen_Miranda_no_filme_Al%C3%B4,_Al%C3%B4_Carnava_(1935).jpg) | Carmen Miranda em "Alô, Alô, Carnaval" | Autor desconhecido / Wikimedia Commons · domínio público |
+| [Carmen Miranda, November 1939.jpg](https://commons.wikimedia.org/wiki/File:Carmen_Miranda,_November_1939.jpg) | Carmen Miranda | autor desconhecido (Click magazine) / Wikimedia Commons · domínio público |
+| [Carmen Miranda, no filme Serenata Tropical.jpg](https://commons.wikimedia.org/wiki/File:Carmen_Miranda,_no_filme_Serenata_Tropical.jpg) | Carmen Miranda em "Serenata Tropical" | Fox Studios / Wikimedia Commons · CC BY-SA 4.0 |
+| [Carmen Miranda, mo filme Serenata Tropical.jpg](https://commons.wikimedia.org/wiki/File:Carmen_Miranda,_mo_filme_Serenata_Tropical.jpg) | Carmen Miranda em "Serenata Tropical" | Fox Studios / Wikimedia Commons · CC BY-SA 4.0 |
+| [Carmen Miranda, no filme Serenata Tropical 2.jpg](https://commons.wikimedia.org/wiki/File:Carmen_Miranda,_no_filme_Serenata_Tropical_2.jpg) | Carmen Miranda em "Serenata Tropical" | Fox Studios / Wikimedia Commons · CC BY-SA 4.0 |
+| [Carmen Miranda in That Night in Rio (1941).jpg](https://commons.wikimedia.org/wiki/File:Carmen_Miranda_in_That_Night_in_Rio_(1941).jpg) | Carmen Miranda em "Uma Noite no Rio" | autor desconhecido (20th Century Fox) / Wikimedia Commons · domínio público |
+| [Carmen Miranda em Uma Noite no Rio 1941.jpg](https://commons.wikimedia.org/wiki/File:Carmen_Miranda_em_Uma_Noite_no_Rio_1941.jpg) | Carmen Miranda em "Uma Noite no Rio" | Desconhecido (20th Century Fox) / Wikimedia Commons · domínio público |
+| [Carmen Miranda, no filme Aconteceu em Havana 1.jpg](https://commons.wikimedia.org/wiki/File:Carmen_Miranda,_no_filme_Aconteceu_em_Havana_1.jpg) | Carmen Miranda em "Aconteceu em Havana" | Fox Studios / Wikimedia Commons · CC BY-SA 4.0 |
+| [Carmen Miranda 1941.JPG](https://commons.wikimedia.org/wiki/File:Carmen_Miranda_1941.JPG) | Carmen Miranda | New York Sunday News / Wikimedia Commons · domínio público |
+| [Carmen Miranda com o Bando da Lua, Los Angeles 1942.jpg](https://commons.wikimedia.org/wiki/File:Carmen_Miranda_com_o_Bando_da_Lua,_Los_Angeles_1942.jpg) | Carmen Miranda com o Bando da Lua, em Los Angeles | Autor Desconhecido / Wikimedia Commons · domínio público |
+| [Bando da Lua em 1934.jpg](https://commons.wikimedia.org/wiki/File:Bando_da_Lua_em_1934.jpg) | Bando da Lua | Autor da foto desconhecido / Wikimedia Commons · domínio público |
+| [Carmen Miranda, 1943.JPG](https://commons.wikimedia.org/wiki/File:Carmen_Miranda,_1943.JPG) | Carmen Miranda | New York Sunday News / Wikimedia Commons · domínio público |
+| [Carmen Miranda in The Gang's All Here trailer.jpg](https://commons.wikimedia.org/wiki/File:Carmen_Miranda_in_The_Gang%27s_All_Here_trailer.jpg) | Carmen Miranda no trailer de "Entre a Loura e a Morena" | Trailer screenshot Licencing information : / Wikimedia Commons · domínio público |
+| [Carmen Miranda (1944).jpg](https://commons.wikimedia.org/wiki/File:Carmen_Miranda_(1944).jpg) | Carmen Miranda | autor desconhecido / Wikimedia Commons · domínio público |
+| [Andy Russell and Carmen Miranda in "Copacabana," 1947.jpg](https://commons.wikimedia.org/wiki/File:Andy_Russell_and_Carmen_Miranda_in_%22Copacabana,%22_1947.jpg) | Carmen Miranda e Andy Russell no filme "Copacabana" | No identifying marks, most likely United Artists, the distributor of / Wikimedia Commons · domínio público |
+| [Scena Muda v.35, n.7, 1955 - Carmen Miranda.jpg](https://commons.wikimedia.org/wiki/File:Scena_Muda_v.35,_n.7,_1955_-_Carmen_Miranda.jpg) | Capa da revista A Scena Muda | A Scena Muda / Wikimedia Commons · CC BY-SA 4.0 |
+| [Foto de Carmen Miranda ao lado de Ary Barroso.jpg](https://commons.wikimedia.org/wiki/File:Foto_de_Carmen_Miranda_ao_lado_de_Ary_Barroso.jpg) | Carmen Miranda e Ary Barroso | Autor desconhecido / Wikimedia Commons · CC BY-SA 4.0 |
+| [Assis Valente e Carmen Miranda (1954).jpg](https://commons.wikimedia.org/wiki/File:Assis_Valente_e_Carmen_Miranda_(1954).jpg) | Carmen Miranda e o compositor Assis Valente | Autor desconhecido / Wikimedia Commons · CC BY-SA 4.0 |
+| [Cortejo fúnebre de Carmen Miranda.jpg](https://commons.wikimedia.org/wiki/File:Cortejo_f%C3%BAnebre_de_Carmen_Miranda.jpg) | Cortejo de Carmen Miranda, no Rio | autor desconhecido / Wikimedia Commons · CC BY 2.0 br |
+| [Doriva 1938 cropped.jpg](https://commons.wikimedia.org/wiki/File:Doriva_1938_cropped.jpg) | Dorival Caymmi | Radio National / Wikimedia Commons · domínio público |
+| [Dorival Caymmi 1941 rev Carioca.jpg](https://commons.wikimedia.org/wiki/File:Dorival_Caymmi_1941_rev_Carioca.jpg) | Dorival Caymmi | autor desconhecido / Wikimedia Commons · domínio público |
+| [Ary Barroso 1939.jpg](https://commons.wikimedia.org/wiki/File:Ary_Barroso_1939.jpg) | Ary Barroso | autor desconhecido / Wikimedia Commons · domínio público |
+| [Antigo Cassino da Urca.jpg](https://commons.wikimedia.org/wiki/File:Antigo_Cassino_da_Urca.jpg) | O prédio do antigo Cassino da Urca, em foto recente | autor desconhecido / Wikimedia Commons · CC BY-SA 2.5 |
+| [Avenida Rio Branco; em primeiro plano, à esquerda, o prédio do Jornal da Brasil (037SL03058).jpg](https://commons.wikimedia.org/wiki/File:Avenida_Rio_Branco;_em_primeiro_plano,_%C3%A0_esquerda,_o_pr%C3%A9dio_do_Jornal_da_Brasil_(037SL03058).jpg) | Avenida Rio Branco, no Rio de Janeiro | acervo Instituto Moreira Salles / Wikimedia Commons · domínio público |
+| [Ginger Rogers 1941.jpg](https://commons.wikimedia.org/wiki/File:Ginger_Rogers_1941.jpg) | Ginger Rogers | International Alliance of Theatrical Stage Employees IATSE Photo by / Wikimedia Commons · domínio público |
+| [Carmen Miranda - Grauman's Chinese Theatre.jpg](https://commons.wikimedia.org/wiki/File:Carmen_Miranda_-_Grauman%27s_Chinese_Theatre.jpg) | As marcas de Carmen no cimento do Teatro Chinês | Troy David Johnston / Wikimedia Commons · CC BY 2.0 |
+| [Ariz, Marco de Canaveses.jpg](https://commons.wikimedia.org/wiki/File:Ariz,_Marco_de_Canaveses.jpg) | Marco de Canaveses, em Portugal | Moraisalim / Wikimedia Commons · CC0 |
+| [Museo ferragamo, modello per calzature su misura di carmen miranda.JPG](https://commons.wikimedia.org/wiki/File:Museo_ferragamo,_modello_per_calzature_su_misura_di_carmen_miranda.JPG) | Molde feito sob medida para os sapatos de Carmen, no Museu Ferragamo | Sailko / Wikimedia Commons · CC BY 3.0 |

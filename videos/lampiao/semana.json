@@ -22,10 +22,17 @@
     ]
    ],
    "abre": {
-    "diz": "O homem mais procurado do sertão deu exclusividade a um cineasta. Por escrito."
+    "diz": "O homem mais procurado do sertão deu exclusividade a um cineasta. Por escrito.",
+    "socos": [
+     {
+      "em": "Por escrito",
+      "texto": "EXCLUSIVO,|POR ESCRITO",
+      "foto": "lampiao_1936"
+     }
+    ]
    },
    "capa": {
-    "foto": "lampiao_abrahao_1936",
+    "foto": "lampiao_abrahao",
     "titulo": "FILME|EXCLUSIVO",
     "faixa": "assinado por Lampião"
    },
@@ -33,7 +40,24 @@
     "FENIX",
     "POVO20",
     "POVO38"
-   ]
+   ],
+   "fotos": {
+    "A polícia de": "limoeiro_1927",
+    "E quem acha": "abrahao_1937",
+    "Benjamin Abrahão não": "maria_abrahao",
+    "Levou óculos": "lampiao_1936",
+    "cartões com": "#CARTÕES|COM A FOTO DELE",
+    "Vaidade funciona": "casal_1936",
+    "O bando rezou": "grupo_1936",
+    "E Lampião assinou": "lampiao_abrahao",
+    "ninguém mais": "#SÓ ELE|PODIA FILMAR",
+    "O filme foi": "#FILME|PROIBIDO",
+    "E o cineasta": "abrahao_1937",
+    "Do que ele": "casal_1936b"
+   },
+   "epocas": {
+    "A polícia": 0
+   }
   },
   {
    "nome": "mossoro",
@@ -51,17 +75,37 @@
     ]
    ],
    "abre": {
-    "diz": "Lampião mandou a conta para uma cidade inteira: 400 contos, ou eu ataco."
+    "diz": "Lampião mandou a conta para uma cidade inteira: 400 contos, ou eu ataco.",
+    "socos": [
+     {
+      "em": "ou eu ataco",
+      "texto": "OU EU|ATACO",
+      "foto": "lampiao_1927"
+     }
+    ]
    },
    "capa": {
-    "foto": "mossoro",
+    "foto": "limoeiro_1927",
     "titulo": "A CIDADE|QUE DISSE NÃO",
     "faixa": "Mossoró, 1927"
    },
    "fontes_fala": [
     "TS",
     "TN"
-   ]
+   ],
+   "fotos": {
+    "Mossoró, 1927": "#1927|MOSSORÓ",
+    "Um refém": "lampiao_mossoro",
+    "O prefeito não": "#O PREFEITO|NÃO PAGA",
+    "Aí o próprio": "lampiao_1927b",
+    "se o dinheiro": "lampiao_1927c",
+    "Sabe qual": "#A RESPOSTA|DA CIDADE",
+    "Atirador na": "#ATIRADORES|NAS IGREJAS",
+    "No mercado": "limoeiro_1927",
+    "No dia 13": "#13 DE JUNHO|O ATAQUE",
+    "E deu de cara": "lampiao_mossoro",
+    "O homem que": "lampiao_1927"
+   }
   },
   {
    "nome": "capitao",
@@ -79,10 +123,17 @@
     ]
    ],
    "abre": {
-    "diz": "Ofereceram a Lampião o posto de capitão. Do lado da lei."
+    "diz": "Ofereceram a Lampião o posto de capitão. Do lado da lei.",
+    "socos": [
+     {
+      "em": "Do lado",
+      "texto": "DO LADO|DA LEI",
+      "foto": "lampiao_1927b"
+     }
+    ]
    },
    "capa": {
-    "foto": "padre_cicero_1924",
+    "foto": "lampiao_1927",
     "titulo": "LAMPIÃO,|CAPITÃO",
     "faixa": "Juazeiro do Norte, 1926"
    },
@@ -90,7 +141,25 @@
     "POVOCE",
     "TS",
     "FENIX"
-   ]
+   ],
+   "fotos": {
+    "Ceará, 1926": "#1926|JUAZEIRO DO NORTE",
+    "Quatro mil": "#4 MIL|PESSOAS",
+    "Por que tanta": "lampiao_1927c",
+    "O governo precisava": "patriotas_1926",
+    "uma marcha": "malho_1926",
+    "A oferta": "#PERDÃO|E PATENTE",
+    "Parecia bom": "lampiao_1927",
+    "Foi pisar": "lampiao_mossoro",
+    "O papel": "#O PAPEL|NÃO VALIA NADA",
+    "Ele voltou": "limoeiro_1927",
+    "Mas gostou": "lampiao_1936",
+    "dez anos": "#DEZ ANOS DEPOIS|“CAPITÃO”"
+   },
+   "epocas": {
+    "Mas gostou": 0,
+    "Ceará": 0
+   }
   },
   {
    "nome": "robinhood",
@@ -108,7 +177,14 @@
     ]
    ],
    "abre": {
-    "diz": "Um jornal de Nova York comparou Lampião a Robin Hood. Vamos ver se combina."
+    "diz": "Um jornal de Nova York comparou Lampião a Robin Hood. Vamos ver se combina.",
+    "socos": [
+     {
+      "em": "Vamos ver",
+      "texto": "SERÁ QUE|COMBINA?",
+      "foto": "lampiao_1927c"
+     }
+    ]
    },
    "capa": {
     "foto": "lampiao_1936",
@@ -117,7 +193,25 @@
    },
    "fontes_fala": [
     "POVO20"
-   ]
+   ],
+   "fotos": {
+    "Ele dava esmola": "lampiao_1936",
+    "Com plateia": "lampiao_abrahao",
+    "Agora, a parte": "grupo_1936",
+    "Em 1925": "#1925|7 MORTOS",
+    "Uma era": "bando_1922",
+    "Quatro anos": "#9 MORTOS|OS TRABALHADORES",
+    "Abriam uma": "#ABRIAM|UMA ESTRADA",
+    "Por que uma": "lampiao_1927",
+    "Porque ela": "limoeiro_1927",
+    "O isolamento": "trio_1936",
+    "Robin Hood não": "#ESTAÇÃO|QUEIMADA",
+    "Lampião queimava": "lampiao_1936"
+   },
+   "epocas": {
+    "Por que uma": 0,
+    "O isolamento": 0
+   }
   },
   {
    "nome": "vinganca",
@@ -135,16 +229,38 @@
     ]
    ],
    "abre": {
-    "diz": "Lampião dizia que virou cangaceiro para vingar o pai. Só que a conta não fecha."
+    "diz": "Lampião dizia que virou cangaceiro para vingar o pai. Só que a conta não fecha.",
+    "socos": [
+     {
+      "em": "Só que a conta",
+      "texto": "A CONTA|NÃO FECHA",
+      "foto": "lampiao_1927"
+     }
+    ]
    },
    "capa": {
-    "foto": "lampiao_1927",
+    "foto": "lampiao_1927b",
     "titulo": "A VINGANÇA|QUE NÃO HOUVE",
     "faixa": "Lampião"
    },
    "fontes_fala": [
     "POVO20"
-   ]
+   ],
+   "fotos": {
+    "A versão dele": "lampiao_1936",
+    "O pai foi": "#O PAI|FOI MESMO MORTO",
+    "Mas a briga": "bando_1922",
+    "Já havia": "#ANTES DISSO|JÁ HAVIA TIROTEIO",
+    "E os irmãos": "casal_1936",
+    "E a vingança": "lampiao_1927c",
+    "Ela nunca": "#NUNCA|ACONTECEU",
+    "Os homens": "#DÉCADAS|A MAIS DE VIDA",
+    "Mas a história": "lampiao_jornal",
+    "E muita gente": "lampiao_1936"
+   },
+   "epocas": {
+    "A versão": 0
+   }
   },
   {
    "nome": "maria",
@@ -162,10 +278,17 @@
     ]
    ],
    "abre": {
-    "diz": "Durante anos, festejaram o aniversário de Maria Bonita no dia errado."
+    "diz": "Durante anos, festejaram o aniversário de Maria Bonita no dia errado.",
+    "socos": [
+     {
+      "em": "no dia errado",
+      "texto": "NO DIA|ERRADO",
+      "foto": "maria_abrahao"
+     }
+    ]
    },
    "capa": {
-    "foto": "maria_bonita_1936",
+    "foto": "maria_1936",
     "titulo": "A DATA|ERRADA",
     "faixa": "o batismo de Maria Bonita"
    },
@@ -173,7 +296,20 @@
     "POVO25",
     "POVO38",
     "POVO20"
-   ]
+   ],
+   "fotos": {
+    "A data era 8": "#8 DE MARÇO|DIA DA MULHER",
+    "Perfeita demais": "trio_1936",
+    "Aí apareceu": "#REGISTRO|DE BATISMO",
+    "Pesquisadores": "maria_1936",
+    "E a data": "#17 DE JANEIRO|DE 1910",
+    "Tem mais": "casal_1936b",
+    "No bando": "grupo_1936",
+    "ou a mulher": "maria_abrahao",
+    "E Lampião e": "#UMA FILHA|EM SEGREDO",
+    "Data errada": "trio_1936",
+    "O que mais": "maria_1936"
+   }
   },
   {
    "nome": "oito",
@@ -191,10 +327,17 @@
     ]
    ],
    "abre": {
-    "diz": "Anunciaram a morte de Lampião pelo menos oito vezes. E ele lia os jornais."
+    "diz": "Anunciaram a morte de Lampião pelo menos oito vezes. E ele lia os jornais.",
+    "socos": [
+     {
+      "em": "E ele lia",
+      "texto": "E ELE LIA|OS JORNAIS",
+      "foto": "lampiao_jornal"
+     }
+    ]
    },
    "capa": {
-    "foto": "lampiao_1927",
+    "foto": "lampiao_jornal",
     "titulo": "MORTO|8 VEZES",
     "faixa": "as notícias falsas de Lampião"
    },
@@ -203,9 +346,44 @@
     "TS",
     "POVO38",
     "CNN"
-   ]
+   ],
+   "fotos": {
+    "Em janeiro": "#JANEIRO DE 1938|“TUBERCULOSE”",
+    "Ele estava": "lampiao_1936",
+    "Seis meses": "#JULHO DE 1938|DE NOVO",
+    "Quem ia": "casal_1936",
+    "Só que era": "grupo_1936",
+    "A polícia tinha": "#GROTA DO ANGICO|SERGIPE",
+    "Morreram": "maria_abrahao",
+    "Desta vez": "trio_1936",
+    "Os soldados": "#SEM|ENTERRO",
+    "As dos dois": "casal_1936b",
+    "A família": "#31 ANOS|PARA ENTERRAR"
+   },
+   "epocas": {
+    "Ele estava": 0,
+    "Desta vez": 0
+   }
   }
  ],
  "ritmo": 1.06,
- "legenda": "faixa"
+ "legenda": "faixa",
+ "reserva": [
+  "lampiao_1936",
+  "lampiao_1927",
+  "lampiao_1927b",
+  "grupo_1936",
+  "casal_1936b"
+ ],
+ "focos": {
+  "lampiao_1936": [
+   0.45,
+   0.16
+  ]
+ },
+ "desce": {
+  "lampiao_1936": 260,
+  "lampiao_jornal": 260,
+  "maria_abrahao": 220
+ }
 }

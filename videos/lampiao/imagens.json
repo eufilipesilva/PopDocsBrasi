@@ -1,0 +1,299 @@
+{
+ "lampiao_abrahao": {
+  "cap": "Lampião e o cineasta Benjamin Abrahão",
+  "cenas": [
+   0,
+   30,
+   31
+  ],
+  "chama": [
+   "Lampião deu",
+   "Também levava",
+   "Deu certo"
+  ],
+  "arquivo": "Lampião e Benjamin Abrahão Botto.jpg",
+  "date": "1936"
+ },
+ "lampiao_abrahao_so": {
+  "cap": "Benjamin Abrahão, Lampião e Maria Bonita",
+  "cenas": [
+   0
+  ],
+  "chama": [
+   "O criminoso"
+  ],
+  "arquivo": "Lampião e Benjamin Abrahão Botto (cropped).jpg",
+  "date": "1936"
+ },
+ "maria_abrahao": {
+  "cap": "Benjamin Abrahão com Maria Bonita e Lampião",
+  "cenas": [
+   26,
+   30,
+   32
+  ],
+  "chama": [
+   "Em 1932",
+   "Em maio",
+   "E Benjamin"
+  ],
+  "arquivo": "Benjamin Abrahão com Maria Bonita e Lampião.jpg",
+  "date": "1936"
+ },
+ "lampiao_1927": {
+  "cap": "Lampião",
+  "cenas": [
+   1,
+   6,
+   16,
+   38
+  ],
+  "chama": [
+   "Durante 16",
+   "O apelido",
+   "Naquela visita",
+   "Lampião lia"
+  ],
+  "arquivo": "Virgulino Ferreira da Silva (Lampião).jpg",
+  "date": "1927"
+ },
+ "lampiao_1927b": {
+  "cap": "Lampião",
+  "cenas": [
+   15,
+   19
+  ],
+  "chama": [
+   "Lampião voltou",
+   "Se o dinheiro"
+  ],
+  "arquivo": "Virgulino Ferreira da Silva (Lampião) 01.jpg",
+  "date": "1927"
+ },
+ "lampiao_1927c": {
+  "cap": "Lampião",
+  "cenas": [
+   8,
+   16
+  ],
+  "chama": [
+   "Um galho",
+   "Ele respondeu"
+  ],
+  "arquivo": "Virgulino Ferreira da Silva (detalhe 1).jpg",
+  "date": "1927"
+ },
+ "limoeiro_1927": {
+  "cap": "Lampião e o bando em Limoeiro do Norte",
+  "cenas": [
+   18,
+   20
+  ],
+  "chama": [
+   "Lampião cerca",
+   "Perseguido pela"
+  ],
+  "arquivo": "Lampião e seu grupo em Limoeiro do Norte, CE, 1927.jpg",
+  "date": "1927"
+ },
+ "lampiao_mossoro": {
+  "cap": "O bando em Limoeiro do Norte, com os nomes anotados",
+  "cenas": [
+   20
+  ],
+  "chama": [
+   "No dia"
+  ],
+  "arquivo": "Lampião em Mossoró.jpg",
+  "date": "1927"
+ },
+ "bando_1922": {
+  "cap": "Lampião e o bando",
+  "cenas": [
+   7,
+   10,
+   11
+  ],
+  "chama": [
+   "Por volta",
+   "Era o que",
+   "Antes da"
+  ],
+  "arquivo": "Lampião e seu bando em 1922.png"
+ },
+ "lampiao_1936": {
+  "cap": "Lampião",
+  "cenas": [
+   2,
+   8,
+   22,
+   38
+  ],
+  "chama": [
+   "Este é",
+   "Daí os",
+   "Ele dava",
+   "Quase um"
+  ],
+  "arquivo": "Lampião.jpg",
+  "date": "1936"
+ },
+ "casal_1936": {
+  "cap": "Lampião",
+  "cenas": [
+   34
+  ],
+  "chama": [
+   "A morte de"
+  ],
+  "arquivo": "Lampião MB.jpg",
+  "date": "1927"
+ },
+ "casal_1936b": {
+  "cap": "Maria Bonita e Lampião",
+  "cenas": [
+   28,
+   35
+  ],
+  "chama": [
+   "Segundo relatos",
+   "Morreram Lampião"
+  ],
+  "arquivo": "Cangaceiros Lampião e Maria Bonita.jpg",
+  "date": "1936"
+ },
+ "maria_1936": {
+  "cap": "Maria Bonita e Lampião",
+  "cenas": [
+   26,
+   28
+  ],
+  "chama": [
+   "Maria Gomes",
+   "No bando"
+  ],
+  "arquivo": "1886lampiao2g.jpg",
+  "date": "1936"
+ },
+ "grupo_1936": {
+  "cap": "Maria Bonita, Lampião e o bando",
+  "cenas": [
+   23,
+   31,
+   35
+  ],
+  "chama": [
+   "Agora, o",
+   "O bando rezou",
+   "cercou o"
+  ],
+  "arquivo": "Maria Bonita e Lampião com bando por Benjamin Abrahão Botto.png",
+  "date": "1936",
+  "niveis": [
+   12,
+   205
+  ]
+ },
+ "grupo_1936b": {
+  "cap": "Lampião, Maria Bonita e o bando",
+  "cenas": [],
+  "chama": [],
+  "arquivo": "Lampião, Maria Bonita e grupo de cangaceiros.jpg",
+  "date": "1936",
+  "usa": false
+ },
+ "trio_1936": {
+  "cap": "Lampião, Maria Bonita e um cangaceiro",
+  "cenas": [
+   27
+  ],
+  "chama": [
+   "Durante anos"
+  ],
+  "arquivo": "Lampião, Maria Bonita e cangaceiro não identificado.jpg",
+  "date": "1936"
+ },
+ "bando_1936": {
+  "cap": "O bando de Lampião",
+  "cenas": [],
+  "chama": [],
+  "arquivo": "1886lampiao5g.jpg",
+  "date": "1936",
+  "usa": false
+ },
+ "lampiao_jornal": {
+  "cap": "Lampião lê jornal",
+  "cenas": [
+   38
+  ],
+  "chama": [
+   "nos jornais"
+  ],
+  "arquivo": "08-08-2001 - Imagem de Lampião no sertão- O cangaceiro tinha hábito de ler jornais incluindo, Jornal, O Globo - Arquivo 08-08-2001.jpg",
+  "date": "1936"
+ },
+ "abrahao_1937": {
+  "cap": "Benjamin Abrahão",
+  "cenas": [
+   30
+  ],
+  "chama": [
+   "Benjamin Abrahão era"
+  ],
+  "arquivo": "Benjamin abrahão CC.jpg"
+ },
+ "patriotas_1926": {
+  "cap": "Tropa montada para combater a Coluna Prestes",
+  "cenas": [
+   14
+  ],
+  "chama": [
+   "E recrutava"
+  ],
+  "arquivo": "Batalhão de Patriotas para combater a Coluna-Prestes em Boa Vista PE.jpg"
+ },
+ "malho_1926": {
+  "cap": "A Coluna Prestes na revista O Malho",
+  "cenas": [
+   14
+  ],
+  "chama": [
+   "O governo"
+  ],
+  "arquivo": "A Columna Prestes (O Malho 25 de setembro de 1926).jpg"
+ },
+ "estrada_sertao": {
+  "cap": "Estrada no sertão de Pernambuco",
+  "cenas": [
+   24
+  ],
+  "chama": [
+   "Porque o"
+  ],
+  "arquivo": "Estrada e terra no sertão 2.jpg"
+ },
+ "sertao": {
+  "cap": "Caatinga, a vegetação do sertão",
+  "cenas": [
+   5
+  ],
+  "chama": [
+   "nasceu em"
+  ],
+  "arquivo": "Vegetação típica da caatinga.jpg"
+ },
+ "jararaca_1927": {
+  "cap": "Policiais com o cangaceiro Jararaca, preso em Mossoró",
+  "cenas": [],
+  "chama": [],
+  "arquivo": "PMRN com jararaca.jpg",
+  "usa": false
+ },
+ "mapa_cangaco": {
+  "cap": "Mapa do cangaço",
+  "cenas": [],
+  "chama": [],
+  "arquivo": "Map of Cangaço.png",
+  "usa": false
+ }
+}

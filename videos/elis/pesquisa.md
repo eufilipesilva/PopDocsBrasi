@@ -76,3 +76,38 @@ Em 1972 o cartunista Henfil a "enterrou" por cantar para o Exército. Sete anos 
 
 - O ECO é artigo de opinião; os fatos dele pedem confirmação nas biografias.
 - O artigo da UFU foi lido em partes (trechos sobre 1972, 1978 e 1979), não inteiro.
+
+## Imagens usadas no vídeo
+
+| Arquivo | O que é | Crédito e licença |
+| --- | --- | --- |
+| [Elis Regina 1972.tif](https://commons.wikimedia.org/wiki/File:Elis_Regina_1972.tif) | Elis Regina | autor desconhecido / Wikimedia Commons · domínio público |
+| [ElisRegina(1972).tif](https://commons.wikimedia.org/wiki/File:ElisRegina(1972).tif) | Elis Regina | autor desconhecido / Wikimedia Commons · domínio público |
+| [Elis Regina (1965).tif](https://commons.wikimedia.org/wiki/File:Elis_Regina_(1965).tif) | Elis Regina | autor desconhecido / Wikimedia Commons · domínio público |
+| [Elis Regina en 1970.png](https://commons.wikimedia.org/wiki/File:Elis_Regina_en_1970.png) | Elis Regina | Revista Boom (Rosario, Argentina). Nº 20. Abril de 1970 / Wikimedia Commons · domínio público |
+| [Elis Regina em 1971.jpg](https://commons.wikimedia.org/wiki/File:Elis_Regina_em_1971.jpg) | Elis Regina | Huytbcv / Wikimedia Commons · CC0 |
+| [Elis Regina no Teatro da Praia.tif](https://commons.wikimedia.org/wiki/File:Elis_Regina_no_Teatro_da_Praia.tif) | Elis Regina no Teatro da Praia | autor desconhecido / Wikimedia Commons · domínio público |
+| [Elis Regina 1974.jpg](https://commons.wikimedia.org/wiki/File:Elis_Regina_1974.jpg) | Elis Regina | autor desconhecido / Wikimedia Commons · CC0 |
+| [ElisBA1979.jpg](https://commons.wikimedia.org/wiki/File:ElisBA1979.jpg) | Elis Regina | autor desconhecido / Wikimedia Commons · domínio público |
+| [Ronaldo Boscoli e Elis Regina, 1970.tif](https://commons.wikimedia.org/wiki/File:Ronaldo_Boscoli_e_Elis_Regina,_1970.tif) | Elis Regina e Ronaldo Bôscoli | autor desconhecido / Wikimedia Commons · domínio público |
+| [Elis Regina e Jair Rodrigues.tif](https://commons.wikimedia.org/wiki/File:Elis_Regina_e_Jair_Rodrigues.tif) | Elis Regina e Jair Rodrigues | autor desconhecido / Wikimedia Commons · domínio público |
+| [Jair Rodrigues (1971).tif](https://commons.wikimedia.org/wiki/File:Jair_Rodrigues_(1971).tif) | Jair Rodrigues | autor desconhecido / Wikimedia Commons · domínio público |
+| [Edu Lobo (1967).tif](https://commons.wikimedia.org/wiki/File:Edu_Lobo_(1967).tif) | Edu Lobo | autor desconhecido / Wikimedia Commons · domínio público |
+| [Vinicius de Moraes, 1960.tif](https://commons.wikimedia.org/wiki/File:Vinicius_de_Moraes,_1960.tif) | Vinicius de Moraes | autor desconhecido / Wikimedia Commons · domínio público |
+| [Cartaz da Elis Regina no Olympia.tif](https://commons.wikimedia.org/wiki/File:Cartaz_da_Elis_Regina_no_Olympia.tif) | Cartaz de Elis Regina no Olympia, em Paris | autor desconhecido / Wikimedia Commons · domínio público |
+| [Henfil 2 (1971).tif](https://commons.wikimedia.org/wiki/File:Henfil_2_(1971).tif) | Henfil, cartunista | autor desconhecido / Wikimedia Commons · domínio público |
+| [Manifestação estudantil contra a Ditadura Militar 627.tif](https://commons.wikimedia.org/wiki/File:Manifesta%C3%A7%C3%A3o_estudantil_contra_a_Ditadura_Militar_627.tif) | Protesto contra a ditadura, no Rio | autor desconhecido / Wikimedia Commons · domínio público |
+| [Manifestação estudantil contra a Ditadura Militar 595.tif](https://commons.wikimedia.org/wiki/File:Manifesta%C3%A7%C3%A3o_estudantil_contra_a_Ditadura_Militar_595.tif) | Protesto contra a ditadura, no Rio | autor desconhecido / Wikimedia Commons · domínio público |
+| [Tanques ocupam a Avenida Presidente Vargas, 1968-04-04.jpg](https://commons.wikimedia.org/wiki/File:Tanques_ocupam_a_Avenida_Presidente_Vargas,_1968-04-04.jpg) | Tanques na avenida Presidente Vargas, no Rio | Correio da Manhã / Wikimedia Commons · domínio público |
+| [Tom Jobim, 1972.tif](https://commons.wikimedia.org/wiki/File:Tom_Jobim,_1972.tif) | Tom Jobim | autor desconhecido / Wikimedia Commons · domínio público |
+| [Tom Jobim e Chico Buarque no Festival Internacional da Canção (FIC) restored.jpg](https://commons.wikimedia.org/wiki/File:Tom_Jobim_e_Chico_Buarque_no_Festival_Internacional_da_Can%C3%A7%C3%A3o_(FIC)_restored.jpg) | Chico Buarque e Tom Jobim no Festival Internacional da Canção | autor desconhecido , Restoration by Wilfredor / Wikimedia Commons · domínio público |
+| [Still from Charles Chaplin - A Dog's Life - 1918 - First National Pictures - EYE FOT291515.jpg](https://commons.wikimedia.org/wiki/File:Still_from_Charles_Chaplin_-_A_Dog%27s_Life_-_1918_-_First_National_Pictures_-_EYE_FOT291515.jpg) | Charlie Chaplin em "Vida de Cachorro" | Charles Chaplin, A Dog's Life, A, 1918, First National Pictures (US) / Wikimedia Commons · domínio público |
+| [Chaplin A Dogs Life.jpg](https://commons.wikimedia.org/wiki/File:Chaplin_A_Dogs_Life.jpg) | Charlie Chaplin em "Vida de Cachorro" | First National Studios / Wikimedia Commons · domínio público |
+| [Caetano Veloso, Fundo Correio da Manhã - 2.tif](https://commons.wikimedia.org/wiki/File:Caetano_Veloso,_Fundo_Correio_da_Manh%C3%A3_-_2.tif) | Caetano Veloso | autor desconhecido / Wikimedia Commons · domínio público |
+| [Gilberto Gil e Nana Caymmi no III Festival da Música Popular.tif](https://commons.wikimedia.org/wiki/File:Gilberto_Gil_e_Nana_Caymmi_no_III_Festival_da_M%C3%BAsica_Popular.tif) | Gilberto Gil e Nana Caymmi no Festival da Record | autor desconhecido / Wikimedia Commons · domínio público |
+| [Gilberto Gil outubro de 1972.jpg](https://commons.wikimedia.org/wiki/File:Gilberto_Gil_outubro_de_1972.jpg) | Gilberto Gil | autor desconhecido / Wikimedia Commons · domínio público |
+| [Classe teatral protesta contra a censura.tif](https://commons.wikimedia.org/wiki/File:Classe_teatral_protesta_contra_a_censura.tif) | Artistas protestam contra a censura | autor desconhecido / Wikimedia Commons · domínio público |
+| [Belchior no 4º Festival Universitário, 1971.tif](https://commons.wikimedia.org/wiki/File:Belchior_no_4%C2%BA_Festival_Universit%C3%A1rio,_1971.tif) | Belchior no Festival Universitário | autor desconhecido / Wikimedia Commons · domínio público |
+| [Porto Alegre Av Farrapos confluência Rua da Conceição Rua Voluntários da Pátria déc1950.jpg](https://commons.wikimedia.org/wiki/File:Porto_Alegre_Av_Farrapos_conflu%C3%AAncia_Rua_da_Concei%C3%A7%C3%A3o_Rua_Volunt%C3%A1rios_da_P%C3%A1tria_d%C3%A9c1950.jpg) | Porto Alegre | autor desconhecido / Wikimedia Commons · domínio público |
+| [Casa de infância de Elis Regina.jpg](https://commons.wikimedia.org/wiki/File:Casa_de_inf%C3%A2ncia_de_Elis_Regina.jpg) | A casa onde Elis Regina passou a infância, em Porto Alegre | Obirici / Wikimedia Commons · CC BY-SA 3.0 |
+| [Estátua Elis Regina.JPG](https://commons.wikimedia.org/wiki/File:Est%C3%A1tua_Elis_Regina.JPG) | Estátua de Elis Regina em Porto Alegre | Lechatjaune / Wikimedia Commons · CC BY-SA 3.0 |

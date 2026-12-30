@@ -80,3 +80,29 @@ Rascunho de pesquisa para revisão (27/12/2026). Slug: `lampiao`. Sem data redon
 
 - As frases de 1938 são de jornal da época, e as próprias edições se corrigem de um dia para o outro.
 - O filme de 1936 está na Cinemateca. A situação de direitos não foi confirmada.
+
+## Imagens usadas no vídeo
+
+| Arquivo | O que é | Crédito e licença |
+| --- | --- | --- |
+| [Lampião e Benjamin Abrahão Botto.jpg](https://commons.wikimedia.org/wiki/File:Lampi%C3%A3o_e_Benjamin_Abrah%C3%A3o_Botto.jpg) | Lampião e o cineasta Benjamin Abrahão | Benjamin Abrahão Botto / Wikimedia Commons · domínio público |
+| [Lampião e Benjamin Abrahão Botto (cropped).jpg](https://commons.wikimedia.org/wiki/File:Lampi%C3%A3o_e_Benjamin_Abrah%C3%A3o_Botto_(cropped).jpg) | Benjamin Abrahão, Lampião e Maria Bonita | Benjamin Abrahão Botto / Wikimedia Commons · domínio público |
+| [Benjamin Abrahão com Maria Bonita e Lampião.jpg](https://commons.wikimedia.org/wiki/File:Benjamin_Abrah%C3%A3o_com_Maria_Bonita_e_Lampi%C3%A3o.jpg) | Benjamin Abrahão com Maria Bonita e Lampião | Benjamin Abrahão / Wikimedia Commons · CC BY-SA 4.0 |
+| [Virgulino Ferreira da Silva (Lampião).jpg](https://commons.wikimedia.org/wiki/File:Virgulino_Ferreira_da_Silva_(Lampi%C3%A3o).jpg) | Lampião | Benjamin Abrahão Botto / Wikimedia Commons · domínio público |
+| [Virgulino Ferreira da Silva (Lampião) 01.jpg](https://commons.wikimedia.org/wiki/File:Virgulino_Ferreira_da_Silva_(Lampi%C3%A3o)_01.jpg) | Lampião | Attributed to Benjamin Abrahão Botto / Wikimedia Commons · domínio público |
+| [Virgulino Ferreira da Silva (detalhe 1).jpg](https://commons.wikimedia.org/wiki/File:Virgulino_Ferreira_da_Silva_(detalhe_1).jpg) | Lampião | Attributed to Benjamin Abrahão Botto / Wikimedia Commons · domínio público |
+| [Lampião e seu grupo em Limoeiro do Norte, CE, 1927.jpg](https://commons.wikimedia.org/wiki/File:Lampi%C3%A3o_e_seu_grupo_em_Limoeiro_do_Norte,_CE,_1927.jpg) | Lampião e o bando em Limoeiro do Norte | autor desconhecido / Wikimedia Commons · domínio público |
+| [Lampião em Mossoró.jpg](https://commons.wikimedia.org/wiki/File:Lampi%C3%A3o_em_Mossor%C3%B3.jpg) | O bando em Limoeiro do Norte, com os nomes anotados | autor desconhecido / Wikimedia Commons · domínio público |
+| [Lampião e seu bando em 1922.png](https://commons.wikimedia.org/wiki/File:Lampi%C3%A3o_e_seu_bando_em_1922.png) | Lampião e o bando | Genésio Gonçalves de Lima / Wikimedia Commons · domínio público |
+| [Lampião.jpg](https://commons.wikimedia.org/wiki/File:Lampi%C3%A3o.jpg) | Lampião | Benjamin Abrahão / Wikimedia Commons · CC BY-SA 4.0 |
+| [Lampião MB.jpg](https://commons.wikimedia.org/wiki/File:Lampi%C3%A3o_MB.jpg) | Lampião | Benjamin Abrahão Botto / Wikimedia Commons · domínio público |
+| [Cangaceiros Lampião e Maria Bonita.jpg](https://commons.wikimedia.org/wiki/File:Cangaceiros_Lampi%C3%A3o_e_Maria_Bonita.jpg) | Maria Bonita e Lampião | Benjamin Abrahão Botto / Wikimedia Commons · domínio público |
+| [1886lampiao2g.jpg](https://commons.wikimedia.org/wiki/File:1886lampiao2g.jpg) | Maria Bonita e Lampião | Benjamin Abrahão Botto / Wikimedia Commons · domínio público |
+| [Maria Bonita e Lampião com bando por Benjamin Abrahão Botto.png](https://commons.wikimedia.org/wiki/File:Maria_Bonita_e_Lampi%C3%A3o_com_bando_por_Benjamin_Abrah%C3%A3o_Botto.png) | Maria Bonita, Lampião e o bando | Benjamin Abrahão Botto / Wikimedia Commons · domínio público |
+| [Lampião, Maria Bonita e cangaceiro não identificado.jpg](https://commons.wikimedia.org/wiki/File:Lampi%C3%A3o,_Maria_Bonita_e_cangaceiro_n%C3%A3o_identificado.jpg) | Lampião, Maria Bonita e um cangaceiro | Orphan work / Wikimedia Commons · domínio público |
+| [08-08-2001 - Imagem de Lampião no sertão- O cangaceiro tinha hábito de ler jornais incluindo, Jornal, O Globo - Arquivo 08-08-2001.jpg](https://commons.wikimedia.org/wiki/File:08-08-2001_-_Imagem_de_Lampi%C3%A3o_no_sert%C3%A3o-_O_cangaceiro_tinha_h%C3%A1bito_de_ler_jornais_incluindo,_Jornal,_O_Globo_-_Arquivo_08-08-2001.jpg) | Lampião lê jornal | Benjamin Abrahão Botto / Wikimedia Commons · domínio público |
+| [Benjamin abrahão CC.jpg](https://commons.wikimedia.org/wiki/File:Benjamin_abrah%C3%A3o_CC.jpg) | Benjamin Abrahão | Ary Bezerra Leite / Wikimedia Commons · domínio público |
+| [Batalhão de Patriotas para combater a Coluna-Prestes em Boa Vista PE.jpg](https://commons.wikimedia.org/wiki/File:Batalh%C3%A3o_de_Patriotas_para_combater_a_Coluna-Prestes_em_Boa_Vista_PE.jpg) | Tropa montada para combater a Coluna Prestes | UnknownDesconhecido / Wikimedia Commons · domínio público |
+| [A Columna Prestes (O Malho 25 de setembro de 1926).jpg](https://commons.wikimedia.org/wiki/File:A_Columna_Prestes_(O_Malho_25_de_setembro_de_1926).jpg) | A Coluna Prestes na revista O Malho | autor desconhecido / Wikimedia Commons · domínio público |
+| [Estrada e terra no sertão 2.jpg](https://commons.wikimedia.org/wiki/File:Estrada_e_terra_no_sert%C3%A3o_2.jpg) | Estrada no sertão de Pernambuco | Jonas AGX / Wikimedia Commons · CC BY-SA 3.0 |
+| [Vegetação típica da caatinga.jpg](https://commons.wikimedia.org/wiki/File:Vegeta%C3%A7%C3%A3o_t%C3%ADpica_da_caatinga.jpg) | Caatinga, a vegetação do sertão | Maria Teresa Amorim / Wikimedia Commons · CC BY-SA 4.0 |

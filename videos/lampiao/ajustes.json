@@ -1,0 +1,3276 @@
+{
+ "0": [
+  {
+   "q": [
+    0,
+    0
+   ],
+   "peca": {
+    "doc": "lampiao_abrahao",
+    "w": 2010,
+    "c": 0,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.38761837490257206,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.36083508865939207,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    0,
+    "Por escrito",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O BILHETE",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 0,
+    "semente": 20,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "EXCLUSIVIDADE",
+     "tx": "por escrito e com assinatura",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      0,
+      0.2
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    0,
+    "O criminoso",
+    -0.12
+   ],
+   "peca": {
+    "doc": "lampiao_abrahao_so",
+    "w": 2010,
+    "c": 0,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "lampiao_abrahao_so",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "O MAIS PROCURADO",
+     "tx": "do sertão",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      0,
+      "mais procurado"
+     ]
+    }
+   ]
+  }
+ ],
+ "5": [
+  {
+   "q": [
+    5,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "SERTÃO DE PERNAMBUCO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 5,
+    "semente": 25,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "VIRGOLINO",
+     "tx": "Ferreira da Silva",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      5,
+      0.3
+     ]
+    },
+    {
+     "faixa": "VILA BELA",
+     "tx": "hoje, Serra Talhada",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      5,
+      "Vila Bela"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    5,
+    "Hoje a",
+    -0.12
+   ],
+   "peca": {
+    "doc": "sertao",
+    "w": 2010,
+    "c": 5,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8
+  },
+  {
+   "q": [
+    5,
+    "Aprendeu",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "COM O PAI",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 5,
+    "semente": 25,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "LOMBO DE BURRO",
+     "tx": "levava mercadorias pelo sertão",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      5,
+      "em lombo"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "6": [
+  {
+   "q": [
+    6,
+    0
+   ],
+   "peca": {
+    "doc": "lampiao_1927",
+    "w": 2335,
+    "c": 6,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "lampiao_1927",
+     "x": 590,
+     "y": 530,
+     "w": 473,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "LAMPIÃO",
+     "tx": "o clarão da espingarda",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      6,
+      "nunca ficava"
+     ]
+    }
+   ]
+  }
+ ],
+ "8": [
+  {
+   "q": [
+    8,
+    0
+   ],
+   "peca": {
+    "doc": "lampiao_1927c",
+    "w": 2010,
+    "c": 8,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "lampiao_1927c",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    8,
+    "Daí os",
+    -0.12
+   ],
+   "peca": {
+    "doc": "lampiao_1936",
+    "w": 2010,
+    "c": 8,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "lampiao_1936",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "LENTE COLORIDA",
+     "tx": "por causa do olho ferido",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      8,
+      "óculos"
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    8,
+    "Banho era",
+    -0.12
+   ],
+   "peca": {
+    "doc": "lampiao_abrahao",
+    "w": 2010,
+    "c": 8,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.4,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8
+  },
+  {
+   "q": [
+    8,
+    "Às vezes",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "BANHO ERA RARO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 8,
+    "semente": 28,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "PERFUME",
+     "tx": "até nos animais",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      8,
+      0.3
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "10": [
+  {
+   "q": [
+    10,
+    0
+   ],
+   "peca": {
+    "doc": "bando_1922",
+    "w": 2010,
+    "c": 10,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "bando_1922",
+     "x": 590,
+     "y": 530,
+     "w": 510,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "VINGANÇA?",
+     "tx": "era o que ele dizia",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      10,
+      "por vingança"
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    10,
+    "O pai foi",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A ORDEM DA HISTÓRIA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 10,
+    "semente": 30,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "O PAI FOI MORTO",
+     "tx": "isso é verdade",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      10,
+      0.2
+     ]
+    },
+    {
+     "faixa": "A ORDEM É OUTRA",
+     "tx": "os crimes vieram antes",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      10,
+      "a ordem"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "13": [
+  {
+   "q": [
+    13,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "MARÇO DE 1926",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 13,
+    "semente": 33,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "JUAZEIRO DO NORTE",
+     "tx": "a cidade do Padre Cícero",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      13,
+      "Juazeiro"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    13,
+    "Ninguém o prendeu",
+    -0.12
+   ],
+   "peca": {
+    "doc": "lampiao_1927b",
+    "w": 2010,
+    "c": 13,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "lampiao_1927b",
+     "x": 960,
+     "y": 530,
+     "w": 445,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    13,
+    "Quatro mil",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "JUAZEIRO DO NORTE, 1926",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 13,
+    "semente": 33,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "4 MIL PESSOAS",
+     "tx": "foram ver o bandido de perto",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      13,
+      0.2
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "14": [
+  {
+   "q": [
+    14,
+    0
+   ],
+   "peca": {
+    "doc": "malho_1926",
+    "w": 2010,
+    "c": 14,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "malho_1926",
+     "x": 590,
+     "y": 530,
+     "w": 469,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "COLUNA PRESTES",
+     "tx": "a marcha de rebeldes",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      14,
+      "Coluna Prestes"
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    14,
+    "E recrutava",
+    -0.12
+   ],
+   "peca": {
+    "doc": "patriotas_1926",
+    "w": 2032,
+    "c": 14,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4975,
+     0.9744086021505376
+    ],
+    [
+     null,
+     0.5,
+     0.463025,
+     0.9062
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "patriotas_1926",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    14,
+    "A oferta",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A OFERTA DO GOVERNO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 14,
+    "semente": 34,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "PERDÃO",
+     "tx": "pelos crimes",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      14,
+      "perdão"
+     ]
+    },
+    {
+     "faixa": "CAPITÃO",
+     "tx": "a patente",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      14,
+      "e patente"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "18": [
+  {
+   "q": [
+    18,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "MOSSORÓ, JUNHO DE 1927",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 18,
+    "semente": 38,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "400 CONTOS",
+     "tx": "ou ele ataca",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      18,
+      "400 contos"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    18,
+    "Um refém",
+    -0.12
+   ],
+   "peca": {
+    "doc": "limoeiro_1927",
+    "w": 2010,
+    "c": 18,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8
+  },
+  {
+   "q": [
+    18,
+    "O prefeito não",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "RODOLFO FERNANDES",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 18,
+    "semente": 38,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "NÃO PAGOU",
+     "tx": "o prefeito de Mossoró",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      18,
+      0.2
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    18,
+    "Aí Lampião",
+    -0.12
+   ],
+   "peca": {
+    "doc": "lampiao_1927b",
+    "w": 2010,
+    "c": 18,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "lampiao_1927b",
+     "x": 960,
+     "y": 530,
+     "w": 445,
+     "giro": 1.0
+    }
+   ]
+  }
+ ],
+ "22": [
+  {
+   "q": [
+    22,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "NEW YORK TIMES, 1931",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 22,
+    "semente": 42,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "ROBIN HOOD?",
+     "tx": "a comparação do jornal",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      22,
+      "Robin Hood"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    22,
+    "Ele dava",
+    -0.12
+   ],
+   "peca": {
+    "doc": "lampiao_1936",
+    "w": 2010,
+    "c": 22,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "lampiao_1936",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "ESMOLA",
+     "tx": "com plateia",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      22,
+      "esmola"
+     ]
+    }
+   ]
+  }
+ ],
+ "24": [
+  {
+   "q": [
+    24,
+    0
+   ],
+   "peca": {
+    "doc": "estrada_sertao",
+    "w": 2010,
+    "c": 24,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.55,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.55,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    24,
+    "Porque o",
+    -0.12
+   ],
+   "peca": {
+    "doc": "limoeiro_1927",
+    "w": 2010,
+    "c": 24,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.44987760097919216,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "limoeiro_1927",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    24,
+    "Lampião queimava",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "PARA MANTER O ISOLAMENTO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 24,
+    "semente": 44,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "ESTAÇÃO DE TREM",
+     "tx": "queimada",
+     "x": 386.66666666666663,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      24,
+      "queimava"
+     ]
+    },
+    {
+     "faixa": "TELÉGRAFO",
+     "tx": "fio cortado",
+     "x": 960.0,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      24,
+      "cortava"
+     ]
+    },
+    {
+     "faixa": "ESTRADA",
+     "tx": "quem abria era ameaçado",
+     "x": 1533.3333333333335,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      24,
+      "ameaçava"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    24,
+    "Cada quilômetro",
+    -0.12
+   ],
+   "peca": {
+    "doc": "grupo_1936",
+    "w": 2010,
+    "c": 24,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8
+  }
+ ],
+ "26": [
+  {
+   "q": [
+    26,
+    0
+   ],
+   "peca": {
+    "doc": "maria_1936",
+    "w": 2010,
+    "c": 26,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "maria_1936",
+     "x": 590,
+     "y": 530,
+     "w": 488,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "MARIA BONITA",
+     "tx": "Maria Gomes de Oliveira",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      26,
+      "a Maria Bonita"
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    26,
+    "Em 1932",
+    -0.12
+   ],
+   "peca": {
+    "doc": "maria_abrahao",
+    "w": 2010,
+    "c": 26,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "maria_abrahao",
+     "x": 590,
+     "y": 530,
+     "w": 489,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "EXPEDITA",
+     "tx": "a filha entregue em segredo",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      26,
+      "Expedita"
+     ]
+    }
+   ]
+  }
+ ],
+ "28": [
+  {
+   "q": [
+    28,
+    0
+   ],
+   "peca": {
+    "doc": "maria_1936",
+    "w": 2010,
+    "c": 28,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "maria_1936",
+     "x": 590,
+     "y": 530,
+     "w": 488,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "DONA MARIA",
+     "tx": "ou a mulher do capitão",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      28,
+      "Era dona"
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    28,
+    "O respeito",
+    -0.12
+   ],
+   "peca": {
+    "doc": "casal_1936b",
+    "w": 2010,
+    "c": 28,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "casal_1936b",
+     "x": 960,
+     "y": 530,
+     "w": 523,
+     "giro": 1.0
+    }
+   ]
+  }
+ ],
+ "30": [
+  {
+   "q": [
+    30,
+    0
+   ],
+   "peca": {
+    "doc": "abrahao_1937",
+    "w": 2010,
+    "c": 30,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "abrahao_1937",
+     "x": 590,
+     "y": 530,
+     "w": 420,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "BENJAMIN ABRAHÃO",
+     "tx": "mascate libanês",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      30,
+      "era um"
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    30,
+    "Em maio",
+    -0.12
+   ],
+   "peca": {
+    "doc": "maria_abrahao",
+    "w": 2010,
+    "c": 30,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "maria_abrahao",
+     "x": 590,
+     "y": 530,
+     "w": 489,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "UMA CÂMERA",
+     "tx": "em vez de uma arma",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      30,
+      "uma câmera"
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    30,
+    "Também levava",
+    -0.12
+   ],
+   "peca": {
+    "doc": "lampiao_abrahao",
+    "w": 2010,
+    "c": 30,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.38761837490257206,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.36083508865939207,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8
+  }
+ ],
+ "35": [
+  {
+   "q": [
+    35,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "GROTA DO ANGICO, SERGIPE",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 35,
+    "semente": 55,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "AO AMANHECER",
+     "tx": "a polícia de Alagoas cerca o bando",
+     "x": 1290,
+     "topo": 360,
+     "alt": 150,
+     "tam": 44,
+     "larg": 760,
+     "q": [
+      35,
+      "Ao amanhecer"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte",
+   "sobre": [
+    {
+     "data": "28/7/1938",
+     "x": 560,
+     "y": 450,
+     "q": [
+      35,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    35,
+    "Morreram",
+    -0.12
+   ],
+   "peca": {
+    "doc": "grupo_1936",
+    "w": 2010,
+    "c": 35,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4143074324324324,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.4,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8
+  },
+  {
+   "q": [
+    35,
+    "E um soldado",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "GROTA DO ANGICO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 35,
+    "semente": 55,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "11 DO BANDO",
+     "tx": "Lampião, Maria Bonita e mais nove",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      35,
+      0
+     ]
+    },
+    {
+     "faixa": "1 SOLDADO",
+     "tx": "também morreu",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      35,
+      0.2
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "38": [
+  {
+   "q": [
+    38,
+    0
+   ],
+   "peca": {
+    "doc": "lampiao_jornal",
+    "w": 2010,
+    "c": 38,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "lampiao_jornal",
+     "x": 960,
+     "y": 530,
+     "w": 473,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    38,
+    "Quase um",
+    -0.12
+   ],
+   "peca": {
+    "doc": "lampiao_1927",
+    "w": 2335,
+    "c": 38,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "lampiao_1927",
+     "x": 960,
+     "y": 530,
+     "w": 473,
+     "giro": 1.0
+    }
+   ]
+  }
+ ],
+ "1": [
+  {
+   "q": [
+    1,
+    0
+   ],
+   "peca": {
+    "doc": "lampiao_1936",
+    "w": 2010,
+    "c": 1,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "lampiao_1936",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    1,
+    "A imagem venceu",
+    -0.12
+   ],
+   "peca": {
+    "doc": "lampiao_1927",
+    "w": 2335,
+    "c": 1,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "lampiao_1927",
+     "x": 960,
+     "y": 530,
+     "w": 473,
+     "giro": 1.0
+    }
+   ]
+  }
+ ],
+ "15": [
+  {
+   "q": [
+    15,
+    0
+   ],
+   "peca": {
+    "doc": "lampiao_1927b",
+    "w": 2010,
+    "c": 15,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "lampiao_1927b",
+     "x": 960,
+     "y": 530,
+     "w": 445,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    15,
+    "O perdão",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A PROMESSA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 15,
+    "semente": 35,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "PERDÃO",
+     "tx": "não valia nada",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      15,
+      "perdão"
+     ]
+    },
+    {
+     "faixa": "PATENTE",
+     "tx": "não valia nada",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      15,
+      "patente"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    15,
+    "Lampião voltou",
+    -0.12
+   ],
+   "peca": {
+    "doc": "lampiao_1936",
+    "w": 2010,
+    "c": 15,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "lampiao_1936",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ]
+  }
+ ],
+ "16": [
+  {
+   "q": [
+    16,
+    0
+   ],
+   "peca": {
+    "doc": "lampiao_1927",
+    "w": 2335,
+    "c": 16,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.3,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.3,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    16,
+    "Lampião deu",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A UM REPÓRTER, EM JUAZEIRO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 16,
+    "semente": 36,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "ENTREVISTA",
+     "tx": "sobre o dinheiro dos fazendeiros",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      16,
+      0.3
+     ]
+    },
+    {
+     "faixa": "“PEDIA AOS AMIGOS”",
+     "tx": "foi a resposta",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      16,
+      "nunca fez"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "19": [
+  {
+   "q": [
+    19,
+    0
+   ],
+   "peca": {
+    "doc": "lampiao_1927c",
+    "w": 2010,
+    "c": 19,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "lampiao_1927c",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "MUITO ESTRAGO",
+     "tx": "se o dinheiro não viesse",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      19,
+      "estrago"
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    19,
+    "Em vez de",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A RESPOSTA DE MOSSORÓ",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 19,
+    "semente": 39,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "IGREJAS",
+     "tx": "",
+     "x": 386.66666666666663,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      19,
+      "igrejas"
+     ]
+    },
+    {
+     "faixa": "MERCADO",
+     "tx": "",
+     "x": 960.0,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      19,
+      "mercado"
+     ]
+    },
+    {
+     "faixa": "CADEIA",
+     "tx": "",
+     "x": 1533.3333333333335,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      19,
+      "cadeia"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "31": [
+  {
+   "q": [
+    31,
+    0
+   ],
+   "peca": {
+    "doc": "grupo_1936",
+    "w": 2010,
+    "c": 31,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "grupo_1936",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    31,
+    "E Lampião",
+    -0.12
+   ],
+   "peca": {
+    "doc": "lampiao_abrahao_so",
+    "w": 2010,
+    "c": 31,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "lampiao_abrahao_so",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "O BILHETE",
+     "tx": "assinado por ele",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      31,
+      "assinou"
+     ]
+    }
+   ]
+  }
+ ],
+ "32": [
+  {
+   "q": [
+    32,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O FILME",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 32,
+    "semente": 52,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "PROIBIDO",
+     "tx": "pela censura",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      32,
+      "proibido"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    32,
+    "Apenas",
+    -0.12
+   ],
+   "peca": {
+    "doc": "maria_abrahao",
+    "w": 2010,
+    "c": 32,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "maria_abrahao",
+     "x": 960,
+     "y": 530,
+     "w": 489,
+     "giro": 1.0
+    }
+   ]
+  }
+ ],
+ "34": [
+  {
+   "q": [
+    34,
+    0
+   ],
+   "peca": {
+    "doc": "lampiao_jornal",
+    "w": 2010,
+    "c": 34,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "lampiao_jornal",
+     "x": 590,
+     "y": 530,
+     "w": 473,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "8 VEZES",
+     "tx": "a morte dele já tinha saído",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      34,
+      "oito vezes"
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    34,
+    "Em janeiro",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "JANEIRO DE 1938",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 34,
+    "semente": 54,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "TUBERCULOSE",
+     "tx": "a notícia falsa",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      34,
+      "tuberculose"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "36": [
+  {
+   "q": [
+    36,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "DEPOIS DA MORTE",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 36,
+    "semente": 56,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "PEÇA DE MUSEU",
+     "tx": "em Salvador",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      36,
+      "museu"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    36,
+    "A família",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A FAMÍLIA CONSEGUE ENTERRAR",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 36,
+    "semente": 56,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "1969",
+     "tx": "31 anos depois",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      36,
+      "1969"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    36,
+    "Mais tarde",
+    -0.12
+   ],
+   "peca": {
+    "doc": "casal_1936b",
+    "w": 2010,
+    "c": 36,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "casal_1936b",
+     "x": 960,
+     "y": 530,
+     "w": 523,
+     "giro": 1.0
+    }
+   ]
+  }
+ ],
+ "37": [
+  {
+   "q": [
+    37,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "LOURENÇO FILHO, EDUCADOR",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 37,
+    "semente": 57,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "NÃO ACABOU ALI",
+     "tx": "o cangaço, segundo ele",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      37,
+      "não tinha"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    37,
+    "Faltavam",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "FALTAVAM",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 37,
+    "semente": 57,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "ESCOLA",
+     "tx": "",
+     "x": 386.66666666666663,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      37,
+      "escola"
+     ]
+    },
+    {
+     "faixa": "TRABALHO",
+     "tx": "",
+     "x": 960.0,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      37,
+      "trabalho"
+     ]
+    },
+    {
+     "faixa": "JUSTIÇA",
+     "tx": "",
+     "x": 1533.3333333333335,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      37,
+      "justiça"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "3": [
+  {
+   "q": [
+    3,
+    0
+   ],
+   "peca": {
+    "doc": "sertao",
+    "w": 2000,
+    "c": 3,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [],
+   "sobre": [
+    {
+     "titulo": "O DONO DA PRÓPRIA LENDA",
+     "kick": "POPDOCSBRASIL · DOSSIÊ",
+     "mi": "",
+     "y": 640,
+     "q": [
+      3,
+      0.5
+     ],
+     "alt": 180
+    }
+   ],
+   "dur": 1.2,
+   "trans": "fusao",
+   "pq": "fundo do título",
+   "mao": 1
+  }
+ ]
+}
