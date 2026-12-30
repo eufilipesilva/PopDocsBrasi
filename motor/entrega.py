@@ -26,12 +26,12 @@ def fotos_do_short(sh): return list(dict.fromkeys(k for c in sh['cenas'] for a i
 
 def textos(E, M=None):
     """{'longo': {titulo, descricao, comentario, tags}, 'shorts': [{nome, titulos, descricao, tags}]} prontos para colar."""
-    M = M or dossie.ler(E); Y = M.YT; cfg = jload(f'{E}/video.json'); S = jload(f'{E}/scenes.json'); F = jload(f'{E}/fotos.json', {}); P = jload(f'{E}/previas/plan.json', []); ok = len(P) == len(S)
+    M = M or dossie.ler(E); Y = M.YT; cfg = jload(f'{E}/video.json'); S = jload(f'{E}/scenes.json'); F = {**{k: {**f, 'source': f.get('source') or 'https://commons.wikimedia.org/wiki/File:' + f['file'].replace(' ', '_')} for k, f in jload(f'{E}/img/acervo/acervo.json', {}).items()}, **jload(f'{E}/fotos.json', {})}; P = jload(f'{E}/previas/plan.json', []); ok = len(P) == len(S)
     caps = ['0:00 Abertura'] + [f'{ts(P[i]["start"]) if ok else "?:??"} {s["name"]}' for i, s in enumerate(S) if s['t'] == 'chapter']
     mus = list(dict.fromkeys(m['credit'] for m in cfg.get('musicas') or [cfg['music']])); voz = 'Narração: voz sintética (ElevenLabs).'
-    usadas = list(dict.fromkeys(k for s in S for k in [s.get('bg'), *(s.get('bgs') or [])] if k)); por = {}
+    usadas = list(dict.fromkeys(k for s in S for k in [s.get('bg'), *(s.get('bgs') or [])] if k in F)); por = {}      # as imagens de fato usadas entram depois (produz.py); a chave do roteiro sem arquivo fica de fora
     for k in usadas: por.setdefault((autor(F[k]), F[k]['license']), []).append(F[k]['cap'])
-    todas = list(dict.fromkeys(usadas + [k for sh in jload(f'{E}/shorts.json', []) for k in fotos_do_short(sh)]))
+    todas = list(dict.fromkeys(usadas + [k for sh in jload(f'{E}/shorts.json', []) for k in fotos_do_short(sh) if k in F]))
     via = ' via Wikimedia Commons' if all('commons.wikimedia' in F[k].get('source', '') for k in todas) else ''
     desc = '\n'.join([Y['descricao'], '', 'Capítulos:', *caps, '', 'Fontes completas no comentário fixado.', voz + ' Imagens de arquivo em domínio público ou licença livre, com créditos abaixo.', 'Música: ' + '; '.join(mus) + '.', '',
                       f'FOTOS{via} (links no comentário fixado):', *[f'• {a} · {l}: {"; ".join(dict.fromkeys(c))}' for (a, l), c in por.items()], '', Y['hashtags']])
@@ -40,7 +40,7 @@ def textos(E, M=None):
     junta = lambda *t: ', '.join(dict.fromkeys(x.strip() for y in t for x in (y or '').split(',') if x.strip()))
     J = {s['nome']: s for s in jload(f'{E}/shorts.json', [])}; shorts = []
     for sh in sorted(M.S, key=lambda s: M.ORDEM.index(s['nome'])) if hasattr(M, 'ORDEM') else M.S:
-        cr = dict.fromkeys(f'{autor(F[k])} ({F[k]["license"]})' for k in fotos_do_short(J[sh['nome']]))
+        cr = dict.fromkeys(f'{autor(F[k])} ({F[k]["license"]})' for k in fotos_do_short(J[sh['nome']]) if k in F)
         shorts.append(dict(nome=sh['nome'], pasta=sh.get('pasta') or sh['nome'].capitalize(), titulos=[t + ' #shorts' for t in sh['yt']], tags=junta(Y['tags'], sh.get('tags'), 'shorts'), descricao='\n'.join([sh['desc'], '',
             f'O dossiê completo, "{Y["titulo"].split(":")[0]}", está no canal @PopDocsBrasil: {M.LINK or SEM_LINK}', 'Fontes no comentário fixado do vídeo completo.', f'{voz} Música: {mus[0]}. Fotos{via}: {"; ".join(cr)}.', '', Y['hashtags_shorts']])))
     return dict(longo=dict(titulo=Y['titulo'], descricao=desc, comentario=com, tags=junta(Y['tags'], Y.get('tags_longo'))), shorts=shorts)

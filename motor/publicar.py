@@ -28,7 +28,8 @@ def faz(V, nome, link):
     L = f"{D}/0 - VIDEO LONGO"; os.makedirs(L, exist_ok=True)
     copia(f"{W}/filme.mp4", f"{L}/1 video.mp4"); copia(f"{V}/saidas/{slug}-thumbnail.jpg", f"{L}/2 capa.jpg"); copia(f"{W}/legendas-{slug}.srt", f"{L}/3 legendas.srt")
     M = ["=== TÍTULO ===", "=== DESCRIÇÃO ===", "=== TAGS ===", "=== COMENTÁRIO FIXADO ===", "=== RESPOSTA AO COMENTÁRIO FIXADO (as fotos) ==="]; B = blocos(open(f"{W}/youtube-{slug}.txt", encoding="utf-8").read(), M)
-    for m, n in zip(M, ("4 titulo", "5 descricao", "6 tags", "7 comentario fixado", "8 resposta ao comentario (fotos)")): esc(f"{L}/{n}.txt", B[m])
+    for m, n in zip(M, ("4 titulo", "5 descricao", "6 tags", "7 comentario fixado", "8 resposta ao comentario (fotos)")):
+        if m in B: esc(f"{L}/{n}.txt", B[m])      # a resposta só existe quando as fotos não cabem no comentário
     P = re.split(r"^=+\n(DIA \d.*)\n=+$", open(f"{S}/publicar.txt", encoding="utf-8").read(), flags=re.M); M = ["TÍTULO (escolha um)", "DESCRIÇÃO", "TAGS", "COMENTÁRIO FIXADO"]; R = []
     for i in range(1, len(P) - 1, 2):
         k, data, arq = re.match(r"DIA (\d+) · (.*?) · (\S+)\.mp4", P[i]).groups(); B = blocos(P[i + 1], M); tit = B[M[0]].split("\n")[0]; d = f"{D}/{k} - SHORT " + re.sub(r'[\\/:*?"<>|]', "", tit.replace("#shorts", "")).strip()

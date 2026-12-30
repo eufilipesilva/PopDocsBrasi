@@ -22,7 +22,14 @@
     ]
    ],
    "abre": {
-    "diz": "Ele ganhou o primeiro lugar. E saiu debaixo de vaia."
+    "diz": "Ele ganhou o primeiro lugar. E saiu debaixo de vaia.",
+    "socos": [
+     {
+      "em": "E saiu",
+      "texto": "SAIU DEBAIXO|DE VAIA",
+      "foto": "jobim_1965"
+     }
+    ]
    },
    "capa": {
     "foto": "jobim_chico_fic",
@@ -31,7 +38,22 @@
    },
    "fontes_fala": [
     "CORREIO"
-   ]
+   ],
+   "fotos": {
+    "Rio, 1968": "#1968|O FESTIVAL",
+    "Tom Jobim vai": "jobim_1965b",
+    "Tanta certeza": "vinicius_1970",
+    "Se ganhasse": "#A APOSTA|UMA CAIXA DE UÍSQUE",
+    "O público já": "vandre_1968",
+    "uma música que": "vandre_1968b",
+    "Só que o júri": "jobim_chico_fic",
+    "Por três pontos": "#3 PONTOS|DE DIFERENÇA",
+    "E o ginásio": "#VAIAS|NO GINÁSIO",
+    "Tom foi embora": "jobim_clarice",
+    "Dentro do túnel": "tunel",
+    "Ganhou o festival": "jobim_1965b",
+    "E perdeu": "vinicius_1970"
+   }
   },
   {
    "nome": "sinatra",
@@ -49,17 +71,39 @@
     ]
    ],
    "abre": {
-    "diz": "Toca o telefone de um bar no Rio. Do outro lado da linha, Frank Sinatra."
+    "diz": "Toca o telefone de um bar no Rio. Do outro lado da linha, Frank Sinatra.",
+    "socos": [
+     {
+      "em": "Do outro lado",
+      "texto": "FRANK|SINATRA",
+      "foto": "sinatra_1960"
+     }
+    ]
    },
    "capa": {
-    "foto": "sinatra",
+    "foto": "sinatra_1964",
     "titulo": "SINATRA LIGOU|PARA UM BAR",
     "faixa": "procurando Tom Jobim"
    },
    "fontes_fala": [
     "BRAZZIL",
     "UDIS"
-   ]
+   ],
+   "fotos": {
+    "Parece mentira": "#PARECE|MENTIRA",
+    "Ele procurava": "jobim_1965",
+    "Queria gravar": "sinatra_1964",
+    "O pessoal da": "joao_getz",
+    "Sinatra cantava": "sinatra_1962",
+    "E aí, o que": "jobim_1965b",
+    "Cantou quase": "#QUASE|SUSSURRANDO",
+    "Ele mesmo brincou": "sinatra_1960",
+    "O disco ficou": "#28 SEMANAS|NA PARADA AMERICANA",
+    "Tudo por causa": "jobim_1972"
+   },
+   "epocas": {
+    "Ele procurava": 0
+   }
   },
   {
    "nome": "astrud",
@@ -77,10 +121,17 @@
     ]
    ],
    "abre": {
-    "diz": "Ela cantou um sucesso mundial. Quanto você acha que ela recebeu?"
+    "diz": "Ela cantou um sucesso mundial. Quanto você acha que ela recebeu?",
+    "socos": [
+     {
+      "em": "Quanto você",
+      "texto": "QUANTO ELA|RECEBEU?",
+      "foto": "astrud_1970"
+     }
+    ]
    },
    "capa": {
-    "foto": "estudio",
+    "foto": "astrud_1966",
     "titulo": "120 DÓLARES|POR UM HINO",
     "faixa": "a voz da Garota de Ipanema"
    },
@@ -89,7 +140,20 @@
     "CRAVO",
     "NYT",
     "GRAMMY"
-   ]
+   ],
+   "fotos": {
+    "Nova York, 1963": "#1963|NOVA YORK",
+    "Astrud Gilberto está": "astrud_1966",
+    "com Tom Jobim": "jobim_1965",
+    "Ela contava": "astrud_1970",
+    "Garota de Ipanema.": "#GAROTA|DE IPANEMA",
+    "Segundo ela": "getz_1959",
+    "Acertou em cheio": "getz_1958",
+    "O disco vendeu": "#MILHÕES|E UM GRAMMY",
+    "E o pagamento": "astrud_1966",
+    "120 dólares": "#120|DÓLARES",
+    "E o nome dela": "astrud_1970"
+   }
   },
   {
    "nome": "garota",
@@ -107,17 +171,40 @@
     ]
    ],
    "abre": {
-    "diz": "A música brasileira mais gravada de todas tinha outro nome."
+    "diz": "A música brasileira mais gravada de todas tinha outro nome.",
+    "socos": [
+     {
+      "em": "tinha outro",
+      "texto": "TINHA|OUTRO NOME",
+      "foto": "vinicius_1960"
+     }
+    ]
    },
    "capa": {
-    "foto": "ipanema_antiga",
+    "foto": "jobim_1965",
     "titulo": "ELA TINHA|OUTRO NOME",
     "faixa": "Garota de Ipanema"
    },
    "fontes_fala": [
     "POVO23",
     "CRAVO"
-   ]
+   ],
+   "fotos": {
+    "Os amigos eram": "jobim_1965b",
+    "Vinicius de Moraes": "vinicius_1960",
+    "A moça era": "#HELOÍSA|A MOÇA DO BAIRRO",
+    "Só que o título": "#NÃO ERA|GAROTA DE IPANEMA",
+    "Era Menina": "#MENINA|QUE PASSA",
+    "Agora imagina": "astrud_1966",
+    "O nome mudou": "jobim_1965",
+    "E a estreia": "#1962|A ESTREIA",
+    "Em 2023,": "#442|GRAVAÇÕES",
+    "E ela só": "jobim_1965b"
+   },
+   "epocas": {
+    "Agora imagina": 0,
+    "E ela só": 0
+   }
   },
   {
    "nome": "aguas",
@@ -135,7 +222,14 @@
     ]
    ],
    "abre": {
-    "diz": "Um dos maiores clássicos do Brasil foi escrito em papel de embrulhar pão."
+    "diz": "Um dos maiores clássicos do Brasil foi escrito em papel de embrulhar pão.",
+    "socos": [
+     {
+      "em": "foi escrito",
+      "texto": "EM PAPEL|DE PÃO",
+      "foto": "jobim_clarice"
+     }
+    ]
    },
    "capa": {
     "foto": "jobim_1972",
@@ -147,7 +241,22 @@
     "RS",
     "CRAVO",
     "UEM"
-   ]
+   ],
+   "fotos": {
+    "1972.": "#1972|NUM SÍTIO",
+    "Tom Jobim está": "jobim_1972",
+    "No fim de": "#LETRA E MELODIA|DE UMA VEZ",
+    "E ele escreve": "jobim_clarice",
+    "Chico Buarque chegou": "jobim_chico_fic",
+    "Águas de Março": "#ÁGUAS|DE MARÇO",
+    "E sabe onde": "jobim_1972",
+    "Dentro de um": "#DENTRO DE|UM JORNAL",
+    "Dois anos depois": "elis_1970",
+    "E aí ninguém": "jobim_1972"
+   },
+   "epocas": {
+    "E aí ninguém": 0
+   }
   },
   {
    "nome": "elis",
@@ -165,17 +274,35 @@
     ]
    ],
    "abre": {
-    "diz": "Elis Regina quis fazer as malas no meio do disco com Tom Jobim."
+    "diz": "Elis Regina quis fazer as malas no meio do disco com Tom Jobim.",
+    "socos": [
+     {
+      "em": "quis fazer",
+      "texto": "FAZER|AS MALAS",
+      "foto": "elis_praia"
+     }
+    ]
    },
    "capa": {
-    "foto": "elis_1972",
+    "foto": "elis_1970",
     "titulo": "ELA QUASE|FOI EMBORA",
     "faixa": "Elis e Tom, 1974"
    },
    "fontes_fala": [
     "UEM",
     "RS"
-   ]
+   ],
+   "fotos": {
+    "Los Angeles, 1974": "#1974|LOS ANGELES",
+    "No estúdio, nada": "jobim_1972",
+    "Implica com": "jobim_clarice",
+    "Só tem um": "#O ARRANJADOR|É O MARIDO",
+    "Ela pensa": "elis_1970",
+    "Não voltou": "#ELA|FICOU",
+    "Os dois se": "jobim_1972",
+    "Na próxima vez": "elis_praia",
+    "Lá no finalzinho": "#A RISADA|DE ELIS"
+   }
   },
   {
    "nome": "ineditas",
@@ -193,7 +320,14 @@
     ]
    ],
    "abre": {
-    "diz": "Pode existir um Tom Jobim que ninguém nunca ouviu."
+    "diz": "Pode existir um Tom Jobim que ninguém nunca ouviu.",
+    "socos": [
+     {
+      "em": "que ninguém",
+      "texto": "NINGUÉM|NUNCA OUVIU",
+      "foto": "jobim_1965b"
+     }
+    ]
    },
    "capa": {
     "foto": "jobim_1965",
@@ -204,9 +338,32 @@
     "RIO",
     "NYT",
     "POVO94"
-   ]
+   ],
+   "fotos": {
+    "Ele morreu em": "#1994|TOM MORRE",
+    "E um pesquisador": "jobim_1965",
+    "Gabriel Gonzaga foi": "jobim_1972",
+    "Comparou cada": "#DISCO|POR DISCO",
+    "Doze não": "#12|MÚSICAS",
+    "Estima-se": "#ANOS 50|ANTES DA BOSSA NOVA",
+    "Ou seja": "#QUASE 70|ANOS NO PAPEL",
+    "O livro com": "jobim_clarice",
+    "O ano em": "#2027|100 ANOS DE TOM"
+   },
+   "epocas": {
+    "E um pesquisador": 0,
+    "O livro com": 0
+   }
   }
  ],
  "ritmo": 1.06,
- "legenda": "faixa"
+ "legenda": "faixa",
+ "reserva": [
+  "jobim_1965",
+  "jobim_1965b",
+  "jobim_1972",
+  "jobim_chico_fic",
+  "jobim_clarice"
+ ],
+ "focos": {}
 }

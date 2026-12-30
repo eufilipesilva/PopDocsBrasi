@@ -5,6 +5,7 @@ uso:  python motor/acervo.py cat "Machado de Assis" "Lei Áurea"         lista o
       python motor/acervo.py pega videos/<slug> [pedido.json] [pasta]   baixa para img/<pasta>/ o "arquivo" de cada imagem do imagens.json
                                                                         (ou de um pedido {"chave": "Nome do arquivo.jpg", ...})
       python motor/acervo.py folha videos/<slug> [pasta] saida.jpg      folha com as imagens baixadas, para escolher
+      python motor/acervo.py capa videos/<slug> <chave> [tamanho]       põe a imagem na miniatura oficial (tamanho da letra: 150; 126 com título longo)
 
 Só entra domínio público, CC0, CC BY, CC BY-SA e a Licence Ouverte francesa (vale como CC BY). O que não for livre é recusado, com o motivo.
 Cada imagem baixada ganha uma ficha em img/<pasta>/acervo.json (legenda, ano, crédito, licença, endereço). A legenda sai do título do
@@ -69,7 +70,7 @@ def ano(m):
 
 def autor(a):
     """o nome de quem fez a imagem, limpo para caber na tarja: sem site, sem datas de vida, sem "Photograph by" """
-    a = re.sub(r"\b(Unknown author|Unknown|Unstated|Not stated|Anonymous|Anonyme)( \1)?\b", "autor desconhecido", limpa(a) or "autor desconhecido", flags=re.I); a = re.sub(r"^(?:photograph(?:ed)? by|photo by|foto:|photo:)\s*", "", a, flags=re.I)
+    a = re.sub(r"\b(Unknown author|Unknown|Unstated|Not stated|Anonymous|Anonyme)( \1)?\b", "autor desconhecido", limpa(a) or "autor desconhecido", flags=re.I); a = re.sub(r"^autor desconhecido\s*(?:or not provided|\(?or\)? unknown).*", "autor desconhecido", a, flags=re.I); a = re.sub(r"^(?:photograph(?:ed)? by|photo by|foto:|photo:)\s*", "", a, flags=re.I)
     if "IMS" in a: return "acervo Instituto Moreira Salles"
     a = re.sub(r"\(\s*(?:www\.|https?://)[^)]*\)|\((?:c\. )?\d{4}\s*[-–]\s*\d{4}\)|\((?:ayant droit|agence de presse)[^)]*\)|\.?\s*Agence photographique \(comm.*$", "", a, flags=re.I); a = re.sub(r"\s+from [A-ZÀ-Ý].*$", "", re.sub(r"^various$", "vários autores", a.strip(" .,;"), flags=re.I)); a = re.sub(r"\s+", " ", a).strip(" .,;")
     a = re.sub(r"\s+at (?:the )?(?:[\w-]+ )?wikipedia\b.*$", "", a, flags=re.I)      # "Fulano at Serbian Wikipedia": o nome da pessoa é "Fulano"
@@ -108,6 +109,14 @@ def pega(E, pedido, pasta="acervo"):
     return F
 
 
+def capa(E, k, tam=None, nome=None):
+    """põe a imagem k do acervo na miniatura oficial: copia para img/capa_<slug>.jpg, dá a ficha dela e troca o video.json"""
+    v = json.load(open(f"{E}/video.json", encoding="utf-8")); c = nome or "capa_" + v["slug"]; F = json.load(open(f"{E}/img/acervo/acervo.json", encoding="utf-8")); q = f"{E}/fotos.json"; A = json.load(open(q, encoding="utf-8")) if os.path.exists(q) else {}
+    shutil.copyfile(f"{E}/img/acervo/{k}.jpg", f"{E}/img/{c}.jpg"); f = F[k]; A[c] = {**{x: f[x] for x in ("credit", "license", "source", "file", "cap", "date") if x in f}}; v["thumb"]["photo"] = c
+    if tam: v["thumb"]["size"] = int(tam)
+    json.dump(A, open(q, "w", encoding="utf-8"), ensure_ascii=False, indent=1); json.dump(v, open(f"{E}/video.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1); print(f"  miniatura: {k} (letra {v['thumb']['size']})")
+
+
 def folha(E, pasta, saida, col=5):
     import cv2, glob, numpy as np
     L = []
@@ -132,3 +141,4 @@ if __name__ == "__main__":
             print(f"## {t}\n  categorias: {' | '.join(C)}\n  arquivos: " + "\n            ".join(F), flush=True)
     elif a[0] == "pega": P = json.load(open(a[2] if len(a) > 2 else f"{a[1]}/imagens.json", encoding="utf-8")); pega(a[1], {k: v if isinstance(v, str) else v["arquivo"] for k, v in P.items() if isinstance(v, str) or v.get("arquivo") and v.get("usa") is not False}, *a[3:4])
     elif a[0] == "folha": folha(a[1], a[2] if len(a) > 3 else "acervo", a[-1])
+    elif a[0] == "capa": capa(a[1], *a[2:4])

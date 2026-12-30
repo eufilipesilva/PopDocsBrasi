@@ -55,6 +55,10 @@
     "Ou que seja": "#FECHADO OU|DESTRUÍDO",
     "E o prazo": "#2027|O PRAZO VENCE",
     "Se dependesse": "king_ahmann"
+   },
+   "epocas": {
+    "O que tem lá": 0,
+    "Se dependesse": 0
    }
   },
   {
@@ -121,7 +125,7 @@
     "diz": "Bastava um espirro, e Martin Luther King teria morrido ali mesmo.",
     "socos": [
      {
-      "em": "e Martin",
+      "em": "Martin Luther",
       "texto": "TERIA MORRIDO|ALI MESMO",
       "foto": "king_1964"
      }
@@ -181,9 +185,10 @@
    ],
    "fotos": {
     "O ano é": "#1964|NOBEL DA PAZ",
-    "Nessa época": "king_1964",
-    "Junto,": "#SEM|ASSINATURA",
-    "Quem leu,": "king_nyw",
+    "Nessa época": "king_ahmann",
+    "Junto,": "king_nyw",
+    "Sem assinatura": "#SEM|ASSINATURA",
+    "Quem leu,": "king_1964",
     "O FBI.": "hoover",
     "Fazia anos": "hoover_1953",
     "Prova,": "#PROVA?|NUNCA ACHARAM"
@@ -230,6 +235,7 @@
     "Quatro dias depois,": "#9 EM|CADA 10",
     "Faltava alguém": "rosa_parks",
     "Escolheram um": "#26 ANOS|UM PASTOR",
+    "Jogaram uma": "#UMA BOMBA|NA CASA DELE",
     "E o povo": "#A PÉ|TODO DIA",
     "Eles aguentaram": "#MAIS DE|UM ANO",
     "Até a Suprema": "rosa_onibus",
@@ -255,6 +261,11 @@
     "diz": "Um homem foi condenado por matar Martin Luther King. E o filho de King disse: não foi ele.",
     "socos": [
      {
+      "em": "Martin Luther",
+      "texto": "O CASO|KING",
+      "foto": "king_1964b"
+     },
+     {
       "em": "E o filho",
       "texto": "NÃO FOI|ELE?",
       "foto": "king_1964"
@@ -271,16 +282,19 @@
    ],
    "fotos": {
     "Memphis, 1968": "#1968|MEMPHIS",
-    "King sai": "lorraine",
+    "King sai": "king_1964b",
     "Um único tiro": "#UM ÚNICO|TIRO",
     "James Earl Ray,": "ray_1968",
     "Pega 99": "#99 ANOS|DE PRISÃO",
     "Pouco depois,": "fbi_cartaz",
     "Um comitê": "#PODIA TER|CÚMPLICES",
     "Mas não acha": "king_nyw",
-    "Parentes dele": "lorraine",
+    "Parentes dele": "#UM NOVO|JULGAMENTO?",
     "E, em 2000,": "#2000|SEM PROVAS",
     "E você,": "king_1964"
+   },
+   "epocas": {
+    "para reabrir": 0
    }
   },
   {
@@ -320,11 +334,19 @@
    ],
    "fotos": {
     "Quando ele nasceu": "#1929|MICHAEL",
-    "Aí o pai": "ebenezer",
+    "Igual ao": "king_1964b",
+    "Aí o pai": "#UMA VIAGEM|À EUROPA",
+    "E voltou com": "#OUTRO NOME|NA CABEÇA",
     "Era o de": "lutero",
     "O pai trocou": "#MICHAEL|VIRA MARTIN",
+    "E trocou o": "king_ahmann",
     "O menino cresceu": "segregacao",
     "E, anos depois,": "marcha_espelho"
+   },
+   "epocas": {
+    "o nome era": 0,
+    "O menino cresceu": 1935,
+    "E, anos depois,": 1963
    }
   }
  ],
@@ -337,5 +359,15 @@
   "king_ahmann",
   "king_nyw",
   "king_discurso"
- ]
+ ],
+ "focos": {
+  "rosa_parks": [
+   0.52,
+   0.3
+  ],
+  "segregacao": [
+   0.24,
+   0.3
+  ]
+ }
 }
