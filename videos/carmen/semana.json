@@ -22,10 +22,17 @@
     ]
    ],
    "abre": {
-    "diz": "Carmen Miranda perdeu o ar na frente das câmeras. E sorriu."
+    "diz": "Carmen Miranda perdeu o ar na frente das câmeras. E sorriu.",
+    "socos": [
+     {
+      "em": "E sorriu",
+      "texto": "E|SORRIU",
+      "foto": "carmen_1943"
+     }
+    ]
    },
    "capa": {
-    "foto": "carmen_1943",
+    "foto": "carmen_1944",
     "titulo": "A ÚLTIMA|NOITE",
     "faixa": "Carmen Miranda, 1955"
    },
@@ -34,7 +41,24 @@
     "POVO",
     "CRAVO",
     "ENCY"
-   ]
+   ],
+   "fotos": {
+    "É agosto de": "#AGOSTO DE 1955|NA TV",
+    "de repente": "scena_1955",
+    "O apresentador": "#“NÃO CONSIGO|RESPIRAR”",
+    "E continua": "carmen_1944",
+    "Volta para casa": "assis_1954",
+    "lembra coisas": "carmen_1935",
+    "De madrugada": "#46|ANOS",
+    "Anos antes": "urca",
+    "Quando o corpo": "cortejo_1955",
+    "fala-se em": "#MEIO MILHÃO|DE PESSOAS"
+   },
+   "epocas": {
+    "Volta para": 0,
+    "lembra": 0,
+    "Anos antes": 0
+   }
   },
   {
    "nome": "baiana",
@@ -52,10 +76,17 @@
     ]
    ],
    "abre": {
-    "diz": "Carmen Miranda só cantou de baiana no cinema porque alguém cobrou caro demais."
+    "diz": "Carmen Miranda só cantou de baiana no cinema porque alguém cobrou caro demais.",
+    "socos": [
+     {
+      "em": "porque alguém",
+      "texto": "COBROU|CARO DEMAIS",
+      "foto": "ary_1939"
+     }
+    ]
    },
    "capa": {
-    "foto": "carmen_1938",
+    "foto": "argentina_1940",
     "titulo": "A ROUPA|DE BAIANA",
     "faixa": "de onde ela veio"
    },
@@ -64,7 +95,23 @@
     "POVO",
     "ALESP",
     "ENCY"
-   ]
+   ],
+   "fotos": {
+    "Ela ia cantar": "ary_1939",
+    "Ele deu o": "#CARO|DEMAIS",
+    "Carmen se lembrou": "carmen_1935",
+    "Um tal de": "caymmi_1938",
+    "A música perguntava": "#O QUE É QUE|A BAIANA TEM?",
+    "E ela se": "argentina_1940b",
+    "Turbante de": "#3 QUILOS|NA CABEÇA",
+    "Salto de": "sapato",
+    "As lojas": "carmen_1939",
+    "Só que aquela": "argentina_1940c",
+    "as mulheres negras": "#AS MULHERES|NEGRAS DA BAHIA"
+   },
+   "epocas": {
+    "Ela ia": 0
+   }
   },
   {
    "nome": "gelo",
@@ -82,10 +129,17 @@
     ]
    ],
    "abre": {
-    "diz": "Carmen Miranda cumprimentou a plateia em inglês. E o clima acabou ali."
+    "diz": "Carmen Miranda cumprimentou a plateia em inglês. E o clima acabou ali.",
+    "socos": [
+     {
+      "em": "E o clima",
+      "texto": "O CLIMA|ACABOU",
+      "foto": "carmen_1939"
+     }
+    ]
    },
    "capa": {
-    "foto": "cassino_urca",
+    "foto": "argentina_1940b",
     "titulo": "AMERICANIZADA?",
     "faixa": "o gelo no Cassino da Urca"
    },
@@ -93,7 +147,25 @@
     "ENCY",
     "ALESP",
     "CRAVO"
-   ]
+   ],
+   "fotos": {
+    "Julho de 1940": "#1940|A VOLTA",
+    "Ela volta dos": "carmen_1939",
+    "e o povo": "av_rio_branco",
+    "Dias depois": "urca",
+    "Fala em": "argentina_1940",
+    "E a plateia": "#A PLATEIA|GELA",
+    "Diziam que": "carmen_1939",
+    "Uma biografia": "argentina_1940b",
+    "Agora vem": "urca",
+    "Com um samba": "#UM SAMBA|NOVO",
+    "O título": "argentina_1940c",
+    "Foi um sucesso": "argentina_1940",
+    "Mas doeu": "#14 ANOS|LONGE DO BRASIL"
+   },
+   "epocas": {
+    "Agora vem": 0
+   }
   },
   {
    "nome": "paga",
@@ -111,10 +183,17 @@
     ]
    ],
    "abre": {
-    "diz": "Todo mundo repete que Carmen Miranda foi a mulher mais bem paga dos Estados Unidos. Fomos conferir."
+    "diz": "Todo mundo repete que Carmen Miranda foi a mulher mais bem paga dos Estados Unidos. Fomos conferir.",
+    "socos": [
+     {
+      "em": "Fomos conferir",
+      "texto": "FOMOS|CONFERIR",
+      "foto": "carmen_1944"
+     }
+    ]
    },
    "capa": {
-    "foto": "carmen_1941",
+    "foto": "noite_1941",
     "titulo": "A MAIS BEM|PAGA?",
     "faixa": "a lista oficial de 1945"
    },
@@ -122,7 +201,22 @@
     "HERALD",
     "ENCY",
     "TIME"
-   ]
+   ],
+   "fotos": {
+    "Uma revista": "carmen_1944",
+    "201 mil": "#201 MIL|DÓLARES EM 1944",
+    "Só que existe": "#LISTA OFICIAL|DE 1945",
+    "E o nome": "ginger_1941",
+    "292 mil": "#292 MIL|DÓLARES",
+    "E tem mais": "noite_1941",
+    "metade do que": "#50%|PARA O EMPRESÁRIO",
+    "Em 1942": "carmen_1943",
+    "Então o certo": "noite_1941b",
+    "E ainda teve": "carmen_1941"
+   },
+   "epocas": {
+    "E tem mais": 0
+   }
   },
   {
    "nome": "rapazes",
@@ -140,10 +234,17 @@
     ]
    ],
    "abre": {
-    "diz": "A Broadway chamou Carmen Miranda. E ela disse: assim, não vou."
+    "diz": "A Broadway chamou Carmen Miranda. E ela disse: assim, não vou.",
+    "socos": [
+     {
+      "em": "assim, não",
+      "texto": "ASSIM,|NÃO VOU",
+      "foto": "carmen_1939"
+     }
+    ]
    },
    "capa": {
-    "foto": "bando_da_lua",
+    "foto": "bando_1942",
     "titulo": "SEM ELES,|NÃO VOU",
     "faixa": "Carmen e o Bando da Lua"
    },
@@ -151,7 +252,21 @@
     "CRAVO",
     "POVO",
     "ENCY"
-   ]
+   ],
+   "fotos": {
+    "Rio, 1939": "#1939|RIO DE JANEIRO",
+    "Um empresário": "urca",
+    "Só para ela": "#SÓ PARA|ELA",
+    "E os meus": "bando_1934",
+    "Não posso": "carmen_1939",
+    "sem eles": "#SEM ELES,|NÃO VOU",
+    "Quem você": "carmen_1939",
+    "Em maio": "bando_1934",
+    "Com quatro": "bando_1942",
+    "Cantava em": "argentina_1940",
+    "não entendem": "#“NÃO ENTENDEM|PATAVINAS”",
+    "Mesmo assim": "argentina_1940b"
+   }
   },
   {
    "nome": "pai",
@@ -169,7 +284,14 @@
     ]
    ],
    "abre": {
-    "diz": "Carmen Miranda cantava escondida do pai. E o disfarce era o nome."
+    "diz": "Carmen Miranda cantava escondida do pai. E o disfarce era o nome.",
+    "socos": [
+     {
+      "em": "E o disfarce",
+      "texto": "O DISFARCE|ERA O NOME",
+      "foto": "carmen_1935"
+     }
+    ]
    },
    "capa": {
     "foto": "carmen_1930",
@@ -181,7 +303,24 @@
     "ALESP",
     "POVO",
     "ENCY"
-   ]
+   ],
+   "fotos": {
+    "O nome dela": "#MARIA|DO CARMO",
+    "Tinha nascido": "marco_canaveses",
+    "e veio para": "av_rio_branco",
+    "O pai era": "#O PAI|BARBEIRO",
+    "E não podia": "carmen_1930",
+    "Um tio": "#CARMEN|COMO NA ÓPERA",
+    "Foi com ele": "carmen_1930",
+    "O plano deu": "estudantes_1935",
+    "Até o dia": "#ELE|DESCOBRIU",
+    "Mas já era": "carmen_1935b",
+    "E o disfarce": "carmen_1935"
+   },
+   "epocas": {
+    "O nome": 0,
+    "Mas já": 0
+   }
   },
   {
    "nome": "tai",
@@ -199,10 +338,17 @@
     ]
    ],
    "abre": {
-    "diz": "O povo trocou o nome desta música. E ela transformou Carmen Miranda em estrela."
+    "diz": "O povo trocou o nome desta música. E ela transformou Carmen Miranda em estrela.",
+    "socos": [
+     {
+      "em": "E ela transformou",
+      "texto": "NASCE UMA|ESTRELA",
+      "foto": "carmen_1930"
+     }
+    ]
    },
    "capa": {
-    "foto": "carmen_1930",
+    "foto": "carmen_1935",
     "titulo": "35 MIL|DISCOS",
     "faixa": "o estouro de Taí"
    },
@@ -210,9 +356,32 @@
     "POVO",
     "ALESP",
     "CRAVO"
-   ]
+   ],
+   "fotos": {
+    "Janeiro de 1930": "#1930|A GRAVAÇÃO",
+    "Uma moça": "carmen_1930",
+    "No disco": "#PRA VOCÊ|GOSTAR DE MIM",
+    "Mas o povo": "#“TAÍ”",
+    "Em um mês": "#35 MIL|DISCOS",
+    "Para a época": "carmen_1930",
+    "Ela virou": "estudantes_1935b",
+    "E que tamanho": "carmen_1935b",
+    "Um metro": "#1,50 M|E POUCOS",
+    "Daí o apelido": "alo_1935",
+    "a Pequena": "carmen_1935"
+   },
+   "epocas": {
+    "Ela virou": 0
+   }
   }
  ],
  "ritmo": 1.06,
- "legenda": "faixa"
+ "legenda": "faixa",
+ "reserva": [
+  "carmen_1935",
+  "noite_1941",
+  "carmen_1944",
+  "argentina_1940"
+ ],
+ "focos": {}
 }

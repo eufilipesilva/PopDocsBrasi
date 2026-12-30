@@ -562,7 +562,7 @@ def confere(X, P):
 # ------------------------------------------------------------------ saídas
 def grava(X, P, out):
     c = P.c; tmp = f"{X.WD}/{c.nome}"; (np.clip(c.som, -1, 1) * 32767).astype(np.int16).tofile(tmp + ".pcm"); T = X.cfg.get("musicas") or [X.cfg["music"]]; mus = os.path.join(X.V, T[c.d.get("musica", 0) % len(T)]["file"]); e = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-f", "s16le", "-ar", "48000", "-ac", "1", "-i", tmp + ".pcm", "-af", "loudnorm=print_format=json", "-f", "null", "-"], capture_output=True, text=True, encoding="utf-8", errors="replace").stderr; g = -14.5 - float(re.search(r'"input_i" : "([-\d.]+)"', e)[1]); vol = float(X.cfg.get("music_volume", .2)); lim = "alimiter=limit=0.86:attack=5:release=250:asc=1:level=false"
-    af = f"[1:a]volume={g}dB,{lim},aformat=channel_layouts=stereo,asplit=2[n][sc];[2:a]aformat=sample_rates=48000:channel_layouts=stereo,volume={vol * 1.25}[mu];[mu][sc]sidechaincompress=threshold=0.02:ratio=5:attack=40:release=700[d];[n][d]amix=inputs=2:normalize=0:duration=first,{lim},afade=t=out:st={c.dur - .45:.3f}:d=0.45[a]"
+    af = f"[1:a]volume={g}dB,{lim},aformat=channel_layouts=stereo,asplit=2[n][sc];[2:a]aformat=sample_rates=48000:channel_layouts=stereo,volume={vol * 1.25}[mu];[mu][sc]sidechaincompress=threshold=0.02:ratio=5:attack=40:release=700{getattr(c, "sobe", "")}[d];[n][d]amix=inputs=2:normalize=0:duration=first,{lim},afade=t=out:st={c.dur - .45:.3f}:d=0.45[a]"
     p = subprocess.Popen(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-f", "s16le", "-ar", "48000", "-ac", "1", "-i", tmp + ".pcm", "-stream_loop", "-1", "-i", mus, "-filter_complex", af, "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-vf", "scale=out_color_matrix=bt709", "-c:a", "aac", "-b:a", "192k", "-t", f"{c.dur:.3f}", "-movflags", "+faststart", out + ".parte.mp4"], stdin=subprocess.PIPE)
     for i in range(int(c.dur * FPS)): p.stdin.write(P.quadro(i / FPS).tobytes())
     p.stdin.close()
@@ -604,9 +604,14 @@ def propor(X):
     L += [d for _, d in sorted(K, key=lambda x: -x[0])[:max(0, 7 - len(L))]]; return {"assunto": X.cfg.get("brand", "").split("DOSSIÊ")[-1].strip() or X.slug.upper(), "comeca": str(datetime.date.today() + datetime.timedelta(1)), "chamada": cta, "shorts": L[:7]}
 
 
+def pintor(X, c):
+    if not c.d.get("pergunta_resposta"): return Pintor(X, c)
+    import pergunta; return pergunta.Pergunta(X, c)          # pergunta, tempo para pensar e resposta
+
+
 def um(pasta, nome):
     """grava um Short (roda num processo só dele)"""
-    X = Dossie(pasta); c = Curta(X, next(d for d in X.E["shorts"] if d["nome"] == nome)); os.makedirs(f"{X.V}/saidas/semana", exist_ok=True); grava(X, Pintor(X, c), f"{X.V}/saidas/semana/{X.slug}-{nome}{'-TESTE' if '--teste' in sys.argv else ''}.mp4"); print(f"   {nome}: {c.dur:.0f} s", flush=True)
+    X = Dossie(pasta); c = Curta(X, next(d for d in X.E["shorts"] if d["nome"] == nome)); os.makedirs(f"{X.V}/saidas/semana", exist_ok=True); grava(X, pintor(X, c), f"{X.V}/saidas/semana/{X.slug}-{nome}{'-TESTE' if '--teste' in sys.argv else ''}.mp4"); print(f"   {nome}: {c.dur:.0f} s", flush=True)
 
 
 if __name__ == "__main__":
@@ -622,8 +627,9 @@ if __name__ == "__main__":
     q = a[a.index("--quadros") + 1] if "--quadros" in a else None; so = [x for x in a[1:] if not x.startswith("--") and x != q]; D = [d for d in X.E["shorts"] if not so or d["nome"] in so]; C, mal = [], 0; os.makedirs(f"{X.V}/previas", exist_ok=True)
     if len(X.E["shorts"]) != 7: print(f'   são {len(X.E["shorts"])} Shorts; a semana tem 7')
     for d in D:
-        c = Curta(X, d); P = Pintor(X, c); R = confere(X, P); C.append(c); mal += sum(g > 1 for g, *_ in R); print(f"{c.nome}: {c.dur:.1f} s, {len(c.planos)} planos", *[f'   {"!!" if g > 1 else " ."} {t:.1f}  {s}' for g, t, s in R], sep="\n", flush=True)
+        c = Curta(X, d); P = pintor(X, c); R = confere(X, P) if type(P) is Pintor else []; C.append(c); mal += sum(g > 1 for g, *_ in R); print(f"{c.nome}: {c.dur:.1f} s, {len(c.planos)} planos", *[f'   {"!!" if g > 1 else " ."} {t:.1f}  {s}' for g, t, s in R], sep="\n", flush=True)
         if q: salva(folha(P, [float(x) for x in q.split(",")], 4, 540), f"{X.V}/previas/semana-{c.nome}.jpg")
+        elif "--final" not in a and type(P) is not Pintor: salva(folha(P, [.3, P.T1 + 1.5, P.TJ - .1, P.TJ + .4, c.dur - .3], 5, 300), f"{X.V}/previas/semana-{c.nome}.jpg")
         elif "--final" not in a: salva(folha(P, [.3] + [min(p["t1"] - .1, max(p["t0"] + (p["t1"] - p["t0"]) * .62, c.t_capa + .6)) for p in c.planos], 7, 300), f"{X.V}/previas/semana-{c.nome}.jpg")
     if "--final" in a:
         if mal and "--assim" not in a: raise SystemExit("há defeito para corrigir antes de gravar")
@@ -632,5 +638,5 @@ if __name__ == "__main__":
             while fila and len(rod) < 3: n = fila.pop(0); rod.append((n, subprocess.Popen([sys.executable, "-X", "utf8", os.path.abspath(__file__), pasta, "--um", n, *(["--teste"] if "--teste" in a else [])])))
             n, p = rod.pop(0)
             if p.wait(): raise SystemExit(f"{n} falhou")
-        if "--teste" not in a: open(f"{X.V}/saidas/semana/publicar.txt", "w", encoding="utf-8").write(textos(X, C if not so else [Curta(X, d) for d in X.E["shorts"]]))
+        if "--teste" not in a: open(f"{X.V}/saidas/semana/publicar.txt", "w", encoding="utf-8").write(textos(X, C if not so else [pintor(X, Curta(X, d)).c for d in X.E["shorts"]]))
         print("prontos em", f"{X.V}/saidas/semana")

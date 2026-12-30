@@ -1,0 +1,427 @@
+{
+ "carmen_1930": {
+  "cap": "Carmen Miranda",
+  "cenas": [
+   7,
+   9
+  ],
+  "chama": [
+   "cantou no",
+   "Em janeiro"
+  ],
+  "arquivo": "Carmen Miranda,1930.jpg"
+ },
+ "carmen_1935": {
+  "cap": "Carmen Miranda",
+  "cenas": [
+   1,
+   12,
+   22
+  ],
+  "chama": [
+   "Primeiro aqui",
+   "ganhava o",
+   "Carmen voltou"
+  ],
+  "arquivo": "Carmen Miranda, 1935.jpg"
+ },
+ "carmen_1935b": {
+  "cap": "Carmen Miranda",
+  "cenas": [
+   7,
+   10
+  ],
+  "chama": [
+   "Mas a filha",
+   "Carmen tinha"
+  ],
+  "arquivo": "Carmen Miranda 1935.jpg",
+  "recorte": [
+   0.07,
+   0.07,
+   0.88,
+   0.85
+  ]
+ },
+ "estudantes_1935": {
+  "cap": "Carmen Miranda no filme \"Estudantes\"",
+  "cenas": [
+   10
+  ],
+  "chama": [
+   "Vieram o"
+  ],
+  "arquivo": "Carmen Miranda, Estudantes 1935.jpg"
+ },
+ "estudantes_1935b": {
+  "cap": "Carmen Miranda no filme \"Estudantes\"",
+  "cenas": [
+   12
+  ],
+  "chama": [
+   "Falava palavrão"
+  ],
+  "arquivo": "Carmen Miranda em Estudantes - 1935.jpg"
+ },
+ "alo_1935": {
+  "cap": "Carmen Miranda em \"Alô, Alô, Carnaval\"",
+  "cenas": [
+   11
+  ],
+  "chama": [
+   "o público"
+  ],
+  "arquivo": "Carmen Miranda no filme Alô, Alô Carnava (1935).jpg",
+  "date": "1935"
+ },
+ "carmen_1939": {
+  "cap": "Carmen Miranda",
+  "cenas": [
+   19,
+   20
+  ],
+  "chama": [
+   "Cantava em",
+   "copiaram as"
+  ],
+  "arquivo": "Carmen Miranda, November 1939.jpg"
+ },
+ "argentina_1940": {
+  "cap": "Carmen Miranda em \"Serenata Tropical\"",
+  "cenas": [
+   16,
+   28
+  ],
+  "chama": [
+   "Turbante de",
+   "uma brasileira"
+  ],
+  "arquivo": "Carmen Miranda, no filme Serenata Tropical.jpg",
+  "date": "1940"
+ },
+ "argentina_1940b": {
+  "cap": "Carmen Miranda em \"Serenata Tropical\"",
+  "cenas": [
+   2,
+   28
+  ],
+  "chama": [
+   "Este é",
+   "No primeiro"
+  ],
+  "arquivo": "Carmen Miranda, mo filme Serenata Tropical.jpg",
+  "date": "1940"
+ },
+ "argentina_1940c": {
+  "cap": "Carmen Miranda em \"Serenata Tropical\"",
+  "cenas": [
+   20,
+   28
+  ],
+  "chama": [
+   "os turbantes",
+   "que adorou"
+  ],
+  "arquivo": "Carmen Miranda, no filme Serenata Tropical 2.jpg",
+  "date": "1940"
+ },
+ "noite_1941": {
+  "cap": "Carmen Miranda em \"Uma Noite no Rio\"",
+  "cenas": [
+   0,
+   25
+  ],
+  "chama": [
+   "Diante das",
+   "Hollywood precisava"
+  ],
+  "arquivo": "Carmen Miranda in That Night in Rio (1941).jpg",
+  "date": "1941"
+ },
+ "noite_1941b": {
+  "cap": "Carmen Miranda em \"Uma Noite no Rio\"",
+  "cenas": [
+   26
+  ],
+  "chama": [
+   "Quase todo"
+  ],
+  "arquivo": "Carmen Miranda em Uma Noite no Rio 1941.jpg",
+  "date": "1941",
+  "recorte": [
+   0.06,
+   0.05,
+   0.94,
+   0.9
+  ]
+ },
+ "havana_1941": {
+  "cap": "Carmen Miranda em \"Aconteceu em Havana\"",
+  "cenas": [
+   25
+  ],
+  "chama": [
+   "os Estados"
+  ],
+  "arquivo": "Carmen Miranda, no filme Aconteceu em Havana 1.jpg",
+  "date": "1941",
+  "recorte": [
+   0.02,
+   0.02,
+   0.98,
+   0.92
+  ]
+ },
+ "carmen_1941": {
+  "cap": "Carmen Miranda",
+  "cenas": [
+   1,
+   27
+  ],
+  "chama": [
+   "depois no",
+   "E nem sempre"
+  ],
+  "arquivo": "Carmen Miranda 1941.JPG"
+ },
+ "bando_1942": {
+  "cap": "Carmen Miranda com o Bando da Lua, em Los Angeles",
+  "cenas": [
+   19
+  ],
+  "chama": [
+   "Em maio"
+  ],
+  "arquivo": "Carmen Miranda com o Bando da Lua, Los Angeles 1942.jpg"
+ },
+ "bando_1934": {
+  "cap": "Bando da Lua",
+  "cenas": [
+   18
+  ],
+  "chama": [
+   "Era o Bando"
+  ],
+  "arquivo": "Bando da Lua em 1934.jpg"
+ },
+ "carmen_1943": {
+  "cap": "Carmen Miranda",
+  "cenas": [
+   0,
+   27,
+   31
+  ],
+  "chama": [
+   "Ela brincou",
+   "Em 1942",
+   "As frutas"
+  ],
+  "arquivo": "Carmen Miranda, 1943.JPG"
+ },
+ "carmen_1943b": {
+  "cap": "Carmen Miranda",
+  "cenas": [],
+  "chama": [],
+  "arquivo": "Carmen Miranda, February 1943.JPG",
+  "usa": false
+ },
+ "boemia_1943": {
+  "cap": "Carmen Miranda no trailer de \"Entre a Loura e a Morena\"",
+  "cenas": [
+   29
+  ],
+  "chama": [
+   "Em 1943"
+  ],
+  "arquivo": "Carmen Miranda in The Gang's All Here trailer.jpg",
+  "date": "1943"
+ },
+ "carmen_1944": {
+  "cap": "Carmen Miranda",
+  "cenas": [
+   26,
+   31,
+   37
+  ],
+  "chama": [
+   "sobre 1944",
+   "Os papéis",
+   "Disseram que"
+  ],
+  "arquivo": "Carmen Miranda (1944).jpg"
+ },
+ "copacabana_1947": {
+  "cap": "Carmen Miranda e Andy Russell no filme \"Copacabana\"",
+  "cenas": [
+   32
+  ],
+  "chama": [
+   "Carmen não"
+  ],
+  "arquivo": "Andy Russell and Carmen Miranda in \"Copacabana,\" 1947.jpg",
+  "date": "1947"
+ },
+ "scena_1954": {
+  "cap": "Capa da revista A Scena Muda",
+  "cenas": [],
+  "chama": [],
+  "arquivo": "Scena Muda v.34, n.35, 1954 - Carmen Miranda.jpg",
+  "date": "1954",
+  "usa": false
+ },
+ "scena_1955": {
+  "cap": "Capa da revista A Scena Muda",
+  "cenas": [
+   35
+  ],
+  "chama": [
+   "Tinha 46"
+  ],
+  "arquivo": "Scena Muda v.35, n.7, 1955 - Carmen Miranda.jpg",
+  "date": "1955"
+ },
+ "carmen_ary": {
+  "cap": "Carmen Miranda e Ary Barroso",
+  "cenas": [
+   33
+  ],
+  "chama": [
+   "viu os"
+  ],
+  "arquivo": "Foto de Carmen Miranda ao lado de Ary Barroso.jpg"
+ },
+ "assis_1954": {
+  "cap": "Carmen Miranda e o compositor Assis Valente",
+  "cenas": [
+   33
+  ],
+  "chama": [
+   "Passou quatro"
+  ],
+  "arquivo": "Assis Valente e Carmen Miranda (1954).jpg"
+ },
+ "cortejo_1955": {
+  "cap": "Cortejo de Carmen Miranda, no Rio",
+  "cenas": [
+   36,
+   37
+  ],
+  "chama": [
+   "Cruzou a",
+   "Enquanto o"
+  ],
+  "arquivo": "Cortejo fúnebre de Carmen Miranda.jpg",
+  "date": "1955"
+ },
+ "caymmi_1938": {
+  "cap": "Dorival Caymmi",
+  "cenas": [
+   15
+  ],
+  "chama": [
+   "Era Dorival"
+  ],
+  "arquivo": "Doriva 1938 cropped.jpg"
+ },
+ "caymmi_1941": {
+  "cap": "Dorival Caymmi",
+  "cenas": [
+   15,
+   36
+  ],
+  "chama": [
+   "Carmen se",
+   "foi Dorival"
+  ],
+  "arquivo": "Dorival Caymmi 1941 rev Carioca.jpg"
+ },
+ "ary_1939": {
+  "cap": "Ary Barroso",
+  "cenas": [
+   15
+  ],
+  "chama": [
+   "de Ary"
+  ],
+  "arquivo": "Ary Barroso 1939.jpg"
+ },
+ "urca": {
+  "cap": "O prédio do antigo Cassino da Urca, em foto recente",
+  "cenas": [
+   18,
+   22,
+   23
+  ],
+  "chama": [
+   "no Cassino",
+   "foi cantar",
+   "no mesmo"
+  ],
+  "arquivo": "Antigo Cassino da Urca.jpg"
+ },
+ "av_rio_branco": {
+  "cap": "Avenida Rio Branco, no Rio de Janeiro",
+  "cenas": [
+   5,
+   22
+  ],
+  "chama": [
+   "Veio para",
+   "Desfilou em"
+  ],
+  "arquivo": "Avenida Rio Branco; em primeiro plano, à esquerda, o prédio do Jornal da Brasil (037SL03058).jpg",
+  "recorte": [
+   0.05,
+   0.05,
+   0.95,
+   0.94
+  ]
+ },
+ "ginger_1941": {
+  "cap": "Ginger Rogers",
+  "cenas": [
+   26
+  ],
+  "chama": [
+   "da atriz"
+  ],
+  "arquivo": "Ginger Rogers 1941.jpg",
+  "date": "1941"
+ },
+ "chines": {
+  "cap": "As marcas de Carmen no cimento do Teatro Chinês",
+  "cenas": [
+   25
+  ],
+  "chama": [
+   "Carmen deixou"
+  ],
+  "arquivo": "Carmen Miranda - Grauman's Chinese Theatre.jpg",
+  "recorte": [
+   0.12,
+   0.03,
+   0.86,
+   0.97
+  ]
+ },
+ "marco_canaveses": {
+  "cap": "Marco de Canaveses, em Portugal",
+  "cenas": [
+   5
+  ],
+  "chama": [
+   "nasceu em"
+  ],
+  "arquivo": "Ariz, Marco de Canaveses.jpg"
+ },
+ "sapato": {
+  "cap": "Molde feito sob medida para os sapatos de Carmen, no Museu Ferragamo",
+  "cenas": [
+   16
+  ],
+  "chama": [
+   "salto de"
+  ],
+  "arquivo": "Museo ferragamo, modello per calzature su misura di carmen miranda.JPG"
+ }
+}
