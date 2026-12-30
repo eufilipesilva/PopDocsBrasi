@@ -1,0 +1,1881 @@
+{
+ "6": [
+  {
+   "q": [
+    6,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "ANTES DA FAMA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 6,
+    "semente": 26,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "ARQUITETO?",
+     "tx": "largou a faculdade",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      6,
+      "Mas largou"
+     ]
+    },
+    {
+     "faixa": "CASADO",
+     "tx": "aos 22 anos",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      6,
+      "casou"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    6,
+    "foi tocar",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "ANTES DA FAMA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 6,
+    "semente": 26,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "PIANISTA",
+     "tx": "nos bares e boates do Rio",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      6,
+      0.2
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "7": [
+  {
+   "q": [
+    7,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "1952",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 7,
+    "semente": 27,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "BICHO DIURNO",
+     "tx": "era o que ele queria virar",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      7,
+      "Disse que"
+     ]
+    },
+    {
+     "faixa": "GRAVADORA",
+     "tx": "o novo emprego",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      7,
+      "arrumou"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    7,
+    "O trabalho",
+    -0.12
+   ],
+   "peca": {
+    "doc": "elizeth_grava",
+    "w": 2335,
+    "c": 7,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8
+  }
+ ],
+ "8": [
+  {
+   "q": [
+    8,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O PRIMEIRO SUCESSO, 1954",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 8,
+    "semente": 28,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "TEREZA DA PRAIA",
+     "tx": "parceria com Billy Blanco",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      8,
+      "Tereza"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "10": [
+  {
+   "q": [
+    10,
+    0
+   ],
+   "peca": {
+    "doc": "jobim_1965",
+    "w": 2114,
+    "c": 10,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.4,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    10,
+    "ao poeta",
+    -0.12
+   ],
+   "peca": {
+    "doc": "vinicius_1960",
+    "w": 2010,
+    "c": 10,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "vinicius_1960",
+     "x": 590,
+     "y": 530,
+     "w": 476,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "VINICIUS DE MORAES",
+     "tx": "poeta e diplomata",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      10,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    10,
+    "Tom aceitou",
+    -0.12
+   ],
+   "peca": {
+    "doc": "jobim_1965b",
+    "w": 2010,
+    "c": 10,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "jobim_1965b",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    10,
+    "Em setembro",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "SETEMBRO DE 1956",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 10,
+    "semente": 30,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "ORFEU DA CONCEIÇÃO",
+     "tx": "estreia no Teatro Municipal do Rio",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      10,
+      0.2
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "14": [
+  {
+   "q": [
+    14,
+    0
+   ],
+   "peca": {
+    "doc": "jobim_1965b",
+    "w": 2010,
+    "c": 14,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "jobim_1965b",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    },
+    {
+     "foto": "vinicius_1960",
+     "x": 1230,
+     "y": 530,
+     "w": 476,
+     "giro": -0.8
+    }
+   ]
+  },
+  {
+   "q": [
+    14,
+    "Dali viam",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "BAR VELOSO, EM IPANEMA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 14,
+    "semente": 34,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "HELOÍSA PINHEIRO",
+     "tx": "a moça que passava",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      14,
+      "Heloísa"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    14,
+    "Ela inspirou",
+    -0.12
+   ],
+   "peca": {
+    "doc": "jobim_1965",
+    "w": 2114,
+    "c": 14,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.4,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8
+  }
+ ],
+ "15": [
+  {
+   "q": [
+    15,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "linha",
+      628.0,
+      452,
+      1292.0,
+      452,
+      {
+       "q": 12.73,
+       "cor": "ouro",
+       "esp": 9,
+       "dur": 0.6,
+       "c": 15
+      }
+     ],
+     [
+      "txt",
+      130,
+      104,
+      "O NOME DA MÚSICA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "tam": [
+     1920,
+     1080
+    ],
+    "c": 15,
+    "semente": 35,
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "PRIMEIRO",
+     "tx": "Menina que Passa",
+     "x": 628,
+     "topo": 400,
+     "alt": 112,
+     "tam": 40,
+     "larg": 600,
+     "q": [
+      15,
+      3.51
+     ]
+    },
+    {
+     "faixa": "DEPOIS",
+     "tx": "Garota de Ipanema",
+     "x": 1292,
+     "topo": 400,
+     "alt": 112,
+     "tam": 40,
+     "larg": 600,
+     "q": [
+      15,
+      12.98
+     ]
+    }
+   ],
+   "pq": "painel"
+  },
+  {
+   "q": [
+    15,
+    "O público",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "AGOSTO DE 1962",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 15,
+    "semente": 35,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "AU BON GOURMET",
+     "tx": "restaurante em Copacabana",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      15,
+      "num restaurante"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "16": [
+  {
+   "q": [
+    16,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "EM 2023, SEGUNDO O ECAD",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 16,
+    "semente": 36,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "442 GRAVAÇÕES",
+     "tx": "a música brasileira mais gravada até ali",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      16,
+      "contava"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "23": [
+  {
+   "q": [
+    23,
+    0
+   ],
+   "peca": {
+    "doc": "jobim_1965b",
+    "w": 2010,
+    "c": 23,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "jobim_1965b",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    23,
+    "Tom Jobim estava",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "BAR VELOSO, EM IPANEMA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 23,
+    "semente": 43,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "O TELEFONE TOCA",
+     "tx": "uma ligação internacional",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      23,
+      "quando o"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    23,
+    "Do outro lado",
+    -0.12
+   ],
+   "peca": {
+    "doc": "sinatra_1964",
+    "w": 2010,
+    "c": 23,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "sinatra_1964",
+     "x": 590,
+     "y": 530,
+     "w": 509,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "FRANK SINATRA",
+     "tx": "queria um disco de bossa nova",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      23,
+      0.4
+     ]
+    }
+   ]
+  }
+ ],
+ "24": [
+  {
+   "q": [
+    24,
+    0
+   ],
+   "peca": {
+    "doc": "jobim_1965",
+    "w": 2114,
+    "c": 24,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.4,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    24,
+    "O pessoal",
+    -0.12
+   ],
+   "peca": {
+    "doc": "joao_getz",
+    "w": 2010,
+    "c": 24,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "joao_getz",
+     "x": 960,
+     "y": 530,
+     "w": 504,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    24,
+    "Sinatra cantava",
+    -0.12
+   ],
+   "peca": {
+    "doc": "sinatra_1962",
+    "w": 2129,
+    "c": 24,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.22441946847098215,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.20906010567801342,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte"
+  }
+ ],
+ "29": [
+  {
+   "q": [
+    29,
+    0
+   ],
+   "peca": {
+    "doc": "vandre_1968",
+    "w": 2010,
+    "c": 29,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "vandre_1968",
+     "x": 960,
+     "y": 530,
+     "w": 493,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    29,
+    "Tom foi embora",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "DEPOIS DA VAIA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 29,
+    "semente": 49,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "SOZINHO",
+     "tx": "no seu fusca",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      29,
+      0.2
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    29,
+    "Dentro do",
+    -0.12
+   ],
+   "peca": {
+    "doc": "tunel",
+    "w": 2010,
+    "c": 29,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8
+  }
+ ],
+ "32": [
+  {
+   "q": [
+    32,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "VERÃO DE 1972",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 32,
+    "semente": 52,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "UM SÍTIO",
+     "tx": "no interior do Rio",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      32,
+      "num sítio"
+     ]
+    },
+    {
+     "faixa": "UM BARRACO",
+     "tx": "enquanto a casa era construída",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      32,
+      "num barraco"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    32,
+    "No fim de",
+    -0.12
+   ],
+   "peca": {
+    "doc": "jobim_1972",
+    "w": 2010,
+    "c": 32,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "jobim_1972",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    32,
+    "Ele escreveu",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "ÁGUAS DE MARÇO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 32,
+    "semente": 52,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "PAPEL DE PÃO",
+     "tx": "onde ele escreveu os versos",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      32,
+      0.3
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "33": [
+  {
+   "q": [
+    33,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "1972",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 33,
+    "semente": 53,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "O PASQUIM",
+     "tx": "o jornal trazia o disco encartado",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      33,
+      "encartada"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    33,
+    "Chico Buarque",
+    -0.12
+   ],
+   "peca": {
+    "doc": "jobim_chico_fic",
+    "w": 2335,
+    "c": 33,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.3,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.3,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8
+  }
+ ],
+ "37": [
+  {
+   "q": [
+    37,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "1999",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 37,
+    "semente": 57,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "TOM JOBIM",
+     "tx": "o novo nome do Galeão",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      37,
+      "uma lei"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    37,
+    "Quem chega",
+    -0.12
+   ],
+   "peca": {
+    "doc": "aeroporto",
+    "w": 2335,
+    "c": 37,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8
+  }
+ ],
+ "38": [
+  {
+   "q": [
+    38,
+    0
+   ],
+   "peca": {
+    "doc": "jobim_1965",
+    "w": 2114,
+    "c": 38,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.4,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    38,
+    "Estima-se",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "NO ACERVO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 38,
+    "semente": 58,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "ANOS 50",
+     "tx": "antes de a bossa nova se firmar",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      38,
+      0.3
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    38,
+    "Ele comparou",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "DISCO POR DISCO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 38,
+    "semente": 58,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "12 MÚSICAS",
+     "tx": "nenhuma aparecia",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      38,
+      "Nenhuma"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    38,
+    "O livro",
+    -0.12
+   ],
+   "peca": {
+    "doc": "jobim_1965b",
+    "w": 2010,
+    "c": 38,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "jobim_1965b",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "2027",
+     "tx": "o ano do centenário",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      38,
+      "o ano do"
+     ]
+    }
+   ]
+  }
+ ],
+ "39": [
+  {
+   "q": [
+    39,
+    0
+   ],
+   "peca": {
+    "doc": "jobim_1972",
+    "w": 2010,
+    "c": 39,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "jobim_1972",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    39,
+    "aprendido",
+    -0.12
+   ],
+   "peca": {
+    "doc": "estatua",
+    "w": 2335,
+    "c": 39,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.25,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.25,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8
+  }
+ ]
+}

@@ -78,6 +78,8 @@ class Cena:
 class Diretor:
     def __init__(self, pasta):
         self.F = FM.Filme(pasta, {"planos": []}); self.V = self.F.V; self.S = self.F.S; self.pc = self.F.pecas; self.C = [Cena(self.F, c) for c in range(len(self.S))]; self.usos, self.movs, self.porque, self.falta, self.nplaca, self.ult_data, self.lado = {}, [], [], [], set(), -99, 0; self.E = J(f"{self.V}/imagens.json", {}); self.B = self.banco()
+        for x in self.S:                                          # o roteiro pode citar imagem que não foi achada: a cena usa as que existem
+            if x.get("bg") and x["bg"] not in self.B: x.pop("bg")
         for c, a in self.E.get("_anos", {}).items(): self.C[int(c)].ano = a
 
     # ---------- as imagens
@@ -88,6 +90,7 @@ class Diretor:
             except SystemExit: continue
             e = self.E.get(k, {}); tam = os.path.getsize(a); rec = e.get("recorte")
             if e.get("usa") is False: continue
+            if k.startswith("capa_") and any(o != k and g.get("file") and g.get("file") == f.get("file") for o, g in self.pc.F.items()): continue      # cópia feita para a miniatura
             if vi.get(k, {}).get("tam") != tam or vi[k].get("rec") != rec or "media" not in vi[k]: im = self.pc.imagem(k); vi[k] = {"tam": tam, "rec": rec, "w": im.shape[1], "h": im.shape[0], "cor": O.colorida(im), "luz": [round(float(v)) for v in np.percentile(im[::8, ::8].mean(2), (1.5, 98.5))], "media": round(float(im[::8, ::8].mean())), "rostos": [[round(v, 4) for v in r] for r in O.rostos(im)[:40]], "foco": [round(v, 3) for v in O.assunto(im)], "nit": O.nitidez(im)}; mudou = True
             elif "nit" not in vi[k]: vi[k]["nit"] = O.nitidez(self.pc.imagem(k)); mudou = True
             lo, hi = vi[k]["luz"]

@@ -1,0 +1,326 @@
+{
+ "jobim_chico_fic": {
+  "cap": "Tom Jobim e Chico Buarque no Festival Internacional da Canção",
+  "cenas": [
+   0,
+   27,
+   30
+  ],
+  "chama": [
+   "Ele ganhou",
+   "Em setembro",
+   "para dividir"
+  ],
+  "arquivo": "Tom Jobim e Chico Buarque no Festival Internacional da Canção (FIC) restored.jpg"
+ },
+ "jobim_1965": {
+  "cap": "Tom Jobim",
+  "cenas": [
+   2,
+   10,
+   23,
+   38
+  ],
+  "chama": [
+   "Este é",
+   "Tom aceitou",
+   "Tom Jobim estava",
+   "Ele comparou"
+  ],
+  "arquivo": "Tom Jobim, 1965.jpg"
+ },
+ "jobim_1965b": {
+  "cap": "Tom Jobim",
+  "cenas": [
+   0,
+   18,
+   24,
+   36
+  ],
+  "chama": [
+   "sozinho no",
+   "Tom Jobim fez",
+   "Tom aceitou",
+   "Dois anos"
+  ],
+  "arquivo": "Antônio Carlos Jobim.jpg",
+  "recorte": [
+   0.02,
+   0.02,
+   0.98,
+   0.94
+  ]
+ },
+ "jobim_1972": {
+  "cap": "Tom Jobim",
+  "cenas": [
+   1,
+   32,
+   34,
+   39
+  ],
+  "chama": [
+   "esse mesmo",
+   "No verão",
+   "Tom implicou",
+   "Numa entrevista"
+  ],
+  "arquivo": "Tom Jobim, 1972.tif"
+ },
+ "jobim_clarice": {
+  "cap": "Tom Jobim com a escritora Clarice Lispector",
+  "cenas": [
+   29,
+   39
+  ],
+  "chama": [
+   "Tom foi embora",
+   "que acreditava"
+  ],
+  "arquivo": "Clarice Lispector e Tom Jobim, sem data.tif",
+  "usa": false
+ },
+ "pai_jobim": {
+  "cap": "Jorge Jobim, o pai de Tom",
+  "cenas": [
+   5
+  ],
+  "chama": [
+   "O pai"
+  ],
+  "arquivo": "Jorge Jobim, por M. J. Garnier.jpg"
+ },
+ "vinicius_1960": {
+  "cap": "Vinicius de Moraes",
+  "cenas": [
+   10,
+   14
+  ],
+  "chama": [
+   "Vinicius procurava",
+   "Tom e Vinicius"
+  ],
+  "arquivo": "Vinicius de Moraes, 1960.tif"
+ },
+ "vinicius_1970": {
+  "cap": "Vinicius de Moraes",
+  "cenas": [],
+  "chama": [],
+  "arquivo": "Vinicius.jpg",
+  "usa": false
+ },
+ "vinicius_1973": {
+  "cap": "Vinicius de Moraes",
+  "cenas": [
+   27
+  ],
+  "chama": [
+   "uma aposta"
+  ],
+  "arquivo": "Vinicius de Moraes, 1973.tif",
+  "recorte": [
+   0.17,
+   0.02,
+   0.82,
+   0.76
+  ]
+ },
+ "elizeth_1960": {
+  "cap": "Elizeth Cardoso",
+  "cenas": [
+   11
+  ],
+  "chama": [
+   "Quem cantava"
+  ],
+  "arquivo": "Elizeth Cardoso (1960).tif"
+ },
+ "elizeth_grava": {
+  "cap": "Elizeth Cardoso no estúdio",
+  "cenas": [
+   7
+  ],
+  "chama": [
+   "arrumou emprego"
+  ],
+  "arquivo": "Elizeth Cardoso durante a gravação de seu LP com Moacyr Silva.tif"
+ },
+ "joao_getz": {
+  "cap": "João Gilberto e Stan Getz em Nova York",
+  "cenas": [
+   11,
+   18
+  ],
+  "chama": [
+   "João Gilberto",
+   "ele tocou"
+  ],
+  "arquivo": "João Gilberto e Stan Getz em Nova York (1972).tif"
+ },
+ "getz_1958": {
+  "cap": "Stan Getz, saxofonista",
+  "cenas": [
+   19
+  ],
+  "chama": [
+   "Getz avisou"
+  ],
+  "arquivo": "Stan Getz, tenor saxophonist at Kastrup Airport CPH, Copenhagen.jpg"
+ },
+ "getz_1959": {
+  "cap": "Stan Getz no palco, em Amsterdã",
+  "cenas": [
+   21
+  ],
+  "chama": [
+   "e o disco"
+  ],
+  "arquivo": "Optreden van Jazz at the Philharmonica in het concertgebouw. Stan Getz, tenors, Bestanddeelnr 910-2886.jpg"
+ },
+ "astrud_1966": {
+  "cap": "Astrud Gilberto canta na Holanda",
+  "cenas": [
+   19,
+   21
+  ],
+  "chama": [
+   "Astrud,",
+   "a gravação"
+  ],
+  "arquivo": "Astrud Gilberto 1966.jpg"
+ },
+ "astrud_1970": {
+  "cap": "Astrud Gilberto",
+  "cenas": [
+   20
+  ],
+  "chama": [
+   "E o nome"
+  ],
+  "arquivo": "Astrude Gilberto (1970).jpg"
+ },
+ "sinatra_1964": {
+  "cap": "Frank Sinatra",
+  "cenas": [
+   1,
+   23
+  ],
+  "chama": [
+   "com Frank",
+   "Frank Sinatra queria"
+  ],
+  "arquivo": "Frank Sinatra (1964 Reprise publicity photo).jpg"
+ },
+ "sinatra_1960": {
+  "cap": "Frank Sinatra",
+  "cenas": [
+   25
+  ],
+  "chama": [
+   "ele brincou"
+  ],
+  "arquivo": "Frank Sinatra laughing.jpg"
+ },
+ "sinatra_1962": {
+  "cap": "Frank Sinatra, à esquerda, com Laurence Harvey num filme",
+  "cenas": [
+   24
+  ],
+  "chama": [
+   "Sinatra cantava"
+  ],
+  "arquivo": "Sinatra and Harvey in Manchurian Candidate NYWTS.jpg"
+ },
+ "vandre_1968": {
+  "cap": "Geraldo Vandré",
+  "cenas": [
+   28,
+   29
+  ],
+  "chama": [
+   "O público",
+   "Vandré pegou"
+  ],
+  "arquivo": "Geraldo Vandré, Fundo Correio da Manhã - 2.tif"
+ },
+ "vandre_1968b": {
+  "cap": "Geraldo Vandré",
+  "cenas": [
+   28
+  ],
+  "chama": [
+   "uma música"
+  ],
+  "arquivo": "Geraldo Vandré, Fundo Correio da Manhã.tif"
+ },
+ "fic_cartaz": {
+  "cap": "Cartaz do primeiro Festival Internacional da Canção",
+  "cenas": [
+   30
+  ],
+  "chama": [
+   "Faltava a"
+  ],
+  "arquivo": "Poster for the Festival Internacional da Canção I (1966).jpg"
+ },
+ "elis_1970": {
+  "cap": "Elis Regina",
+  "cenas": [
+   34
+  ],
+  "chama": [
+   "Elis pensou"
+  ],
+  "arquivo": "Elis Regina en 1970.png"
+ },
+ "elis_praia": {
+  "cap": "Elis Regina no Teatro da Praia",
+  "cenas": [
+   34
+  ],
+  "chama": [
+   "A versão"
+  ],
+  "arquivo": "Elis Regina no Teatro da Praia.tif"
+ },
+ "mangueira_1992": {
+  "cap": "Desfile da Mangueira em homenagem a Tom Jobim",
+  "cenas": [
+   36
+  ],
+  "chama": [
+   "Em 1992"
+  ],
+  "arquivo": "Desfile da Escola de Samba Estação Primeira de Mangueira - Sambódromo da Marquês de Sapucaí, 1992 (2).jpg"
+ },
+ "aeroporto": {
+  "cap": "Aeroporto Tom Jobim, o Galeão",
+  "cenas": [
+   37
+  ],
+  "chama": [
+   "Quem chega"
+  ],
+  "arquivo": "Rio de Janeiro (state)-Galeão - Antônio Carlos Jobim International Airport 00001 02.jpg"
+ },
+ "tunel": {
+  "cap": "Obras do Túnel Rebouças",
+  "cenas": [
+   29
+  ],
+  "chama": [
+   "Dentro do túnel"
+  ],
+  "arquivo": "Obras do Túnel Rebouças (Década de 1960).jpg"
+ },
+ "estatua": {
+  "cap": "Estátua de Tom Jobim em Ipanema",
+  "cenas": [
+   39
+  ],
+  "chama": [
+   "aprendido"
+  ],
+  "arquivo": "Estatua de Tom Jobim, Río de Janeiro, Brasil (31067573973).jpg"
+ }
+}

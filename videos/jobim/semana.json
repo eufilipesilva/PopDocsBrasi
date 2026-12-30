@@ -42,17 +42,17 @@
    "fotos": {
     "Rio, 1968": "#1968|O FESTIVAL",
     "Tom Jobim vai": "jobim_1965b",
-    "Tanta certeza": "vinicius_1970",
+    "Tanta certeza": "vinicius_1973",
     "Se ganhasse": "#A APOSTA|UMA CAIXA DE UÍSQUE",
     "O público já": "vandre_1968",
     "uma música que": "vandre_1968b",
     "Só que o júri": "jobim_chico_fic",
     "Por três pontos": "#3 PONTOS|DE DIFERENÇA",
     "E o ginásio": "#VAIAS|NO GINÁSIO",
-    "Tom foi embora": "jobim_clarice",
+    "Tom foi embora": "#SOZINHO|NO FUSCA",
     "Dentro do túnel": "tunel",
     "Ganhou o festival": "jobim_1965b",
-    "E perdeu": "vinicius_1970"
+    "E perdeu": "vinicius_1973"
    }
   },
   {
@@ -91,13 +91,16 @@
    ],
    "fotos": {
     "Parece mentira": "#PARECE|MENTIRA",
-    "Ele procurava": "jobim_1965",
+    "e a história pode": "#LENDA|OU VERDADE?",
+    "Ele procurava": "jobim_1972",
+    "Tom Jobim.": "jobim_1965",
     "Queria gravar": "sinatra_1964",
     "O pessoal da": "joao_getz",
     "Sinatra cantava": "sinatra_1962",
     "E aí, o que": "jobim_1965b",
     "Cantou quase": "#QUASE|SUSSURRANDO",
     "Ele mesmo brincou": "sinatra_1960",
+    "desde que tive": "sinatra_1964",
     "O disco ficou": "#28 SEMANAS|NA PARADA AMERICANA",
     "Tudo por causa": "jobim_1972"
    },
@@ -148,8 +151,10 @@
     "Ela contava": "astrud_1970",
     "Garota de Ipanema.": "#GAROTA|DE IPANEMA",
     "Segundo ela": "getz_1959",
+    "esta canção": "astrud_1970",
     "Acertou em cheio": "getz_1958",
-    "O disco vendeu": "#MILHÕES|E UM GRAMMY",
+    "O disco vendeu": "#MILHÕES|DE CÓPIAS",
+    "e a gravação": "#UM|GRAMMY",
     "E o pagamento": "astrud_1966",
     "120 dólares": "#120|DÓLARES",
     "E o nome dela": "astrud_1970"
@@ -198,12 +203,13 @@
     "Agora imagina": "astrud_1966",
     "O nome mudou": "jobim_1965",
     "E a estreia": "#1962|A ESTREIA",
-    "Em 2023,": "#442|GRAVAÇÕES",
+    "Em 2023,": "#2023|442 GRAVAÇÕES",
+    "já eram": "astrud_1970",
     "E ela só": "jobim_1965b"
    },
    "epocas": {
     "Agora imagina": 0,
-    "E ela só": 0
+    "já eram": 0
    }
   },
   {
@@ -227,7 +233,7 @@
      {
       "em": "foi escrito",
       "texto": "EM PAPEL|DE PÃO",
-      "foto": "jobim_clarice"
+      "foto": "jobim_1965b"
      }
     ]
    },
@@ -246,7 +252,7 @@
     "1972.": "#1972|NUM SÍTIO",
     "Tom Jobim está": "jobim_1972",
     "No fim de": "#LETRA E MELODIA|DE UMA VEZ",
-    "E ele escreve": "jobim_clarice",
+    "E ele escreve": "#NO PAPEL|DE PÃO",
     "Chico Buarque chegou": "jobim_chico_fic",
     "Águas de Março": "#ÁGUAS|DE MARÇO",
     "E sabe onde": "jobim_1972",
@@ -295,7 +301,7 @@
    "fotos": {
     "Los Angeles, 1974": "#1974|LOS ANGELES",
     "No estúdio, nada": "jobim_1972",
-    "Implica com": "jobim_clarice",
+    "Implica com": "jobim_1965",
     "Só tem um": "#O ARRANJADOR|É O MARIDO",
     "Ela pensa": "elis_1970",
     "Não voltou": "#ELA|FICOU",
@@ -344,10 +350,11 @@
     "E um pesquisador": "jobim_1965",
     "Gabriel Gonzaga foi": "jobim_1972",
     "Comparou cada": "#DISCO|POR DISCO",
+    "Comparou com": "#PARTITURA|POR PARTITURA",
     "Doze não": "#12|MÚSICAS",
     "Estima-se": "#ANOS 50|ANTES DA BOSSA NOVA",
     "Ou seja": "#QUASE 70|ANOS NO PAPEL",
-    "O livro com": "jobim_clarice",
+    "O livro com": "estatua",
     "O ano em": "#2027|100 ANOS DE TOM"
    },
    "epocas": {
@@ -362,8 +369,7 @@
   "jobim_1965",
   "jobim_1965b",
   "jobim_1972",
-  "jobim_chico_fic",
-  "jobim_clarice"
+  "jobim_chico_fic"
  ],
  "focos": {}
 }
