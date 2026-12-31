@@ -1,6 +1,6 @@
 # Roteiro: O Bruxo do Cosme Velho: a vida e as histórias de Machado de Assis
 
-Longo: 46 cenas, 8145 caracteres, cerca de 10 minutos. Shorts: 6, 3278 caracteres de voz nova.
+Longo: 46 cenas, 8182 caracteres, cerca de 10 minutos. Shorts: 6, 3278 caracteres de voz nova.
 
 **1.** Um defunto que escreve as próprias memórias. Um médico que interna quatro quintos de uma cidade. E uma pergunta que o Brasil faz há mais de cem anos: Capitu traiu ou não traiu?  
 **2.** Todas essas histórias saíram da cabeça de um menino criado no Morro do Livramento, neto de escravizados, que não pôde fazer escola regular.  
@@ -67,7 +67,7 @@ Longo: 46 cenas, 8145 caracteres, cerca de 10 minutos. Shorts: 6, 3278 caractere
 **43.** Em 1939, uma revista infantil desenhou um Machado branco, reverenciado por duas crianças brancas.  
 **44.** Para a historiadora Raquel Campos, houve um processo de embranquecimento de Machado. E a reivindicação dele como escritor negro é recente. O neto de escravizados que estudou como pôde é, para a Academia, o escritor maior das letras brasileiras. E a pergunta de Dom Casmurro continua sem resposta. Quem decide é você.  
 **45.** Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.  
-**46.** Se esta história te fez pensar, inscreva-se no canal. Toda semana, um novo dossiê.  
+**46.** Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos. Toda semana, um novo vídeo. Até mais!  
 
 # Shorts
 

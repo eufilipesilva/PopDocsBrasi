@@ -34,15 +34,16 @@
  "music_volume": 0.2,
  "thumb": {
   "photo": "machado_1890",
-  "cheia": true,
+  "cheia": false,
   "face_x": 0.5,
-  "pos": "center 25%",
-  "title": "O BRUXO DO COSME VELHO",
-  "band": "A vida e as histórias de Machado de Assis",
-  "size": 150,
-  "band_size": 45,
+  "pos": "center 38%",
+  "title": "MACHADO DE ASSIS",
+  "band": "A vida e as histórias do Bruxo do Cosme Velho",
+  "size": 130,
+  "band_size": 42,
   "kick": "",
-  "stamp": ""
+  "stamp": "",
+  "v": "0c36fcfd"
  },
  "cores": {
   "fundo": "#15110C",

@@ -204,7 +204,7 @@ R = [
  (dict(t='end'),
   [f('Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.', T)]),
  (dict(t='end', credits=True, bg='machado_1904'),
-  [f('Se esta história te fez pensar, inscreva-se no canal.', T), f('Toda semana, um novo dossiê.', T)]),
+  [f('Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos.', T), f('Toda semana, um novo vídeo. Até mais!', T)]),
 ]
 
 # ---------------------------------------------------------------- Shorts, na ordem de postar
