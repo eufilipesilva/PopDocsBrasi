@@ -6,3 +6,5 @@ faster-whisper
 openpyxl
 psutil
 soundfile
+pywebview
+pywin32

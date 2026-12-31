@@ -14,7 +14,9 @@ Comece por **Saúde do sistema**. Depois, veja o registro do trabalho: na Montag
 | CUDA out of memory | outro programa está usando a placa de vídeo | feche o jogo ou o outro programa e tente de novo |
 | Erro 401 da ElevenLabs | chave errada | confira a chave na nuvem |
 | imagem que não baixa | o Commons limita a umas 23 a cada 10 minutos | espere e prepare de novo |
-| O Estúdio já está aberto | há outra janela preta aberta | use a página que já está aberta |
+| O Estúdio já está aberto | há uma janela preta do jeito antigo aberta | feche a janela preta e clique no ícone de novo |
+| a janela do Estúdio não abre | falta o pywebview ou o WebView2 | use `estudio\ABRIR_ESTUDIO.bat`; o motivo está em `registros\servidor.txt`, na pasta de trabalho |
+| música apagada na lista | ela ainda não foi baixada | `python motor\trilhas.py`; o Commons às vezes pede para esperar |
 | a página fica vazia | o navegador guardou a versão velha | Ctrl + F5 |
 
 ## Refazer do zero sem perder nada

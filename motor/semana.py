@@ -36,6 +36,7 @@ import datetime, difflib, hashlib, json, math, os, re, subprocess, sys, types
 import cv2, numpy as np
 from PIL import Image, ImageDraw
 AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, AQUI)
+import cores; cores.entra(__file__)                          # vídeo com kit de cores
 import filme as FM, graficos as GR, tipografia as TIP
 from comum import achar_narracao, chave_narracao, le_voz, work_dir
 from diretor import MES, Diretor, norm
@@ -693,7 +694,7 @@ def pintor(X, c):
 def assina(X, c, P):
     """muda quando muda qualquer coisa que se vê ou se ouve no Short: a direção dele, os tempos, a voz, a música, as imagens e os créditos"""
     ims = sorted({k for p in c.planos for k in p["ks"]} | set(getattr(c, "usadas", [])) | {k for k in (c.d.get("capa", {}).get("foto"),) if k in X.pc.F}); T = X.cfg.get("musicas") or [X.cfg["music"]]; tira = ("shorts", "comeca", "assunto")
-    x = json.dumps([{k: v for k, v in c.d.items() if k not in ("yt", "desc", "tags")}, {k: v for k, v in X.E.items() if k not in tira and not isinstance(v, dict)}, {k: {i: j for i, j in v.items() if i in ims} for k, v in X.E.items() if k not in tira and isinstance(v, dict)}, c.planos, c.ws, P.ls if hasattr(P, "ls") else 0, [(k, X.pc.credito(k), X.B.get(k), os.path.getsize(X.pc.arquivo(k))) for k in ims], T[c.d.get("musica", 0) % len(T)]["file"], X.cfg.get("music_volume", .2)], ensure_ascii=False, sort_keys=True, default=str)
+    x = json.dumps([{k: v for k, v in c.d.items() if k not in ("yt", "desc", "tags")}, {k: v for k, v in X.E.items() if k not in tira and not isinstance(v, dict)}, {k: {i: j for i, j in v.items() if i in ims} for k, v in X.E.items() if k not in tira and isinstance(v, dict)}, c.planos, c.ws, P.ls if hasattr(P, "ls") else 0, [(k, X.pc.credito(k), X.B.get(k), os.path.getsize(X.pc.arquivo(k))) for k in ims], T[c.d.get("musica", 0) % len(T)]["file"], X.cfg.get("music_volume", .2), *([X.cfg["thumb"]["v"]] if (X.cfg.get("thumb") or {}).get("v") else []), *([cores.marca()] if cores.KIT else [])], ensure_ascii=False, sort_keys=True, default=str)
     return hashlib.sha1(x.encode() + (np.clip(c.som, -1, 1) * 32767).astype(np.int16).tobytes()).hexdigest()[:16]
 
 

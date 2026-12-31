@@ -39,7 +39,7 @@ python -m venv .venv
 ```
 
 5. Diga onde ficam os arquivos pesados: crie `.popdocs\pasta-de-trabalho.txt` na sua pasta de usuário, com uma linha, por exemplo `F:\popdocs-work`.
-6. Abra `estudio\ABRIR_ESTUDIO.bat` e veja **Desenvolvedor → Saúde do sistema**. O que faltar aparece com o jeito de resolver.
+6. Rode `.venv\Scripts\python motor\trilhas.py` (baixa as músicas) e `.venv\Scripts\python estudio\programa.py instala` (cria o ícone). Abra o Estúdio e veja **Desenvolvedor → Saúde do sistema**. O que faltar aparece com o jeito de resolver.
 7. As fotos voltam sozinhas: *Preparar as cenas* baixa de novo o que está no `imagens.json`.
 
 ## Como o Estúdio funciona por dentro

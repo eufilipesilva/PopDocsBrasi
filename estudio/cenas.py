@@ -7,6 +7,7 @@ Não grava vídeo e não muda nada do dossiê: só desenha um quadro de cada cen
 """
 import json, os, re, subprocess, sys, time
 AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(os.path.dirname(AQUI), "motor")); PARTES = 2
+import cores; cores.entra()
 import cv2, numpy as np
 
 

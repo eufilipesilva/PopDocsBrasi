@@ -36,7 +36,7 @@ Este é o mapa do projeto. Ele diz em que ordem as coisas acontecem, que arquivo
 
 ## Comandos do dia a dia (no PC)
 
-**Estúdio novo (dossiês com `roteiro.py`):** dois cliques em `estudio\ABRIR_ESTUDIO.bat`. Abre `http://localhost:8780` no navegador, só neste PC. O guia completo está dentro dele, na aba Desenvolvedor, e em `estudio/guia/`.
+**Estúdio novo (dossiês com `roteiro.py`):** ícone **Estúdio PopDocs** na área de trabalho (`python estudio\programa.py instala` cria). Se não abrir, dois cliques em `estudio\ABRIR_ESTUDIO.bat`: a mesma coisa no navegador, em `http://localhost:8780`. O guia completo está dentro dele, na aba Desenvolvedor, e em `estudio/guia/`.
 
 Estúdio dos dossiês antigos (abre `http://localhost:8765` no navegador):
 

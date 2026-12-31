@@ -22,7 +22,21 @@ Quase tudo o que aparece na tela se muda na **Ilha de edição**, com o mouse. D
 
 Atalhos: **setas** movem a peça escolhida (com Shift, mais longe), **Delete** tira, **Ctrl+S** guarda, **Esc** sai.
 
-Editar uma cena não muda as outras. Ficam fora da Ilha: o texto falado (*Roteiro*, porque precisa gravar voz), a música e a capa do vídeo longo. Estão nas tabelas abaixo, junto com o arquivo de cada coisa, para quem prefere mexer direto.
+Editar uma cena não muda as outras. O texto falado fica no *Roteiro*, porque precisa gravar voz. A capa, a música e as cores ficam na tela *Arte*. As tabelas abaixo dizem o arquivo de cada coisa, para quem prefere mexer direto.
+
+## A tela Arte
+Tudo começa igual ao padrão do canal. Só muda o que você mudar, e só naquele vídeo.
+
+| Parte | O que dá para fazer |
+|---|---|
+| **Capa** | Trocar a foto, arrastar o enquadramento, mudar título, faixa e tamanhos, usar a foto inteira, ligar ou desligar a linha pequena de cima |
+| **Música** | Escolher por capítulo, começar por um jeito pronto, ouvir com a sua voz por cima, mudar o volume, pôr uma música sua |
+| **Cores e letra** | Escolher um kit, criar e salvar o seu, trocar a letra dos títulos, marcar o vídeo como *Especial* |
+
+- **Guardar** grava. **Voltar à anterior** desfaz, até 30 vezes.
+- A capa também aparece no fim dos 7 Shorts. Depois de guardar, o Estúdio mostra o botão **Montar de novo** com o que ficou velho.
+- Título grande demais diminui sozinho até caber.
+- Trocou a música? O crédito do fim do vídeo e o da descrição mudam sozinhos.
 
 ## No vídeo longo
 | Quero mudar | Onde |
@@ -32,8 +46,9 @@ Editar uma cena não muda as outras. Ficam fora da Ilha: o texto falado (*Roteir
 | Um plano só | `ajustes.json`: `{"13.2": {"trans": "corte"}}` (cena 13, segundo plano) |
 | O nome de alguém na faixa | `placa` no `imagens.json` |
 | O ano da foto | `date` no `imagens.json` |
-| A capa | `thumb` no `video.json`, depois `motor.py ... thumb` |
-| A música | `trilhas` e `music_volume` no `video.json` |
+| A capa | tela *Arte*, ou `thumb` no `video.json` e depois `motor.py ... thumb` |
+| A música | tela *Arte*, ou `musicas` e `music_volume` no `video.json` |
+| As cores e a letra | tela *Arte*, ou `kit`, `cores` e `letra` no `video.json` |
 
 ## Nos Shorts
 | Quero mudar | Onde |

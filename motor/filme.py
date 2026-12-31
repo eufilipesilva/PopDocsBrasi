@@ -388,13 +388,14 @@ class Filme(MS.Video):
 
     def pedacos(self, alvo=60.):
         """[(de, até, assinatura)]: o filme em pedaços de uns 60 s, cortados em cortes secos. A assinatura muda se mudar qualquer coisa que aparece no pedaço"""
+        import cores
         le = lambda x: open(f"{AQUI}/{x}.py", encoding="utf-8").read(); eu = le("filme"); cod = hashlib.sha1("".join([eu.split("    def pedacos(")[0], eu.split("\ndef _sobre(")[-1].split("\nif __name__")[0], le("mesa"), le("tipografia")]).encode()).hexdigest(); secos = [round(a * FPS) / FPS for p, a, _ in self.L[1:] if p.get("trans", "corte") == "corte"]; C = [0.]
         while self.fim - C[-1] > alvo * 1.5 and (v := [x for x in secos if x - C[-1] >= alvo * .5 and self.fim - x >= alvo * .4]): C.append(min(v, key=lambda x: abs(x - C[-1] - alvo)))
         C.append(self.fim); P = []
         for a, b in zip(C, C[1:]):
             L = [(p, x, y) for p, x, y in self.L if x < b - 1e-6 and y > a + 1e-6]; tx = json.dumps([p for p, _, _ in L], ensure_ascii=False); im = sorted({k for k in _palavras([p for p, _, _ in L]) if k in self.pecas.F}); caps = [self.S[p["capitulo"]] for p, _, _ in L if "capitulo" in p]
             fichas = [(k, self.pecas.credito(k), self.pecas.bases.get(k), os.path.getsize(self.pecas.arquivo(k))) for k in im]; quando = [[round(self.quando(k["q"], p), 3) if "q" in k else 0 for x in ("cards", "placas", "sobre") for k in p.get(x, [])] + [round(t, 3) for t in (x, y)] for p, x, y in L]
-            P.append((a, b, hashlib.sha1(json.dumps([cod, tx, quando, fichas, caps, self.pecas.D.get("capitulos"), [x for x in self.leg if x[0] < b and x[1] > a], [x for x in self.fontes if x[0] < b and x[1] > a], a, b], ensure_ascii=False, default=str).encode()).hexdigest()[:16]))
+            P.append((a, b, hashlib.sha1(json.dumps([cod + cores.marca(), tx, quando, fichas, caps, self.pecas.D.get("capitulos"), [x for x in self.leg if x[0] < b and x[1] > a], [x for x in self.fontes if x[0] < b and x[1] > a], a, b], ensure_ascii=False, default=str).encode()).hexdigest()[:16]))
         return P
 
     def tudo(self, pasta, direcao, out=None):
@@ -486,6 +487,7 @@ def _sobre(s, r, k, al, pc):
 
 if __name__ == "__main__":
     if not sys.flags.utf8_mode: sys.exit(subprocess.call([sys.executable, "-X", "utf8"] + sys.argv))
+    import cores; cores.entra(__file__)                       # vídeo com kit de cores
     a = sys.argv[1:]; op = lambda k, v=None: a[a.index(k) + 1] if k in a else v; dire = op("--direcao", "filme.json"); F = Filme(a[0], dire)
     if "--folha" in a: F.folha([x for p, i, f in F.L for x in ([i + .3] if "capitulo" in p else [i + min(1.2, (f - i) * .3), (i + f) / 2, f - .15])], op("--saida", "folha.jpg"), 6)
     elif "--quadros" in a: F.folha([float(x) for x in op("--quadros").split(",")], op("--saida", "folha.jpg"), 4)

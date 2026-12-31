@@ -12,6 +12,7 @@ Nada aqui gasta crédito de voz, publica nem mexe no vídeo antigo: a saída fic
 import base64, html, json, os, re, subprocess, sys, time
 import cv2, numpy as np
 AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, AQUI)
+import cores; cores.entra()
 mmss = lambda t: f"{int(t // 60)}:{t % 60:04.1f}"
 
 

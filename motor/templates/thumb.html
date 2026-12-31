@@ -16,6 +16,8 @@
 .cheia .fade{display:none}
 .cheia .vig{background:linear-gradient(0deg,rgba(0,0,0,.82) 5%,rgba(0,0,0,.42) 60%,rgba(0,0,0,.05) 100%)}
 .cheia .r{left:56px;right:56px;justify-content:flex-end;padding-bottom:64px}
+.cheia .k:not(:empty){align-self:flex-start;background:color-mix(in srgb,var(--bg) 90%,transparent);color:var(--ac);padding:7px 12px 8px 17px;margin-bottom:8px}
+.cheia .pd{background:color-mix(in srgb,var(--bg) 88%,transparent)}
 .cheia .big{text-shadow:0 4px 22px rgba(0,0,0,.75);line-height:1.06}
 </style></head><body><div id="t">
 <div class="ph" id="ph"></div><div class="fade"></div><div class="vig"></div>
@@ -24,4 +26,7 @@
 <div class="stamp" id="stamp"></div>
 </div><script>window.setT=T=>{const C=T.cores||{},r=document.documentElement.style;r.setProperty('--bg',C.fundo||'#0B0B0B');r.setProperty('--fg',C.texto||'#F2F2F2');r.setProperty('--ac',C.destaque||C.texto||'#F2F2F2');document.getElementById('ph').style.backgroundImage='url('+T.photo+')';document.getElementById('ph').style.backgroundPosition=T.pos||'center 20%';
 t.className=T.cheia?'cheia':'';if(T.band_size)band.style.fontSize=T.band_size+'px';
-k.textContent=T.kick||'';big.textContent=T.title||'';big.style.fontSize=(T.size||150)+'px';band.textContent=T.band||'';stamp.textContent=T.stamp||'';stamp.style.display=T.stamp?'':'none';}</script></body></html>
+k.textContent=T.kick||'';big.textContent=T.title||'';big.style.fontSize=(T.size||150)+'px';band.textContent=T.band||'';stamp.textContent=T.stamp||'';stamp.style.display=T.stamp?'':'none';}
+/* depois que a letra carrega: título ou faixa que não cabe na capa diminui até caber */
+window.cabe=()=>{const r=document.querySelector('.r'),n=e=>parseFloat(getComputedStyle(e).fontSize),alto=()=>[...r.children].reduce((a,e)=>a+e.offsetHeight+parseFloat(getComputedStyle(e).marginTop)+parseFloat(getComputedStyle(e).marginBottom),0),max=()=>720-(t.className?90:0);let i=0;
+while(i++<90&&(big.scrollWidth>big.clientWidth+1||alto()>max())){if(big.scrollWidth<=big.clientWidth+1&&band.offsetHeight>n(band)*2.1&&n(band)>30)band.style.fontSize=n(band)-2+'px';else if(n(big)>50)big.style.fontSize=n(big)-3+'px';else break}}</script></body></html>

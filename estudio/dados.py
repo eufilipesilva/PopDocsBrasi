@@ -68,10 +68,11 @@ def etapas(s):
     elif r["ok"] >= r["total"] or gravada: ok("roteiro", "ok", "aprovado")
     else: ok("roteiro", "falta", f"{r['ok']} de {r['total']} falas aprovadas")
     ok("voz", "ok" if gravada else "falta", "gravada" if gravada else "falta o semana.json" if falta < 0 else f"{falta} falas, {car} caracteres")
+    MU = J(f"{A['cenas']}/editadas.json", {}) or {}; mex = lambda q, t: any(k.startswith(q + "/") and h > t for k, h in MU.items())      # mudado no Estúdio depois da montagem (cena, capa ou música)
     f = quando(f"{V}/filme.json"); ped = pedidos(s); n = sum(len(x) for x in ped.values())
     ok("cenas", "falta" if not (f and nomes) else "atencao" if n else "ok", "ainda não dirigidas" if not f else "faltam os Shorts" if not nomes else f"{n} pedidos de mudança" if n else "prontas")
-    m = quando(A["longo"]); ok("longo", "falta" if not m else "velho" if f > m + 60 else "ok", "não montado" if not m else "as cenas mudaram depois da montagem" if f > m + 60 else "pronto")
-    q = {x: quando(f"{A['semana']}/{s}-{x}.mp4") for x in nomes}; t = quando(f"{V}/semana.json"); feitos = [x for x in nomes if q[x]]; g = f"{work_dir(s)}-semana/gravados.json"; ja = J(g, {}) or {}; velhos = [x for x in feitos if t > max(q[x], quando(g) if x in ja else 0) + 60]      # gravados.json: o semana.py anota de que direção saiu cada Short
+    m = quando(A["longo"]); ok("longo", "falta" if not m else "velho" if f > m + 60 or mex("longo", m) else "ok", "não montado" if not m else "as cenas mudaram depois da montagem" if f > m + 60 else "mudou no Estúdio depois da montagem" if mex("longo", m) else "pronto")
+    q = {x: quando(f"{A['semana']}/{s}-{x}.mp4") for x in nomes}; t = quando(f"{V}/semana.json"); feitos = [x for x in nomes if q[x]]; g = f"{work_dir(s)}-semana/gravados.json"; ja = J(g, {}) or {}; velhos = [x for x in feitos if t > max(q[x], quando(g) if x in ja else 0) + 60 or mex(x, q[x])]      # gravados.json: o semana.py anota de que direção saiu cada Short
     ok("shorts", "falta" if len(feitos) < len(nomes) or not nomes else "velho" if velhos else "ok", f"{len(feitos)} de {len(nomes)}" if len(feitos) < len(nomes) or not nomes else "o semana.json mudou depois" if velhos else f"{len(nomes)} prontos")
     vs = glob.glob(glob.escape(A["publicar"]) + "/*/1 video.mp4"); novo = max([m, *q.values()], default=0); guard = min([quando(x) for x in vs], default=0); L = f"{A['publicar']}/0 - VIDEO LONGO/1 video.mp4"
     igual = m and os.path.exists(L) and os.path.getsize(L) == os.path.getsize(A["longo"]); ok("pasta", "ok" if igual and len(vs) == len(nomes) + 1 else "velho" if vs and m else "falta", f"{len(vs)} vídeos" if vs else "não criada")

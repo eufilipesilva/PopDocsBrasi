@@ -1,6 +1,6 @@
 """Estúdio PopDocs: a página local (http://localhost:8780) onde se acompanha, revisa, monta e publica cada dossiê.
 
-abrir:  dois cliques em estudio/ABRIR_ESTUDIO.bat     (ou: python estudio/servidor.py [--porta 8780] [--sem-navegador])
+abrir:  o programa "Estúdio PopDocs" (programa.py) ou dois cliques em estudio/ABRIR_ESTUDIO.bat     (ou: python estudio/servidor.py [--porta 8780] [--sem-navegador])
 
 Só atende este computador. Quem trabalha são os programas da pasta motor/; o Estúdio põe os trabalhos numa fila, um por vez, e mostra o andamento.
   dados.py      em que etapa está cada dossiê, roteiro, cenas, textos, programação
@@ -17,13 +17,13 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, unquote, urlparse
 import psutil
 AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, AQUI)
-import dados as DD, dev as DEV, ia as IA
+import arte as AR, dados as DD, dev as DEV, ia as IA
 from comum import work_dir
 PORTA = 8780; RAIZ = DD.RAIZ; MOTOR = DD.MOTOR; BASE = os.path.join(os.path.dirname(work_dir("x")), "estudio"); os.makedirs(BASE, exist_ok=True)
 CONF, FILA_F, TEMPOS_F, LOGS = os.path.join(AQUI, "config.json"), f"{BASE}/fila.json", f"{BASE}/tempos.json", f"{BASE}/registros"; os.makedirs(LOGS, exist_ok=True)
-TRAVA = threading.RLock(); SITE = threading.Lock(); NOVO = threading.Condition(TRAVA); FILA, HIST = [], []; EST = {"seq": 0, "pausada": False, "jogo": "", "fora": ""}; MAQ = {}
+TRAVA = threading.RLock(); SITE = threading.Lock(); SOM = threading.Lock(); ARTE = threading.Lock(); NOVO = threading.Condition(TRAVA); FILA, HIST = [], []; EST = {"seq": 0, "pausada": False, "jogo": "", "fora": ""}; MAQ = {}
 TUTORIAL = f"{BASE}/tutorial.mp4"      # o vídeo que explica o Estúdio, mostrado em Comece aqui
-SEM_JANELA = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+SEM_JANELA = getattr(subprocess, "CREATE_NO_WINDOW", 0); VERSAO = max(int(os.path.getmtime(os.path.join(AQUI, f))) for f in os.listdir(AQUI) if f.endswith(".py"))
 
 
 def conf(): return {"modo_jogo": True, "jogos": [], **(DD.J(CONF, {}) or {})}
@@ -39,7 +39,8 @@ PESADO = {"preparar", "longo", "shorts", "ilha"}
 def comandos(j):
     V = f"videos/{j['slug']}"; t = j["tipo"]
     if t == "preparar": return [prog("motor/produz.py", V), prog("motor/semana.py", V)] if os.path.exists(f"{RAIZ}/{V}/semana.json") else [prog("motor/produz.py", V)]
-    if t == "longo": return [prog("motor/produz.py", V, "--final")]
+    if t == "longo":                                              # música trocada na tela Arte: antes de montar, o som é refeito
+        A = DD.arquivos(j["slug"]); nova = (DD.J(f"{A['cenas']}/editadas.json", {}) or {}).get("longo/musica", 0) > DD.quando(f"{RAIZ}/{V}/saidas/{j['slug']}-som.m4a"); return [*([prog("motor/produz.py", V)] if nova else []), prog("motor/produz.py", V, "--final")]
     if t == "shorts": return [prog("motor/semana.py", V, *j.get("nomes", []), "--final", *(["--tudo"] if j.get("tudo") else []))]
     if t == "pasta": P = DD.programacao()[j["slug"]]; return [prog("motor/publicar.py", V, P["pasta"], *([P["link"]] if P["link"] else []))]
     if t == "ilha": return [prog("estudio/cenas.py", V)]
@@ -283,16 +284,23 @@ class H(BaseHTTPRequestHandler):
         u = urlparse(self.path); p = [unquote(x) for x in u.path.strip("/").split("/")]; q = {k: v[0] for k, v in parse_qs(u.query).items()}
         if u.path == "/": return self.envia(open(f"{AQUI}/estudio.html", "rb").read(), tipo="text/html; charset=utf-8")
         if u.path == "/editor.js": return self.envia(open(f"{AQUI}/editor.js", "rb").read(), tipo="text/javascript; charset=utf-8")
+        if u.path == "/arte.js": return self.envia(open(f"{AQUI}/arte.js", "rb").read(), tipo="text/javascript; charset=utf-8")
+        if u.path == "/molde": return self.arquivo(f"{MOTOR}/templates/thumb.html")
+        if p[0] == "capafoto" and len(p) == 3: return self.envia(AR.capa_foto(p[1], p[2], min(1., max(0., float(q.get("x", .5)))), q.get("c") == "1"), tipo="image/jpeg")
+        if p[0] == "som" and len(p) == 3: return self.arquivo(AR.som_de(p[1], p[2]))
+        if p[0] == "ouvir" and len(p) == 3:
+            with SOM: return self.envia(open(AR.ouve(p[1], p[2], float(q.get("t", 0)), float(q.get("v", .2))), "rb").read(), tipo="audio/mp4")
         if p[0] == "previa" and len(p) == 2: DD.pasta(p[1]); return self.arquivo(f"{DD.arquivos(p[1])['cenas']}/previa.mp4")
         if u.path == "/tutorial": return self.arquivo(TUTORIAL)
-        if p[0] == "fonte": return self.arquivo({"oswald": f"{MOTOR}/fontes/Oswald.ttf", "plex": f"{MOTOR}/fontes/Plex.ttf"}.get(p[1]))
+        if p[0] == "fonte": return self.arquivo({"oswald": f"{MOTOR}/fontes/Oswald.ttf", "plex": f"{MOTOR}/fontes/Plex.ttf", **{x["id"]: f"{MOTOR}/fontes/{x['arquivo']}" for x in DD.J(f"{MOTOR}/letras.json", []) if x["id"]}}.get(p[1]))
         if p == ["api", "painel"]: return self.envia({"etapas": DD.ETAPAS, "dossies": [DD.resumo(s) for s in DD.dossies() if DD.programacao()[s]["situacao"] not in ("arquivo", "fora")]})
+        if p == ["api", "versao"]: return self.envia({"v": VERSAO, "ocupado": any(j["estado"] == "rodando" for j in FILA)})
         if p == ["api", "fila"]:
             with TRAVA: return self.envia({"fila": [publico(j) for j in FILA], "hist": [publico(j) for j in HIST[:12]], "maq": MAQ, **{k: EST[k] for k in ("pausada", "jogo", "fora")}, "modo_jogo": conf()["modo_jogo"], "jogos": conf()["jogos"]})
         if p[:2] == ["api", "registro"]:
             j = next((x for x in [*FILA, *HIST] if x["id"] == int(p[2])), None); return self.envia({"t": texto_log({**(j or {}), "log": (j or {}).get("log") or (f"{LOGS}/{j['id']}-{j['slug']}-{j['tipo']}.txt" if j else "")})[-20000:]})
         if p[:2] == ["api", "d"] and len(p) == 4:
-            s = p[2]; DD.pasta(s); f = {"roteiro": DD.roteiro, "cenas": DD.cenas, "acervo": DD.acervo, "publicacao": DD.publicacao, "voz": DD.pedido_voz, "pedidos": DD.pedidos, "resumo": DD.resumo}.get(p[3])
+            s = p[2]; DD.pasta(s); f = {"roteiro": DD.roteiro, "cenas": DD.cenas, "acervo": DD.acervo, "publicacao": DD.publicacao, "voz": DD.pedido_voz, "arte": AR.tudo, "pedidos": DD.pedidos, "resumo": DD.resumo}.get(p[3])
             if f: return self.envia(f(s))
         if p[0] == "mini" and len(p) == 4: DD.pasta(p[1]); return self.arquivo(f"{DD.arquivos(p[1])['cenas']}/{p[2]}/{p[3]}") if DD.RE_NOME.fullmatch(p[2]) and re.fullmatch(r"[\d.]+\.jpg", p[3]) else self.envia({"erro": "não encontrado"}, 404)
         if p[0] == "img" and len(p) == 3: f = DD.imagem(p[1], p[2]); return self.arquivo(pequena(f, min(1600, int(q.get("l", 360)))) if f else None)
@@ -310,7 +318,7 @@ class H(BaseHTTPRequestHandler):
 
     def post(self):
         n = int(self.headers.get("Content-Length") or 0)
-        if n > (60_000_000 if self.path.endswith("/foto") else 2_000_000): self.close_connection = True; raise ValueError("pedido grande demais")
+        if n > (60_000_000 if self.path.endswith(("/foto", "/arte")) else 2_000_000): self.close_connection = True; raise ValueError("pedido grande demais")
         corpo = self.rfile.read(n)
         if self.headers.get("X-Estudio") != "1": return self.envia({"erro": "acesso negado"}, 403)      # outro site não consegue mandar este cabeçalho
         b = json.loads(corpo or b"{}"); p = urlparse(self.path).path.strip("/").split("/"); ok = lambda **k: self.envia({"ok": True, **k})
@@ -318,6 +326,7 @@ class H(BaseHTTPRequestHandler):
             nomes = [str(x) for x in b.get("nomes", [])]; s = b["slug"]
             if nomes and not set(nomes) <= {d["nome"] for d in (DD.J(f"{DD.pasta(s)}/semana.json", {}) or {}).get("shorts", [])}: raise ValueError("Short desconhecido")
             return ok(fila=enfileira(s, str(b["tipo"]), nomes=nomes, tudo=bool(b.get("tudo")), ficha=str(b.get("ficha") or ""), papel=str(b.get("papel") or "")))
+        if p == ["api", "sair"]: ok(); threading.Thread(target=self.server.shutdown, daemon=True).start(); return
         if p == ["api", "cancelar"]: return ok(saiu=cancela(int(b["id"])))
         if p == ["api", "pausar"]:
             with NOVO: EST["pausada"] = bool(b.get("pausada")); salva_fila(); NOVO.notify_all()
@@ -347,6 +356,14 @@ class H(BaseHTTPRequestHandler):
                 except (SystemExit, OSError) as e: raise ValueError(str(e) if isinstance(e, SystemExit) else "o site do Commons não respondeu: tente daqui a pouco")
                 if Edita.p and Edita.slug == s: Edita.pede(s, {"op": "fotos"})
                 return ok(chave=k)
+            if p[3] == "arte":
+                f = {"capa": AR.capa_guarda, "cores": AR.cores_guarda, "volta": lambda s, b: AR.volta(s, str(b["tipo"])), "musica": lambda s, b: AR.musica_guarda(s, b["escolha"], b["volume"]), "nova": lambda s, b: {"id": AR.musica_nova(s, b), **AR.tudo(s)}, "kit": lambda s, b: {"id": AR.kit_novo(b), **AR.tudo(s)}, "kit_tira": lambda s, b: AR.kit_tira(str(b["id"])) or AR.tudo(s)}[b["op"]]
+                if b["op"] in ("capa", "cores", "volta", "musica") and any(j["slug"] == s and j["estado"] == "rodando" and j["tipo"] in ("preparar", "longo", "shorts", "ilha") for j in FILA): raise ValueError("este dossiê está sendo montado: espere terminar para guardar")
+                with ARTE:
+                    r = f(s, b)
+                    if Edita.p and Edita.slug == s and b["op"] in ("cores", "volta"):
+                        with Edita.trava: Edita.fecha()            # o editor de cenas abre de novo com as cores novas
+                return self.envia(r)
             if p[3] == "decide":
                 with TRAVA: [DD.decide(s, b["tipo"], c, b.get("e", ""), str(b.get("nota") or "")) for c in (b["chaves"] if "chaves" in b else [b["chave"]])]
                 return ok()

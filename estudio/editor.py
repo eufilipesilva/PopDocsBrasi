@@ -17,6 +17,7 @@ Antes de cada gravação fica uma cópia em <pasta de trabalho>/<dossiê>-estudi
 import base64, copy, hashlib, json, math, os, re, shutil, subprocess, sys, time, types
 AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [AQUI, os.path.join(os.path.dirname(AQUI), "motor")]
 import cv2, numpy as np
+import cores; cores.entra()
 import cenas as CE, diretor as DI, filme as FM, tipografia as TIP
 from comum import work_dir
 from diretor import norm
@@ -44,7 +45,7 @@ class Base:
     def marca(s): return {a: hashlib.sha1(open(f"{s.E}/{a}", "rb").read()).hexdigest() if os.path.exists(f"{s.E}/{a}") else "" for a in ARQS}
     def copia(s, q, i):
         """guarda como estava, antes de gravar"""
-        n = max([int(x) for x in os.listdir(s.H)] if os.path.isdir(s.H) else [0], default=0) + 1; d = f"{s.H}/{n}"; os.makedirs(d); [shutil.copy2(f"{s.E}/{a}", d) for a in ARQS if os.path.exists(f"{s.E}/{a}")]; grava(f"{d}/nota.json", {"q": q, "id": i, "em": time.time()})
+        n = max([int(x) for x in os.listdir(s.H)] if os.path.isdir(s.H) else [0], default=0) + 1; d = f"{s.H}/{n}"; os.makedirs(d); [shutil.copy2(f"{s.E}/{a}", d) for a in ARQS if os.path.exists(f"{s.E}/{a}")]; grava(f"{d}/nota.json", {"q": q, "id": i, "em": time.time(), "horas": {a: os.path.getmtime(f"{s.E}/{a}") for a in (*ARQS, "filme.json") if os.path.exists(f"{s.E}/{a}")}})
         for x in sorted(map(int, os.listdir(s.H)))[:-40]: shutil.rmtree(f"{s.H}/{x}")
         return d
     def fecha(s, d): N = J(f"{d}/nota.json"); grava(f"{d}/nota.json", {**N, "depois": s.marca()})
@@ -74,6 +75,8 @@ class Base:
         if nota: novo = {**{k: v for k, v in nota.get("dec", {}).items() if k in C}, **novo}
         if novo != A["dec"]: E["cenas"] = {**{k: v for k, v in D.items() if not k.startswith(q + "/")}, **novo}; grava(f, E)
         if nota and "marcas" in nota:
+            for a, h in nota.get("horas", {}).items():                # o conteúdo voltou: a data do arquivo também, para o Painel não dizer que o vídeo está velho
+                if os.path.exists(f"{s.E}/{a}"): os.utime(f"{s.E}/{a}", (h, h))
             import dados
             V = dados.arquivos(s.slug); hora = lambda x: max([os.path.getmtime(a) for a in ([V["longo"], V["leve"]] if x == "longo" else [f"{V['semana']}/{s.slug}-{x}.mp4"]) if os.path.exists(a)], default=0); T = J(f"{s.D}/editadas.json", {}); M = nota["marcas"]; L = {k: (T if hora(k.split("/")[0]) > nota["em"] else M) for k in {**T, **M}}; grava(f"{s.D}/editadas.json", {k: x[k] for k, x in L.items() if k in x})
 

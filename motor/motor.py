@@ -30,6 +30,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from comum import ACABAMENTO, FREIO_S, NIVEL, le_voz, H, ENV, run, limpo, work_dir, voz, chave_narracao, chave_teste, achar_narracao, eleven_key, eleven_grava, voz_gratis, nvenc, VOZ_TESTE  # noqa: E402
 from clips import find_bg, still, treat, IMG_EXT, VID_EXT  # noqa: E402
+import cores as CO
 from deftrans import CORES_PADRAO, default_transitions  # noqa: E402
 from align import build_plan  # noqa: E402
 SR = 24000; FPS = 30
@@ -350,16 +351,18 @@ class Video:
         if not T.get('photo'): print('  sem foto de thumbnail em video.json'); return
         src = self.bgpath(T['photo'])
         if not src: print(f"  ! foto da thumbnail \"{T['photo']}\" não encontrada"); return
-        out = f"{self.V}/saidas/{self.slug}-{'capa-' + T['nome'] if T.get('nome') else 'thumbnail'}.jpg"; k = H(T, self.cores(), fhash(src), fhash(f'{HERE}/templates/thumb.html'))
+        out = f"{self.V}/saidas/{self.slug}-{'capa-' + T['nome'] if T.get('nome') else 'thumbnail'}.jpg"; lt = CO.letra(self.cfg); k = H(T, self.cores(), fhash(src), fhash(f'{HERE}/templates/thumb.html'), *([lt] if lt else []))
         if self.hashes.get(os.path.basename(out)) == k and os.path.exists(out): return
         im = still(src, float(T.get('t', 1.0))); h, w = im.shape[:2]
         cx = float(T.get('face_x', 0.5)); cw = int(min(w, h * 0.62 * 0.95)); x0 = int(max(0, min(w - cw, cx * w - cw / 2)))
         rec = im if T.get('cheia') else im[0:int(h * 0.95), x0:x0 + cw]   # cheia: the photo fills the whole cover, text over it
         cv2.imwrite(self.w('thumb_face.png'), treat(rec, self.cores(), clahe=2.0, modo=self.fotos.get(T['photo'], {}).get('modo')))
         T['photo'] = 'thumb_face.png'; T['cores'] = self.cores(); shutil.copy(f'{HERE}/templates/thumb.html', self.w('thumb.html'))
+        if lt: shutil.copyfile(f'{HERE}/fontes/{lt}.ttf', self.w('letra.ttf'))
         js = ("const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1280,height:720}});"
               "await p.goto(require('url').pathToFileURL(require('path').join(process.cwd(),'thumb.html')).href);await p.evaluate(T=>window.setT(T)," + json.dumps(T, ensure_ascii=False) + ");"
-              "await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(800);await p.locator('#t').screenshot({path:'thumb.png'});await b.close()})();")
+              + ("await p.addStyleTag({content:'@font-face{font-family:Letra;src:url(letra.ttf)}.big,.band{font-family:Letra!important}'});await p.evaluate(()=>document.fonts.load('40px Letra'));" if lt else "") +
+              "await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(800);await p.evaluate(()=>window.cabe());await p.locator('#t').screenshot({path:'thumb.png'});await b.close()})();")
         open(self.w('thumbshot.js'), 'w').write(js); run(['node', 'thumbshot.js'], cwd=self.WD)
         im = cv2.imread(self.w('thumb.png')); cv2.imwrite(limpo(out), im, [cv2.IMWRITE_JPEG_QUALITY, 92])
         self.hashes[os.path.basename(out)] = k; self.save_hashes(); print('  capa pronta:', os.path.basename(out))

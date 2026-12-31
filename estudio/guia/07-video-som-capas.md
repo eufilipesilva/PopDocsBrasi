@@ -25,7 +25,9 @@
 | Pico | -0,9 dB | -4 dB |
 | Formato | AAC 224 a 256 kb/s | AAC 192 kb/s |
 
-A música é de domínio público e abaixa sozinha quando a voz entra.
+A música é livre e abaixa sozinha quando a voz entra. O padrão do canal são duas peças de Erik Satie, que se revezam a cada dois capítulos.
+
+As outras músicas livres estão em `motor\trilhas.json`, com autor, licença e endereço. Os arquivos ficam na pasta de trabalho, em `estudio\trilhas`, e `python motor\trilhas.py` baixa os que faltarem. Só entra domínio público, CC0 e CC BY. **CC BY-SA não**: ela obrigaria o vídeo inteiro a ter a mesma licença.
 
 ## Capas
 | | |
