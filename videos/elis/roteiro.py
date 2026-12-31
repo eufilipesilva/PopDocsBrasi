@@ -138,7 +138,7 @@ R = [
    f('Era a bandeira do Brasil. No lugar de "Ordem e Progresso", estava escrito o nome dela.', C, 'CRAVO', 'CRAVO: "a bandeira brasileira, com seu nome no lugar de “Ordem e Progresso”".', acha='com seu nome no lugar de'),
    f('Em 1972, um desenho enterrou Elis. Em 1982, o Brasil se despediu dela com a bandeira no peito.', T)]),
  (dict(t='end'), [f('Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.', T)]),
- (dict(t='end', credits=True, bg='elis_1965'), [f('Se esta história te fez pensar, inscreva-se no canal.', T), f('Toda semana, um novo dossiê.', T)]),
+ (dict(t='end', credits=True, bg='elis_1965'), [f('Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos.', T), f('Toda semana, um novo vídeo. Até mais!', T)]),
 ]
 
 # ---------------------------------------------------------------- os 7 Shorts: abertura nova + voz do longo

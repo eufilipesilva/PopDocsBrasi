@@ -148,7 +148,7 @@ R = [
  (dict(t='quote', q='Eu gostaria que alguém dissesse que Martin Luther King tentou dar a vida servindo aos outros.', who='Martin Luther King, em gravação tocada no próprio velório', src='Instituto King, Universidade Stanford', bg='king_1964'),
   [f('No funeral, tocaram uma gravação em que ele dizia como queria ser lembrado: como alguém que tentou dar a vida servindo aos outros.', C, 'MOR', 'MOR: "During King’s funeral a tape recording was played in which King spoke of how he wanted to be remembered after his death"; "tried to give his life serving others".', acha='how he wanted to be remembered')]),
  (dict(t='end'), [f('Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.', T)]),
- (dict(t='end', credits=True, bg='marcha_washington'), [f('Se esta história te fez pensar, inscreva-se no canal.', T), f('Toda semana, um novo dossiê.', T)]),
+ (dict(t='end', credits=True, bg='marcha_washington'), [f('Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos.', T), f('Toda semana, um novo vídeo. Até mais!', T)]),
 ]
 
 ANO = dict(king_1964=1964, king_1964b=1964, marcha_washington=1963, king_washington=1963, birmingham_1963=1963, selma_1965=1965, king_johnson=1965, feriado_reagan=1983)

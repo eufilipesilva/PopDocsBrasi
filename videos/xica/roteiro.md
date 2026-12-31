@@ -1,6 +1,6 @@
 # Roteiro: Xica da Silva: a verdade que a lenda escondeu
 
-Longo: 35 cenas, 6095 caracteres, cerca de 7 minutos. Shorts: 0, 0 caracteres de voz nova.
+Longo: 35 cenas, 6132 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de voz nova.
 
 **1.** Uma mulher nasceu escravizada e foi enterrada na igreja dos brancos mais ricos da cidade. Um livro disse que ela não tinha beleza nem atrativo nenhum. Um romance a transformou em mulher cruel.  
 **2.** Mas ela deixou a própria versão: um testamento, fechado com linha vermelha e lacre.  
@@ -52,7 +52,7 @@ Longo: 35 cenas, 6095 caracteres, cerca de 7 minutos. Shorts: 0, 0 caracteres de
 **32.** E o Salgueiro escolheu Xica outra vez para o Carnaval de 2027. Agora, com o testamento como base.  
 **33.** Por mais de um século, outros contaram quem foi Xica da Silva. No testamento que ela ditou, quem fala é ela.  
 **34.** Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.  
-**35.** Se esta história te fez pensar, inscreva-se no canal. Toda semana, um novo dossiê.  
+**35.** Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos. Toda semana, um novo vídeo. Até mais!  
 
 # Shorts
 

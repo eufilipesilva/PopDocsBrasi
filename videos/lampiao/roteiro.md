@@ -1,6 +1,6 @@
 # Roteiro: Lampião: o bandido que deu exclusividade a um cineasta
 
-Longo: 41 cenas, 6130 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de voz nova.
+Longo: 41 cenas, 6167 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de voz nova.
 
 **1.** Lampião deu exclusividade a um cineasta. Por escrito, e com assinatura. O criminoso mais procurado do sertão tinha uma câmera apontada para ele, e gostava.  
 **2.** Durante 16 anos, ele matou, roubou e cuidou da própria imagem. A imagem venceu. O que ela esconde está neste dossiê.  
@@ -58,7 +58,7 @@ Longo: 41 cenas, 6130 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de
 **38.** Dias depois da morte, o educador Lourenço Filho avisou que o cangaço não tinha acabado ali. A malária não some quando morrem alguns mosquitos, ele disse. Faltavam escola, trabalho e justiça.  
 **39.** Lampião lia o que saía sobre ele nos jornais, e ficava zangado quando achava injusto. Quase um século depois, muita gente ainda conta a história do jeito que ele queria.  
 **40.** Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.  
-**41.** Se esta história te fez pensar, inscreva-se no canal. Toda semana, um novo dossiê.  
+**41.** Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos. Toda semana, um novo vídeo. Até mais!  
 
 # Shorts
 

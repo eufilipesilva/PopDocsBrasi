@@ -131,7 +131,7 @@ R = [
  (dict(t='quote', q='Que todos os meus filhos e filhas entrem igualmente e sem diferença alguma.', who='Francisca da Silva de Oliveira, no testamento', src='Tribunal de Justiça de Minas Gerais', bg='papel_antigo'),
   [f('Por mais de um século, outros contaram quem foi Xica da Silva. No testamento que ela ditou, quem fala é ela.', I, 'TEST MITO', 'TEST: "pedi e roguei a Francisco José de Sales que este meu testamento e última vontade escrevesse". MITO: "publicado em 1868".', 'Fecho do canal. O texto foi ditado por ela e escrito por outra pessoa.', acha='este meu testamento e última vontade')]),
  (dict(t='end'), [f('Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.', T)]),
- (dict(t='end', credits=True, bg='tejuco'), [f('Se esta história te fez pensar, inscreva-se no canal.', T), f('Toda semana, um novo dossiê.', T)]),
+ (dict(t='end', credits=True, bg='tejuco'), [f('Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos.', T), f('Toda semana, um novo vídeo. Até mais!', T)]),
 ]
 
 ANO = dict()

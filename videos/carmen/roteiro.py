@@ -141,7 +141,7 @@ R = [
   [f('Enquanto o cortejo passava, uma chuva de papel picado caiu sobre a avenida. Era agosto, mas parecia Carnaval.', C, 'CRAVO', 'CRAVO: "Ao passar pela Avenida Rio Branco, uma chuva de papel picado deu à cena mais emoção".', '"Parecia Carnaval" é imagem do canal.', acha='uma chuva de papel picado'),
    f('Disseram que ela tinha voltado americanizada. No fim, o Brasil a cobriu com a própria bandeira.', T)]),
  (dict(t='end'), [f('Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.', T)]),
- (dict(t='end', credits=True, bg='carmen_1938'), [f('Se esta história te fez pensar, inscreva-se no canal.', T), f('Toda semana, um novo dossiê.', T)]),
+ (dict(t='end', credits=True, bg='carmen_1938'), [f('Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos.', T), f('Toda semana, um novo vídeo. Até mais!', T)]),
 ]
 
 # ---------------------------------------------------------------- os 7 Shorts: abertura nova + voz do longo

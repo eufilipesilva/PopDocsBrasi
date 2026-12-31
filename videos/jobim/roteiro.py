@@ -156,7 +156,7 @@ R = [
  (dict(t='quote', q='Acredito que aprendi minhas canções com os pássaros da floresta brasileira.', who='Tom Jobim, 1991', src='Associated Press, no New York Times', bg='jobim_1972'),
   [f('Numa entrevista de 1991, Tom disse que foi um menino de praia, e que acreditava ter aprendido suas canções com os pássaros da floresta brasileira.', C, 'NYT', 'NYT: "I was a beach boy, and I believe I learned my songs from the birds of the Brazilian forest," he told The Associated Press in a 1991 interview".', acha='I was a beach boy')]),
  (dict(t='end'), [f('Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.', T)]),
- (dict(t='end', credits=True, bg='ipanema_antiga'), [f('Se esta história te fez pensar, inscreva-se no canal.', T), f('Toda semana, um novo dossiê.', T)]),
+ (dict(t='end', credits=True, bg='ipanema_antiga'), [f('Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos.', T), f('Toda semana, um novo vídeo. Até mais!', T)]),
 ]
 
 # ---------------------------------------------------------------- os 7 Shorts: abertura nova + voz do longo

@@ -1,6 +1,6 @@
 # Roteiro: Elis Regina: enterrada viva num desenho, ela gravou o hino da anistia
 
-Longo: 40 cenas, 6279 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de voz nova.
+Longo: 40 cenas, 6316 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de voz nova.
 
 **1.** Em 1972, Elis Regina foi enterrada viva. Num desenho. O autor era o cartunista Henfil. O motivo: ela tinha cantado para o Exército, em plena ditadura.  
 **2.** Sete anos depois, a mesma Elis gravou a canção que virou o hino da anistia. E o mesmo Henfil pegou a caneta outra vez.  
@@ -57,7 +57,7 @@ Longo: 40 cenas, 6279 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de
 **37.** O velório foi no Teatro Bandeirantes, o mesmo palco de "Falso Brilhante". Milhares de pessoas seguiram o carro dos bombeiros até o cemitério, a pé, de carro ou de moto.  
 **38.** Ela vestia uma camiseta que, dois anos antes, não pôde usar num show. Era a bandeira do Brasil. No lugar de "Ordem e Progresso", estava escrito o nome dela. Em 1972, um desenho enterrou Elis. Em 1982, o Brasil se despediu dela com a bandeira no peito.  
 **39.** Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.  
-**40.** Se esta história te fez pensar, inscreva-se no canal. Toda semana, um novo dossiê.  
+**40.** Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos. Toda semana, um novo vídeo. Até mais!  
 
 # Shorts
 

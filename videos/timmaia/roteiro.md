@@ -1,6 +1,6 @@
 # Roteiro: Tim Maia: o disco que ele tentou apagar até o fim da vida
 
-Longo: 41 cenas, 5796 caracteres, cerca de 7 minutos. Shorts: 0, 0 caracteres de voz nova.
+Longo: 41 cenas, 5833 caracteres, cerca de 7 minutos. Shorts: 0, 0 caracteres de voz nova.
 
 **1.** Tim Maia gravou dois discos e passou o resto da vida tentando sumir com eles. Na época, ele largou a bebida, jogou fora a geladeira e ficou à espera de um disco voador.  
 **2.** O disco voador não veio. E os discos que ele quis apagar viraram um tesouro.  
@@ -58,7 +58,7 @@ Longo: 41 cenas, 5796 caracteres, cerca de 7 minutos. Shorts: 0, 0 caracteres de
 **38.** Em 8 de março de 1998, Tim Maia subiu ao palco do Teatro Municipal de Niterói. As câmeras de TV gravavam. Não conseguiu terminar os primeiros versos. Fez um sinal com as mãos, pedindo para esperar, e saiu. Não voltou. Morreu uma semana depois, em 15 de março, aos 55 anos.  
 **39.** Hoje os dois discos estão no streaming. Qualquer pessoa pode ouvir o que ele tentou esconder. Tim Maia procurou no céu uma coisa de outro mundo. Ela estava no disco.  
 **40.** Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.  
-**41.** Se esta história te fez pensar, inscreva-se no canal. Toda semana, um novo dossiê.  
+**41.** Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos. Toda semana, um novo vídeo. Até mais!  
 
 # Shorts
 

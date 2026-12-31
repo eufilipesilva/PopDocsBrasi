@@ -158,7 +158,7 @@ R = [
  (dict(t='photo', bg='foto1', cap='', date=''), [f('Fato mais forte.', C, 'X', 'trecho da fonte')]),
  (dict(t='title', dur=6, bg='foto1'), []),
  cap('01', 'Uma pergunta?', 'foto1'),
- (dict(t='end', credits=True, bg='foto1'), [f('Se esta história te fez pensar, inscreva-se no canal.', T), f('Toda semana, um novo dossiê.', T)]),
+ (dict(t='end', credits=True, bg='foto1'), [f('Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos.', T), f('Toda semana, um novo vídeo. Até mais!', T)]),
 ]
 
 # ---- Shorts, na ordem de postar: gancho na primeira frase (nunca começar com "s": chia), até cerca de 55 s

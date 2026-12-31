@@ -140,7 +140,7 @@ R = [
   [f('Lampião lia o que saía sobre ele nos jornais, e ficava zangado quando achava injusto.', C, 'POVO20', 'POVO20: "Virgolino lia matérias de jornais e revistas a seu respeito, quando os encontrava. Chegava a ficar muito zangado quando considerava algo injusto".', acha='Chegava a ficar muito zangado'),
    f('Quase um século depois, muita gente ainda conta a história do jeito que ele queria.', T)]),
  (dict(t='end'), [f('Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.', T)]),
- (dict(t='end', credits=True, bg='sertao'), [f('Se esta história te fez pensar, inscreva-se no canal.', T), f('Toda semana, um novo dossiê.', T)]),
+ (dict(t='end', credits=True, bg='sertao'), [f('Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos.', T), f('Toda semana, um novo vídeo. Até mais!', T)]),
 ]
 
 # ---------------------------------------------------------------- os 7 Shorts: abertura nova + voz do longo

@@ -1,6 +1,6 @@
 # Roteiro: Tom Jobim: a vaia do Maracanãzinho, Sinatra e 12 músicas inéditas
 
-Longo: 42 cenas, 6613 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de voz nova.
+Longo: 42 cenas, 6650 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de voz nova.
 
 **1.** Ele ganhou o festival e levou uma vaia do ginásio lotado. Depois, sozinho no carro, chorou.  
 **2.** Um ano antes, esse mesmo homem tinha gravado um disco inteiro com Frank Sinatra. E, mais de trinta anos depois da morte dele, um pesquisador diz ter achado 12 músicas suas que ficaram inéditas.  
@@ -59,7 +59,7 @@ Longo: 42 cenas, 6613 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de
 **39.** E a obra ainda não acabou. Nos papéis guardados pelo Instituto Antonio Carlos Jobim, o pesquisador Gabriel Gonzaga diz ter achado 12 músicas inéditas. Estima-se que sejam dos anos 50, de antes de a bossa nova se firmar. Ele comparou cada uma com os discos e com as partituras já publicadas. Nenhuma aparecia. O livro com as 12 está previsto para 2027, o ano do centenário.  
 **40.** Numa entrevista de 1991, Tom disse que foi um menino de praia, e que acreditava ter aprendido suas canções com os pássaros da floresta brasileira.  
 **41.** Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.  
-**42.** Se esta história te fez pensar, inscreva-se no canal. Toda semana, um novo dossiê.  
+**42.** Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos. Toda semana, um novo vídeo. Até mais!  
 
 # Shorts
 

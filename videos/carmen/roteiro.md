@@ -1,6 +1,6 @@
 # Roteiro: Carmen Miranda: a noite em que o ar faltou, e ela não parou
 
-Longo: 40 cenas, 6239 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de voz nova.
+Longo: 40 cenas, 6276 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de voz nova.
 
 **1.** Diante das câmeras de TV, Carmen Miranda perdeu o ar e dobrou os joelhos. O apresentador a segurou. Ela brincou e foi até o fim. Horas depois, morreu em casa.  
 **2.** Durante 25 anos, ela foi a alegria do Brasil. Primeiro aqui, depois no mundo inteiro. E nem tinha nascido no Brasil.  
@@ -57,7 +57,7 @@ Longo: 40 cenas, 6239 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de
 **37.** Uma semana depois, o corpo dela chegou ao Rio de avião. Cruzou a cidade num caminhão dos bombeiros, coberto pela bandeira do Brasil. Fala-se em meio milhão de pessoas na rua. O velho amigo Almirante tentou ler o adeus e não conseguiu. Quem o amparou foi Dorival Caymmi, o rapaz da canção da baiana.  
 **38.** Enquanto o cortejo passava, uma chuva de papel picado caiu sobre a avenida. Era agosto, mas parecia Carnaval. Disseram que ela tinha voltado americanizada. No fim, o Brasil a cobriu com a própria bandeira.  
 **39.** Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.  
-**40.** Se esta história te fez pensar, inscreva-se no canal. Toda semana, um novo dossiê.  
+**40.** Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos. Toda semana, um novo vídeo. Até mais!  
 
 # Shorts
 

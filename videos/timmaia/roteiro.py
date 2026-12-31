@@ -136,7 +136,7 @@ R = [
   [f('Hoje os dois discos estão no streaming. Qualquer pessoa pode ouvir o que ele tentou esconder.', C, 'BBC', 'BBC: "Em 2024, após um longo período em que a obra do cantor estava fora de catálogo"; "entre eles os dois volumes da fase Racional".', 'As fontes divergem sobre o ano em que chegaram ao streaming (2018, 2019 ou 2024): por isso "hoje".', acha='entre eles os dois volumes da fase Racional'),
    f('Tim Maia procurou no céu uma coisa de outro mundo. Ela estava no disco.', T)]),
  (dict(t='end'), [f('Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.', T)]),
- (dict(t='end', credits=True, bg='tim_1970'), [f('Se esta história te fez pensar, inscreva-se no canal.', T), f('Toda semana, um novo dossiê.', T)]),
+ (dict(t='end', credits=True, bg='tim_1970'), [f('Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos.', T), f('Toda semana, um novo vídeo. Até mais!', T)]),
 ]
 
 # ---------------------------------------------------------------- os 7 Shorts: abertura nova + voz do longo

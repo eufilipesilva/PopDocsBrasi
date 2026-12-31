@@ -1,6 +1,6 @@
 # Roteiro: Martin Luther King: o segredo do FBI trancado por 50 anos
 
-Longo: 36 cenas, 6546 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de voz nova.
+Longo: 36 cenas, 6583 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de voz nova.
 
 **1.** Há cinquenta anos, a Justiça americana trancou as gravações que o FBI fez espionando este homem. O prazo vence em 2027. O governo diz que é em janeiro. A organização que King liderava diz que é em outubro.  
 **2.** O mundo o conhece por um discurso. Só que a frase mais famosa não estava no papel. E ele quase não chegou vivo até lá: cinco anos antes, um espirro teria bastado para matá-lo.  
@@ -53,7 +53,7 @@ Longo: 36 cenas, 6546 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de
 **33.** Em 2025, ninguém envolvido no processo sabia dizer o que há ali dentro. E prazo vencido não quer dizer arquivo aberto no dia seguinte.  
 **34.** No funeral, tocaram uma gravação em que ele dizia como queria ser lembrado: como alguém que tentou dar a vida servindo aos outros.  
 **35.** Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.  
-**36.** Se esta história te fez pensar, inscreva-se no canal. Toda semana, um novo dossiê.  
+**36.** Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos. Toda semana, um novo vídeo. Até mais!  
 
 # Shorts
 
