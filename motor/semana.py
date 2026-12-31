@@ -270,6 +270,12 @@ class Curta:
                 if a["tipo"] != "soco" and a["t1"] - a["t0"] < 5: a["t1"] = p["t1"]; a["i"] = (a["i"][0], p["i"][1]); del L[j]; continue
                 if j + 1 < len(L) and L[j + 1]["tipo"] != "fim": L[j + 1]["t0"] = p["t0"]; L[j + 1]["i"] = (p["i"][0], L[j + 1]["i"][1]); del L[j]; continue
             j += 1
+        for j, p in enumerate(L):                                    # imagem escolhida à mão que ficou piscando (a voz passou rápido): ganha tempo da seguinte ou da anterior
+            a = L[j - 1] if j else None; b = L[j + 1] if j + 1 < len(L) else None; f = 1.5 - (p["t1"] - p["t0"])
+            if f <= .4 or p["tipo"] in ("soco", "fim"): continue
+            if b and b["tipo"] != "fim" and b["t1"] - b["t0"] - f >= 1.5: p["t1"] = b["t0"] = b["t0"] + f
+            elif a and a["tipo"] != "soco" and a["t1"] - a["t0"] - f >= 1.5: p["t0"] = a["t1"] = a["t1"] - f
+            elif b and b["tipo"] != "fim" and b["t1"] - b["t0"] > 1.6: x = b["t1"] - b["t0"] - 1.2; p["t1"] = b["t0"] = b["t0"] + min(x, f)
         c = next((w[1] for w in self.ws if w[1] > 1.5 and re.search(r"[,.!?:]$", w[2]) or w[1] > 2.4), 2.); self.t_capa = corte or min(c + .12, self.planos[0]["t1"]); self.usadas = list(dict.fromkeys([self.capa["foto"]] + [k for p in self.planos for k in p["ks"]]))
 
     def socos(self, n0, usos):
@@ -415,7 +421,7 @@ class Pintor:
         T = self.textura(k); th, tw = T.shape[:2]; x, y, l = [p + (q - p) * u for p, q in zip(*K)]; s = w / (l * tw); return cv2.warpAffine(T, np.float32([[s, 0, w / 2 - x * tw * s], [0, s, h / 2 - y * th * s]]), (w, h), flags=cv2.INTER_LINEAR if s > .6 else cv2.INTER_AREA, borderMode=cv2.BORDER_REPLICATE)
 
     def credito(self, k):
-        if ("t", k) not in self.tx: self.tx["t", k] = tarja_img(self.X.pc.credito(k), oque=TIP.oque(self.X.pc.credito(k), self.X.B[k]["jeito"] == "pagina" or self.X.E.get(k, {}).get("desenho")))
+        if ("t", k) not in self.tx: self.tx["t", k] = tarja_img(self.X.pc.credito(k), oque=TIP.oque(self.X.pc.credito(k), self.X.B[k]["jeito"] == "pagina" or (self.X.D.E.get(k) or {}).get("desenho")))
         return self.tx["t", k]
 
     def fundo(self, k):

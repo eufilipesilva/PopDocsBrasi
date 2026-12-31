@@ -649,7 +649,8 @@
      "larg": 980,
      "q": [
       5,
-      "entregando"
+      "Veio de",
+      1.08
      ]
     }
    ],
@@ -946,7 +947,8 @@
      "larg": 980,
      "q": [
       9,
-      "Estados Unidos"
+      0,
+      1.2
      ]
     }
    ],
@@ -1004,7 +1006,8 @@
      "larg": 980,
      "q": [
       9,
-      "Virou Jim"
+      "Ninguém",
+      1.08
      ]
     }
    ],
@@ -1061,7 +1064,8 @@
      "larg": 980,
      "q": [
       10,
-      "aprendeu"
+      0,
+      1.2
      ]
     }
    ],
@@ -1365,7 +1369,7 @@
      0.91605
     ]
    ],
-   "pq": "detalhe da mesma imagem",
+   "pq": "",
    "trans": "corte",
    "cards": [
     {
@@ -2092,7 +2096,8 @@
      "larg": 520,
      "q": [
       19,
-      "fogão"
+      "Só se",
+      1.08
      ]
     },
     {
@@ -2153,7 +2158,7 @@
      0.91605
     ]
    ],
-   "pq": "abre a cena",
+   "pq": "",
    "trans": "fusao",
    "dur": 0.8,
    "cards": [
@@ -2211,24 +2216,10 @@
    "cards": [
     {
      "foto": "tim_1973",
-     "x": 1486,
+     "x": 960,
      "y": 538,
-     "w": 476,
+     "w": 513,
      "giro": -0.8
-    }
-   ],
-   "sobre": [
-    {
-     "aspas": "A gente comprava o livro, botava debaixo do braço, mas era só para mostrar a ele.",
-     "quem": "Paulinho Trompete, músico da banda",
-     "esq": 90,
-     "base": 872,
-     "q": [
-      20,
-      "Um dos",
-      0.2
-     ],
-     "larg": 1000
     }
    ],
    "pq": "fala em \"A banda\""
@@ -2236,7 +2227,7 @@
   {
    "q": [
     20,
-    "Na saída",
+    "Um dos",
     -0.12
    ],
    "peca": {
@@ -2250,13 +2241,13 @@
     [
      null,
      0.4925,
-     0.6402,
+     0.5405,
      0.985
     ],
     [
      null,
      0.4925,
-     0.5768,
+     0.6643,
      0.985
     ]
    ],
@@ -2266,7 +2257,11 @@
      "quem": "Paulinho Trompete, músico da banda",
      "esq": 90,
      "base": 872,
-     "fixo": 1
+     "q": [
+      20,
+      "Um dos",
+      0.2
+     ]
     }
    ],
    "pq": "detalhe da mesma imagem"
@@ -2368,7 +2363,7 @@
      ]
     }
    ],
-   "pq": "detalhe da mesma imagem",
+   "pq": "",
    "trans": "corte",
    "mao": 1
   },
@@ -2422,7 +2417,8 @@
      "larg": 980,
      "q": [
       21,
-      "quase às"
+      "Foram conhecer",
+      1.08
      ]
     }
    ],
@@ -2631,7 +2627,8 @@
      "larg": 980,
      "q": [
       23,
-      "dispensou"
+      "A gravadora",
+      1.08
      ]
     }
    ],
@@ -3074,11 +3071,12 @@
      "larg": 980,
      "q": [
       27,
-      "cadê"
+      "Segundo o",
+      1.08
      ]
     }
    ],
-   "pq": "",
+   "pq": "detalhe da mesma imagem",
    "trans": "corte",
    "mao": 1
   },
@@ -3131,7 +3129,8 @@
      "larg": 980,
      "q": [
       28,
-      "nu"
+      0,
+      1.2
      ]
     }
    ],
@@ -3229,7 +3228,8 @@
      "larg": 980,
      "q": [
       28,
-      "vestido"
+      "Tim gritou",
+      1.08
      ]
     }
    ],
@@ -3639,7 +3639,8 @@
      "larg": 980,
      "q": [
       33,
-      "fortunas"
+      0,
+      1.2
      ]
     }
    ],
@@ -3697,11 +3698,12 @@
      "larg": 980,
      "q": [
       33,
-      "os Racionais"
+      "O disco inspirou",
+      1.08
      ]
     }
    ],
-   "pq": "",
+   "pq": "detalhe da mesma imagem",
    "trans": "corte",
    "mao": 1
   },
@@ -3785,7 +3787,8 @@
      "larg": 980,
      "q": [
       34,
-      "perdidas"
+      "Tiveram de",
+      1.08
      ]
     }
    ],
@@ -4057,7 +4060,8 @@
      "larg": 980,
      "q": [
       37,
-      "aos 55"
+      "Morreu uma",
+      1.08
      ]
     }
    ],

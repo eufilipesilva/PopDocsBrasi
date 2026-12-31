@@ -780,7 +780,8 @@
      "larg": 980,
      "q": [
       1,
-      "um testamento"
+      0,
+      1.2
      ]
     }
    ],
@@ -804,13 +805,13 @@
     [
      null,
      0.4925,
-     0.5401,
+     0.5457,
      0.985
     ],
     [
      null,
      0.4925,
-     0.6712,
+     0.6675,
      0.985
     ]
    ],
@@ -951,7 +952,8 @@
      "larg": 980,
      "q": [
       5,
-      "Francisca"
+      0,
+      1.2
      ]
     }
    ],
@@ -1009,7 +1011,8 @@
      "larg": 980,
      "q": [
       5,
-      "1868"
+      "Xica da Silva é",
+      1.08
      ]
     }
    ],
@@ -1156,11 +1159,12 @@
      "larg": 980,
      "q": [
       6,
-      "nunca"
+      "O pai era",
+      1.08
      ]
     }
    ],
-   "pq": "do mesmo capítulo",
+   "pq": "",
    "trans": "corte",
    "mao": 1
   },
@@ -1331,11 +1335,12 @@
      "larg": 980,
      "q": [
       7,
-      "Simão"
+      "Ainda adolescente",
+      1.08
      ]
     }
    ],
-   "pq": "do mesmo capítulo",
+   "pq": "",
    "trans": "corte",
    "mao": 1
   },
@@ -1566,7 +1571,8 @@
      "larg": 980,
      "q": [
       10,
-      "a liberdade"
+      0,
+      1.2
      ]
     }
    ],
@@ -1664,7 +1670,8 @@
      "larg": 980,
      "q": [
       10,
-      "primeira filha"
+      "Em abril",
+      1.08
      ]
     }
    ],
@@ -1769,7 +1776,8 @@
      "larg": 780,
      "q": [
       12,
-      "nove meninas"
+      "Tiveram treze",
+      1.08
      ]
     },
     {
@@ -2044,7 +2052,7 @@
      0.91605
     ]
    ],
-   "pq": "",
+   "pq": "descansa o plano longo",
    "trans": "fusao",
    "dur": 0.8,
    "mao": 1
@@ -2150,7 +2158,7 @@
      0.91605
     ]
    ],
-   "pq": "fala em \"A casa\"",
+   "pq": "",
    "trans": "fusao",
    "dur": 0.8,
    "cards": [
@@ -2390,7 +2398,8 @@
      "larg": 980,
      "q": [
       17,
-      "Portugal"
+      0,
+      1.2
      ]
     }
    ],
@@ -2791,7 +2800,8 @@
      "larg": 780,
      "q": [
       19,
-      "joias"
+      "Às filhas",
+      1.08
      ]
     },
     {
@@ -2861,7 +2871,8 @@
      "larg": 980,
      "q": [
       20,
-      "trezentas"
+      0,
+      1.2
      ]
     }
    ],
@@ -2959,7 +2970,8 @@
      "larg": 520,
      "q": [
       20,
-      "joias"
+      "O testamento mostra",
+      1.08
      ]
     },
     {
@@ -3090,7 +3102,8 @@
      "larg": 980,
      "q": [
       22,
-      "maior parte"
+      "O testamento diz",
+      1.08
      ]
     }
    ],
@@ -3148,7 +3161,8 @@
      "larg": 780,
      "q": [
       22,
-      "104"
+      "Ao longo",
+      1.08
      ]
     },
     {
@@ -3299,7 +3313,8 @@
      "larg": 980,
      "q": [
       23,
-      "metade"
+      "Em 1774",
+      1.08
      ]
     }
    ],
@@ -3482,7 +3497,8 @@
      "larg": 980,
      "q": [
       26,
-      "duas páginas"
+      0,
+      1.2
      ]
     }
    ],
@@ -3580,7 +3596,8 @@
      "larg": 980,
      "q": [
       26,
-      "não se baseou"
+      "Segundo Júnia",
+      1.08
      ]
     }
    ],
@@ -3638,7 +3655,8 @@
      "larg": 980,
      "q": [
       26,
-      "Chica que"
+      "Em 1966",
+      1.08
      ]
     }
    ],
@@ -3695,7 +3713,8 @@
      "larg": 980,
      "q": [
       27,
-      "dentes"
+      0,
+      1.2
      ]
     }
    ],
@@ -3871,7 +3890,8 @@
      "larg": 780,
      "q": [
       29,
-      "peruca"
+      "Isabel Valença",
+      1.08
      ]
     },
     {
@@ -4090,11 +4110,12 @@
      "larg": 980,
      "q": [
       30,
-      "não encontrou"
+      "O testamento, ela",
+      1.08
      ]
     }
    ],
-   "pq": "do mesmo capítulo",
+   "pq": "",
    "trans": "corte",
    "mao": 1
   },
@@ -4148,7 +4169,8 @@
      "larg": 780,
      "q": [
       30,
-      "João Bosco"
+      "Quem achou",
+      1.08
      ]
     },
     {
@@ -4165,7 +4187,7 @@
      ]
     }
    ],
-   "pq": "",
+   "pq": "do mesmo capítulo",
    "trans": "corte",
    "mao": 1
   },
@@ -4251,11 +4273,12 @@
      "larg": 980,
      "q": [
       30,
-      "cofre"
+      "Depois, com medo",
+      1.08
      ]
     }
    ],
-   "pq": "detalhe da mesma imagem",
+   "pq": "",
    "trans": "corte",
    "mao": 1
   },
@@ -4517,7 +4540,6 @@
      "casa2",
      "sao_francisco2",
      "carmo",
-     "casa_interna",
      "carmo2",
      "macaubas",
      "macaubas2",
@@ -4596,7 +4618,6 @@
      "casa2",
      "sao_francisco2",
      "carmo",
-     "casa_interna",
      "carmo2",
      "macaubas",
      "macaubas2",

@@ -443,6 +443,14 @@ class Diretor:
         if nao: print("ainda não baixadas (motor/acervo.py pega):", ", ".join(nao))
         for t, c, _, *o in sorted(self.falta): C = self.C[c]; i = max([j for j in range(len(C.p)) if C.t(j) <= t + .05], default=0); print(f'falta imagem em {int(t // 60)}:{t % 60:04.1f}, cena {c}{", " + o[0] if o else ""}: "{" ".join(x[3] for x in C.p[i:i + 14])}..."')
 
+    def adianta(self, L, espera=1.2):
+        """painel que só tem o rótulo não fica vazio esperando a palavra: o primeiro item entra no máximo `espera` segundos depois do corte"""
+        for p in L:
+            I = [k for x in ("cards", "placas", "sobre") for k in p.get(x, [])]
+            if "quadro" not in p.get("peca", {}) or len(p["peca"]["quadro"]) > 1 or not I or any("q" not in k for k in I): continue
+            t = self.F.quando(p["q"], p); k = min(I, key=lambda k: self.F.quando(k["q"], p)); d = self.F.quando(k["q"], p) - t
+            if d > espera + .4: self.adiantou = getattr(self, "adiantou", []) + [(p["q"][0], round(d, 1))]; k["q"] = [p["q"][0], p["q"][1], round((p["q"][2] if len(p["q"]) > 2 else 0) + espera, 2)]
+
     def dirige(self):
         aj = J(f"{self.V}/ajustes.json", {}); L = []; mao = 0
         for c in range(len(self.S)):
@@ -452,7 +460,7 @@ class Diretor:
                 x = aj.get(f"{c}.{n + 1}")
                 if x: p.update({k: v for k, v in x.items() if v is not None}); [p.pop(k, None) for k, v in x.items() if v is None]; p["mao"] = 1; mao += 1
             L += P
-        self.falta = [x for x in self.falta if str(x[1]) not in aj]; self.passagens(L)
+        self.falta = [x for x in self.falta if str(x[1]) not in aj]; self.passagens(L); self.adianta(L)
         for p in L: t = self.F.quando(p["q"], p); p["pq"] = next((x[4] for x in self.porque if x[2] == p["q"][0] and abs(x[0] - t) < .3 and x[4] != "retrato"), "")      # o motivo, para a prancha
         f = {k: {**self.pc.F[k], **{x: self.E[k][x] for x in ("cap", "date") if x in self.E[k]}} for k in self.E if k in self.pc.F and ("cap" in self.E[k] or "date" in self.E[k])}; D = {"feito_por": "diretor.py", "ate": len(self.S) - 1, "fotos": f, "bases": self.pc.bases, **({"capitulos": aj["capitulos"]} if "capitulos" in aj else {}), "planos": L}; arq = f"{self.V}/filme.json"; json.dump(D, open(arq + ".tmp", "w", encoding="utf-8"), ensure_ascii=False, indent=1); os.replace(arq + ".tmp", arq); return L, mao
 
