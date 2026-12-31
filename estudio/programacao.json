@@ -9,8 +9,10 @@
    "alienista": "agendado",
    "esgotou": "agendado",
    "branco": "agendado",
-   "defunto": "agendado"
-  }
+   "defunto": "agendado",
+   "tipografo": "agendado"
+  },
+  "situacao": "agendado"
  },
  "casper": {
   "nome": "São Silvestre",
