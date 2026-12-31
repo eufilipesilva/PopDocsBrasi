@@ -2,7 +2,7 @@
 
 uso:  python motor/publicar.py videos/<slug> "Nome" [https://youtu.be/...]
       sem o endereço, os textos dos Shorts ficam com [cole aqui o link do vídeo completo]; com ele, rode de novo e só os textos mudam
-saída: <pasta do projeto>/../PUBLICAR - <Nome>/
+saída: PUBLICAR - <Nome>/, ao lado do projeto se já existir lá; as novas vão para a pasta escrita em ~/.popdocs/pasta-de-publicar.txt (um disco com espaço)
 """
 import filecmp, json, os, re, shutil, sys
 AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, AQUI)
@@ -11,7 +11,16 @@ FALTA = "[cole aqui o link do vídeo completo]"
 
 
 def copia(a, b):
-    if not os.path.exists(b) or os.path.getsize(a) != os.path.getsize(b) or os.path.getmtime(a) > os.path.getmtime(b) + 2: shutil.copy2(a, b)
+    if os.path.exists(b) and os.path.getsize(a) == os.path.getsize(b) and os.path.getmtime(a) <= os.path.getmtime(b) + 2: return
+    if os.path.exists(b): os.remove(b)
+    try: os.link(a, b)                                          # no mesmo disco, o vídeo aparece nas duas pastas ocupando o lugar de um
+    except OSError: shutil.copy2(a, b)
+
+
+def destino(nome):
+    """a pasta PUBLICAR deste dossiê"""
+    velha = os.path.join(os.path.dirname(os.path.dirname(AQUI)), f"PUBLICAR - {nome}"); f = os.path.expanduser("~/.popdocs/pasta-de-publicar.txt")
+    return velha if os.path.isdir(velha) or not os.path.exists(f) else os.path.join(open(f, encoding="utf-8-sig").read().strip(), f"PUBLICAR - {nome}")
 
 
 def blocos(t, marcas):
@@ -23,7 +32,7 @@ def esc(f, t): open(f, "w", encoding="utf-8-sig", newline="\r\n").write(t.strip(
 
 
 def faz(V, nome, link):
-    slug = json.load(open(f"{V}/video.json", encoding="utf-8"))["slug"]; W = work_dir(slug) + "-mesa"; S = f"{V}/saidas/semana"; D = os.path.join(os.path.dirname(os.path.dirname(AQUI)), f"PUBLICAR - {nome}")
+    slug = json.load(open(f"{V}/video.json", encoding="utf-8"))["slug"]; W = work_dir(slug) + "-mesa"; S = f"{V}/saidas/semana"; D = destino(nome)
     troca = lambda t: re.sub(r"https://youtu\.be/[\w-]+", link or FALTA, t).replace(FALTA, link or FALTA)
     L = f"{D}/0 - VIDEO LONGO"; os.makedirs(L, exist_ok=True)
     copia(f"{W}/filme.mp4", f"{L}/1 video.mp4"); copia(f"{V}/saidas/{slug}-thumbnail.jpg", f"{L}/2 capa.jpg"); copia(f"{W}/legendas-{slug}.srt", f"{L}/3 legendas.srt")

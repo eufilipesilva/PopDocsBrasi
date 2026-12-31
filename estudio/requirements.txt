@@ -1,0 +1,8 @@
+# pacotes do motor e do Estúdio (o torch vem antes, do endereço da NVIDIA: veja estudio/guia/09-computador.md)
+numpy
+opencv-python-headless
+pillow
+faster-whisper
+openpyxl
+psutil
+soundfile

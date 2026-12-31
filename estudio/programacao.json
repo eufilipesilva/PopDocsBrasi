@@ -1,0 +1,7 @@
+{
+ "machado": {"data": "2027-01-05", "pasta": "Machado de Assis (nova)"},
+ "casper": {"nome": "São Silvestre", "pasta": "São Silvestre (nova)", "situacao": "agendado"},
+ "raoni": {"situacao": "arquivo"},
+ "garrincha": {"situacao": "fora"},
+ "tancredo": {"situacao": "fora"}
+}

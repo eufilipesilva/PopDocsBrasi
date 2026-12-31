@@ -36,7 +36,9 @@ Este é o mapa do projeto. Ele diz em que ordem as coisas acontecem, que arquivo
 
 ## Comandos do dia a dia (no PC)
 
-Abrir o Estúdio local (abre `http://localhost:8765` no navegador):
+**Estúdio novo (dossiês com `roteiro.py`):** dois cliques em `estudio\ABRIR_ESTUDIO.bat`. Abre `http://localhost:8780` no navegador, só neste PC. O guia completo está dentro dele, na aba Desenvolvedor, e em `estudio/guia/`.
+
+Estúdio dos dossiês antigos (abre `http://localhost:8765` no navegador):
 
 ```powershell
 python motor\estudio_local\servidor.py
@@ -70,6 +72,7 @@ Só as cenas que mudaram são refeitas. Se faltar narração nova e o PC não ti
 popdocsbrasi/                 (este repositório)
   LEIA-ME.md                  este mapa
   CLAUDE.md                   regras curtas para o Claude
+  estudio/                    o Estúdio novo: página, fila de montagem, guia e fichas para a IA
   motor/                      o programa: motor, Shorts, Estúdio local, modelos das cenas
     LEIA-ME.md                manual técnico (tipos de cena, transições, cores, Shorts, banco do Estúdio)
     INSTALAR.md               instalação no Windows e no Mac

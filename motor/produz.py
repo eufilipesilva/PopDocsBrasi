@@ -41,8 +41,8 @@ def som(E):
     v = motor.Video(E); s = f"{v.V}/saidas/{v.slug}"; m = s + "-som.m4a"; J = lambda f: json.load(open(f, encoding="utf-8")) if os.path.exists(f) else []
     if os.path.exists(s + ".mp4") and os.path.exists(s + "-legendas.srt") and len(J(v.w("plan.json")) or J(f"{v.V}/previas/plan.json")) == len(v.S): print("   o som é o do vídeo que já existe"); return
     v.tts(); v.plan(); v.som(); v.srt()
-    if not os.path.exists(m) or os.path.getmtime(m) < os.path.getmtime(s + "-som.wav"):
-        subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", s + "-som.wav", "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", s + "-som.parte.m4a"], check=True); os.replace(s + "-som.parte.m4a", m)
+    if os.path.exists(s + "-som.wav"):                          # o som sem compressão pesa 100 MB: fica só o m4a, que é o que vai no vídeo
+        subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", s + "-som.wav", "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", s + "-som.parte.m4a"], check=True); os.replace(s + "-som.parte.m4a", m); os.remove(s + "-som.wav")
     v.thumb()
 
 

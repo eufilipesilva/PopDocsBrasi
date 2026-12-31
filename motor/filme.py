@@ -34,6 +34,10 @@ MESES = "janeiro fevereiro março abril maio junho julho agosto setembro outubro
 SEMANA = "segunda-feira terça-feira quarta-feira quinta-feira sexta-feira sábado domingo".split()
 
 
+GRAVA = ["-preset", "p5", "-rc", "vbr", "-cq", "25", "-b:v", "0", "-maxrate", "20M", "-bufsize", "40M", "-spatial-aq", "1", "-temporal-aq", "1", "-bf", "3", "-b_ref_mode", "middle", "-rc-lookahead", "20"]   # uns 8 Mb/s, o que o YouTube pede para 1080p: metade do peso de antes, sem diferença que se veja
+JUNTOS = int(os.environ.get("POPDOCS_JUNTOS", 3))         # pedaços gravados ao mesmo tempo
+
+
 class Calma(MS.Fala):
     """texto de esquema aparece inteiro, na hora em que a voz chega nele"""
     def letras(self, c, texto, q=None, min_ok=.8, vel=30): t, _ = super().letras(c, texto, q, min_ok, vel); return np.full(len(texto), float(t[0])), []
@@ -221,11 +225,35 @@ class Plano:
 
 class Tela(MS.Tela):
     def pega(self, P):
-        if not hasattr(P, "est"): self.abre(P); P.est = (self.niv, self.tqs, self.tfs); [setattr(k, "g", self.T.from_numpy(k.rgba.copy()).cuda()) for k in P.cards]
+        if not hasattr(P, "est"):
+            self.abre(P); T, q = self.niv[0][..., 6] > 0, self.tqs[0]; escrita = q[q < NUNCA]; P.pronta = 1e9 if bool((T & (q == NUNCA)).any()) or self.tfs[0] is not None else P.ini + (float(escrita.max()) / MS.TIQUE if escrita.numel() else 0) + P.surge + .02
+            P.est = ([n.permute(2, 0, 1).contiguous() for n in self.niv], self.tqs, self.tfs); P.dim = tuple(self.niv[0].shape[:2]); P.guarda = None; [setattr(k, "g", self.T.from_numpy(k.rgba.copy()).cuda()) for k in P.cards]
         self.m = P; self.niv, self.tqs, self.tfs = P.est; self.voos = []
 
+    def vista(self, cam, t, esc=1):
+        """a câmera do filme olha de cima, sem inclinar: a escala é uma só na tela inteira. Só vai para a conta o pedaço da peça que aparece, e a imagem que não mudou é aproveitada"""
+        torch, P = self.T, self.m; cx, cy, larg, gi, _ = cam; pronta = t >= P.pronta; ch = (cam, pronta)
+        if pronta and P.guarda and P.guarda[0] == ch: return P.guarda[1]
+        s = larg / W; g = math.radians(-gi); c, sn = math.cos(g) * s, math.sin(g) * s; mh, mw = P.dim; ex, ey = abs(c) * W / 2 + abs(sn) * H / 2, abs(sn) * W / 2 + abs(c) * H / 2; lod = math.log2(s) - .30; l0 = int(max(0, min(4, math.floor(lod)))); wn = min(2., max(0., lod - l0))
+        if not hasattr(self, "_px"): self._px, self._py = torch.arange(W, device="cuda", dtype=torch.float32) + .5 - W / 2, torch.arange(H, device="cuda", dtype=torch.float32) + .5 - H / 2
+        X = (cx + c * self._px)[None] - (sn * self._py)[:, None]; Y = (cy + sn * self._px)[None] + (c * self._py)[:, None]; caixa = [cx - ex, cx + ex, cy - ey, cy + ey]
+        if caixa[0] < 0 or caixa[1] > mw - 1: X = self.fora(X, mw); caixa[:2] = [float(v) for v in torch.aminmax(X)]
+        if caixa[2] < 0 or caixa[3] > mh - 1: Y = self.fora(Y, mh); caixa[2:] = [float(v) for v in torch.aminmax(Y)]
+        def nivel(n):
+            q = self.niv[n]; k = 2 ** n; h, w = q.shape[1:]; x0, x1, y0, y1 = [int(math.floor((v + .5) / k - .5)) for v in caixa]; x0, y0, x1, y1 = max(0, min(w - 1, x0)), max(0, min(h - 1, y0)), min(w, x1 + 2), min(h, y1 + 2); q = q[:, y0:y1, x0:x1]; hh, ww = q.shape[1:]
+            return torch.nn.functional.grid_sample(q[None].float(), torch.stack([((X + .5) / k - x0) * (2 / ww) - 1, ((Y + .5) / k - y0) * (2 / hh) - 1], -1)[None], mode="bilinear", padding_mode="border", align_corners=False)[0]
+        o = nivel(l0)
+        if wn > .02: o = torch.lerp(o, nivel(l0 + 1), min(1., wn))
+        if wn > 1.02 and l0 + 2 < 6: o = torch.lerp(o, nivel(l0 + 2), wn - 1)
+        if pronta: r = o[:3] * (1 - o[6:7] / 255) + o[3:6]
+        else:
+            ln = min(5, l0 + (1 if wn > .5 else 0)); q = self.tqs[ln]; k = 2 ** ln; ix = (Y / k).long().clamp(0, q.shape[0] - 1) * q.shape[1] + (X / k).long().clamp(0, q.shape[1] - 1); vis = ((t - P.ini - q.view(-1)[ix].float() / MS.TIQUE) / P.surge).clamp(0, 1)
+            if self.tfs[ln] is not None: vis = vis * (1 - ((t - P.ini - self.tfs[ln].reshape(-1)[ix].float() / MS.TIQUE) / .07).clamp(0, 1))
+            r = o[:3] * (1 - o[6:7] / 255 * vis) + o[3:6] * vis
+        r = r.permute(1, 2, 0).contiguous(); P.guarda = (ch, r) if pronta else None; return r
+
     def larga(self, P):
-        if hasattr(P, "est"): del P.est; [delattr(k, "g") for k in P.cards]; self.niv = self.tqs = self.tfs = self.m = None; self.T.cuda.empty_cache()
+        if hasattr(P, "est"): del P.est; P.guarda = None; [delattr(k, "g") for k in P.cards]; self.niv = self.tqs = self.tfs = self.m = None; self.T.cuda.empty_cache()
 
     def cena(self, P, t):
         torch = self.T; self.pega(P); dt = 1 / FPS / 1.8; a, b, c = P.cam(t - dt / 2), P.cam(t + dt / 2), P.cam(t); z = W / c[2]; d = math.hypot(b[0] - a[0], b[1] - a[1]) * z + abs(math.log(b[2] / a[2])) * W * .45; n = 1 if d < 2.5 else int(min(11, 3 + d / 5)); r = sum(self.vista(P.cam(t + (k / max(1, n - 1) - .5) * dt) if n > 1 else c, t) for k in range(n)) / n
@@ -246,7 +274,15 @@ class Tela(MS.Tela):
         if k.ponto: k.segue(self.m, t)
         u = min(1., u); e = 1 - (1 - u) ** 3; so = 1 - min(1., max(0., (t - k.ate) / .45)) if k.ate else 1.; g = k.g; h, w = g.shape[:2]; z = 1 + (.0035 * min(12, max(0, t - max(k.t, self.m.ini))) if k.vivo else 0); x0, y0 = k.x - w * z / 2, k.y - h * z / 2 + 16 * (1 - e); xa, xb, ya, yb = max(0, int(x0)), min(W, int(x0 + w * z) + 1), max(0, int(y0)), min(H, int(y0 + h * z) + 1)
         if xb <= xa or yb <= ya: return r
-        X = ((torch.arange(xa, xb, device="cuda") + .5 - x0) / z)[None].expand(yb - ya, -1); Y = ((torch.arange(ya, yb, device="cuda") + .5 - y0) / z)[:, None].expand(-1, xb - xa); q = self.le(g, X, Y, 1); a = q[..., 3:] / 255 * e * so; r = r.clone(); r[ya:yb, xa:xb] = r[ya:yb, xa:xb] * (1 - a) + q[..., :3] * a; return r
+        X = (((torch.arange(xa, xb, device="cuda") + .5 - x0) / z + .5) * (2 / w) - 1)[None].expand(yb - ya, -1); Y = (((torch.arange(ya, yb, device="cuda") + .5 - y0) / z + .5) * (2 / h) - 1)[:, None].expand(-1, xb - xa)
+        q = torch.nn.functional.grid_sample(g.permute(2, 0, 1)[None].float(), torch.stack([X, Y], -1)[None], mode="bilinear", padding_mode="border", align_corners=False)[0].permute(1, 2, 0); a = q[..., 3:] / 255 * e * so; r = r.clone(); r[ya:yb, xa:xb] = r[ya:yb, xa:xb] * (1 - a) + q[..., :3] * a; return r
+
+    def nv12(self, r):
+        """o quadro já no formato do gravador (brilho inteiro, cor pela metade), feito na placa de vídeo: metade do peso para copiar"""
+        torch = self.T
+        if not hasattr(self, "_yuv"): self._yuv = torch.tensor([[.2126 * 219 / 255, .7152 * 219 / 255, .0722 * 219 / 255], [-.2126 / 1.8556 * 224 / 255, -.7152 / 1.8556 * 224 / 255, .5 * 224 / 255], [.5 * 224 / 255, -.7152 / 1.5748 * 224 / 255, -.0722 / 1.5748 * 224 / 255]], device="cuda").T
+        q = r.float() @ self._yuv; c = (q[0::2, :, 1:] + q[1::2, :, 1:]) / 2; e = torch.cat([c[:, :1], c[:, 1:-1:2]], 1); c = (e + 2 * c[:, 0::2] + c[:, 1::2]) / 4 + 128.5
+        return torch.cat([(q[..., 0] + 16.5).to(torch.uint8).view(-1), c.to(torch.uint8).reshape(-1)])
 
     def passa(self, a, b, u, como):
         """do quadro a para o quadro b; u de 0 a 1"""
@@ -342,10 +378,10 @@ class Filme(MS.Video):
         cv2.imwrite(saida, np.vstack([np.hstack(fs[i:i + col]) for i in range(0, len(fs), col)])[..., ::-1], [1, 88])
 
     def monta(self, de=0., ate=None, out=None, mudo=False):
-        tela = self.tela(); out = out or f"{self.WD}/filme.mp4"; f0, f1 = round(de * FPS), round((ate or self.fim) * FPS); t0 = time.time(); som = [] if mudo else ["-ss", f"{f0 / FPS}", "-t", f"{(f1 - f0) / FPS}", "-i", self.som, "-map", "0:v", "-map", "1:a", "-c:a", "aac", "-b:a", "224k"]; p = subprocess.Popen(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", *som, "-vf", "scale=out_color_matrix=bt709:out_range=tv", "-c:v", "h264_nvenc", "-preset", "p5", "-rc", "vbr", "-cq", "20", "-b:v", "0", "-maxrate", "40M", "-bufsize", "60M", "-g", "60", "-pix_fmt", "yuv420p", "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-movflags", "+faststart", out + ".parte.mp4"], stdin=subprocess.PIPE)
+        tela = self.tela(); out = out or f"{self.WD}/filme.mp4"; f0, f1 = round(de * FPS), round((ate or self.fim) * FPS); t0 = time.time(); som = [] if mudo else ["-ss", f"{f0 / FPS}", "-t", f"{(f1 - f0) / FPS}", "-i", self.som, "-map", "0:v", "-map", "1:a", "-c:a", "aac", "-b:a", "224k"]; p = subprocess.Popen(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "nv12", "-color_range", "tv", "-colorspace", "bt709", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", *som, "-c:v", "h264_nvenc", *GRAVA, "-g", "60", "-pix_fmt", "nv12", "-color_range", "tv", "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-movflags", "+faststart", out + ".parte.mp4"], stdin=subprocess.PIPE)
         for n in range(f0, f1):
-            p.stdin.write(self.quadro(tela, n / FPS, n).cpu().numpy().tobytes())
-            if n % 300 == 0: print(f"{n - f0}/{f1 - f0} quadros, {time.time() - t0:.0f} s", flush=True)
+            p.stdin.write(memoryview(tela.nv12(self.quadro(tela, n / FPS, n)).cpu().numpy()))
+            if n % 300 == 0: print(f"{os.path.basename(out)[:8]} {n - f0}/{f1 - f0} quadros, {time.time() - t0:.0f} s", flush=True)
         p.stdin.close()
         if p.wait(): raise SystemExit("o ffmpeg falhou")
         os.replace(out + ".parte.mp4", out); print("pronto:", out, f"{time.time() - t0:.0f} s", flush=True)
@@ -362,8 +398,8 @@ class Filme(MS.Video):
         return P
 
     def tudo(self, pasta, direcao, out=None):
-        """o filme inteiro: dois pedaços por vez (a placa de vídeo dá conta de dois), colados sem recomprimir, com o som do vídeo longo. Pedaço que não mudou é aproveitado"""
-        out = out or f"{self.WD}/filme.mp4"; t0 = time.time(); d = f"{self.WD}/pedacos"; os.makedirs(d, exist_ok=True); P = [(a, b, f"{d}/{h}.mp4") for a, b, h in self.pedacos()]; falta = [x for x in P if not os.path.exists(x[2])]; fila = [[], []]; print(f"{len(P)} pedaços, {len(P) - len(falta)} já prontos", flush=True)
+        """o filme inteiro: três pedaços por vez, colados sem recomprimir, com o som do vídeo longo. Pedaço que não mudou é aproveitado"""
+        out = out or f"{self.WD}/filme.mp4"; t0 = time.time(); d = f"{self.WD}/pedacos"; os.makedirs(d, exist_ok=True); P = [(a, b, f"{d}/{h}.mp4") for a, b, h in self.pedacos()]; falta = [x for x in P if not os.path.exists(x[2])]; fila = [[] for _ in range(JUNTOS)]; print(f"{len(P)} pedaços, {len(P) - len(falta)} já prontos, {round(sum(b - a for a, b, _ in falta) * FPS)} quadros para desenhar", flush=True)
         for x in sorted(falta, key=lambda x: x[0] - x[1]): min(fila, key=lambda f: sum(b - a for a, b, _ in f)).append(x)
         proc = []
         for k, f in enumerate(fila):

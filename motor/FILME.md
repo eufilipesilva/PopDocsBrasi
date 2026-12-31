@@ -122,9 +122,16 @@ Todo Short da semana abre com o fato mais forte nos 3 primeiros segundos: corte 
 - **Voz do canal desde 30/12/2026:** a mesma voz no Eleven v4, com `"voice_tag": "[serious] "` e estabilidade 0,35 no `video.json` (escolha do Filipe). `python motor/regrava.py videos/<slug> ... --gravar` grava na nuvem tudo o que falta, longo e Shorts, conferindo saldo e teto antes. O som passa por `le_voz()` (`comum.py`) no longo e nos Shorts: todas as falas no mesmo volume, o acabamento aprovado e, no v4, um freio no "s" (`FREIO_S`), calibrado para ficar no nível da amostra que o Filipe aprovou. `"respiro": 0.2` no `video.json` dá 0,2 s a mais de silêncio depois de cada cena, porque o v4 fala mais rápido. Os Shorts usam `"ritmo": 1.0`.
 - `python motor/semana.py videos/<slug> --final --teste` monta no PC com voz grátis, sem tocar nos arquivos finais.
 
+## Tempo e tamanho
+
+- O longo é desenhado em pedaços, três por vez, e gravado pela placa de vídeo. O do Martin Luther King (8 min 56 s) leva 4 min 22 s no PC do Filipe e fica com 549 MB; antes levava 10 minutos e ficava com 885 MB.
+- Se só uma parte do filme muda, só os pedaços dela são desenhados de novo.
+- `semana.py --final` guarda em `gravados.json` (pasta de trabalho) de que direção saiu cada Short e grava só os que mudaram. `--tudo` grava todos. `--marca` só anota que os vídeos atuais já valem.
+- Se faltar memória na placa: `POPDOCS_JUNTOS=2`.
+
 ## Pasta para publicar
 
-`python motor/publicar.py videos/<slug> "Nome" [link do vídeo longo]` junta o longo e os 7 Shorts, com capas e textos, em `Claude Pasta\PUBLICAR - <Nome>`. Com o link, rode de novo: só os textos mudam.
+`python motor/publicar.py videos/<slug> "Nome" [link do vídeo longo]` junta o longo e os 7 Shorts, com capas e textos, em `PUBLICAR - <Nome>`, na pasta escrita em `~/.popdocs/pasta-de-publicar.txt` (as que já existem ao lado do repositório continuam lá). No mesmo disco os vídeos não ocupam espaço de novo. Com o link, rode de novo: só os textos mudam.
 
 ## Shorts escritos no próprio roteiro (`SEMANA`)
 Nos dossiês novos, `S` fica vazio e os 7 Shorts vêm da lista `SEMANA` do `roteiro.py`.

@@ -4,6 +4,8 @@ uso:  python motor/semana.py videos/<slug> --propor       escreve o rascunho vid
       python motor/semana.py videos/<slug>                 confere tudo e monta uma folha com os quadros de cada Short (previas/semana-<nome>.jpg)
       python motor/semana.py videos/<slug> --voz           grava as frases novas de abertura (gasta crédito, uma vez cada)
       python motor/semana.py videos/<slug> --final         os vídeos, as capas, os textos para publicar e o calendário (saidas/semana/)
+                                                          Short que não mudou desde a última gravação é aproveitado; --tudo grava todos de novo
+      python motor/semana.py videos/<slug> --marca         diz que os vídeos que já estão em saidas/semana/ são os da direção de agora, sem gravar
       ... tochas virada                                    só estes            --quadros 0,2.5   estes instantes, em tamanho maior
 
 semana.json: {"assunto", "comeca": "2026-12-27", "chamada": [...], "shorts": [...]}. Cada Short só precisa disto:
@@ -632,7 +634,9 @@ def grava(X, P, out):
     c = P.c; tmp = f"{X.WD}/{c.nome}"; (np.clip(c.som, -1, 1) * 32767).astype(np.int16).tofile(tmp + ".pcm"); T = X.cfg.get("musicas") or [X.cfg["music"]]; mus = os.path.join(X.V, T[c.d.get("musica", 0) % len(T)]["file"]); e = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-f", "s16le", "-ar", "48000", "-ac", "1", "-i", tmp + ".pcm", "-af", "loudnorm=print_format=json", "-f", "null", "-"], capture_output=True, text=True, encoding="utf-8", errors="replace").stderr; g = -14.5 - float(re.search(r'"input_i" : "([-\d.]+)"', e)[1]); vol = float(X.cfg.get("music_volume", .2)); lim = "alimiter=limit=0.86:attack=5:release=250:asc=1:level=false"
     af = f"[1:a]volume={g}dB,{lim},aformat=channel_layouts=stereo,asplit=2[n][sc];[2:a]aformat=sample_rates=48000:channel_layouts=stereo,volume={vol * 1.25}[mu];[mu][sc]sidechaincompress=threshold=0.02:ratio=5:attack=40:release=700{getattr(c, "sobe", "")}[d];[n][d]amix=inputs=2:normalize=0:duration=first,{lim},afade=t=out:st={c.dur - .45:.3f}:d=0.45[a]"
     p = subprocess.Popen(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-f", "s16le", "-ar", "48000", "-ac", "1", "-i", tmp + ".pcm", "-stream_loop", "-1", "-i", mus, "-filter_complex", af, "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-vf", "scale=out_color_matrix=bt709", "-c:a", "aac", "-b:a", "192k", "-t", f"{c.dur:.3f}", "-movflags", "+faststart", out + ".parte.mp4"], stdin=subprocess.PIPE)
-    for i in range(int(c.dur * FPS)): p.stdin.write(P.quadro(i / FPS).tobytes())
+    for i in range(n := int(c.dur * FPS)):
+        p.stdin.write(P.quadro(i / FPS).tobytes())
+        if i % 150 == 0: print(f"{c.nome} {i}/{n} quadros", flush=True)
     p.stdin.close()
     if p.wait(): raise SystemExit("o ffmpeg falhou")
     os.replace(out + ".parte.mp4", out); os.remove(tmp + ".pcm"); salva(P.quadro(0), out[:-4] + "-capa.jpg", 93)
@@ -677,6 +681,13 @@ def pintor(X, c):
     import pergunta; return pergunta.Pergunta(X, c)          # pergunta, tempo para pensar e resposta
 
 
+def assina(X, c, P):
+    """muda quando muda qualquer coisa que se vê ou se ouve no Short: a direção dele, os tempos, a voz, a música, as imagens e os créditos"""
+    ims = sorted({k for p in c.planos for k in p["ks"]} | set(getattr(c, "usadas", [])) | {k for k in (c.d.get("capa", {}).get("foto"),) if k in X.pc.F}); T = X.cfg.get("musicas") or [X.cfg["music"]]; tira = ("shorts", "comeca", "assunto")
+    x = json.dumps([{k: v for k, v in c.d.items() if k not in ("yt", "desc", "tags")}, {k: v for k, v in X.E.items() if k not in tira and not isinstance(v, dict)}, {k: {i: j for i, j in v.items() if i in ims} for k, v in X.E.items() if k not in tira and isinstance(v, dict)}, c.planos, c.ws, P.ls if hasattr(P, "ls") else 0, [(k, X.pc.credito(k), X.B.get(k), os.path.getsize(X.pc.arquivo(k))) for k in ims], T[c.d.get("musica", 0) % len(T)]["file"], X.cfg.get("music_volume", .2)], ensure_ascii=False, sort_keys=True, default=str)
+    return hashlib.sha1(x.encode() + (np.clip(c.som, -1, 1) * 32767).astype(np.int16).tobytes()).hexdigest()[:16]
+
+
 def um(pasta, nome):
     """grava um Short (roda num processo só dele)"""
     X = Dossie(pasta); c = Curta(X, next(d for d in X.E["shorts"] if d["nome"] == nome)); os.makedirs(f"{X.V}/saidas/semana", exist_ok=True); grava(X, pintor(X, c), f"{X.V}/saidas/semana/{X.slug}-{nome}{'-TESTE' if '--teste' in sys.argv else ''}.mp4"); print(f"   {nome}: {c.dur:.0f} s", flush=True)
@@ -692,19 +703,22 @@ if __name__ == "__main__":
         if os.path.exists(arq): raise SystemExit("semana.json já existe: apague ou edite")
         json.dump(propor(X), open(arq, "w", encoding="utf-8"), ensure_ascii=False, indent=1); print("rascunho em", arq); sys.exit()
     if not X.E: raise SystemExit("falta o semana.json: rode com --propor")
-    q = a[a.index("--quadros") + 1] if "--quadros" in a else None; so = [x for x in a[1:] if not x.startswith("--") and x != q]; D = [d for d in X.E["shorts"] if not so or d["nome"] in so]; C, mal = [], 0; os.makedirs(f"{X.V}/previas", exist_ok=True)
+    q = a[a.index("--quadros") + 1] if "--quadros" in a else None; so = [x for x in a[1:] if not x.startswith("--") and x != q]; D = [d for d in X.E["shorts"] if not so or d["nome"] in so]; C, mal = [], 0; AS = {}; gv = f"{X.WD}/gravados.json"; ja = J(gv, {}); os.makedirs(f"{X.V}/previas", exist_ok=True)
     if len(X.E["shorts"]) != 7: print(f'   são {len(X.E["shorts"])} Shorts; a semana tem 7')
     for d in D:
-        c = Curta(X, d); P = pintor(X, c); R = confere(X, P) if type(P) is Pintor else []; C.append(c); mal += sum(g > 1 for g, *_ in R); print(f"{c.nome}: {c.dur:.1f} s, {len(c.planos)} planos", *[f'   {"!!" if g > 1 else " ."} {t:.1f}  {s}' for g, t, s in R], sep="\n", flush=True)
+        c = Curta(X, d); P = pintor(X, c); R = confere(X, P) if type(P) is Pintor else []; C.append(c); AS[c.nome] = assina(X, c, P); mal += sum(g > 1 for g, *_ in R); print(f"{c.nome}: {c.dur:.1f} s, {len(c.planos)} planos", *[f'   {"!!" if g > 1 else " ."} {t:.1f}  {s}' for g, t, s in R], sep="\n", flush=True)
         if q: salva(folha(P, [float(x) for x in q.split(",")], 4, 540), f"{X.V}/previas/semana-{c.nome}.jpg")
         elif "--final" not in a and type(P) is not Pintor: salva(folha(P, [.3, P.T1 + 1.5, P.TJ - .1, P.TJ + .4, c.dur - .3], 5, 300), f"{X.V}/previas/semana-{c.nome}.jpg")
         elif "--final" not in a: salva(folha(P, [.3] + [min(p["t1"] - .1, max(p["t0"] + (p["t1"] - p["t0"]) * .62, c.t_capa + .6)) for p in c.planos], 7, 300), f"{X.V}/previas/semana-{c.nome}.jpg")
+    mp4 = lambda n: f"{X.V}/saidas/semana/{X.slug}-{n}.mp4"
+    if "--marca" in a: json.dump({**ja, **{n: h for n, h in AS.items() if os.path.exists(mp4(n))}}, open(gv, "w", encoding="utf-8"), indent=1); print("marcados:", *[n for n in AS if os.path.exists(mp4(n))]); sys.exit()
     if "--final" in a:
         if mal and "--assim" not in a: raise SystemExit("há defeito para corrigir antes de gravar")
-        fila = [d["nome"] for d in D]; rod = []
+        teste = "--teste" in a; fila = [d["nome"] for d in D if teste or "--tudo" in a or ja.get(d["nome"]) != AS[d["nome"]] or not os.path.exists(mp4(d["nome"]))]; rod = []; print(f"{len(fila)} para gravar, {len(D) - len(fila)} já prontos", flush=True)
         while fila or rod:
             while fila and len(rod) < 3: n = fila.pop(0); rod.append((n, subprocess.Popen([sys.executable, "-X", "utf8", os.path.abspath(__file__), pasta, "--um", n, *(["--teste"] if "--teste" in a else [])])))
             n, p = rod.pop(0)
             if p.wait(): raise SystemExit(f"{n} falhou")
+            if not teste: ja[n] = AS[n]; json.dump(ja, open(gv, "w", encoding="utf-8"), indent=1)
         if "--teste" not in a: open(f"{X.V}/saidas/semana/publicar.txt", "w", encoding="utf-8").write(textos(X, C if not so else [pintor(X, Curta(X, d)).c for d in X.E["shorts"]]))
         print("prontos em", f"{X.V}/saidas/semana")

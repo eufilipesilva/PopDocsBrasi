@@ -7,7 +7,9 @@ Canal de documentários no YouTube, estilo dossiê, sem rosto. Um vídeo por sem
 - O motor e o Estúdio estão em `motor/`. O manual das peças comuns está em `motor/LEIA-ME.md`, e a instalação em `motor/INSTALAR.md`.
 - Cada vídeo tem uma pasta em `videos/<slug>/` (cenas, fotos, transições, cores, narração em cache, saídas).
 - Dossiê novo: `motor.py videos/<slug> novo "Nome" "TÍTULO"`, escrever só `videos/<slug>/roteiro.py`, `... roteiro`, `... verificar`, voz (na nuvem). Depois `imagens.json`, `produz.py videos/<slug>`, a prancha aprovada, `produz.py videos/<slug> --final`, `semana.json` e `semana.py videos/<slug> --final`. O que é gerado nunca se edita à mão. Modelo pronto: `videos/raoni/roteiro.py`.
-- Os dossiês antigos sem `roteiro.py` (Diesel, Eastman, Kellogg, Habsburgo, Ponzi, SL-1, Jensen, Kopenhagen) ainda são desenhados pelo `motor.py`. Estúdio local: `python motor/estudio_local/servidor.py`.
+- Os dossiês antigos sem `roteiro.py` (Diesel, Eastman, Kellogg, Habsburgo, Ponzi, SL-1, Jensen, Kopenhagen) ainda são desenhados pelo `motor.py`. Estúdio deles: `python motor/estudio_local/servidor.py`.
+- **Estúdio novo desde 31/12/2026: `estudio/` (dois cliques em `estudio/ABRIR_ESTUDIO.bat`, página em `http://localhost:8780`).** Serve para todo dossiê com `roteiro.py`: painel, roteiro, ilha de edição, montagem com fila e modo jogo, publicar, IA e desenvolvedor. O passo a passo de cada tarefa de IA está em `estudio/ia/` e o guia técnico em `estudio/guia/`: ao mudar o motor, atualizar o guia correspondente. O que o Filipe marca na tela fica em `videos/<slug>/estudio.json`: ler antes de mexer no dossiê.
+- **Só o que mudou é gravado de novo.** O longo reaproveita os pedaços iguais; o `semana.py --final` grava só os Shorts que mudaram (`--tudo` força, `--marca` diz que os vídeos atuais já valem). As pastas PUBLICAR novas vão para o endereço em `~/.popdocs/pasta-de-publicar.txt`.
 
 ## Regras
 
