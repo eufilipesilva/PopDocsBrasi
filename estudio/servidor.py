@@ -5,9 +5,10 @@ abrir:  dois cliques em estudio/ABRIR_ESTUDIO.bat     (ou: python estudio/servid
 Só atende este computador. Quem trabalha são os programas da pasta motor/; o Estúdio põe os trabalhos numa fila, um por vez, e mostra o andamento.
   dados.py      em que etapa está cada dossiê, roteiro, cenas, textos, programação
   cenas.py      desenha as miniaturas da Ilha de edição
+  editor.py     mexe nas cenas à mão e desenha a prévia na hora (um programa à parte, aberto só enquanto alguém edita)
   dev.py        aba Desenvolvedor: programas, saúde do sistema, guia e histórico
   ia.py         aba IA: as fichas de trabalho e a ligação com qualquer IA
-  estudio.html  a página inteira (sem biblioteca de fora)
+  estudio.html  a página inteira (sem biblioteca de fora)      editor.js     a parte dela que edita as cenas
 A fila fica em <pasta de trabalho>/estudio/fila.json: fechar o Estúdio no meio não perde nada, ela continua quando ele abre de novo.
 MODO JOGO: quando um programa da lista "jogos" do config.json abre, a montagem é parada e a placa de vídeo fica livre; quando ele fecha, ela continua do ponto em que estava.
 """
@@ -20,7 +21,7 @@ import dados as DD, dev as DEV, ia as IA
 from comum import work_dir
 PORTA = 8780; RAIZ = DD.RAIZ; MOTOR = DD.MOTOR; BASE = os.path.join(os.path.dirname(work_dir("x")), "estudio"); os.makedirs(BASE, exist_ok=True)
 CONF, FILA_F, TEMPOS_F, LOGS = os.path.join(AQUI, "config.json"), f"{BASE}/fila.json", f"{BASE}/tempos.json", f"{BASE}/registros"; os.makedirs(LOGS, exist_ok=True)
-TRAVA = threading.RLock(); NOVO = threading.Condition(TRAVA); FILA, HIST = [], []; EST = {"seq": 0, "pausada": False, "jogo": "", "fora": ""}; MAQ = {}
+TRAVA = threading.RLock(); SITE = threading.Lock(); NOVO = threading.Condition(TRAVA); FILA, HIST = [], []; EST = {"seq": 0, "pausada": False, "jogo": "", "fora": ""}; MAQ = {}
 TUTORIAL = f"{BASE}/tutorial.mp4"      # o vídeo que explica o Estúdio, mostrado em Comece aqui
 SEM_JANELA = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 
@@ -180,7 +181,10 @@ def vigia():
                     except psutil.Error: continue
                     if re.search(r"motor/(produz|filme|semana|mesa)\.py|estudio/cenas\.py", c) and meu not in [x.pid for x in p.parents()]: fora = "outra montagem está usando a placa de vídeo"
             abriu, EST["jogo"] = jogo and not EST["jogo"], jogo                      # marca antes de parar: senão a fila recomeça com o jogo aberto
-            if abriu: para_tudo()
+            if abriu: para_tudo(); Edita.fecha()
+            if Edita.p and time.time() - Edita.usado > 300 and Edita.trava.acquire(blocking=False):
+                try: Edita.fecha()
+                finally: Edita.trava.release()
             EST["fora"] = fora if n % 2 else EST["fora"]
         except Exception: traceback.print_exc()
         time.sleep(3)
@@ -195,6 +199,35 @@ def novo(nome, titulo):
     r = subprocess.run(prog("motor/motor.py", f"videos/{s}", "novo", nome, titulo), cwd=RAIZ, capture_output=True, text=True, encoding="utf-8", errors="replace", creationflags=SEM_JANELA)
     if r.returncode or not os.path.exists(f"{RAIZ}/videos/{s}/roteiro.py"): raise ValueError("não deu para criar: " + (r.stderr or r.stdout).strip().split("\n")[-1][:200])
     return s
+
+
+# ------------------------------------------------------------------ o editor de cenas
+class Edita:
+    """o editor.py aberto: um só, do dossiê em que se está mexendo. Fecha depois de 5 minutos parado, ou na hora em que o jogo abre"""
+    trava = threading.Lock(); p = None; slug = ""; usado = 0.
+    @classmethod
+    def fecha(c):
+        p, c.p, c.slug = c.p, None, ""
+        if p: mata(p)
+    @classmethod
+    def pede(c, s, b):
+        ocupado = next((j for j in FILA if j["slug"] == s and j["estado"] == "rodando" and j["tipo"] in ("preparar", "longo", "shorts", "ilha", "gerar")), None); muda = b.get("op") in ("guarda", "corta", "junta", "restaura", "desfaz")
+        if muda and ocupado: raise ValueError(f"este dossiê está sendo montado ({ROTULO[ocupado['tipo']].lower()}): espere terminar para guardar")
+        if EST["jogo"]: raise ValueError("o jogo está aberto: a placa de vídeo está livre para ele")
+        with c.trava:
+            if c.p and (c.slug != s or c.p.poll() is not None): c.fecha()
+            if not c.p:
+                saida = open(f"{LOGS}/editor.txt", "w", encoding="utf-8"); c.p = subprocess.Popen(prog("estudio/editor.py", f"videos/{s}"), cwd=RAIZ, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=saida, text=True, encoding="utf-8", creationflags=SEM_JANELA, env={**os.environ, "PYTHONIOENCODING": "utf-8"}); c.slug = s
+            p = c.p; c.usado = time.time()
+            try: p.stdin.write(json.dumps(b, ensure_ascii=False) + "\n"); p.stdin.flush(); l = p.stdout.readline()
+            except OSError: l = ""
+            c.usado = time.time()
+        if not l:
+            if EST["jogo"]: raise ValueError("o jogo abriu: a edição parou para soltar a placa de vídeo. O que não foi guardado continua na tela")
+            c.fecha(); raise ValueError("o editor fechou: tente de novo (o motivo fica em registros/editor.txt)")
+        r = json.loads(l)
+        if "erro" in r: raise ValueError(r["erro"])
+        return r["ok"]
 
 
 # ------------------------------------------------------------------ imagens pequenas
@@ -249,6 +282,8 @@ class H(BaseHTTPRequestHandler):
     def get(self):
         u = urlparse(self.path); p = [unquote(x) for x in u.path.strip("/").split("/")]; q = {k: v[0] for k, v in parse_qs(u.query).items()}
         if u.path == "/": return self.envia(open(f"{AQUI}/estudio.html", "rb").read(), tipo="text/html; charset=utf-8")
+        if u.path == "/editor.js": return self.envia(open(f"{AQUI}/editor.js", "rb").read(), tipo="text/javascript; charset=utf-8")
+        if p[0] == "previa" and len(p) == 2: DD.pasta(p[1]); return self.arquivo(f"{DD.arquivos(p[1])['cenas']}/previa.mp4")
         if u.path == "/tutorial": return self.arquivo(TUTORIAL)
         if p[0] == "fonte": return self.arquivo({"oswald": f"{MOTOR}/fontes/Oswald.ttf", "plex": f"{MOTOR}/fontes/Plex.ttf"}.get(p[1]))
         if p == ["api", "painel"]: return self.envia({"etapas": DD.ETAPAS, "dossies": [DD.resumo(s) for s in DD.dossies() if DD.programacao()[s]["situacao"] not in ("arquivo", "fora")]})
@@ -275,7 +310,7 @@ class H(BaseHTTPRequestHandler):
 
     def post(self):
         n = int(self.headers.get("Content-Length") or 0)
-        if n > 2_000_000: self.close_connection = True; raise ValueError("pedido grande demais")
+        if n > (60_000_000 if self.path.endswith("/foto") else 2_000_000): self.close_connection = True; raise ValueError("pedido grande demais")
         corpo = self.rfile.read(n)
         if self.headers.get("X-Estudio") != "1": return self.envia({"erro": "acesso negado"}, 403)      # outro site não consegue mandar este cabeçalho
         b = json.loads(corpo or b"{}"); p = urlparse(self.path).path.strip("/").split("/"); ok = lambda **k: self.envia({"ok": True, **k})
@@ -299,6 +334,19 @@ class H(BaseHTTPRequestHandler):
         if p == ["api", "ia", "resposta"]: return ok(arquivo=IA.guarda(b["slug"], b["ficha"], b.get("papel", "executora"), str(b["texto"])))
         if p[:2] == ["api", "d"] and len(p) == 4:
             s = p[2]; DD.pasta(s)
+            if p[3] == "editor":
+                if b.get("op") == "graficos": b["pasta"] = f"{BASE}/graficos"
+                return self.envia({"r": Edita.pede(s, b)})
+            if p[3] in ("foto", "commons"):
+                try:
+                    if p[3] == "foto": k = DD.foto_nova(s, b)
+                    else:
+                        with SITE:                                # o Commons aceita um pedido por vez
+                            if "arquivo" not in b: return ok(fotos=DD.commons(str(b.get("busca") or "")))
+                            k = DD.commons_pega(s, str(b["arquivo"]), str(b.get("cap") or ""), str(b.get("date") or ""))
+                except (SystemExit, OSError) as e: raise ValueError(str(e) if isinstance(e, SystemExit) else "o site do Commons não respondeu: tente daqui a pouco")
+                if Edita.p and Edita.slug == s: Edita.pede(s, {"op": "fotos"})
+                return ok(chave=k)
             if p[3] == "decide":
                 with TRAVA: [DD.decide(s, b["tipo"], c, b.get("e", ""), str(b.get("nota") or "")) for c in (b["chaves"] if "chaves" in b else [b["chave"]])]
                 return ok()
@@ -341,7 +389,7 @@ def main():
     if not a.sem_navegador: webbrowser.open(url)
     try: srv.serve_forever()
     except KeyboardInterrupt: pass
-    finally: para_tudo(); time.sleep(.5)
+    finally: para_tudo(); Edita.fecha(); time.sleep(.5)
 
 
 if __name__ == "__main__":

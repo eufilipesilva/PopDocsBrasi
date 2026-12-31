@@ -126,16 +126,58 @@ def cenas(s):
     """o que o cenas.py mediu (linha do tempo do longo e dos Shorts), com as decisões do Filipe"""
     A = arquivos(s); C = J(f"{A['cenas']}/cenas.json"); V = pasta(s); D = meu(s).get("cenas", {}); sem = J(f"{V}/semana.json", {}) or {}
     vs = {"longo": int(quando(A["leve"] if os.path.exists(A["leve"]) else A["longo"])), **{d["nome"]: int(quando(f"{A['semana']}/{s}-{d['nome']}.mp4")) for d in sem.get("shorts", [])}}
-    return {"cenas": C, "dec": D, "videos": vs, "velho": bool(C) and max(quando(f"{V}/filme.json"), quando(f"{V}/semana.json")) > quando(f"{A['cenas']}/cenas.json") + 5, "shorts": [{"nome": d["nome"], "titulo": (d.get("yt") or [d.get("capa", {}).get("titulo", d["nome"]).replace("|", " ")])[0]} for d in sem.get("shorts", [])]}
+    ed = J(f"{A['cenas']}/editadas.json", {}) or {}; mud = [k for k, t in ed.items() if t > max(vs.get(k.split("/")[0], 0), 1)]      # mexidas à mão depois da última montagem
+    return {"cenas": C, "dec": D, "videos": vs, "mudadas": mud, "velho": bool(C) and max(quando(f"{V}/filme.json"), quando(f"{V}/semana.json")) > quando(f"{A['cenas']}/cenas.json") + 5, "shorts": [{"nome": d["nome"], "titulo": (d.get("yt") or [d.get("capa", {}).get("titulo", d["nome"]).replace("|", " ")])[0]} for d in sem.get("shorts", [])]}
 
 
 def acervo(s):
     """as imagens do dossiê, para escolher outra"""
     V = pasta(s); I = J(f"{V}/imagens.json", {}) or {}; F = {**(J(f"{V}/fotos.json", {}) or {}), **(J(f"{V}/filme.json", {}) or {}).get("fotos", {})}
-    return [{"k": k, "cap": (I.get(k) or {}).get("cap") or F.get(k, {}).get("cap", k), "ano": str((I.get(k) or {}).get("date") or F.get(k, {}).get("date", ""))} for k in dict.fromkeys([*I, *F]) if k[0] != "_" and imagem(s, k)]
+    return [{"k": k, "cap": (I.get(k) or {}).get("cap") or F.get(k, {}).get("cap", k), "ano": str((I.get(k) or {}).get("date") or F.get(k, {}).get("date", "")), "credito": F.get(k, {}).get("credit", "")} for k in dict.fromkeys([*I, *F]) if k[0] != "_" and imagem(s, k)]
 def imagem(s, k):
     if not re.fullmatch(r"[\w-]+", k): return None
     return next((f for f in (f"{pasta(s)}/img/acervo/{k}.jpg", f"{pasta(s)}/img/{k}.jpg", *glob.glob(f"{pasta(s)}/img/*/{k}.jpg")) if os.path.exists(f)), None)
+
+
+# foto nova: vai para img/minhas (essa pasta fica no Git) ou para img/acervo (volta sozinha do Commons). "mao": o motor não a escolhe sozinho, para não mexer em cena já aprovada
+def _chave(s, nome):
+    import unicodedata
+    b = re.sub(r"[^a-z0-9]+", "_", unicodedata.normalize("NFKD", nome.lower()).encode("ascii", "ignore").decode()).strip("_")[:28].strip("_") or "foto"; I = J(f"{pasta(s)}/imagens.json", {}) or {}; k, n = b, 2
+    while k in I or imagem(s, k): k = f"{b}_{n}"; n += 1
+    return k
+def _anota(s, k, d): f = f"{pasta(s)}/imagens.json"; I = J(f, {}) or {}; I[k] = {**d, "cenas": [], "chama": [], "mao": 1}; grava(f, I)
+LICENCAS = ("domínio público", "CC0", "CC BY 2.0", "CC BY 3.0", "CC BY 4.0", "CC BY-SA 2.0", "CC BY-SA 3.0", "CC BY-SA 4.0", "imagem do canal")
+def foto_nova(s, b):
+    """uma foto do computador, com legenda, ano, autor, origem e licença"""
+    import base64, cv2, numpy as np
+    cap, ano, aut, ori, lic = (str(b.get(x) or "").strip()[:n] for x, n in (("cap", 90), ("date", 20), ("autor", 70), ("origem", 200), ("licenca", 30)))
+    if not cap: raise ValueError("escreva a legenda da foto")
+    if lic not in LICENCAS: raise ValueError("escolha a licença: o canal só usa imagem livre")
+    if lic != "imagem do canal" and not (aut and ori): raise ValueError("diga quem fez a foto e de onde ela veio")
+    try: im = cv2.imdecode(np.frombuffer(base64.b64decode(str(b["dados"]).split(",")[-1]), np.uint8), 1)
+    except (ValueError, cv2.error): im = None
+    if im is None: raise ValueError("este arquivo não abriu como imagem: use JPG, PNG ou WEBP")
+    h, w = im.shape[:2]; m = max(h, w)
+    if m < 500: raise ValueError(f"a foto é pequena demais para a tela ({w} x {h})")
+    if m > 3840: im = cv2.resize(im, (round(w * 3840 / m), round(h * 3840 / m)), interpolation=cv2.INTER_AREA)
+    d = f"{pasta(s)}/img/minhas"; os.makedirs(d, exist_ok=True); k = _chave(s, cap); cv2.imencode(".jpg", im, [1, 93])[1].tofile(f"{d}/{k}.jpg"); casa = re.sub(r"^www\.", "", re.sub(r"^https?://([^/]+).*$", r"\1", ori))
+    F = J(f"{d}/acervo.json", {}) or {}; F[k] = {"cap": cap, "date": ano or "sem data", "credit": "PopDocsBrasil" if lic == "imagem do canal" else f"{aut} / {casa} · {lic}", "license": lic, "source": ori, "larg": im.shape[1], "alt": im.shape[0]}; grava(f"{d}/acervo.json", F)
+    _anota(s, k, {"cap": cap, **({"date": ano} if ano else {}), **({"desenho": 1} if b.get("desenho") else {})}); return k
+def commons(termo):
+    """fotos livres do Wikimedia Commons com este assunto"""
+    import acervo as AC
+    P = AC.api(generator="search", gsrsearch=termo.strip()[:120], gsrnamespace=6, gsrlimit=40, prop="imageinfo", iiprop="url|size|extmetadata", iiurlwidth=330).get("query", {}).get("pages", {}).values(); L = []
+    for p in sorted(P, key=lambda p: p.get("index", 0)):
+        i = p.get("imageinfo", [{}])[0]
+        if not re.search(r"\.(jpe?g|png|tiff?)$", p["title"], re.I) or max(i.get("width", 0), i.get("height", 0)) < 700: continue
+        f, livre = AC.ficha(p)
+        if livre: L.append({"arquivo": p["title"][5:], "cap": f["cap"], "ano": f["date"], "credito": f["credit"], "mini": i.get("thumburl"), "larg": i["width"], "alt": i["height"]})
+    return L
+def commons_pega(s, arquivo, cap, ano=""):
+    import acervo as AC
+    k = _chave(s, cap or arquivo); F = AC.pega(pasta(s), {k: arquivo})
+    if k not in F: raise ValueError("o site não entregou esta foto: escolha outra")
+    _anota(s, k, {"arquivo": arquivo, "cap": cap.strip()[:90] or F[k]["cap"], **({"date": ano.strip()[:20]} if ano.strip() else {})}); return k
 
 
 def troca_imagem(s, short, quando_diz, chave):

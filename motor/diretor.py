@@ -14,7 +14,8 @@ ENTRA   scenes.json (sai do roteiro.py), fotos.json e img/<pasta>/acervo.json (i
                      "grifa": [["frase impressa na página", "primeira palavra dita", "última"]]     o motor acha a frase na página (letra que ele não lê: no lugar da frase, [[x0, y0, x1, y1], ...])
                      "pontos": [["Avenida Paulista", x, y, "saída"]], "rota": 1      lugares no mapa, de 0 a 1, com um texto curto, e a seta de um para o outro
                      "foco": [x, y], "recorte": [x0, y0, x1, y1]     tira a borda, "niveis": [preto, branco]     clareia imagem escura (de 0 a 255), "cam": [[x, y, largura], ["palavra", x, y, largura], ...]     quando o enquadramento sozinho não serve
-                     "cartao": [x0, y0, x1, y1]       pedaço usado quando ela entra como cartão},
+                     "cartao": [x0, y0, x1, y1]       pedaço usado quando ela entra como cartão
+                     "mao": 1                     foto posta pelo editor do Estúdio: só entra onde alguém a pôs, o diretor não a escolhe},
            "_esquemas": {"23": {"pessoas": [{"foto", "nome", "tx", "q": palavra que a traz}], "liga": [{"de": 2, "para": 1, "diz": "apoiou", "q": "apoiou", "contra": true}]},
                          "43": {"fila": [["jovem", "1864"], ["machado_1904", "1904"]], "ate": "O neto"},      "22": {"quadro": [desenho do mesa.py], "tam": [2600, 1560], "de", "ate"},
                          "13": {"conta": [46, 146], "diz": ["46", "146"], "faixa": "DE 46 A 146 INSCRITOS", "tx", "ate": "E só entrava"}}}      de, ate = palavras em que o esquema começa e acaba
@@ -97,7 +98,7 @@ class Diretor:
             elif "nit" not in vi[k]: vi[k]["nit"] = O.nitidez(self.pc.imagem(k)); mudou = True
             lo, hi = vi[k]["luz"]
             if not vi[k]["cor"] and hi - lo < 165 and lo > 24 and e.get("jeito") not in ("pagina", "mapa") and e.get("niveis") is not False or e.get("niveis"): self.pc.bases.setdefault(k, {})["niveis"] = e.get("niveis") or [round(lo * .92), round(hi + (255 - hi) * .12)]; self.pc.__dict__.get("_im", {}).pop(k, None)      # foto apagada: devolve o preto e o branco
-            b = {**vi[k], **{x: e[x] for x in ("foco", "cenas", "jeito", "placa", "coluna", "grifa", "pontos", "rota", "cartao", "cam", "lapis") if x in e}, "k": k, "cap": e.get("cap") or f.get("cap", ""), "ano": int(m[1]) if (m := re.search(r"\b(1[4-9]\d\d|20\d\d)\b", str(e.get("date") or self.pc.anos.get(k) or f.get("date") or "") + " " + (e.get("cap") or f.get("cap", "")))) else None}
+            b = {**vi[k], **{x: e[x] for x in ("foco", "cenas", "jeito", "placa", "coluna", "grifa", "pontos", "rota", "cartao", "cam", "lapis", "mao") if x in e}, "k": k, "cap": e.get("cap") or f.get("cap", ""), "ano": int(m[1]) if (m := re.search(r"\b(1[4-9]\d\d|20\d\d)\b", str(e.get("date") or self.pc.anos.get(k) or f.get("date") or "") + " " + (e.get("cap") or f.get("cap", "")))) else None}
             if b.get("foco") == f.get("foco") or "foco" not in e and f.get("foco"): b["foco"] = f["foco"]
             b["a"] = b["w"] / b["h"]; b["util"] = b["w"] * (b["nit"] if b["nit"] <= .35 else 1); b["noite"] = not vi[k]["cor"] and lo < 25 and float(np.mean(vi[k].get("media", 128))) < 78; b["tom"] = e.get("tom") or (None if b["noite"] or b["cor"] or (b["ano"] or 0) > 1970 else FT); g = [r for r in b["rostos"] if r[3] > .16]; b.setdefault("jeito", "cartao" if b["a"] < .95 and g and len(g) < 3 and g[0][3] > .16 else "em pe" if b["a"] < .95 else "pequena" if b["util"] < 1050 else "cheia")
             if "chama" in e: b["chama"] = [(x, 10) for x in e["chama"]]
@@ -169,7 +170,7 @@ class Diretor:
         b = self.B[k]; C = self.C[c]; q = C.quando(i, -.12) if i else [c, 0]; self.gasta(k, t0, t1); self.porque.append((t0, t1, c, k, porque))
         if fundo: return {"q": q, "peca": self.peca(b, c), "cam": [[None, .5, .42, .96], [None, .5, .5, .9]], **mais}
         if b["jeito"] in ("em pe", "pequena") and not detalhe:     # foto em pé ou pequena: inteira num cartão, sobre ela mesma desfocada; as irmãs (mesmo ano, mesmo formato) entram ao lado
-            pq = b["jeito"] == "pequena"; irm = [k] + [x for x, o in self.B.items() if x != k and o["jeito"] == b["jeito"] and o["ano"] == b["ano"] and abs(o["a"] - b["a"]) < (.3 if pq else .08) and o["cor"] == b["cor"] and self.folga(x, t0) > 30 and (not pq or c in o.get("cenas", []))][:1 if pq else 2]; n_ = len(irm)
+            pq = b["jeito"] == "pequena"; irm = [k] + [x for x, o in self.B.items() if x != k and not o.get("mao") and o["jeito"] == b["jeito"] and o["ano"] == b["ano"] and abs(o["a"] - b["a"]) < (.3 if pq else .08) and o["cor"] == b["cor"] and self.folga(x, t0) > 30 and (not pq or c in o.get("cenas", []))][:1 if pq else 2]; n_ = len(irm)
             if pq: L = min(840 if n_ > 1 else 1240, *(self.B[x]["util"] * 1.8 for x in irm), *(664 * self.B[x]["a"] for x in irm)); ws = [int(L)] * n_
             else: ws = [int(668 * self.B[x]["a"]) for x in irm]
             tot = sum(ws) + 60 * (n_ - 1); x = W / 2 - tot / 2; cs = []
@@ -283,7 +284,7 @@ class Diretor:
     def reserva(self, t, c, evita=(), qualquer=False):
         """imagem do mesmo capítulo e da mesma época que ainda não cansou; None se não houver (o motor não tapa buraco com foto de outro assunto)"""
         cp = self.capitulo(c); dele = {s.get("bg") for i, s in enumerate(self.S) if self.capitulo(i) == cp} | {k for k, b in self.B.items() if any(self.capitulo(x) == cp for x in b.get("cenas", []))}; an = [self.B[x[3]]["ano"] for x in self.porque[-4:] if x[3] in self.B and self.B[x[3]]["ano"]]; a0 = an[-1] if an else None
-        L = [k for k, b in self.B.items() if b["jeito"] in ("cheia", "em pe", "pequena") and k not in evita and (qualquer or c in b.get("cenas", [c]) or self.E.get(k, {}).get("livre")) and not b.get("pontos") and not b.get("grifa") and (qualquer or k in dele and self.folga(k, t) > 35 and (not a0 or not b["ano"] or abs(b["ano"] - a0) <= 12))]
+        L = [k for k, b in self.B.items() if not b.get("mao") and b["jeito"] in ("cheia", "em pe", "pequena") and k not in evita and (qualquer or c in b.get("cenas", [c]) or self.E.get(k, {}).get("livre")) and not b.get("pontos") and not b.get("grifa") and (qualquer or k in dele and self.folga(k, t) > 35 and (not a0 or not b["ano"] or abs(b["ano"] - a0) <= 12))]
         return min(L, key=lambda k: (k not in dele, len(self.usos.get(k, [])) * 14 + max(0, 60 - self.folga(k, t)) + min(40, abs((self.B[k]["ano"] or a0 or 0) - (a0 or self.B[k]["ano"] or 0))), k), default=None)
 
     def cartoes(self, p, c, mm, t0):

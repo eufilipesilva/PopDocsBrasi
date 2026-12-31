@@ -53,6 +53,8 @@ Cada plano tem um número na prancha: 13.2 é o segundo plano da cena 13.
 
 - Trocar a imagem ou a hora em que ela entra: `imagens.json`.
 - Mudar só aquele plano: `ajustes.json`, por exemplo `{"13.2": {"trans": "corte"}}`.
+- O Filipe edita as cenas na Ilha de edição do Estúdio. O que ele muda fica no `ajustes.json` (longo), no `ajusta`, `fotos`, `capa` e `abre` do `semana.json` (Shorts) e no `imagens.json` (legenda; foto nova leva `"mao": 1`). **Não apague nem sobrescreva essas mudanças ao gerar de novo.**
+- Shorts: `"ajusta": {"palavras da voz": {...}}` muda enquadramento, cartão, GC e troca de tela de um plano. As opções estão no começo do `semana.py`.
 
 Depois, rodar o passo 3 de novo. As opções dos dois arquivos estão no começo do `diretor.py`. O `filme.json` é gerado: não se edita à mão.
 

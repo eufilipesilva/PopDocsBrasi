@@ -12,7 +12,7 @@ O Estúdio PopDocs é um programa que roda no seu computador e abre no navegador
 |---|---|
 | Painel | O que vai ao ar primeiro, o que falta em cada dossiê e a fila de trabalho |
 | Roteiro | Ler as falas com a fonte ao lado, aprovar ou pedir mudança |
-| Ilha de edição | Assistir, ver a linha do tempo, aprovar cenas e trocar imagens dos Shorts |
+| Ilha de edição | Assistir, ver a linha do tempo, aprovar cenas e **editar tudo o que aparece na tela** |
 | Montagem | Mandar montar, pausar e ligar o modo jogo |
 | Publicar | Copiar título, descrição e tags, abrir a pasta e marcar o que já foi agendado |
 | IA | As fichas de trabalho e a ligação com qualquer inteligência artificial |

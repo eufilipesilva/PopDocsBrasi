@@ -19,20 +19,35 @@ def onda(x, taxa, por_s=12):
     n = taxa // por_s; x = np.abs(x[:len(x) // n * n].reshape(-1, n)).max(1); return [round(float(v), 2) for v in np.clip(x / (np.percentile(x, 99) + 1e-6), 0, 1)]
 
 
+def numeros(F):
+    """o número de cada plano: 13.2 = segundo plano da cena 13"""
+    N, R = {}, []
+    for p, _, _ in F.L: c = p["q"][0]; N[c] = N.get(c, 0) + 1; R.append(f"{c}.{N[c]}")
+    return R
+
+
+def cena_longo(F, i, n):
+    """o que a Ilha mostra de um plano do vídeo longo"""
+    p, a, b = F.L[i]; c = p["q"][0]; ws = F.fala.c[c] if c < len(F.fala.c) else []; tk = [w for w in F.S[c].get("n", "").split() if re.sub(r"\W", "", w)]; im = [x for x in [p.get("peca", {}).get("doc"), *(q["foto"] for q in p.get("cards", []))] if x]
+    return {"id": n, "t": round(a, 2), "d": round(b - a, 2), "cap": "capitulo" in p, "fala": " ".join(tk[j] for j in range(min(len(ws), len(tk))) if a - .15 <= ws[j][0] < b - .15), "pq": p.get("pq", ""), "mao": bool(p.get("mao")), "imagens": [ficha(F.pecas, x) for x in im]}
+
+
+def mini_longo(F, tela, i, f): _, a, b = F.L[i]; t = a + (b - a) * .72; grava(F.quadro(tela, t, int(t * 30)).cpu().numpy(), f, 480, 270)
+
+
 def longo(E, D, k):
     """a parte k do vídeo longo: as miniaturas; a parte 0 escreve também a lista de cenas"""
     import filme, produz
-    F = filme.Filme(E); tela = F.tela(); N = {}; L = []
-    for i, (p, a, b) in enumerate(F.L):
-        c = p["q"][0]; N[c] = N.get(c, 0) + 1; n = f"{c}.{N[c]}"; t = a + (b - a) * .72
-        if i % PARTES == k: grava(F.quadro(tela, t, int(t * 30)).cpu().numpy(), f"{D}/longo/{n}.jpg", 480, 270)
-        ws = F.fala.c[c] if c < len(F.fala.c) else []; tk = [w for w in F.S[c].get("n", "").split() if re.sub(r"\W", "", w)]; im = [x for x in [p.get("peca", {}).get("doc"), *(q["foto"] for q in p.get("cards", []))] if x]
-        L.append({"id": n, "t": round(a, 2), "d": round(b - a, 2), "cap": "capitulo" in p, "fala": " ".join(tk[j] for j in range(min(len(ws), len(tk))) if a - .15 <= ws[j][0] < b - .15), "pq": p.get("pq", ""), "mao": bool(p.get("mao")), "imagens": [ficha(F.pecas, x) for x in im]})
+    F = filme.Filme(E); tela = F.tela(); N = numeros(F)
+    for i in range(k, len(F.L), PARTES): mini_longo(F, tela, i, f"{D}/longo/{N[i]}.jpg")
     if k: return
-    R = F.confere() + produz.epocas(E, F)
+    L = [cena_longo(F, i, n) for i, n in enumerate(N)]; R = F.confere() + produz.epocas(E, F)
     for x in L: x["avisos"] = [[g, s] for g, t, s in R if abs(t - x["t"]) < .02]
     som = np.frombuffer(subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", F.som, "-ac", "1", "-ar", "12000", "-f", "s16le", "-"], capture_output=True).stdout, np.int16).astype(np.float32); mu = F.cfg.get("musicas") or [dict(F.cfg["music"], cena=0)]
-    json.dump({"dur": round(F.fim, 2), "cenas": L, "caps": [{"t": round(a, 2), "n": F.S[p["capitulo"]]["num"], "nome": F.S[p["capitulo"]]["name"]} for p, a, _ in F.L if "capitulo" in p], "onda": onda(som, 12000), "musica": [{"t": round(F.fala.ini(m.get("cena", 0)), 2) if m.get("cena", 0) > 1 else 0, "nome": m.get("credit", m["file"])} for m in mu]}, open(f"{D}/longo.json", "w", encoding="utf-8"), ensure_ascii=False)
+    json.dump({"dur": round(F.fim, 2), "cenas": L, "caps": capitulos(F), "onda": onda(som, 12000), "musica": [{"t": round(F.fala.ini(m.get("cena", 0)), 2) if m.get("cena", 0) > 1 else 0, "nome": m.get("credit", m["file"])} for m in mu]}, open(f"{D}/longo.json", "w", encoding="utf-8"), ensure_ascii=False)
+
+
+def capitulos(F): return [{"t": round(a, 2), "n": F.S[p["capitulo"]]["num"], "nome": F.S[p["capitulo"]]["name"]} for p, a, _ in F.L if "capitulo" in p]
 
 
 def ficha(pc, k): c = pc.credito(k); return {"k": k, "cap": c["cap"], "ano": str(c["ano"] or ""), "credito": c["credito"]}
@@ -50,17 +65,32 @@ def gatilho(c, i, n0):
     return ""
 
 
+def planos_short(P, c):
+    import semana as SM
+    return c.planos if type(P) is SM.Pintor else [dict(tipo="pergunta", t0=0, t1=P.T1, ks=c.usadas), dict(tipo="pausa", t0=P.T1, t1=P.TJ, ks=[]), dict(tipo="resposta", t0=P.TJ, t1=c.dur, ks=[])]
+
+
+def cenas_short(X, P, c):
+    """o que a Ilha mostra de cada plano de um Short"""
+    import semana as SM
+    R = SM.confere(X, P) if type(P) is SM.Pintor else []; n0 = sum(c.partes[w[3]]["abre"] for w in c.ws) if hasattr(c, "partes") else 0; L = []
+    for n, p in enumerate(planos_short(P, c)):
+        i = p.get("i"); soco = p["tipo"] in ("soco", "fim", "pergunta", "pausa", "resposta")
+        L.append({"id": str(n + 1), "t": round(p["t0"], 2), "d": round(p["t1"] - p["t0"], 2), "tipo": p["tipo"], "texto": p.get("texto", ""), "fala": " ".join(w[2] for w in c.ws[slice(*i)]) if i else "", "quando": gatilho(c, i[0], n0) if i and not soco else "", "mao": bool(p.get("man") or p.get("aj")), "imagens": [ficha(X.pc, k) for k in p["ks"]], "avisos": [[g, s] for g, tt, s in R if abs(tt - p["t0"]) < .02]})
+    return L
+
+
+def mini_short(P, c, p, f): t = min(p["t1"] - .05, p["t0"] + max(.3, (p["t1"] - p["t0"]) * .62)); grava(P.quadro(max(t, min(p["t1"] - .05, getattr(c, "t_capa", 0) + .5))), f, 270, 480)
+
+
 def shorts(E, D):
     import semana as SM
     X = SM.Dossie(E); S = {}
     for d in (X.E or {}).get("shorts", []):
         try: c = SM.Curta(X, d); P = SM.pintor(X, c)
         except SystemExit as e: S[d["nome"]] = {"erro": str(e)}; continue
-        R = SM.confere(X, P) if type(P) is SM.Pintor else []; L = []; n0 = sum(c.partes[w[3]]["abre"] for w in c.ws) if hasattr(c, "partes") else 0; planos = c.planos if type(P) is SM.Pintor else [dict(tipo="pergunta", t0=0, t1=P.T1, ks=c.usadas), dict(tipo="pausa", t0=P.T1, t1=P.TJ, ks=[]), dict(tipo="resposta", t0=P.TJ, t1=c.dur, ks=[])]
-        for n, p in enumerate(planos):
-            t = min(p["t1"] - .05, p["t0"] + max(.3, (p["t1"] - p["t0"]) * .62)); grava(P.quadro(max(t, min(p["t1"] - .05, getattr(c, "t_capa", 0) + .5))), f"{D}/{d['nome']}/{n + 1}.jpg", 270, 480); i = p.get("i"); soco = p["tipo"] in ("soco", "fim", "pergunta", "pausa", "resposta")
-            L.append({"id": str(n + 1), "t": round(p["t0"], 2), "d": round(p["t1"] - p["t0"], 2), "tipo": p["tipo"], "texto": p.get("texto", ""), "fala": " ".join(w[2] for w in c.ws[slice(*i)]) if i else "", "quando": gatilho(c, i[0], n0) if i and not soco else "", "mao": bool(p.get("man")), "imagens": [ficha(X.pc, k) for k in p["ks"]], "avisos": [[g, s] for g, tt, s in R if abs(tt - p["t0"]) < .02]})
-        S[d["nome"]] = {"dur": round(c.dur, 2), "cenas": L, "onda": onda(np.asarray(c.som, np.float32), 48000)}; print(f"   {d['nome']}", flush=True)
+        for n, p in enumerate(planos_short(P, c)): mini_short(P, c, p, f"{D}/{d['nome']}/{n + 1}.jpg")
+        S[d["nome"]] = {"dur": round(c.dur, 2), "cenas": cenas_short(X, P, c), "onda": onda(np.asarray(c.som, np.float32), 48000)}; print(f"   {d['nome']}", flush=True)
     json.dump(S, open(f"{D}/shorts.json", "w", encoding="utf-8"), ensure_ascii=False)
 
 
