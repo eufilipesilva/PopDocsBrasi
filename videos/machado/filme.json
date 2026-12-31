@@ -3999,16 +3999,16 @@
    ],
    "peca": {
     "doc": "hospicio_1856",
-    "w": 2190,
+    "w": 2186,
     "c": 25,
     "lapis": []
    },
    "cam": [
     [
      null,
-     0.5529,
-     0.6271,
-     0.8941
+     0.5524,
+     0.6266,
+     0.8951
     ],
     [
      null,
@@ -4056,13 +4056,13 @@
    "cam": [
     [
      null,
-     0.492,
+     0.4905,
      0.6048,
      0.8
     ],
     [
      null,
-     0.4472,
+     0.4497,
      0.6048,
      0.8
     ]
@@ -5331,13 +5331,13 @@
     [
      null,
      0.4925,
-     0.4592,
+     0.4593,
      0.985
     ],
     [
      null,
      0.4925,
-     0.4064,
+     0.4062,
      0.985
     ]
    ],
@@ -5358,13 +5358,13 @@
    "cam": [
     [
      null,
-     0.515,
+     0.5155,
      0.4204,
      0.8
     ],
     [
      null,
-     0.5714,
+     0.5711,
      0.4204,
      0.8
     ]
@@ -6164,13 +6164,13 @@
    "cam": [
     [
      null,
-     0.4351,
+     0.4348,
      0.3748,
      0.8
     ],
     [
      null,
-     0.4995,
+     0.4996,
      0.3748,
      0.8
     ]
@@ -7061,7 +7061,7 @@
    ],
    "placas": [
     {
-     "faixa": "TODA SEMANA, UM NOVO DOSSIÊ",
+     "faixa": "TODA SEMANA, UM NOVO VÍDEO",
      "tx": "Música: “Gnossienne nº 1” e “Gymnopédie nº 1”, Erik Satie, gravações de La Pianista e Robin Alciatore (Musopen), domínio público, via Wikimedia Commons. Fotos: créditos na tela e na descrição.",
      "x": 960,
      "topo": 330,
