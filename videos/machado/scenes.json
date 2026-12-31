@@ -11,7 +11,7 @@
   "bg": "livramento",
   "cap": "Morro do Livramento, no Rio de Janeiro",
   "date": "sem data",
-  "n": "Todas essas histórias saíram da cabeça de um menino criado no Morro do Livramento, neto de escravizados, que não pôde fazer escola regular."
+  "n": "Todas essas histórias saíram da cabeça de um menino criado no Morro do Livramento, neto de escravizados, que estudou como pôde."
  },
  {
   "t": "name",
@@ -62,17 +62,17 @@
   "t": "fact",
   "kicker": "A ESCOLA",
   "big": "ESTUDOU COMO PÔDE",
-  "sub": "Sem meios para cursos regulares",
-  "src": "Academia Brasileira de Letras",
+  "sub": "A madrasta foi a primeira professora",
+  "src": "Lúcia Miguel Pereira e Academia Brasileira de Letras",
   "bg": "rio_1889b",
-  "n": "Escola regular, não teve. A Academia Brasileira de Letras resume assim: ele estudou como pôde."
+  "n": "Quem ensinou as primeiras letras a ele, segundo a biógrafa, foi a madrasta, Maria Inês, antes da escola pública. A Academia Brasileira de Letras resume assim: ele estudou como pôde."
  },
  {
   "t": "chapter",
   "num": "02",
-  "name": "Como um menino sem escola virou escritor?",
+  "name": "Como um menino do morro virou escritor?",
   "bg": "imprensa",
-  "n": "Como um menino sem escola virou escritor?"
+  "n": "Como um menino do morro virou escritor?"
  },
  {
   "t": "timeline",

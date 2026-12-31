@@ -664,14 +664,14 @@
     0.5,
     0.5
    ],
-   "titulo": "SEM ESCOLA|ATÉ A ACADEMIA",
+   "titulo": "DO MORRO|À ACADEMIA",
    "faixa": "a trajetória de Machado de Assis",
    "tam": 130
   },
   "titulo": "MACHADO DE ASSIS",
   "nota": "",
   "destaques": [
-   "escola",
+   "madrasta",
    "tipógrafo",
    "morro",
    "academia",
@@ -683,7 +683,7 @@
   "cenas": [
    {
     "cena": 1,
-    "n": "Ele não pôde fazer escola regular. E virou o primeiro presidente da Academia Brasileira de Letras.",
+    "n": "Ele aprendeu as primeiras letras com a madrasta. E virou o primeiro presidente da Academia Brasileira de Letras.",
     "pre": 0.05,
     "post": 0.2,
     "fotos": [

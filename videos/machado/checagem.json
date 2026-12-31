@@ -33,7 +33,7 @@
   "conferido": false
  },
  {
-  "frase": "Todas essas histórias saíram da cabeça de um menino criado no Morro do Livramento, neto de escravizados, que não pôde fazer escola regular.",
+  "frase": "Todas essas histórias saíram da cabeça de um menino criado no Morro do Livramento, neto de escravizados, que estudou como pôde.",
   "situacao": "Confirmado",
   "fonte": "Academia Brasileira de Letras, biografia; Pedro Meira Monteiro, Machado de Assis em Linha (2024)",
   "links": [
@@ -136,7 +136,19 @@
   "conferido": false
  },
  {
-  "frase": "Escola regular, não teve. A Academia Brasileira de Letras resume assim: ele estudou como pôde.",
+  "frase": "Quem ensinou as primeiras letras a ele, segundo a biógrafa, foi a madrasta, Maria Inês, antes da escola pública.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "José Carlos Ruy, no Ciberdúvidas da Língua Portuguesa (2020), citando Lúcia Miguel Pereira (1936); Agência Senado, cronologia de Machado de Assis (2008)",
+  "links": [
+   "https://ciberduvidas.iscte-iul.pt/artigos/rubricas/idioma/machado-de-assis--o-menino-de-rua-que-virou-presidente-da-academia-brasileira-de-letras/4290#:~:text=foi%20a%20primeira%20mestra%20de%20Machado%20de%20Assis",
+   "https://www12.senado.leg.br/noticias/materias/2008/09/26/cronologia-da-vida-de-machado-de-assis"
+  ],
+  "trecho": "CIB: a biógrafa Lúcia Miguel Pereira (1936), citada no texto: \"Maria Inês foi a primeira mestra de Machado de Assis\"; \"ensinou-lhe o pouco que sabia, as letras, as primeiras operações\", antes de matricular o menino na escola pública. SEN: \"ficou em companhia da madrasta, Maria Inês\".",
+  "obs": "Outros estudiosos dizem que ele \"não teve educação formal\" (Sena 2020). Por isso a frase é atribuída à biógrafa. (cena 8)",
+  "conferido": false
+ },
+ {
+  "frase": "A Academia Brasileira de Letras resume assim: ele estudou como pôde.",
   "situacao": "Confirmado",
   "fonte": "Academia Brasileira de Letras, biografia",
   "links": [
@@ -147,7 +159,7 @@
   "conferido": false
  },
  {
-  "frase": "Como um menino sem escola virou escritor?",
+  "frase": "Como um menino do morro virou escritor?",
   "situacao": "Texto autoral",
   "fonte": "Texto do canal",
   "links": [],
@@ -1454,13 +1466,14 @@
   "conferido": false
  },
  {
-  "frase": "Ele não pôde fazer escola regular. E virou o primeiro presidente da Academia Brasileira de Letras.",
-  "situacao": "Confirmado",
-  "fonte": "Academia Brasileira de Letras, biografia",
+  "frase": "Ele aprendeu as primeiras letras com a madrasta. E virou o primeiro presidente da Academia Brasileira de Letras.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "José Carlos Ruy, no Ciberdúvidas da Língua Portuguesa (2020), citando Lúcia Miguel Pereira (1936); Academia Brasileira de Letras, biografia",
   "links": [
-   "https://www.academia.org.br/academicos/machado-de-assis/biografia#:~:text=estudou%20como%20p%C3%B4de"
+   "https://ciberduvidas.iscte-iul.pt/artigos/rubricas/idioma/machado-de-assis--o-menino-de-rua-que-virou-presidente-da-academia-brasileira-de-letras/4290#:~:text=foi%20a%20primeira%20mestra%20de%20Machado%20de%20Assis",
+   "https://www.academia.org.br/academicos/machado-de-assis/biografia"
   ],
-  "trecho": "ABL: \"Sem meios para cursos regulares, estudou como pôde\"; \"No dia 28 de janeiro de 1897, quando se instalou a Academia, foi eleito presidente da instituição\".",
+  "trecho": "CIB: a biógrafa Lúcia Miguel Pereira (1936), citada no texto: \"Maria Inês foi a primeira mestra de Machado de Assis\"; \"ensinou-lhe o pouco que sabia, as letras, as primeiras operações\", antes de matricular o menino na escola pública. SEN: \"ficou em companhia da madrasta, Maria Inês\". ABL: \"No dia 28 de janeiro de 1897, quando se instalou a Academia, foi eleito presidente da instituição\".",
   "obs": "(Short tipografo)",
   "conferido": false
  },
