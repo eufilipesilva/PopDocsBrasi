@@ -83,6 +83,24 @@ def chave_narracao(texto, cfg):
     return H(texto, *voz(cfg), *([cfg["voice_tag"]] if cfg.get("voice_tag") else []))
 
 
+# o acabamento que o Filipe escolheu em 30/12/2026 (amostra B): menos ronco, um pouco de presença, compressão leve e freio no "s"
+ACABAMENTO = ("highpass=f=70,equalizer=f=260:t=q:w=1.1:g=-1.2,equalizer=f=3200:t=q:w=1.0:g=1,"
+              "acompressor=threshold=-20dB:ratio=1.8:attack=15:release=180,equalizer=f=7000:t=q:w=1.1:g=-4")
+# o Eleven v4 fala o "s" mais forte: o freio extra só age quando ele passa do ponto, e o resto da fala continua com brilho
+FREIO_S = "acrossover=split=4800:order=4th[lo][hi];[hi]acompressor=threshold=-37dB:ratio=4:attack=1:release=45:knee=4:detection=rms[h2];[lo][h2]amix=inputs=2:normalize=0"
+NIVEL = -19.5                                                   # volume da fala (dB) em que toda gravação entra na montagem
+
+
+def le_voz(mp3, cfg, ritmo=1):
+    """Uma narração gravada, pronta para a montagem (float32, mono, 48 kHz): no mesmo volume das outras e com o acabamento. Vale para o longo e para os Shorts."""
+    import numpy as np
+    le = lambda *a, **k: np.frombuffer(subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', *a, '-f', 'f32le', '-ac', '1', '-ar', '48000', '-'], capture_output=True, check=True, **k).stdout, np.float32)
+    x = le('-i', mp3); r = x[:len(x) // 2400 * 2400].reshape(-1, 2400); r = np.sqrt((r ** 2).mean(1)); v = r[r > r.max() * .06]
+    g = max(-3., min(3., NIVEL - 10 * float(np.log10((v ** 2).mean() + 1e-12)))) if len(v) else 0.
+    af = f"volume={g:.2f}dB," + ACABAMENTO + ("," + FREIO_S if voz(cfg)[1] == 'eleven_v4' else "") + (f",atempo={ritmo}" if ritmo != 1 else "")
+    return le('-f', 'f32le', '-ar', '48000', '-ac', '1', '-i', '-', '-af', af, input=x.tobytes()).copy()
+
+
 def chave_teste(texto, voz_teste):
     return H(texto, voz_teste, 'edge-tts')
 

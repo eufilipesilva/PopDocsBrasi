@@ -28,7 +28,7 @@ import numpy as np, soundfile as sf
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from comum import H, ENV, run, limpo, work_dir, voz, chave_narracao, chave_teste, achar_narracao, eleven_key, eleven_grava, voz_gratis, nvenc, VOZ_TESTE  # noqa: E402
+from comum import ACABAMENTO, FREIO_S, NIVEL, le_voz, H, ENV, run, limpo, work_dir, voz, chave_narracao, chave_teste, achar_narracao, eleven_key, eleven_grava, voz_gratis, nvenc, VOZ_TESTE  # noqa: E402
 from clips import find_bg, still, treat, IMG_EXT, VID_EXT  # noqa: E402
 from deftrans import CORES_PADRAO, default_transitions  # noqa: E402
 from align import build_plan  # noqa: E402
@@ -51,6 +51,9 @@ class Video:
         self.out = self.slug + ('-TESTE' if teste else '')
         os.makedirs(self.WD, exist_ok=True); os.makedirs(f'{self.V}/saidas', exist_ok=True); os.makedirs(f'{self.V}/audio', exist_ok=True)
         self.S = json.load(open(f'{self.V}/scenes.json'))
+        if self.cfg.get('respiro'):                                 # extra silence (s) after each spoken scene: the v4 voice runs faster
+            for s in self.S:
+                if s['t'] not in ('chapter', 'title', 'end', 'clip') and 'post' not in s: s['post'] = round(.6 + self.cfg['respiro'], 2)
         fp = next((f for f in (f'{self.V}/fotos.json', f'{self.B}/fotos.json') if os.path.exists(f)), None)
         self.fotos = json.load(open(fp)) if fp else {}
         hp = f'{self.WD}/hashes.json'
@@ -240,10 +243,6 @@ class Video:
         return out
 
     # ---------- 6. final mix ----------
-    # the finish Filipe chose on 30/12/2026 (sample B): less boom, a little presence, soft compression and a brake on the "s"
-    ACABAMENTO = ("highpass=f=70,equalizer=f=260:t=q:w=1.1:g=-1.2,equalizer=f=3200:t=q:w=1.0:g=1,"
-                  "acompressor=threshold=-20dB:ratio=1.8:attack=15:release=180,equalizer=f=7000:t=q:w=1.1:g=-4")
-
     def voz_final(self, P):
         """The narration at 48 kHz straight from the recorded mp3s, with the finish, in narr48.wav. narr.wav stays at 24 kHz: it only times the words
         (it used to go into the video too, and lost everything above 12 kHz)."""
@@ -253,10 +252,9 @@ class Video:
             if not s.get('n'): continue
             if self.teste: mp3 = f"{self.V}/audio-teste/{chave_teste(s['n'], self.cfg.get('voz_teste', VOZ_TESTE))}.mp3"
             else: mp3 = achar_narracao(chave_narracao(s['n'], self.cfg), [self.V, self.B], self.B if self.B != self.V else None)
-            x = np.frombuffer(subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-i', mp3, '-f', 'f32le', '-ac', '1', '-ar', str(R), '-'], capture_output=True, check=True).stdout, np.float32)
+            x = le_voz(mp3, {} if self.teste else self.cfg)
             a = int(round((P[i]['start'] + pads(s)[0]) * R)); b = min(a + len(x), int(round((P[i]['start'] + P[i]['dur']) * R)), len(som)); som[a:b] = x[:b - a]
-        sf.write(self.w('narr48c.wav'), som[:-R], R, subtype='FLOAT')
-        run(['ffmpeg', '-loglevel', 'error', '-y', '-i', self.w('narr48c.wav'), '-af', self.ACABAMENTO, '-ar', str(R), '-c:a', 'pcm_f32le', self.w('narr48.wav')]); os.remove(self.w('narr48c.wav'))
+        sf.write(self.w('narr48.wav'), som[:-R], R, subtype='FLOAT')
 
     def ganho_voz(self):
         """One fixed gain (dB) that brings the whole narration to the target loudness. The old one-pass loudnorm changed the gain
@@ -273,7 +271,7 @@ class Video:
         out = f"{self.V}/saidas/{self.out}" + ('-som.wav' if so_som else '.mp4'); segs = self.cfg.get('musicas') or [dict(self.cfg['music'], cena=1)]
         chave = H(P, segs, self.cfg.get('music_volume'), self.cfg.get('lufs'), fhash(self.w('narr.wav')), [fhash(m['file'] if os.path.isabs(m['file']) else f"{self.B}/{m['file']}") for m in segs],
               None if so_som else [self.hashes.get(f'tr{i:02d}') for i in range(len(self.S))], [fhash(self.bgpath(s['bg'])) for s in self.S if s['t'] == 'clip' and s.get('bg')],
-              [inspect.getsource(f) for f in (Video.mix, Video.music_loop, Video.ganho_voz, Video.cite_track, Video.voz_final)], Video.ACABAMENTO)
+              [inspect.getsource(f) for f in (Video.mix, Video.music_loop, Video.ganho_voz, Video.cite_track, Video.voz_final, le_voz)], ACABAMENTO, FREIO_S, NIVEL)
         if os.path.exists(out) and self.hashes.get('som' if so_som else 'mix') == chave: print('  nada mudou:', out); return
         if not so_som: open(self.w('trans', 'list.txt'), 'w').write(''.join(f"file '{i:02d}.mp4'\n" for i in range(len(self.S))))
         if not so_som: run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', self.w('trans', 'list.txt'), '-c', 'copy', self.w('video.mp4')])

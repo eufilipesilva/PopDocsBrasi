@@ -11,6 +11,7 @@
  "photoTag": "IMAGEM DE ARQUIVO",
  "voice_id": "UNBIyLbtFB9k7FKW8wJv",
  "voice_model": "eleven_v4",
+ "respiro": 0.2,
  "voice_tag": "[serious] ",
  "voice_settings": {
   "stability": 0.35,

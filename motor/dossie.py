@@ -84,7 +84,7 @@ def semana(M, cenas, V):
     for i, s in enumerate(cenas):
         if s['t'] == 'chapter': n, c = s['num'], 0
         elif s['n']: c += 1; onde[n, c] = i
-    velho = jload(p := os.path.join(V, 'semana.json'), {'ritmo': 1.06, 'legenda': 'faixa'}); ja = {x['nome']: x for x in velho.get('shorts', [])}; L = []; ch = velho.get('chamada') or ['diz', 'O dossiê completo está no canal PopDocsBrasil. Te vejo lá!']
+    velho = jload(p := os.path.join(V, 'semana.json'), {'ritmo': 1.0, 'legenda': 'faixa'}); ja = {x['nome']: x for x in velho.get('shorts', [])}; L = []; ch = velho.get('chamada') or ['diz', 'O dossiê completo está no canal PopDocsBrasil. Te vejo lá!']
     for d in M.SEMANA['shorts']:
         a = d['abre']['frase']; voz = []; tx = a
         for num, de, ate, *q in d['voz']:   # ('03', 1, 4) = cenas faladas 1 a 4 do capítulo 03; com 'início' e 'fim', só o pedaço da cena
@@ -186,7 +186,7 @@ def novo(E, nome, titulo):
     for t in trilhas: shutil.copy(os.path.join(os.path.dirname(HERE), 'videos', 'raoni', t['file']), p(t['file']))
     jsave(dict(slug=slug, archive='', brand=f'POPDOCSBRASIL · DOSSIÊ {nome.upper()}', titleKick='POPDOCSBRASIL · DOSSIÊ', title=titulo.upper(), subtitle='', endTitle='Fontes no comentário fixado',
                endNote='Todas as fontes estão no comentário fixado.', endCredits='Música: “Gnossienne nº 1” e “Gymnopédie nº 1”, Erik Satie, gravações de La Pianista e Robin Alciatore (Musopen), domínio público, via Wikimedia Commons. Fotos: créditos na tela e na descrição.',
-               photoTag='IMAGEM DE ARQUIVO', voice_id=VOZ_CANAL, voice_model='eleven_v4', voice_settings=dict(stability=.35, similarity_boost=.75), voice_tag='[serious] ', music=trilhas[0], trilhas=trilhas, music_volume=.2,
+               photoTag='IMAGEM DE ARQUIVO', voice_id=VOZ_CANAL, voice_model='eleven_v4', voice_settings=dict(stability=.35, similarity_boost=.75), voice_tag='[serious] ', respiro=.2, music=trilhas[0], trilhas=trilhas, music_volume=.2,
                thumb=dict(photo='foto1', face_x=.5, title=titulo.upper(), band=nome, size=150, kick='O DOSSIÊ COMPLETO', stamp=''),
                cores=dict(fundo='#15110C', texto='#F1E6D0', destaque='#D2A85A', papel='#E9DFC8', fotos='cor')), p('video.json'))
     jsave({}, p('fotos.json')); open(p('roteiro.py'), 'w', encoding='utf-8').write(MODELO.format(nome=nome, titulo=titulo, slug=slug, titulo_yt=f'{titulo}: {nome}'))

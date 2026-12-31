@@ -62,7 +62,7 @@ def palavras(D, slug, SUF, wav, P):
             d = (b - a) * p / sum(pes); est.append([t, t + d, w]); t += d
     try:
         from faster_whisper import WhisperModel
-        m = WhisperModel('small', device='cpu', compute_type='int8')
+        from semana import ouvinte; m = ouvinte('small')   # na placa de vídeo quando há memória livre: 10 vezes mais rápido
         som = np.frombuffer(subprocess.run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-i', wav, '-f', 'f32le', '-ac', '1', '-ar', '16000', '-'],
                                            capture_output=True, check=True).stdout, np.float32)
         casadas = 0; k0 = 0

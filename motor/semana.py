@@ -32,7 +32,7 @@ import cv2, numpy as np
 from PIL import Image, ImageDraw
 AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, AQUI)
 import filme as FM, graficos as GR, tipografia as TIP
-from comum import achar_narracao, chave_narracao, work_dir
+from comum import achar_narracao, chave_narracao, le_voz, work_dir
 from diretor import MES, Diretor, norm
 W, H, FPS = 1080, 1920, 30
 TOPO, LEG, CX, LARG = 176, 1372, 500, 850      # alto da tarja; meio da legenda; centro e largura do texto (os botões ficam à direita e embaixo)
@@ -65,10 +65,6 @@ def ouvinte(nome):
         if torch.cuda.is_available() and torch.cuda.mem_get_info()[0] > (1.2e9 if nome == "small" else 2.6e9): return WhisperModel(nome, device="cuda", compute_type="int8_float16")
     except Exception as e: print(f"   voz no processador: {str(e)[:80]}", flush=True)
     return WhisperModel(nome, device="cpu", compute_type="int8", cpu_threads=6)
-
-
-def le_som(f, ritmo=1):
-    return np.frombuffer(subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", f, *(["-af", f"atempo={ritmo}"] if ritmo != 1 else []), "-f", "f32le", "-ac", "1", "-ar", "48000", "-"], capture_output=True, check=True).stdout, np.float32)
 
 
 # ------------------------------------------------------------------ o dossiê: voz, imagens e textos
@@ -124,7 +120,7 @@ class Dossie:
             f = f"{self.V}/audio-teste/semana-{k}.mp3"; k = "teste-" + k
             if not os.path.exists(f): voz_gratis(n, VOZ_TESTE, f)
         if not f: raise SystemExit(f'esta frase ainda não tem voz gravada (rode com --voz): "{n[:70]}"')
-        if k not in self.som: self.som[k] = le_som(f)
+        if k not in self.som: self.som[k] = le_voz(f, self.cfg)
         s = self.som[k]
         if k not in self.tempo:
             from faster_whisper import WhisperModel
@@ -137,7 +133,7 @@ class Dossie:
             self.tempo = {**J(f"{self.WD}/palavras.json", {}), **self.tempo, k: ws}; json.dump(self.tempo, open(f"{self.WD}/palavras.json", "w", encoding="utf-8"), ensure_ascii=False)
         r = (self.E or {}).get("ritmo", 1)
         if r == 1: return s, self.tempo[k]
-        if (k, r) not in self.som: self.som[k, r] = le_som(f, r)
+        if (k, r) not in self.som: self.som[k, r] = le_voz(f, self.cfg, r)
         return self.som[k, r], [(a / r, b / r, w) for a, b, w in self.tempo[k]]
 
 
@@ -667,7 +663,7 @@ def propor(X):
             if not X.S[c].get("n") or t + X.D.F.P[c]["dur"] > 50 or X.S[c]["t"] in ("chapter", "end"): break
             v.append(["longo", c]); t += X.D.F.P[c]["dur"]; tx += " " + X.S[c]["n"]
         ws = {norm(w) for w in tx.split() if forte(w)}; novo = 1 - len(ws & ja) / max(1, len(ws)); forca = 3 * novo + .25 * len(re.findall(r"\d+", tx)) + .5 * tx.count("?") + .3 * len(re.findall(r"primeir|nunca|só |único|mas |último", tx)) - (3 if t < 22 else 0); im = max(X.B, key=lambda k: max([0] + [1 + X.B[k]["util"] / 9000 for c, *_ in X.P.get(k, []) if a < c < b])); tit = X.S[a].get("name") or X.S[a].get("n", ""); K.append((forca, {"nome": f"cap{X.S[a].get('num', a)}", "voz": v, "capa": {"foto": im, "titulo": "|".join(FM.Placa.iguais(tit.upper(), TIP.tipo("titulo", 100), 700)), "faixa": ""}, "yt": [tit], "desc": tx[:220]}))
-    L += [d for _, d in sorted(K, key=lambda x: -x[0])[:max(0, 7 - len(L))]]; return {"assunto": X.cfg.get("brand", "").split("DOSSIÊ")[-1].strip() or X.slug.upper(), "comeca": str(datetime.date.today() + datetime.timedelta(1)), "chamada": cta, "legenda": "faixa", "ritmo": 1.06, "shorts": L[:7]}
+    L += [d for _, d in sorted(K, key=lambda x: -x[0])[:max(0, 7 - len(L))]]; return {"assunto": X.cfg.get("brand", "").split("DOSSIÊ")[-1].strip() or X.slug.upper(), "comeca": str(datetime.date.today() + datetime.timedelta(1)), "chamada": cta, "legenda": "faixa", "ritmo": 1.0, "shorts": L[:7]}
 
 
 def pintor(X, c):

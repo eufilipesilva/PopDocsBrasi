@@ -14,6 +14,9 @@ def faltam(V):
     cfg = json.load(open(f"{V}/video.json", encoding="utf-8")); E = json.load(open(f"{V}/semana.json", encoding="utf-8"))
     T = [d["abre"]["diz"] for d in E["shorts"] if "diz" in (d.get("abre") or {})] + [v[1] for d in E["shorts"] for v in d["voz"] if v[0] == "diz"]
     if (E.get("chamada") or [""])[0] == "diz": T.append(E["chamada"][1])
+    # trechos dos Shorts do roteiro (["capitu", 1]): o texto mora em shorts.json. Com a voz trocada, eles também precisam de gravação nova
+    f = f"{V}/shorts.json"; C = {c["nome"]: c["cenas"] for c in json.load(open(f, encoding="utf-8"))} if os.path.exists(f) else {}
+    T += [C[v[0]][v[1]]["n"] for d in E["shorts"] for v in [*d["voz"], *([d["abre"]["voz"]] if (d.get("abre") or {}).get("voz") else [])] if v[0] not in ("diz", "longo")]
     R = {chave_narracao(t, cfg): t for t in T}
     return cfg, [(k, t) for k, t in R.items() if not achar_narracao(k, (V,), V)]
 
