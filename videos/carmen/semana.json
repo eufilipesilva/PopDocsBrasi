@@ -91,11 +91,11 @@
    "voz": [
     [
      "diz",
-     "Ela ia cantar músicas de Ary Barroso num filme. Ele deu o preço, e a produção foi atrás de outro. Carmen se lembrou de um rapaz com uma canção sobre a Bahia. Um tal de Dorival Caymmi. A música perguntava: o que é que a baiana tem? E ela se vestiu para responder. Turbante de quase três quilos. Salto de vinte centímetros. As lojas americanas copiaram. Só que aquela roupa já tinha dona, muito antes dela: as mulheres negras da Bahia."
+     "Ela ia cantar músicas de Ary Barroso num filme. Ele deu o preço, e a produção foi atrás de outro. Aí se lembraram de um rapaz com uma canção sobre a Bahia. Um tal de Dorival Caymmi. A música perguntava: o que é que a baiana tem? E ela se vestiu para responder. Com o tempo, a roupa cresceu: turbante de quase três quilos, salto altíssimo. As lojas americanas copiaram. Só que aquela roupa já tinha dona, muito antes dela: as mulheres negras da Bahia."
     ]
    ],
    "abre": {
-    "diz": "Carmen Miranda só cantou de baiana no cinema porque alguém cobrou caro demais.",
+    "diz": "Carmen Miranda só cantou \"O que é que a baiana tem\" no cinema porque alguém cobrou caro demais.",
     "socos": [
      {
       "em": "porque alguém",
@@ -111,20 +111,21 @@
    },
    "fontes_fala": [
     "CRAVO",
+    "GAZ",
     "POVO",
-    "ALESP",
-    "ENCY"
+    "ENCY",
+    "ALESP"
    ],
    "fotos": {
     "Ela ia cantar": "ary_1939",
-    "Carmen se lembrou": "carmen_1935",
+    "Aí se lembraram": "carmen_1935",
     "Um tal de": "caymmi_1938",
     "A música perguntava": "#O QUE É QUE|A BAIANA TEM?",
     "E ela se": "argentina_1940b",
     "Só que aquela": "argentina_1940c",
     "Ele deu o": "@icone money",
-    "Turbante de": "@icone barbell",
-    "Salto de": "@icone high-heel+ruler",
+    "turbante de": "@icone barbell",
+    "salto altíssimo": "@icone high-heel",
     "As lojas": "@icone storefront"
    },
    "epocas": {
@@ -190,14 +191,14 @@
    "pergunta": "Qual outra frase todo mundo repete sem conferir?",
    "yt": [
     "Carmen Miranda foi a mulher mais bem paga dos EUA?",
-    "A lista que tira Carmen Miranda do primeiro lugar"
+    "Quem era a mulher mais bem paga dos Estados Unidos?"
    ],
    "desc": "Uma lista da época põe Carmen Miranda em primeiro entre as mulheres. A de 1945, publicada pela Time, traz Ginger Rogers.",
    "tags": "Ginger Rogers, Hollywood, Time, 1945, salário",
    "voz": [
     [
      "diz",
-     "Uma revista de cinema da época diz que sim: 201 mil dólares em 1944. Só que existe uma lista oficial, a do ano seguinte. E o nome no topo é outro. Ginger Rogers, atriz. 292 mil. E tem mais um detalhe. No começo, metade do que Carmen ganhava ia para o empresário. Em 1942, ela pagou para se livrar do contrato. Então o certo é: uma das mais bem pagas. E ainda teve de comprar a própria liberdade."
+     "Uma revista de cinema da época diz que sim: 201 mil dólares, na lista de 1944. Já a revista Time dá outro nome para aquele ano. E, em 1945, a primeira é Ginger Rogers, atriz. 292 mil. E tem mais um detalhe. No começo, metade do que Carmen ganhava ia para o empresário. Em 1942, ela pagou para se livrar do contrato. Então o certo é: uma das mais bem pagas. E ainda teve de comprar a própria liberdade."
     ]
    ],
    "abre": {
@@ -213,7 +214,7 @@
    "capa": {
     "foto": "noite_1941",
     "titulo": "A MAIS BEM|PAGA?",
-    "faixa": "a lista oficial de 1945"
+    "faixa": "as listas da época"
    },
    "fontes_fala": [
     "HERALD",
@@ -222,12 +223,12 @@
    ],
    "fotos": {
     "Uma revista": "carmen_1944",
-    "E o nome": "ginger_1941",
+    "E, em 1945": "ginger_1941",
     "E tem mais": "noite_1941",
     "Em 1942": "carmen_1943",
     "Então o certo": "noite_1941b",
     "201 mil": "@conta 201000|US$|money",
-    "Só que existe": "@icone list-numbers",
+    "Já a revista": "@icone list-numbers",
     "292 mil": "@barras Carmen 1944 201|Ginger 1945 292|MIL US$",
     "metade do que": "@fatia 50",
     "Em 1942,": "@icone money>signature",
@@ -355,7 +356,7 @@
    "voz": [
     [
      "diz",
-     "Janeiro de 1930. Uma moça de vinte anos grava uma marchinha. No disco, o título era Pra você gostar de mim. Mas o povo só chamava de Taí. Em um mês, 35 mil discos. Para a época, um número gigante. Ela virou a cantora de rádio mais cara do Brasil. E que tamanho você acha que ela tinha? Um metro e cinquenta e poucos. Daí o apelido, criado por um locutor: a Pequena Notável."
+     "Janeiro de 1930. Uma moça de vinte anos grava uma marchinha. No disco, o título era Pra você gostar de mim. Mas o povo só chamava de Taí. Em um mês, 35 mil discos. Para a época, um número gigante. Ela virou a cantora de rádio mais cara do Brasil. E que tamanho você acha que ela tinha? Um metro e cinquenta e poucos. E um apelido, dado por um locutor: a Pequena Notável."
     ]
    ],
    "abre": {
@@ -383,7 +384,7 @@
     "Para a época": "carmen_1930",
     "Ela virou": "estudantes_1935b",
     "E que tamanho": "carmen_1935b",
-    "Daí o apelido": "alo_1935",
+    "E um apelido": "alo_1935",
     "a Pequena": "carmen_1935",
     "Janeiro de 1930": "@ano 1930",
     "No disco": "@icone vinyl-record",

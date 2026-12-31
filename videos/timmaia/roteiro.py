@@ -7,6 +7,8 @@ LINK = ''
 SEMPRE = {}
 RECONFERIR = []
 F = {
+ 'MEON': ('Estadão Conteúdo, no Meon, os discos da fase Racional no streaming (31/3/2019)', 'https://www.meon.com.br/noticias/meon/esporte/brasil-mundo/tres-discos-da-fase-racional-de-tim-maia-e-outro-inedito-entram-na-era-streaming'),
+ 'ROLL': ('Rolling Stone Brasil, a estreia da Jovem Guarda', 'https://rollingstone.com.br/noticia/influenciado-pela-beatlemania-programa-ijovem-guardai-completa-50-anos/'),
  'BBC': ('Tom Cardoso, BBC News Brasil, no Correio Braziliense (3/4/2025)', 'https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html'),
  'ESH': ('Lucas Brêda, Folhapress, no ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)', 'https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/'),
  'BRJ': ('Brazil Journal, o legado e a lacuna de Tim Maia (2024)', 'https://braziljournal.com/o-legado-e-a-lacuna-de-tim-maia-26-anos-depois'),
@@ -19,7 +21,7 @@ F = {
 R = [
  # abertura
  (dict(t='photo', bg='tim_1972', cap='Tim Maia', date='1972'),
-  [f('Tim Maia gravou dois discos e passou o resto da vida tentando sumir com eles.', C, 'BBC', 'BBC: "fez com que Tim Maia fizesse de tudo para que os dois álbuns caíssem no esquecimento"; "Já Tim passou a renegar, até o fim da vida".', acha='caíssem no esquecimento'),
+  [f('Tim Maia lançou dois discos e passou o resto da vida tentando sumir com eles.', C, 'BBC MEON', 'MEON: "Um terceiro projeto, chamado Racional 3, gravado também em 1976, só seria lançado 35 anos depois". BBC: "fez com que Tim Maia fizesse de tudo para que os dois álbuns caíssem no esquecimento"; "Já Tim passou a renegar, até o fim da vida".', acha='caíssem no esquecimento'),
    f('Na época, ele largou a bebida, jogou fora a geladeira e ficou à espera de um disco voador.', C, 'BBC', 'BBC: "o cantor parou de beber, fumar"; "Jogou fora fogão, geladeira"; "O Tim vivia olhando para o céu procurando discos voadores".', acha='olhando para o céu procurando discos voadores')]),
  (dict(t='photo', bg='vinil', cap='', date=''),
   [f('O disco voador não veio. E os discos que ele quis apagar viraram um tesouro.', C, 'BBC', 'BBC: "o cantor percebeu que os discos voadores jamais pousariam em Nova Iguaçu"; "os LPs chegaram a ser vendidos por fortunas em sebos".', acha='vendidos por fortunas em sebos')]),
@@ -49,12 +51,12 @@ R = [
    f('Entrou num grupo, os Ideals, e gravou a primeira música.', C, 'BRJ', 'BRJ: "vocalista do grupo The Ideals"; "gravou seu primeiro single".', acha='gravou seu primeiro single'),
    f('Mas também se meteu em confusão. Foi preso e, em 1964, deportado.', C, 'EBIO BRJ', 'EBIO: "Passou seis meses na prisão e em 1964 foi deportado do país". BRJ: "acabou deportado por se envolver num roubo".', acha='em 1964 foi deportado do país')]),
  (dict(t='fact', kicker='NA BAGAGEM', big='SOUL MUSIC', sub='a música negra americana', src='Brazil Journal, 2024', bg='tim_1970'),
-  [f('Voltou sem dinheiro e sem fama, mas com um som na cabeça: a soul music, a música negra americana.', I, 'BRJ', 'BRJ: "Tim, contudo, foi o sujeito que trouxe o know-how"; "foi Tim quem formatou a soul music para o público brasileiro".', acha='quem formatou a soul music para o público brasileiro')]),
+  [f('Voltou sem fama, mas com um som na cabeça: a soul music, a música negra americana.', I, 'BRJ', 'BRJ: "Tim, contudo, foi o sujeito que trouxe o know-how"; "foi Tim quem formatou a soul music para o público brasileiro".', acha='quem formatou a soul music para o público brasileiro')]),
 
  # 3
  cap('03', 'Como ele virou o rei da soul music brasileira?', 'tim_1970'),
  (dict(t='photo', bg='jovem_guarda', cap='', date=''),
-  [f('No Brasil, os velhos amigos da Tijuca tinham virado astros da televisão. Tim dizia que foi esnobado por Roberto e Erasmo Carlos. Muita gente contesta.', A, 'BRJ', 'BRJ: "Tim Maia disse ter sido esnobado – versão que muitos contestam – por Roberto e Erasmo Carlos, parceiros dos tempos da Tijuca".', acha='versão que muitos contestam'),
+  [f('No Brasil, os velhos amigos da Tijuca logo viraram astros da televisão. Tim dizia que foi esnobado por Roberto e Erasmo Carlos. Muita gente contesta.', A, 'BRJ ROLL', 'ROLL: "estreou no dia 22 de agosto de 1965". BRJ: "Tim Maia disse ter sido esnobado – versão que muitos contestam – por Roberto e Erasmo Carlos, parceiros dos tempos da Tijuca".', acha='versão que muitos contestam'),
    f('Aos poucos, as portas abriram. Roberto gravou uma música dele. E ele foi convidado para um dueto com Elis Regina.', C, 'BRJ CRAVO', 'BRJ: "colaborou em discos de Roberto (a canção Não Vou Ficar )". CRAVO: "foi convidado para gravar, em dueto com Elis Regina".', acha='colaborou em discos de Roberto')]),
  (dict(t='fact', kicker='O PRIMEIRO LP', big='24 SEMANAS', sub='nas paradas do Rio, em 1970', src='Dicionário Cravo Albin', bg='tim_1970'),
   [f('Em 1970 saiu o primeiro LP. Ficou 24 semanas nas paradas do Rio.', C, 'CRAVO', 'CRAVO: "O disco esteve durante 24 semanas nas paradas de sucesso cariocas".', acha='durante 24 semanas nas paradas de sucesso cariocas'),
@@ -133,7 +135,7 @@ R = [
    f('Não conseguiu terminar os primeiros versos. Fez um sinal com as mãos, pedindo para esperar, e saiu.', C, 'NOVA', 'NOVA: "não conseguiu completar os primeiros versos da canção, fez sinal de espera com as mãos e se retirou".', acha='fez sinal de espera com as mãos'),
    f('Não voltou. Morreu uma semana depois, em 15 de março, aos 55 anos.', C, 'NOVA', 'NOVA: "uma semana após o show, no dia 15 de março"; "nos deixou de forma precoce aos 55 anos".', acha='uma semana após o show, no dia 15 de março')]),
  (dict(t='photo', bg='tim_1972', cap='Tim Maia', date='1972'),
-  [f('Hoje os dois discos estão no streaming. Qualquer pessoa pode ouvir o que ele tentou esconder.', C, 'BBC', 'BBC: "Em 2024, após um longo período em que a obra do cantor estava fora de catálogo"; "entre eles os dois volumes da fase Racional".', 'As fontes divergem sobre o ano em que chegaram ao streaming (2018, 2019 ou 2024): por isso "hoje".', acha='entre eles os dois volumes da fase Racional'),
+  [f('Hoje, qualquer pessoa pode ouvir o que ele tentou esconder.', C, 'BBC', 'BBC: "Em 2024, após um longo período em que a obra do cantor estava fora de catálogo"; "entre eles os dois volumes da fase Racional".', 'As fontes divergem sobre o ano em que chegaram ao streaming (2018, 2019 ou 2024): por isso "hoje".', acha='entre eles os dois volumes da fase Racional'),
    f('Tim Maia procurou no céu uma coisa de outro mundo. Ela estava no disco.', T)]),
  (dict(t='end'), [f('Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.', T)]),
  (dict(t='end', credits=True, bg='tim_1970'), [f('Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos.', T), f('Toda semana, um novo vídeo. Até mais!', T)]),
@@ -143,7 +145,7 @@ R = [
 ANO = dict(tim_1970=1970, tim_1972=1972, tim_1987=1987)
 SEMANA = dict(comeca='2027-02-23', shorts=[
  dict(nome='racional', fala=[
-        u('Tim Maia não queria que você ouvisse este disco.', 'Tim Maia gravou dois'),
+        u('Tim Maia não queria que você ouvisse este disco.', 'Tim Maia lançou dois'),
         u('As músicas falavam de um livro. E o livro dizia que os seres humanos vieram de outro planeta.', 'Tim estava gravando', 'Era "Universo'),
         u('Tim acreditou. E ficou esperando um disco voador, que nunca veio.', 'Tim se converteu', 'O tempo passou', 'Na época'),
         u('Aí ele quis apagar tudo.', 'Tim não quis mais'),
@@ -187,15 +189,15 @@ SEMANA = dict(comeca='2027-02-23', shorts=[
         u('Ninguém consegue falar o nome dele. Vira Jim.', 'Ninguém conseguia'),
         u('Um colega contou que, aos sábados, ele ia a uma igreja. E que foi ali que aprendeu a cantar como os negros americanos.', 'Um colega contou'),
         u('Entrou num grupo, gravou a primeira música. E se meteu em confusão. Preso. Deportado.', 'Entrou num grupo', 'Mas também se meteu'),
-        u('Voltou sem dinheiro e sem fama. Mas trouxe uma coisa que ninguém pôde tomar.', 'Voltou sem dinheiro'),
-        u('O som na cabeça: a soul music.', 'Voltou sem dinheiro')], pergunta='E se ele tivesse ficado por lá?',
+        u('Voltou sem fama. Mas trouxe uma coisa que ninguém pôde tomar.', 'Voltou sem fama'),
+        u('O som na cabeça: a soul music.', 'Voltou sem fama')], pergunta='E se ele tivesse ficado por lá?',
       capa=dict(foto='tarrytown', titulo='ELE ERA|O JIM', faixa='Tim Maia nos Estados Unidos'),
       yt=['Tim Maia foi deportado e voltou com um som novo', 'Quando Tim Maia se chamava Jim'],
       desc='Tim Maia viveu perto de Nova York, aprendeu numa igreja o canto dos negros americanos e foi deportado em 1964.', tags='Tarrytown, Nova York, soul music, The Ideals, deportado, 1964'),
  dict(nome='amigos', fala=[
-        u('Tim Maia e Roberto Carlos começaram no mesmo grupo. Aí a fama chegou só para um.', 'Em 1957', 'Um dos integrantes', 'No Brasil, os velhos'),
+        u('Tim Maia e Roberto Carlos já cantaram no mesmo grupo. Aí a fama chegou só para um.', 'Em 1957', 'Um dos integrantes', 'No Brasil, os velhos'),
         u('Rio, 1957. Os dois cantam nos Sputniks. O nome é de um satélite russo.', 'Em 1957', 'Um dos integrantes'),
-        u('Tim vai tentar a sorte nos Estados Unidos. Quando volta, os velhos amigos são astros da televisão.', 'Em 1959', 'No Brasil, os velhos'),
+        u('Tim vai tentar a sorte nos Estados Unidos. Ele volta, e logo os velhos amigos viram astros da televisão.', 'Em 1959', 'No Brasil, os velhos'),
         u('E ele? Dizia que foi esnobado, por Roberto e por Erasmo. Muita gente contesta.', 'No Brasil, os velhos'),
         u('Aos poucos, a porta abriu. E quem gravou uma música dele? O próprio Roberto.', 'Aos poucos'),
         u('Em 1970, saiu o primeiro LP de Tim. Ficou 24 semanas nas paradas do Rio.', 'Em 1970'),
@@ -217,7 +219,7 @@ SEMANA = dict(comeca='2027-02-23', shorts=[
 ])
 
 YT = dict(titulo='Tim Maia: o disco que ele tentou apagar até o fim da vida',
- descricao='''Ele largou a bebida, jogou fora a geladeira e esperou um disco voador. Gravou dois discos sobre isso e depois tentou sumir com eles. Este dossiê conta o grupo com Roberto Carlos, a deportação dos Estados Unidos, a fase Racional, as lendas que dividem os próprios músicos e o último show, em 1998. As fontes estão no comentário fixado. Vídeo jornalístico e biográfico, sem uso de músicas do artista.''',
+ descricao='''Ele largou a bebida, jogou fora a geladeira e esperou um disco voador. Lançou dois discos sobre isso e depois tentou sumir com eles. Este dossiê conta o grupo com Roberto Carlos, a deportação dos Estados Unidos, a fase Racional, as lendas que dividem os próprios músicos e o último show, em 1998. As fontes estão no comentário fixado. Vídeo jornalístico e biográfico, sem uso de músicas do artista.''',
  hashtags='#PopDocsBrasil #TimMaia #MúsicaBrasileira', hashtags_shorts='#shorts #timmaia #musicabrasileira',
  tags='Tim Maia, Tim Maia Racional, PopDocsBrasil, soul music, música brasileira, Universo em Desencanto',
  tags_longo='documentário, biografia, Seroma, Roberto Carlos, Marisa Monte, Racionais, Jorge Ben Jor, Nelson Motta, último show')

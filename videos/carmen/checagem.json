@@ -281,14 +281,15 @@
   "conferido": false
  },
  {
-  "frase": "Carmen se lembrou de um jovem que tinha mostrado a ela uma canção sobre a Bahia. Era Dorival Caymmi.",
+  "frase": "Aí se lembraram de um jovem que tinha uma canção sobre a Bahia. Era Dorival Caymmi.",
   "situacao": "Confirmado",
-  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda",
+  "fonte": "Gazeta do Povo, Carmen centenária, com Stella Caymmi; Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda",
   "links": [
-   "https://dicionariompb.com.br/artista/carmen-miranda/#:~:text=A%20cantora%20lembrou-se%20de%20um%20jovem"
+   "https://www.gazetadopovo.com.br/caderno-g/carmen-centenaria-bf0vo89woa8x328v436jrufym/#:~:text=lembraram%20que%20havia%20um%20jovem%20baiano",
+   "https://dicionariompb.com.br/artista/carmen-miranda/"
   ],
-  "trecho": "CRAVO: \"A cantora lembrou-se de um jovem que lhe mostrara uma música que registrava as belezas da Bahia. Era Dorival Caymmi\".",
-  "obs": "(cena 16)",
+  "trecho": "GAZ: \"lembraram que havia um jovem baiano que tinha uma música que falava da Bahia\". CRAVO: \"A cantora lembrou-se de um jovem que lhe mostrara uma música que registrava as belezas da Bahia. Era Dorival Caymmi\".",
+  "obs": "As versões divergem sobre quem se lembrou: Carmen, ou Braguinha e Mário Lago. (cena 16)",
   "conferido": false
  },
  {
@@ -303,14 +304,15 @@
   "conferido": false
  },
  {
-  "frase": "Turbante de quase três quilos e salto de vinte centímetros. A Pequena Notável ficava enorme.",
-  "situacao": "Confirmado",
-  "fonte": "DW, no O Povo, 70 anos sem Carmen Miranda (6/8/2025)",
+  "frase": "Com o tempo, a roupa cresceu: turbante de quase três quilos e salto altíssimo. A Pequena Notável ficava enorme.",
+  "situacao": "Interpretação",
+  "fonte": "DW, no O Povo, 70 anos sem Carmen Miranda (6/8/2025); Kendall W. Brown, Women in World History, Encyclopedia.com",
   "links": [
-   "https://www.opovo.com.br/vidaearte/2025/08/06/70-anos-sem-carmen-miranda-por-que-a-quotpequena-notavel-quot-ganhou-fama-internacional.html#:~:text=Carmen%20gostava%20de%20usar%20saltos%20plataformas"
+   "https://www.opovo.com.br/vidaearte/2025/08/06/70-anos-sem-carmen-miranda-por-que-a-quotpequena-notavel-quot-ganhou-fama-internacional.html#:~:text=Carmen%20gostava%20de%20usar%20saltos%20plataformas",
+   "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/miranda-carmen-1909-1955"
   ],
-  "trecho": "POVO: \"saltos plataformas (de impressionantes 20,5 centímetros!) e turbantes recheados de frutas tropicais (de quase 3 quilos!)\".",
-  "obs": "(cena 17)",
+  "trecho": "POVO: \"saltos plataformas (de impressionantes 20,5 centímetros!) e turbantes recheados de frutas tropicais (de quase 3 quilos!)\". ENCY: \"five-inch platform heels\".",
+  "obs": "As fontes divergem sobre o salto: 20,5 centímetros ou cinco polegadas. (cena 17)",
   "conferido": false
  },
  {
@@ -521,7 +523,7 @@
   "conferido": false
  },
  {
-  "frase": "Quase todo mundo repete que ela foi a mulher mais bem paga dos Estados Unidos, com 201 mil dólares num ano. E uma revista de cinema da época diz isso mesmo, sobre 1944.",
+  "frase": "Quase todo mundo repete que ela foi a mulher mais bem paga dos Estados Unidos, com 201 mil dólares num ano. E uma revista de cinema da época diz isso mesmo, na lista de 1944.",
   "situacao": "Confirmado",
   "fonte": "Motion Picture Herald, volume 163 (1946), rendas de 1944; Kendall W. Brown, Women in World History, Encyclopedia.com",
   "links": [
@@ -533,18 +535,18 @@
   "conferido": false
  },
  {
-  "frase": "Só que, na lista oficial de 1945, publicada pela revista Time, o topo das mulheres era da atriz Ginger Rogers, com 292 mil.",
+  "frase": "Já a revista Time dá outro nome para aquele ano: Betty Grable. E, em 1945, a primeira era a atriz Ginger Rogers, com 292 mil.",
   "situacao": "Confirmado",
   "fonte": "TIME, lista de salários do Tesouro dos Estados Unidos relativa a 1945",
   "links": [
    "https://time.com/archive/6785229/the-big-money#:~:text=was%20ahead%20of%20Deanna%20Durbin"
   ],
-  "trecho": "TIME: \"Ginger Rogers ($292,159) was ahead of Deanna Durbin by $30,000\"; \"the Treasury report for the calendar year 1945\".",
+  "trecho": "TIME: \"Betty Grable, last year’s winner\"; \"\"Ginger Rogers ($292,159) was ahead of Deanna Durbin by $30,000\"; \"the Treasury report for the calendar year 1945\".",
   "obs": "(cena 27)",
   "conferido": false
  },
  {
-  "frase": "A lista só contava salário pago por empresa. Então o certo é dizer: uma das mais bem pagas.",
+  "frase": "A lista da Time só contava salário pago por empresa. Então o certo é dizer: uma das mais bem pagas.",
   "situacao": "Interpretação",
   "fonte": "TIME, lista de salários do Tesouro dos Estados Unidos relativa a 1945",
   "links": [
@@ -895,7 +897,7 @@
   "conferido": false
  },
  {
-  "frase": "Carmen Miranda só cantou de baiana no cinema porque alguém cobrou caro demais.",
+  "frase": "Carmen Miranda só cantou \"O que é que a baiana tem\" no cinema porque alguém cobrou caro demais.",
   "situacao": "Confirmado",
   "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda",
   "links": [
@@ -917,13 +919,14 @@
   "conferido": false
  },
  {
-  "frase": "Carmen se lembrou de um rapaz com uma canção sobre a Bahia. Um tal de Dorival Caymmi.",
+  "frase": "Aí se lembraram de um rapaz com uma canção sobre a Bahia. Um tal de Dorival Caymmi.",
   "situacao": "Confirmado",
-  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda",
+  "fonte": "Gazeta do Povo, Carmen centenária, com Stella Caymmi; Dicionário Cravo Albin da Música Popular Brasileira: Carmen Miranda",
   "links": [
-   "https://dicionariompb.com.br/artista/carmen-miranda/#:~:text=A%20cantora%20lembrou-se%20de%20um%20jovem"
+   "https://www.gazetadopovo.com.br/caderno-g/carmen-centenaria-bf0vo89woa8x328v436jrufym/#:~:text=lembraram%20que%20havia%20um%20jovem%20baiano",
+   "https://dicionariompb.com.br/artista/carmen-miranda/"
   ],
-  "trecho": "CRAVO: \"A cantora lembrou-se de um jovem que lhe mostrara uma música que registrava as belezas da Bahia. Era Dorival Caymmi\".",
+  "trecho": "GAZ: \"lembraram que havia um jovem baiano que tinha uma música que falava da Bahia\". CRAVO: \"A cantora lembrou-se de um jovem que lhe mostrara uma música que registrava as belezas da Bahia. Era Dorival Caymmi\".",
   "obs": "(Short baiana)",
   "conferido": false
  },
@@ -939,13 +942,14 @@
   "conferido": false
  },
  {
-  "frase": "Turbante de quase três quilos. Salto de vinte centímetros.",
-  "situacao": "Confirmado",
-  "fonte": "DW, no O Povo, 70 anos sem Carmen Miranda (6/8/2025)",
+  "frase": "Com o tempo, a roupa cresceu: turbante de quase três quilos, salto altíssimo.",
+  "situacao": "Interpretação",
+  "fonte": "DW, no O Povo, 70 anos sem Carmen Miranda (6/8/2025); Kendall W. Brown, Women in World History, Encyclopedia.com",
   "links": [
-   "https://www.opovo.com.br/vidaearte/2025/08/06/70-anos-sem-carmen-miranda-por-que-a-quotpequena-notavel-quot-ganhou-fama-internacional.html#:~:text=Carmen%20gostava%20de%20usar%20saltos%20plataformas"
+   "https://www.opovo.com.br/vidaearte/2025/08/06/70-anos-sem-carmen-miranda-por-que-a-quotpequena-notavel-quot-ganhou-fama-internacional.html#:~:text=Carmen%20gostava%20de%20usar%20saltos%20plataformas",
+   "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/miranda-carmen-1909-1955"
   ],
-  "trecho": "POVO: \"saltos plataformas (de impressionantes 20,5 centímetros!) e turbantes recheados de frutas tropicais (de quase 3 quilos!)\".",
+  "trecho": "POVO: \"saltos plataformas (de impressionantes 20,5 centímetros!) e turbantes recheados de frutas tropicais (de quase 3 quilos!)\". ENCY: \"five-inch platform heels\".",
   "obs": "(Short baiana)",
   "conferido": false
  },
@@ -1068,7 +1072,7 @@
   "conferido": false
  },
  {
-  "frase": "Uma revista de cinema da época diz que sim: 201 mil dólares em 1944.",
+  "frase": "Uma revista de cinema da época diz que sim: 201 mil dólares, na lista de 1944.",
   "situacao": "Confirmado",
   "fonte": "Motion Picture Herald, volume 163 (1946), rendas de 1944; Kendall W. Brown, Women in World History, Encyclopedia.com",
   "links": [
@@ -1080,24 +1084,24 @@
   "conferido": false
  },
  {
-  "frase": "Só que existe uma lista oficial, a do ano seguinte. E o nome no topo é outro.",
+  "frase": "Já a revista Time dá outro nome para aquele ano.",
   "situacao": "Confirmado",
   "fonte": "TIME, lista de salários do Tesouro dos Estados Unidos relativa a 1945",
   "links": [
    "https://time.com/archive/6785229/the-big-money#:~:text=was%20ahead%20of%20Deanna%20Durbin"
   ],
-  "trecho": "TIME: \"Ginger Rogers ($292,159) was ahead of Deanna Durbin by $30,000\"; \"the Treasury report for the calendar year 1945\".",
+  "trecho": "TIME: \"Betty Grable, last year’s winner\"; \"\"Ginger Rogers ($292,159) was ahead of Deanna Durbin by $30,000\"; \"the Treasury report for the calendar year 1945\".",
   "obs": "(Short paga)",
   "conferido": false
  },
  {
-  "frase": "Ginger Rogers, atriz. 292 mil.",
+  "frase": "E, em 1945, a primeira é Ginger Rogers, atriz. 292 mil.",
   "situacao": "Confirmado",
   "fonte": "TIME, lista de salários do Tesouro dos Estados Unidos relativa a 1945",
   "links": [
    "https://time.com/archive/6785229/the-big-money#:~:text=was%20ahead%20of%20Deanna%20Durbin"
   ],
-  "trecho": "TIME: \"Ginger Rogers ($292,159) was ahead of Deanna Durbin by $30,000\"; \"the Treasury report for the calendar year 1945\".",
+  "trecho": "TIME: \"Betty Grable, last year’s winner\"; \"\"Ginger Rogers ($292,159) was ahead of Deanna Durbin by $30,000\"; \"the Treasury report for the calendar year 1945\".",
   "obs": "(Short paga)",
   "conferido": false
  },
@@ -1353,7 +1357,7 @@
   "conferido": false
  },
  {
-  "frase": "Um metro e cinquenta e poucos. Daí o apelido, criado por um locutor: a Pequena Notável.",
+  "frase": "Um metro e cinquenta e poucos. E um apelido, dado por um locutor: a Pequena Notável.",
   "situacao": "Confirmado",
   "fonte": "Assembleia Legislativa de São Paulo, acervo histórico",
   "links": [

@@ -261,12 +261,12 @@
     "O homem que confessou matar Martin Luther King voltou atrás",
     "Por que a família de King duvidou da versão oficial?"
    ],
-   "desc": "James Earl Ray confessou, foi condenado e voltou atrás. Parentes de King apoiaram um novo julgamento. Em 2000, o Departamento de Justiça não achou provas para reabrir o caso.",
+   "desc": "James Earl Ray confessou, foi condenado e voltou atrás. Em 1999, um júri civil deu razão à família de King. Em 2000, o Departamento de Justiça não achou provas para reabrir o caso.",
    "tags": "James Earl Ray, Lorraine Motel, Memphis, 1968",
    "voz": [
     [
      "diz",
-     "Memphis, 1968. King sai na sacada do quarto 306 de um motel. Um único tiro. James Earl Ray, um foragido da prisão, confessa. Pega 99 anos. Caso encerrado? Pouco depois, ele volta atrás. Um comitê do Congresso diz que ele podia ter cúmplices. Mas não acha prova convincente contra o governo. Parentes dele pedem um novo julgamento. E, em 2000, a Justiça americana responde que não há provas para reabrir o caso. E você, reabriria?"
+     "Memphis, 1968. King sai na sacada do quarto 306 de um motel. Um único tiro. James Earl Ray, um foragido da prisão, confessa. Pega 99 anos. Caso encerrado? Pouco depois, ele volta atrás. Um comitê do Congresso conclui que foi ele quem atirou, talvez com cúmplices. E não acha prova contra o governo. Em 1999, um júri civil dá razão à família e fala em conspiração. Em 2000, o governo americano responde que não há provas para reabrir o caso. E você, reabriria?"
     ]
    ],
    "abre": {
@@ -290,20 +290,22 @@
     "faixa": "o assassinato de King"
    },
    "fontes_fala": [
-    "MOR"
+    "MOR",
+    "CAM",
+    "DOJ"
    ],
    "fotos": {
     "King sai": "king_1964b",
     "James Earl Ray,": "ray_1968",
     "Pouco depois,": "fbi_cartaz",
-    "Mas não acha": "king_nyw",
+    "E não acha": "king_nyw",
     "E você,": "king_1964",
     "Memphis, 1968": "@mapa Memphis|1968",
     "Um único tiro": "@icone crosshair",
     "Pega 99": "@grades person",
     "Um comitê": "@icone person?users-three",
-    "Parentes dele": "@icone gavel",
-    "E, em 2000,": "@ano 2000",
+    "Em 1999": "@icone gavel",
+    "Em 2000": "@ano 2000",
     "não há provas": "@icone x:file-text"
    },
    "epocas": {
@@ -322,7 +324,7 @@
    "voz": [
     [
      "diz",
-     "Quando ele nasceu, em 1929, o nome era outro: Michael. Igual ao do pai. Aí o pai fez uma viagem à Europa. E voltou com outro nome na cabeça. Era o de um alemão que mexeu com a Igreja quatrocentos anos antes: Martinho Lutero. Em inglês, Martin Luther. O pai trocou o próprio nome. E trocou o do filho também. O menino cresceu num lugar onde a lei separava as pessoas pela cor. E, anos depois, foi aquele nome emprestado que o mundo inteiro aprendeu."
+     "Quando ele nasceu, em 1929, o nome era outro: Michael. Igual ao do pai. Aí o pai fez uma viagem à Europa. E voltou com outro nome na cabeça. A explicação mais contada é a homenagem a um alemão que mexeu com a Igreja quatrocentos anos antes: Martinho Lutero. Em inglês, Martin Luther. O pai trocou o próprio nome. E trocou o do filho também. O menino cresceu num lugar onde a lei separava as pessoas pela cor. E, anos depois, foi aquele nome emprestado que o mundo inteiro aprendeu."
     ]
    ],
    "abre": {
@@ -342,12 +344,13 @@
    },
    "fontes_fala": [
     "GEO",
+    "IOL",
     "NOBEL",
     "SON"
    ],
    "fotos": {
     "Igual ao": "king_1964b",
-    "Era o de": "lutero",
+    "a homenagem": "lutero",
     "E trocou o": "king_ahmann",
     "O menino cresceu": "segregacao",
     "E, anos depois,": "marcha_espelho",

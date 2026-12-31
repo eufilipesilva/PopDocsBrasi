@@ -23,7 +23,7 @@
    "voz": [
     [
      "diz",
-     "O coveiro era um cartunista: Henfil. Ele tinha um personagem, dono de um cemitério. E enterrava ali os famosos que chegavam perto da ditadura. O que Elis tinha feito? Cantado na Olimpíada do Exército. Primeiro, ele a desenhou regendo um coral de mortos-vivos. Na edição seguinte, ela já estava no túmulo. Por que ela aceitou cantar? Ela disse que foi por medo. Um ex-empresário disse que foi pelo dinheiro. E você, em quem acredita?"
+     "O coveiro era um cartunista: Henfil. Ele tinha um personagem, dono de um cemitério. E enterrava ali os famosos que chegavam perto da ditadura. O que Elis tinha feito? Primeiro, chamou o povo na TV para cantar o hino, numa festa do governo. Ele a desenhou regendo um coral de mortos-vivos. Depois, ela cantou na Olimpíada do Exército. Na edição seguinte, já estava no túmulo. Por que ela aceitou cantar? Ela disse que foi por medo. Um ex-empresário disse que foi pelo dinheiro. E você, em quem acredita?"
     ]
    ],
    "abre": {
@@ -52,8 +52,9 @@
     "O que Elis": "elis_1972b",
     "Por que ela": "elis_1971",
     "E você": "elis_1972",
-    "Cantado na": "@ano 1972",
-    "Primeiro, ele": "@gente 9/9 skull",
+    "Primeiro, chamou": "@icone television",
+    "Ele a desenhou": "@gente 9/9 skull",
+    "Depois, ela": "@ano 1972",
     "Na edição": "@icone cross",
     "Ela disse que": "@icone smiley-nervous",
     "Um ex-empresário": "@icone money",
@@ -129,15 +130,15 @@
    "voz": [
     [
      "diz",
-     "O que aconteceu no meio? Uma música. Natal de 1977. Morre Charlie Chaplin, e João Bosco começa a tocar uma canção dele. Dali sai outra melodia. Aldir Blanc escreve a letra. Elis escuta num camarim e quer gravar na hora. Era O bêbado e a equilibrista. Virou o hino da anistia. E um dos exilados que o país queria de volta era irmão do cartunista. Do Henfil. Ele desenhou de novo. E, desta vez, escreveu: Elis sabe o que está cantando."
+     "O que aconteceu no meio? Uma conversa num restaurante, um choro e uma música. Natal de 1977. Morre Charlie Chaplin, e João Bosco começa a tocar uma canção dele. Dali sai outra melodia. Aldir Blanc escreve a letra. Elis escuta num camarim e quer gravar na hora. Era O bêbado e a equilibrista. Virou o hino da anistia. E um dos exilados que o país queria de volta era irmão do cartunista. Do Henfil. Ele desenhou de novo. E, desta vez, escreveu: Elis sabe o que está cantando."
     ]
    ],
    "abre": {
-    "diz": "Um cartunista enterrou Elis Regina num desenho. Sete anos depois, desenhou o perdão.",
+    "diz": "Um cartunista enterrou Elis Regina num desenho. Sete anos depois, desenhou uma homenagem.",
     "socos": [
      {
       "em": "Sete anos",
-      "texto": "DEPOIS,|O PERDÃO",
+      "texto": "DEPOIS,|A HOMENAGEM",
       "foto": "henfil_1971b"
      }
     ]
@@ -149,6 +150,7 @@
    },
    "fontes_fala": [
     "UFU",
+    "UFU2",
     "BOSCO",
     "CRAVO"
    ],
@@ -185,7 +187,7 @@
    "voz": [
     [
      "diz",
-     "São Paulo, 1967. Uma das líderes é Elis Regina. Ao lado dela, Gilberto Gil. O que a guitarra fez de errado? Nada. Ela era só o símbolo. A briga era contra a americanização da música brasileira. Agora pula para 1974. Elis vai aos Estados Unidos gravar um disco com Tom Jobim. E quem reclama da guitarra elétrica no estúdio? Ele. Sete anos depois da passeata, a guitarra estava no disco dela."
+     "São Paulo, 1967. Uma das líderes é Elis Regina. Ao lado dela, Gilberto Gil. O que a guitarra fez de errado? Nada. Ela era só o símbolo. A briga era contra a americanização da música brasileira. Agora pula para 1974. Elis vai aos Estados Unidos gravar um disco com Tom Jobim. E quem reclama da guitarra elétrica no estúdio? Ele. Dois anos depois da passeata, Elis já tinha guitarra na própria banda."
     ]
    ],
    "abre": {
@@ -214,7 +216,7 @@
     "A briga era": "edu_1967",
     "E quem reclama": "elis_1971",
     "Ele.": "jobim_1972",
-    "Sete anos depois": "elis_1974",
+    "Dois anos depois": "elis_1970",
     "São Paulo, 1967": "@mapa São Paulo|1967",
     "O que a guitarra": "@icone guitarra",
     "Ela era só": "@icone x:guitarra",
@@ -348,8 +350,8 @@
     "diz": "Elis Regina foi velada com uma roupa que não pôde usar no palco.",
     "socos": [
      {
-      "em": "com uma roupa",
-      "texto": "A ROUPA|PROIBIDA",
+      "em": "que não pôde",
+      "texto": "NÃO PÔDE|USAR",
       "foto": "elis_1972b"
      }
     ]

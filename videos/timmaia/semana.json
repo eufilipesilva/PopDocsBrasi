@@ -53,6 +53,7 @@
    },
    "fontes_fala": [
     "BBC",
+    "MEON",
     "ESH"
    ],
    "fotos": {
@@ -261,7 +262,7 @@
    "voz": [
     [
      "diz",
-     "1959. O rapaz da Tijuca vai tentar a sorte perto de Nova York e vive de bicos. Ninguém consegue falar o nome dele. Vira Jim. Um colega contou que, aos sábados, ele ia a uma igreja. E que foi ali que aprendeu a cantar como os negros americanos. Entrou num grupo, gravou a primeira música. E se meteu em confusão. Preso. Deportado. Voltou sem dinheiro e sem fama. Mas trouxe uma coisa que ninguém pôde tomar. O som na cabeça: a soul music."
+     "1959. O rapaz da Tijuca vai tentar a sorte perto de Nova York e vive de bicos. Ninguém consegue falar o nome dele. Vira Jim. Um colega contou que, aos sábados, ele ia a uma igreja. E que foi ali que aprendeu a cantar como os negros americanos. Entrou num grupo, gravou a primeira música. E se meteu em confusão. Preso. Deportado. Voltou sem fama. Mas trouxe uma coisa que ninguém pôde tomar. O som na cabeça: a soul music."
     ]
    ],
    "abre": {
@@ -320,11 +321,11 @@
    "voz": [
     [
      "diz",
-     "Rio, 1957. Os dois cantam nos Sputniks. O nome é de um satélite russo. Tim vai tentar a sorte nos Estados Unidos. Quando volta, os velhos amigos são astros da televisão. E ele? Dizia que foi esnobado, por Roberto e por Erasmo. Muita gente contesta. Aos poucos, a porta abriu. E quem gravou uma música dele? O próprio Roberto. Em 1970, saiu o primeiro LP de Tim. Ficou 24 semanas nas paradas do Rio. Agora eram dois astros da mesma turma."
+     "Rio, 1957. Os dois cantam nos Sputniks. O nome é de um satélite russo. Tim vai tentar a sorte nos Estados Unidos. Ele volta, e logo os velhos amigos viram astros da televisão. E ele? Dizia que foi esnobado, por Roberto e por Erasmo. Muita gente contesta. Aos poucos, a porta abriu. E quem gravou uma música dele? O próprio Roberto. Em 1970, saiu o primeiro LP de Tim. Ficou 24 semanas nas paradas do Rio. Agora eram dois astros da mesma turma."
     ]
    ],
    "abre": {
-    "diz": "Tim Maia e Roberto Carlos começaram no mesmo grupo. Aí a fama chegou só para um.",
+    "diz": "Tim Maia e Roberto Carlos já cantaram no mesmo grupo. Aí a fama chegou só para um.",
     "socos": [
      {
       "em": "Aí a fama",
@@ -340,13 +341,14 @@
    },
    "fontes_fala": [
     "BRJ",
+    "ROLL",
     "EBIO",
     "CRAVO"
    ],
    "fotos": {
     "Os dois cantam": "sputniks",
     "O nome é": "sputnik_1957",
-    "Quando volta": "roberto_1970",
+    "Ele volta": "roberto_1970",
     "Dizia que": "tim_1972b",
     "por Roberto": "erasmo_1972",
     "O próprio": "roberto_1970",

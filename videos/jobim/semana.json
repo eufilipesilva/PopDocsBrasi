@@ -320,36 +320,37 @@
    "nome": "ineditas",
    "pergunta": "Você quer ouvir uma música nova de Tom Jobim?",
    "yt": [
-    "Acharam 12 músicas inéditas de Tom Jobim",
-    "As 12 músicas de Tom Jobim que ficaram fora dos discos"
+    "As 12 músicas de Tom Jobim que ficaram fora dos discos",
+    "Acharam 12 músicas inéditas de Tom Jobim"
    ],
-   "desc": "Um pesquisador encontrou 12 composições inéditas no acervo do Instituto Antonio Carlos Jobim. O livro está previsto para 2027.",
+   "desc": "Um pesquisador diz ter encontrado 12 composições inéditas no acervo do Instituto Antonio Carlos Jobim. Ele quer lançar o livro em 2027.",
    "tags": "músicas inéditas, Gabriel Gonzaga, Instituto Antonio Carlos Jobim, centenário",
    "voz": [
     [
      "diz",
-     "Ele morreu em 1994. E um pesquisador diz que ainda tem música nova dele. Gabriel Gonzaga foi mexer nos papéis guardados no instituto que leva o nome de Tom. Comparou cada música com os discos. Comparou com as partituras já publicadas. Doze não apareciam em lugar nenhum. Estima-se que sejam dos anos 50, de antes de a bossa nova se firmar. Ou seja: podem ter ficado quase setenta anos no papel. O livro com elas está previsto para 2027. O ano em que Tom faria cem anos."
+     "Ele morreu em 1994. E um pesquisador diz que ainda tem música nova dele. Gabriel Gonzaga foi mexer nos papéis guardados no instituto que leva o nome de Tom. Comparou cada música com os discos. Comparou com as partituras já publicadas. Doze não apareciam em nenhum dos dois. Estima-se que sejam dos anos 50, de antes de a bossa nova se firmar. Uma delas só tinha saído na voz de outro cantor, em 1960. As outras podem ter ficado quase setenta anos no papel. O pesquisador quer lançar o livro em 2027. O ano em que Tom faria cem anos."
     ]
    ],
    "abre": {
-    "diz": "Pode existir um Tom Jobim que ninguém nunca ouviu.",
+    "diz": "Pode existir um Tom Jobim que quase ninguém ouviu.",
     "socos": [
      {
-      "em": "que ninguém",
-      "texto": "NINGUÉM|NUNCA OUVIU",
+      "em": "que quase",
+      "texto": "QUASE NINGUÉM|OUVIU",
       "foto": "jobim_1965b"
      }
     ]
    },
    "capa": {
     "foto": "jobim_1965",
-    "titulo": "12 MÚSICAS|QUE NINGUÉM OUVIU",
+    "titulo": "12 MÚSICAS|FORA DOS DISCOS",
     "faixa": "Tom Jobim, 100 anos"
    },
    "fontes_fala": [
     "RIO",
     "NYT",
-    "POVO94"
+    "POVO94",
+    "OPCAO"
    ],
    "fotos": {
     "E um pesquisador": "jobim_1965",
@@ -359,13 +360,14 @@
     "Comparou com": "@icone file-text>books",
     "Doze não": "@gente 12/12 music-notes",
     "Estima-se": "@periodo 1950-1959",
-    "Ou seja": "@icone hourglass",
-    "O livro com": "@icone book-open",
+    "Uma delas": "@icone microphone-stage",
+    "As outras": "@icone hourglass",
+    "O pesquisador quer": "@icone book-open",
     "O ano em": "@periodo 1927-2027|CENTENÁRIO"
    },
    "epocas": {
     "E um pesquisador": 0,
-    "O livro com": 0
+    "O pesquisador quer": 0
    }
   }
  ],

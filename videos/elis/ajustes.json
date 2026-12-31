@@ -1969,7 +1969,7 @@
   {
    "q": [
     31,
-    "O homem",
+    "Os dois já",
     -0.12
    ],
    "peca": {
@@ -2007,8 +2007,8 @@
    "cards": [],
    "placas": [
     {
-     "faixa": "O PERDÃO",
-     "tx": "do mesmo jeito: desenhando",
+     "faixa": "AS PAZES",
+     "tx": "do jeito dele: desenhando",
      "x": 960,
      "topo": 360,
      "alt": 176,
@@ -2016,7 +2016,7 @@
      "larg": 980,
      "q": [
       31,
-      "o perdão"
+      "as pazes"
      ]
     }
    ],
@@ -2065,8 +2065,8 @@
    "cards": [],
    "placas": [
     {
-     "faixa": "PROIBIDA NO PALCO",
-     "tx": "dois anos antes",
+     "faixa": "NÃO PÔDE USAR",
+     "tx": "no palco, dois anos antes",
      "x": 960,
      "topo": 360,
      "alt": 176,

@@ -517,14 +517,15 @@
   "conferido": false
  },
  {
-  "frase": "E ela não foi a única a subir na vida. Em 1774, cerca de metade das casas do Tejuco era chefiada por mulheres que não eram brancas.",
+  "frase": "E ela não foi a única a subir na vida. Em 1774, quase duzentas das quinhentas e onze casas do Tejuco eram chefiadas por mulheres negras ou mestiças.",
   "situacao": "Confirmado",
-  "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: o testamento",
+  "fonte": "Aventuras na História, Chica da Silva: senhora de procedência; Tribunal de Justiça de Minas Gerais, especial Chica da Silva: o testamento",
   "links": [
-   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/o-testamento.htm#:~:text=dos%20domic%C3%ADlios%20eram%20chefiados"
+   "https://aventurasnahistoria.com.br/noticias/acervo/chica-silva-senhora-procedencia-435631.phtml#:~:text=197%20eram%20negras%20ou%20mulatas",
+   "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/o-testamento.htm"
   ],
-  "trecho": "TEST: \"cerca de 50% dos domicílios eram chefiados ‘por mulheres de cor’, a maioria delas africanas\"; \"um censo de 1774, que só abrangeu pessoas livres\".",
-  "obs": "(cena 24)",
+  "trecho": "AVEN: \"as outras 229 casas eram comandadas por mulheres livres ou forras. E, dessas, 197 eram negras ou mulatas\". TEST: \"cerca de 50% dos domicílios eram chefiados ‘por mulheres de cor’, a maioria delas africanas\"; \"um censo de 1774, que só abrangeu pessoas livres\".",
+  "obs": "São 511 casas no censo. (cena 24)",
   "conferido": false
  },
  {
@@ -548,14 +549,14 @@
   "conferido": false
  },
  {
-  "frase": "Francisca morreu em 15 de fevereiro de 1796. Foi enterrada na igreja de São Francisco de Assis, como tinha pedido.",
+  "frase": "Francisca morreu em fevereiro de 1796. Foi enterrada na igreja de São Francisco de Assis, como tinha pedido.",
   "situacao": "Confirmado",
   "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: o testamento",
   "links": [
    "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/o-testamento.htm#:~:text=em%2015%20de%20fevereiro%20de%201796"
   ],
   "trecho": "TEST: \"com a morte dela, em 15 de fevereiro de 1796, no Arraial do Tejuco\"; \"E assim foi feito. Nos assoalhos do interior da Igreja de São Francisco de Assis\"; \"Francisca foi enterrada\".",
-  "obs": "(cena 26)",
+  "obs": "O Tribunal de Minas dá o dia 15; a biógrafa Júnia Furtado, o dia 16. (cena 26)",
   "conferido": false
  },
  {
@@ -634,15 +635,16 @@
   "conferido": false
  },
  {
-  "frase": "Isabel Valença desfilou com uma peruca de mais de um metro e uma cauda de sete. E a escola ganhou o primeiro título só dela.",
+  "frase": "Isabel Valença desfilou com peruca de pérolas e uma fantasia de mais de vinte e cinco quilos. E a escola ganhou o primeiro título só dela.",
   "situacao": "Confirmado",
-  "fonte": "Agência O Globo, na Folha de Pernambuco (26/5/2026); Correio da Manhã (26/11/2026)",
+  "fonte": "Agência O Globo, na Folha de Pernambuco (26/5/2026); Correio da Manhã (26/11/2026); Revista do Arquivo Geral da Cidade do Rio de Janeiro, João Gustavo Melo e Leonardo Antan, sobre o desfile de 1963",
   "links": [
-   "https://www.folhape.com.br/cultura/ela-e-imensa-e-toda-vez-que-aparece-arrebenta-fica-gigante-diz/489868/#:~:text=cauda%20de%20sete%20metros%20de%20comprimento",
-   "https://www.correiodamanha.com.br/cultura/carnaval/2026/11/337783-a-volta-de-xica-ao-palco-que-a-consagrou.html"
+   "https://www.folhape.com.br/cultura/ela-e-imensa-e-toda-vez-que-aparece-arrebenta-fica-gigante-diz/489868/#:~:text=enfeitada%20com%20p%C3%A9rolas",
+   "https://www.correiodamanha.com.br/cultura/carnaval/2026/11/337783-a-volta-de-xica-ao-palco-que-a-consagrou.html",
+   "https://revistaagcrj.rio.br/index.php/ojs/article/download/403/376/748"
   ],
-  "trecho": "FOLHA: \"peruca de 1,10m, enfeitada com pérolas, e cauda de sete metros de comprimento\"; \"o seu segundo titulo e o primeiro sozinha\". CM: \"conquistou o primeiro título só seu\".",
-  "obs": "O título de 1960 foi dividido com outras quatro escolas. (cena 30)",
+  "trecho": "AGCRJ: \"pesando mais de 25 quilos\". FOLHA: \"enfeitada com pérolas\"; \"o seu segundo titulo e o primeiro sozinha\". CM: \"conquistou o primeiro título só seu\".",
+  "obs": "O título de 1960 foi dividido com outras quatro escolas. A revista do Arquivo Geral mede a peruca em 55 centímetros e a cauda em 3 metros; a Folha dá 1,10 metro e 7 metros. (cena 30)",
   "conferido": false
  },
  {
@@ -764,14 +766,14 @@
   "conferido": false
  },
  {
-  "frase": "O testamento de Xica da Silva ficou fechado por quase 26 anos. O que tinha lá dentro?",
+  "frase": "O testamento de Xica da Silva ficou fechado por mais de 25 anos. O que tinha lá dentro?",
   "situacao": "Confirmado",
   "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: o testamento",
   "links": [
    "https://www.tjmg.jus.br/portal-tjmg/noticias/chica-da-silva/o-testamento.htm#:~:text=sendo%20reaberto%20quase%2026%20anos%20depois"
   ],
   "trecho": "TEST: \"sendo reaberto quase 26 anos depois, com a morte dela\".",
-  "obs": "(Short testamento)",
+  "obs": "De 12/11/1770 a 2/1796: 25 anos e três meses. (Short testamento)",
   "conferido": false
  },
  {
@@ -830,7 +832,7 @@
   "conferido": false
  },
  {
-  "frase": "Desamparada? Ela tinha joias, ouro e casas.",
+  "frase": "Desamparada? Ela tinha joias, ouro e casas. E também pessoas escravizadas.",
   "situacao": "Confirmado",
   "fonte": "Tribunal de Justiça de Minas Gerais, especial Chica da Silva: o testamento",
   "links": [
@@ -1145,7 +1147,7 @@
   "conferido": false
  },
  {
-  "frase": "Mais tarde, entregou tudo a uma juíza. E, em 2023, o Brasil ficou sabendo.",
+  "frase": "Mais tarde, entregou tudo a uma juíza. E, em 2023, o Tribunal de Justiça de Minas deu a notícia.",
   "situacao": "Confirmado",
   "fonte": "Tribunal de Justiça de Minas Gerais, lançamento do documentário (26/2/2025); Tribunal de Justiça de Minas Gerais, especial Chica da Silva: o testamento",
   "links": [
@@ -1243,14 +1245,15 @@
   "conferido": false
  },
  {
-  "frase": "Uma peruca de mais de um metro. Uma cauda de sete. E uma escola que nunca tinha ganhado sozinha.",
+  "frase": "Uma fantasia de mais de vinte e cinco quilos. Uma peruca de pérolas. E uma escola que nunca tinha ganhado sozinha.",
   "situacao": "Confirmado",
-  "fonte": "Agência O Globo, na Folha de Pernambuco (26/5/2026); Correio da Manhã (26/11/2026)",
+  "fonte": "Agência O Globo, na Folha de Pernambuco (26/5/2026); Correio da Manhã (26/11/2026); Revista do Arquivo Geral da Cidade do Rio de Janeiro, João Gustavo Melo e Leonardo Antan, sobre o desfile de 1963",
   "links": [
-   "https://www.folhape.com.br/cultura/ela-e-imensa-e-toda-vez-que-aparece-arrebenta-fica-gigante-diz/489868/#:~:text=cauda%20de%20sete%20metros%20de%20comprimento",
-   "https://www.correiodamanha.com.br/cultura/carnaval/2026/11/337783-a-volta-de-xica-ao-palco-que-a-consagrou.html"
+   "https://www.folhape.com.br/cultura/ela-e-imensa-e-toda-vez-que-aparece-arrebenta-fica-gigante-diz/489868/#:~:text=enfeitada%20com%20p%C3%A9rolas",
+   "https://www.correiodamanha.com.br/cultura/carnaval/2026/11/337783-a-volta-de-xica-ao-palco-que-a-consagrou.html",
+   "https://revistaagcrj.rio.br/index.php/ojs/article/download/403/376/748"
   ],
-  "trecho": "FOLHA: \"peruca de 1,10m, enfeitada com pérolas, e cauda de sete metros de comprimento\"; \"o seu segundo titulo e o primeiro sozinha\". CM: \"conquistou o primeiro título só seu\".",
+  "trecho": "AGCRJ: \"pesando mais de 25 quilos\". FOLHA: \"enfeitada com pérolas\"; \"o seu segundo titulo e o primeiro sozinha\". CM: \"conquistou o primeiro título só seu\".",
   "obs": "(Short salgueiro)",
   "conferido": false
  },
@@ -1268,12 +1271,13 @@
  {
   "frase": "Quem veste a peruca é Isabel Valença. E a escola é campeã.",
   "situacao": "Confirmado",
-  "fonte": "Agência O Globo, na Folha de Pernambuco (26/5/2026); Correio da Manhã (26/11/2026)",
+  "fonte": "Agência O Globo, na Folha de Pernambuco (26/5/2026); Correio da Manhã (26/11/2026); Revista do Arquivo Geral da Cidade do Rio de Janeiro, João Gustavo Melo e Leonardo Antan, sobre o desfile de 1963",
   "links": [
-   "https://www.folhape.com.br/cultura/ela-e-imensa-e-toda-vez-que-aparece-arrebenta-fica-gigante-diz/489868/#:~:text=cauda%20de%20sete%20metros%20de%20comprimento",
-   "https://www.correiodamanha.com.br/cultura/carnaval/2026/11/337783-a-volta-de-xica-ao-palco-que-a-consagrou.html"
+   "https://www.folhape.com.br/cultura/ela-e-imensa-e-toda-vez-que-aparece-arrebenta-fica-gigante-diz/489868/#:~:text=enfeitada%20com%20p%C3%A9rolas",
+   "https://www.correiodamanha.com.br/cultura/carnaval/2026/11/337783-a-volta-de-xica-ao-palco-que-a-consagrou.html",
+   "https://revistaagcrj.rio.br/index.php/ojs/article/download/403/376/748"
   ],
-  "trecho": "FOLHA: \"peruca de 1,10m, enfeitada com pérolas, e cauda de sete metros de comprimento\"; \"o seu segundo titulo e o primeiro sozinha\". CM: \"conquistou o primeiro título só seu\".",
+  "trecho": "AGCRJ: \"pesando mais de 25 quilos\". FOLHA: \"enfeitada com pérolas\"; \"o seu segundo titulo e o primeiro sozinha\". CM: \"conquistou o primeiro título só seu\".",
   "obs": "(Short salgueiro)",
   "conferido": false
  },

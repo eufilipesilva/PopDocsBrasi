@@ -662,25 +662,50 @@
   "conferido": false
  },
  {
-  "frase": "Um comitê da Câmara disse que ele podia ter tido cúmplices, mas não achou prova convincente de participação do governo.",
+  "frase": "Um comitê da Câmara concluiu que foi ele quem atirou, talvez com cúmplices, e não achou prova de participação do governo.",
   "situacao": "Confirmado",
-  "fonte": "Instituto King, Universidade Stanford: assassinato",
+  "fonte": "Arquivo Nacional dos EUA, conclusões do comitê da Câmara sobre a morte de King; Instituto King, Universidade Stanford: assassinato",
   "links": [
-   "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr#:~:text=Ray%20may%20have%20had%20co-conspirators"
+   "https://www.archives.gov/research/jfk/select-committee-report/summary.html#:~:text=James%20Earl%20Ray%20fired%20one%20shot",
+   "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr"
   ],
-  "trecho": "MOR: \"suggested that Ray may have had co-conspirators\"; \"there was no convincing evidence of government complicity\".",
+  "trecho": "CAM: \"James Earl Ray fired one shot at Dr. Martin Luther King\"; \"No Federal, State or local government agency was involved\". MOR: \"suggested that Ray may have had co-conspirators\"; \"there was no convincing evidence of government complicity\".",
   "obs": "(cena 29)",
   "conferido": false
  },
  {
-  "frase": "Parentes de King apoiaram um novo julgamento, e o filho Dexter defendeu que Ray era inocente. Em 2000, o Departamento de Justiça disse que não havia provas para reabrir o caso.",
+  "frase": "Parentes de King apoiaram um novo julgamento, e o filho Dexter defendeu que Ray era inocente.",
   "situacao": "Confirmado",
   "fonte": "Instituto King, Universidade Stanford: assassinato",
   "links": [
    "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr#:~:text=supported%20Ray%E2%80%99s%20claims%20of%20innocence"
   ],
-  "trecho": "MOR: \"In 1997 members of King’s family publicly supported Ray’s appeal for a new trial\"; \"King’s son Dexter Scott King supported Ray’s claims of innocence\"; \"had failed to find sufficient evidence to warrant a further investigation\".",
+  "trecho": "MOR: \"In 1997 members of King’s family publicly supported Ray’s appeal for a new trial\"; \"King’s son Dexter Scott King supported Ray’s claims of innocence\".",
   "obs": "A página cita membros da família e o filho Dexter. (cena 29)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 1999, um júri civil deu razão à família e falou em conspiração.",
+  "situacao": "Confirmado",
+  "fonte": "Departamento de Justiça dos EUA, investigação do ano 2000 sobre a morte de King; Instituto King, Universidade Stanford: assassinato",
+  "links": [
+   "https://www.justice.gov/crt/about/crm/mlk/part2.php#:~:text=a%20jury%20returned%20a%20verdict%20finding",
+   "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr"
+  ],
+  "trecho": "DOJ: \"a jury returned a verdict finding that Jowers and unnamed others, including unspecified government agencies, participated in a conspiracy to assassinate Dr. King\".",
+  "obs": "Processo da família King contra Loyd Jowers. (cena 29)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 2000, o Departamento de Justiça disse que não havia provas para reabrir o caso.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: assassinato; Departamento de Justiça dos EUA, investigação do ano 2000 sobre a morte de King",
+  "links": [
+   "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr#:~:text=had%20failed%20to%20find%20sufficient%20evidence",
+   "https://www.justice.gov/crt/about/crm/mlk/part2.php"
+  ],
+  "trecho": "MOR: \"had failed to find sufficient evidence to warrant a further investigation\". DOJ: \"We have concluded that neither allegation is credible\".",
+  "obs": "(cena 29)",
   "conferido": false
  },
  {
@@ -1211,7 +1236,7 @@
   "links": [
    "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr#:~:text=supported%20Ray%E2%80%99s%20claims%20of%20innocence"
   ],
-  "trecho": "MOR: \"In 1997 members of King’s family publicly supported Ray’s appeal for a new trial\"; \"King’s son Dexter Scott King supported Ray’s claims of innocence\"; \"had failed to find sufficient evidence to warrant a further investigation\".",
+  "trecho": "MOR: \"In 1997 members of King’s family publicly supported Ray’s appeal for a new trial\"; \"King’s son Dexter Scott King supported Ray’s claims of innocence\".",
   "obs": "(Short memphis)",
   "conferido": false
  },
@@ -1249,24 +1274,38 @@
   "conferido": false
  },
  {
-  "frase": "Um comitê do Congresso diz que ele podia ter cúmplices. Mas não acha prova convincente contra o governo.",
+  "frase": "Um comitê do Congresso conclui que foi ele quem atirou, talvez com cúmplices. E não acha prova contra o governo.",
   "situacao": "Confirmado",
-  "fonte": "Instituto King, Universidade Stanford: assassinato",
+  "fonte": "Arquivo Nacional dos EUA, conclusões do comitê da Câmara sobre a morte de King; Instituto King, Universidade Stanford: assassinato",
   "links": [
-   "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr#:~:text=Ray%20may%20have%20had%20co-conspirators"
+   "https://www.archives.gov/research/jfk/select-committee-report/summary.html#:~:text=James%20Earl%20Ray%20fired%20one%20shot",
+   "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr"
   ],
-  "trecho": "MOR: \"suggested that Ray may have had co-conspirators\"; \"there was no convincing evidence of government complicity\".",
+  "trecho": "CAM: \"James Earl Ray fired one shot at Dr. Martin Luther King\"; \"No Federal, State or local government agency was involved\". MOR: \"suggested that Ray may have had co-conspirators\"; \"there was no convincing evidence of government complicity\".",
   "obs": "(Short memphis)",
   "conferido": false
  },
  {
-  "frase": "Parentes dele pedem um novo julgamento. E, em 2000, a Justiça americana responde que não há provas para reabrir o caso.",
+  "frase": "Em 1999, um júri civil dá razão à família e fala em conspiração.",
   "situacao": "Confirmado",
-  "fonte": "Instituto King, Universidade Stanford: assassinato",
+  "fonte": "Departamento de Justiça dos EUA, investigação do ano 2000 sobre a morte de King; Instituto King, Universidade Stanford: assassinato",
   "links": [
-   "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr#:~:text=supported%20Ray%E2%80%99s%20claims%20of%20innocence"
+   "https://www.justice.gov/crt/about/crm/mlk/part2.php#:~:text=a%20jury%20returned%20a%20verdict%20finding",
+   "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr"
   ],
-  "trecho": "MOR: \"In 1997 members of King’s family publicly supported Ray’s appeal for a new trial\"; \"King’s son Dexter Scott King supported Ray’s claims of innocence\"; \"had failed to find sufficient evidence to warrant a further investigation\".",
+  "trecho": "DOJ: \"a jury returned a verdict finding that Jowers and unnamed others, including unspecified government agencies, participated in a conspiracy to assassinate Dr. King\".",
+  "obs": "(Short memphis)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 2000, o governo americano responde que não há provas para reabrir o caso.",
+  "situacao": "Confirmado",
+  "fonte": "Instituto King, Universidade Stanford: assassinato; Departamento de Justiça dos EUA, investigação do ano 2000 sobre a morte de King",
+  "links": [
+   "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr#:~:text=had%20failed%20to%20find%20sufficient%20evidence",
+   "https://www.justice.gov/crt/about/crm/mlk/part2.php"
+  ],
+  "trecho": "MOR: \"had failed to find sufficient evidence to warrant a further investigation\". DOJ: \"We have concluded that neither allegation is credible\".",
   "obs": "(Short memphis)",
   "conferido": false
  },
@@ -1313,14 +1352,15 @@
   "conferido": false
  },
  {
-  "frase": "Era o de um alemão que mexeu com a Igreja quatrocentos anos antes: Martinho Lutero. Em inglês, Martin Luther.",
+  "frase": "A explicação mais contada é a homenagem a um alemão que mexeu com a Igreja quatrocentos anos antes: Martinho Lutero. Em inglês, Martin Luther.",
   "situacao": "Confirmado",
-  "fonte": "New Georgia Encyclopedia, Martin Luther King Jr.",
+  "fonte": "New Georgia Encyclopedia, Martin Luther King Jr.; IOL, como Martin Luther King Jr. mudou de nome, com o historiador Clayborne Carson",
   "links": [
-   "https://www.georgiaencyclopedia.org/articles/history-archaeology/martin-luther-king-jr-1929-1968/#:~:text=In%201934%2C%20after%20visiting%20Europe"
+   "https://www.georgiaencyclopedia.org/articles/history-archaeology/martin-luther-king-jr-1929-1968/#:~:text=in%20honor%20of%20the%20sixteenth-century%20German%20church%20reformer",
+   "https://www.iol.co.za/news/world/how-martin-luther-king-jr-was-renamed-at-the-age-of-5-18827692"
   ],
-  "trecho": "GEO: \"In 1934, after visiting Europe, Michael King Sr. changed his and his son’s name in honor of the sixteenth-century German church reformer Martin Luther\".",
-  "obs": "(Short nome)",
+  "trecho": "GEO: \"changed his and his son’s name in honor of the sixteenth-century German church reformer Martin Luther\". IOL: \"he had an uncle named Martin and an uncle named Luther\".",
+  "obs": "Outra versão: o pai disse que o nome veio de dois tios. (Short nome)",
   "conferido": false
  },
  {

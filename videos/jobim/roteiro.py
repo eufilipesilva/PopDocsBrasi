@@ -7,6 +7,7 @@ SEMPRE = {}
 RECONFERIR = ['O livro "Na solidão da noite", com as 12 inéditas, já saiu? O roteiro diz só 2027: uma fonte dá janeiro, outra (Correio Braziliense, 11/2026) diz que a editora não marcou a data.',
               'O festival do centenário no Rio tem data confirmada? (hoje não entra no roteiro)']
 F = {
+ 'OPCAO': ('Jornal Opção, as 12 composições de Tom Jobim (11/2026)', 'https://www.jornalopcao.com.br/ultimas-noticias/pesquisador-descobre-12-composicoes-ineditas-de-tom-jobim-as-vesperas-de-seu-centenario-886813/'),
  'CRAVO': ('Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim', 'https://dicionariompb.com.br/artista/tom-jobim/'),
  'CORREIO': ('André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)', 'https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html'),
  'NYT': ('The New York Times, obituário de 9/12/1994, reproduzido por Art Music Theatre', 'https://artmusictheatre.blogspot.com/1994/12'),
@@ -230,17 +231,17 @@ SEMANA = dict(comeca='2027-01-19', shorts=[
       yt=['Elis Regina quase abandonou o disco com Tom Jobim', 'A briga por trás de Elis e Tom'],
       desc='Tom implicou com o piano elétrico, a guitarra e o arranjador. Elis pensou em voltar para o Brasil.', tags='Elis Regina, Elis e Tom, César Camargo Mariano, Águas de Março, 1974'),
  dict(nome='ineditas', fala=[
-        u('Pode existir um Tom Jobim que ninguém nunca ouviu.', 'E a obra'),
+        u('Pode existir um Tom Jobim que quase ninguém ouviu.', 'E a obra'),
         u('Ele morreu em 1994. E um pesquisador diz que ainda tem música nova dele.', 'Dois anos depois, em 8', 'E a obra'),
         u('Gabriel Gonzaga foi mexer nos papéis guardados no instituto que leva o nome de Tom.', 'E a obra'),
         u('Comparou cada música com os discos. Comparou com as partituras já publicadas.', 'Ele comparou'),
-        u('Doze não apareciam em lugar nenhum.', 'Ele comparou', 'E a obra'),
+        u('Doze não apareciam em nenhum dos dois.', 'Ele comparou', 'E a obra'),
         u('Estima-se que sejam dos anos 50, de antes de a bossa nova se firmar.', 'Estima-se'),
-        u('Ou seja: podem ter ficado quase setenta anos no papel.', 'Estima-se', 'E a obra'),
-        u('O livro com elas está previsto para 2027. O ano em que Tom faria cem anos.', 'O livro com as 12')], pergunta='Você quer ouvir uma música nova de Tom Jobim?',
-      capa=dict(foto='jobim_1965', titulo='12 MÚSICAS|INÉDITAS', faixa='Tom Jobim, 100 anos'),
-      yt=['Acharam 12 músicas inéditas de Tom Jobim', 'As 12 músicas de Tom Jobim que ficaram fora dos discos'],
-      desc='Um pesquisador encontrou 12 composições inéditas no acervo do Instituto Antonio Carlos Jobim. O livro está previsto para 2027.', tags='músicas inéditas, Gabriel Gonzaga, Instituto Antonio Carlos Jobim, centenário'),
+        f('Uma delas só tinha saído na voz de outro cantor, em 1960. As outras podem ter ficado quase setenta anos no papel.', A, 'OPCAO', 'OPCAO: "A canção chegou a ser registrada por Agostinho dos Santos em 1960, mas com outro arranjo, e não integra a discografia oficial de Jobim".', '"Na solidão da noite".', acha='registrada por Agostinho dos Santos em 1960'),
+        u('O pesquisador quer lançar o livro em 2027. O ano em que Tom faria cem anos.', 'O livro com as 12')], pergunta='Você quer ouvir uma música nova de Tom Jobim?',
+      capa=dict(foto='jobim_1965', titulo='12 MÚSICAS|FORA DOS DISCOS', faixa='Tom Jobim, 100 anos'),
+      yt=['As 12 músicas de Tom Jobim que ficaram fora dos discos', 'Acharam 12 músicas inéditas de Tom Jobim'],
+      desc='Um pesquisador diz ter encontrado 12 composições inéditas no acervo do Instituto Antonio Carlos Jobim. Ele quer lançar o livro em 2027.', tags='músicas inéditas, Gabriel Gonzaga, Instituto Antonio Carlos Jobim, centenário'),
 ])
 
 # ---------------------------------------------------------------- textos do YouTube

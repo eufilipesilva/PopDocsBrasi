@@ -18,11 +18,11 @@
    "voz": [
     [
      "diz",
-     "Quatro folhas, fechadas com linha vermelha e lacre. Ela ditou em 1770. Primeira surpresa: ela conta que nunca foi casada. E dá o nome dos catorze filhos. Manda dividir tudo em partes iguais, sem diferença alguma. E não esquece da mãe, que estava muito pobre: deixa ouro para ela. Agora, o que derruba a lenda. Diziam que ela ficou desamparada quando o companheiro foi embora. Desamparada? Ela tinha joias, ouro e casas."
+     "Quatro folhas, fechadas com linha vermelha e lacre. Ela ditou em 1770. Primeira surpresa: ela conta que nunca foi casada. E dá o nome dos catorze filhos. Manda dividir tudo em partes iguais, sem diferença alguma. E não esquece da mãe, que estava muito pobre: deixa ouro para ela. Agora, o que derruba a lenda. Diziam que ela ficou desamparada quando o companheiro foi embora. Desamparada? Ela tinha joias, ouro e casas. E também pessoas escravizadas."
     ]
    ],
    "abre": {
-    "diz": "O testamento de Xica da Silva ficou fechado por quase 26 anos. O que tinha lá dentro?",
+    "diz": "O testamento de Xica da Silva ficou fechado por mais de 25 anos. O que tinha lá dentro?",
     "socos": [
      {
       "em": "O que tinha",
@@ -48,7 +48,8 @@
     "Ela ditou": "@ano 1770",
     "E dá o nome": "@gente 14/14",
     "Manda dividir": "@gente 14/14 coin",
-    "Ela tinha": "@icone diamond+coins+house"
+    "Ela tinha": "@icone diamond+coins+house",
+    "E também": "@icone scroll"
    },
    "epocas": {
     "Primeira surpresa": 0,
@@ -239,7 +240,7 @@
    "voz": [
     [
      "diz",
-     "Ladrão? Não. Tabelião. Nos anos 1980, com a ajuda de uma professora, João Bosco de Moura e Silva achou o documento no fórum. Até a biógrafa de Xica da Silva tinha procurado. E não encontrou. Ele mostrava o livro a quem ia ao cartório. Mas começou a ter medo: e se alguém sumisse com aquilo? Foi aí que levou para o cofre. Mais tarde, entregou tudo a uma juíza. E, em 2023, o Brasil ficou sabendo."
+     "Ladrão? Não. Tabelião. Nos anos 1980, com a ajuda de uma professora, João Bosco de Moura e Silva achou o documento no fórum. Até a biógrafa de Xica da Silva tinha procurado. E não encontrou. Ele mostrava o livro a quem ia ao cartório. Mas começou a ter medo: e se alguém sumisse com aquilo? Foi aí que levou para o cofre. Mais tarde, entregou tudo a uma juíza. E, em 2023, o Tribunal de Justiça de Minas deu a notícia."
     ]
    ],
    "abre": {
@@ -362,11 +363,11 @@
     ]
    ],
    "abre": {
-    "diz": "Uma peruca de mais de um metro. Uma cauda de sete. E uma escola que nunca tinha ganhado sozinha.",
+    "diz": "Uma fantasia de mais de vinte e cinco quilos. Uma peruca de pérolas. E uma escola que nunca tinha ganhado sozinha.",
     "socos": [
      {
-      "em": "Uma cauda",
-      "texto": "UMA CAUDA|DE 7 METROS",
+      "em": "vinte e cinco",
+      "texto": "FANTASIA DE|25 QUILOS",
       "foto": "salg_1965b"
      },
      {
@@ -384,6 +385,7 @@
    "fontes_fala": [
     "FOLHA",
     "CM",
+    "AGCRJ",
     "MITO",
     "DESC",
     "TEST"

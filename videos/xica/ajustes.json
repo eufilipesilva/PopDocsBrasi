@@ -2488,8 +2488,8 @@
    "cards": [],
    "placas": [
     {
-     "faixa": "METADE DAS CASAS",
-     "tx": "chefiada por mulheres que não eram brancas",
+     "faixa": "QUASE 200 CASAS",
+     "tx": "de 511, chefiadas por mulheres negras ou mestiças",
      "x": 960,
      "topo": 360,
      "alt": 176,
@@ -2497,7 +2497,7 @@
      "larg": 980,
      "q": [
       23,
-      "metade"
+      "quase duzentas"
      ]
     }
    ],
@@ -3041,8 +3041,8 @@
    "cards": [],
    "placas": [
     {
-     "faixa": "+ DE 1 METRO",
-     "tx": "a peruca",
+     "faixa": "PÉROLAS",
+     "tx": "na peruca",
      "x": 564.4,
      "topo": 360,
      "alt": 136,
@@ -3054,8 +3054,8 @@
      ]
     },
     {
-     "faixa": "7 METROS",
-     "tx": "a cauda",
+     "faixa": "+ DE 25 QUILOS",
+     "tx": "a fantasia",
      "x": 1355.6,
      "topo": 360,
      "alt": 136,
@@ -3063,7 +3063,7 @@
      "larg": 780,
      "q": [
       29,
-      "cauda"
+      "fantasia"
      ]
     }
    ],

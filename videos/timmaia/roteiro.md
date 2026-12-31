@@ -1,8 +1,8 @@
 # Roteiro: Tim Maia: o disco que ele tentou apagar até o fim da vida
 
-Longo: 41 cenas, 5833 caracteres, cerca de 7 minutos. Shorts: 0, 0 caracteres de voz nova.
+Longo: 41 cenas, 5783 caracteres, cerca de 7 minutos. Shorts: 0, 0 caracteres de voz nova.
 
-**1.** Tim Maia gravou dois discos e passou o resto da vida tentando sumir com eles. Na época, ele largou a bebida, jogou fora a geladeira e ficou à espera de um disco voador.  
+**1.** Tim Maia lançou dois discos e passou o resto da vida tentando sumir com eles. Na época, ele largou a bebida, jogou fora a geladeira e ficou à espera de um disco voador.  
 **2.** O disco voador não veio. E os discos que ele quis apagar viraram um tesouro.  
 **3.** Este é o dossiê de Tim Maia.  
 **4.** (abertura: título, sem voz)  
@@ -17,11 +17,11 @@ Longo: 41 cenas, 5833 caracteres, cerca de 7 minutos. Shorts: 0, 0 caracteres de
 
 **10.** Em 1959, foi tentar a sorte nos Estados Unidos. Parou em Tarrytown, uma cidadezinha perto de Nova York, e viveu de bicos. Ninguém conseguia falar o nome dele. Virou Jim.  
 **11.** Um colega contou que, aos sábados, ele ia a uma igreja da cidade. Foi lá que aprendeu o jeito de cantar dos negros americanos. Entrou num grupo, os Ideals, e gravou a primeira música. Mas também se meteu em confusão. Foi preso e, em 1964, deportado.  
-**12.** Voltou sem dinheiro e sem fama, mas com um som na cabeça: a soul music, a música negra americana.  
+**12.** Voltou sem fama, mas com um som na cabeça: a soul music, a música negra americana.  
 
 ## 03. Como ele virou o rei da soul music brasileira?
 
-**14.** No Brasil, os velhos amigos da Tijuca tinham virado astros da televisão. Tim dizia que foi esnobado por Roberto e Erasmo Carlos. Muita gente contesta. Aos poucos, as portas abriram. Roberto gravou uma música dele. E ele foi convidado para um dueto com Elis Regina.  
+**14.** No Brasil, os velhos amigos da Tijuca logo viraram astros da televisão. Tim dizia que foi esnobado por Roberto e Erasmo Carlos. Muita gente contesta. Aos poucos, as portas abriram. Roberto gravou uma música dele. E ele foi convidado para um dueto com Elis Regina.  
 **15.** Em 1970 saiu o primeiro LP. Ficou 24 semanas nas paradas do Rio. Ele misturava soul com samba, forró e baião.  
 **16.** Até 1974, foi um sucesso atrás do outro. Também era o auge dos excessos: muita bebida e muita droga.  
 **17.** Antes de lançar o próprio LP, ele tinha produzido o disco de outro cantor, Eduardo Araújo. Há quem o considere o primeiro disco de soul brasileiro.  
@@ -56,7 +56,7 @@ Longo: 41 cenas, 5833 caracteres, cerca de 7 minutos. Shorts: 0, 0 caracteres de
 
 **37.** Depois da fase Racional, ele voltou às pistas e às paradas. E também às confusões: faltava a shows e brigava pelo som. Jorge Ben Jor o chamou de síndico do Brasil numa música. E ele já tinha sido síndico mesmo, num prédio da Barra da Tijuca.  
 **38.** Em 8 de março de 1998, Tim Maia subiu ao palco do Teatro Municipal de Niterói. As câmeras de TV gravavam. Não conseguiu terminar os primeiros versos. Fez um sinal com as mãos, pedindo para esperar, e saiu. Não voltou. Morreu uma semana depois, em 15 de março, aos 55 anos.  
-**39.** Hoje os dois discos estão no streaming. Qualquer pessoa pode ouvir o que ele tentou esconder. Tim Maia procurou no céu uma coisa de outro mundo. Ela estava no disco.  
+**39.** Hoje, qualquer pessoa pode ouvir o que ele tentou esconder. Tim Maia procurou no céu uma coisa de outro mundo. Ela estava no disco.  
 **40.** Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.  
 **41.** Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos. Toda semana, um novo vídeo. Até mais!  
 
@@ -66,6 +66,6 @@ Longo: 41 cenas, 5833 caracteres, cerca de 7 minutos. Shorts: 0, 0 caracteres de
 - **discovoador**: Tim Maia jogou fora a geladeira e ficou esperando um disco voador. Tudo começou com um banho. Não o dele: o de um amigo. É uma das versões. O amigo entra no chuveiro. Em cima da mesa, tem um livro. O livro diz que os seres humanos vieram de outro planeta. E Tim acredita. Para de beber, de fumar, de usar drogas. Só se veste de branco. Lá se vão o fogão, a geladeira, até o carpete da sala. Só uma coisa ele não teve coragem de largar: a cama enorme. Dormir no chão já era demais.
 - **janela**: Tim Maia apareceu nu na janela, gritando. Será? Ele tinha largado tudo para esperar um disco voador. O tempo passou, e nada. Um músico dele conta que Tim foi até a sede do grupo e gritou: cadê o disco voador? E um livro conta a cena mais famosa: ele na janela, nu, gritando que era tudo uma farsa. Só que tinha uma testemunha. O guitarrista dele estava no apartamento. Tim gritou? Gritou. Mas estava vestido. Tinha gente da família dele lá. Em quem você acredita: no livro ou no guitarrista?
 - **seroma**: Tim Maia escondeu o próprio nome numa palavra: Seroma. Tente achar. Achou? Sebastião Rodrigues Maia. Junte o começo de cada nome.
-- **jim**: Tim Maia já foi expulso dos Estados Unidos. E lá ele nem se chamava Tim. 1959. O rapaz da Tijuca vai tentar a sorte perto de Nova York e vive de bicos. Ninguém consegue falar o nome dele. Vira Jim. Um colega contou que, aos sábados, ele ia a uma igreja. E que foi ali que aprendeu a cantar como os negros americanos. Entrou num grupo, gravou a primeira música. E se meteu em confusão. Preso. Deportado. Voltou sem dinheiro e sem fama. Mas trouxe uma coisa que ninguém pôde tomar. O som na cabeça: a soul music.
-- **amigos**: Tim Maia e Roberto Carlos começaram no mesmo grupo. Aí a fama chegou só para um. Rio, 1957. Os dois cantam nos Sputniks. O nome é de um satélite russo. Tim vai tentar a sorte nos Estados Unidos. Quando volta, os velhos amigos são astros da televisão. E ele? Dizia que foi esnobado, por Roberto e por Erasmo. Muita gente contesta. Aos poucos, a porta abriu. E quem gravou uma música dele? O próprio Roberto. Em 1970, saiu o primeiro LP de Tim. Ficou 24 semanas nas paradas do Rio. Agora eram dois astros da mesma turma.
+- **jim**: Tim Maia já foi expulso dos Estados Unidos. E lá ele nem se chamava Tim. 1959. O rapaz da Tijuca vai tentar a sorte perto de Nova York e vive de bicos. Ninguém consegue falar o nome dele. Vira Jim. Um colega contou que, aos sábados, ele ia a uma igreja. E que foi ali que aprendeu a cantar como os negros americanos. Entrou num grupo, gravou a primeira música. E se meteu em confusão. Preso. Deportado. Voltou sem fama. Mas trouxe uma coisa que ninguém pôde tomar. O som na cabeça: a soul music.
+- **amigos**: Tim Maia e Roberto Carlos já cantaram no mesmo grupo. Aí a fama chegou só para um. Rio, 1957. Os dois cantam nos Sputniks. O nome é de um satélite russo. Tim vai tentar a sorte nos Estados Unidos. Ele volta, e logo os velhos amigos viram astros da televisão. E ele? Dizia que foi esnobado, por Roberto e por Erasmo. Muita gente contesta. Aos poucos, a porta abriu. E quem gravou uma música dele? O próprio Roberto. Em 1970, saiu o primeiro LP de Tim. Ficou 24 semanas nas paradas do Rio. Agora eram dois astros da mesma turma.
 - **ultimo**: Tim Maia subiu ao palco, fez um sinal com as mãos e saiu. Para sempre. Niterói, 1998. As câmeras de TV estão gravando. Tim era famoso por faltar aos próprios shows. Naquela noite, ele foi. Começa a cantar. E não consegue terminar os primeiros versos. Pede com as mãos: esperem. E sai. Quem conhecia a fama dele podia achar que era só mais uma confusão. Ele não voltou. Uma semana depois, Tim Maia morreu. Tinha 55 anos.

@@ -6,6 +6,7 @@ LINK = ''
 SEMPRE = {}
 RECONFERIR = []
 F = {
+ 'UFU2': ('ArtCultura, Universidade Federal de Uberlândia, Elis Regina e Henfil', 'https://seer.ufu.br/index.php/artcultura/article/download/34266/18234/139593'),
  'CRAVO': ('Dicionário Cravo Albin da Música Popular Brasileira: Elis Regina', 'https://dicionariompb.com.br/artista/elis-regina/'),
  'UFU': ('ArtCultura, Universidade Federal de Uberlândia, Elis Regina e a Olimpíada do Exército (2025)', 'https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640'),
  'CIE': ('Documento do Centro de Informações do Exército sobre Elis Regina (1971), em Documentos Revelados', 'https://documentosrevelados.com.br/documento-confidencial-do-exercito-sobre-elis-regina/'),
@@ -118,7 +119,7 @@ R = [
  (dict(t='quote', q='Elis sabe o que está cantando. Ela viveu a música.', who='Personagem de Henfil, em cartum de 1979', src='ArtCultura, UFU, 2025', bg='elis_1979'),
   [f('Ainda em 1979, Henfil fez outro cartum. Nele, os personagens escutam a canção na voz de Elis.', C, 'UFU', 'UFU: "ouvindo, atentamente, a canção “O bêbado e a equilibrista”, com Elis".', 'Capitão Zeferino, Bode Orelana e Graúna.', acha='ouvindo, atentamente, a canção'),
    f('Um deles diz: Elis sabe o que está cantando. Ela viveu a música.', C, 'UFU', 'UFU: "Orelana acrescenta: “Elis sabe o que está cantando. Ela viveu a música”".', acha='Elis sabe o que está cantando'),
-   f('O homem que a tinha enterrado mostrava o perdão do mesmo jeito: desenhando.', I, 'UFU', 'UFU: "o perdão do próprio Henfil a Elis Regina, no cartum".', 'Quem chama o cartum de perdão é o artigo da UFU.', acha='o perdão do próprio Henfil a Elis Regina')]),
+   f('Os dois já tinham feito as pazes. E ele mostrou isso do jeito dele: desenhando.', I, 'UFU2 UFU', 'UFU2: "aconteceu na mesa de um restaurante"; "Elis, chorando, mostrou-se arrependida"; "passou a ser um grande amigo da cantora e declarou que se arrependera de tê-la “enterrado”". UFU: "o perdão do próprio Henfil a Elis Regina, no cartum".', 'Quem chama o cartum de perdão é o artigo da UFU.', acha='passou a ser um grande amigo da cantora')]),
  (dict(t='photo', bg='vera_cruz', cap='São Bernardo do Campo', date=''),
   [f('Naquele mesmo ano, em São Bernardo do Campo, ela cantou para milhares de pessoas num show para o fundo de greve dos metalúrgicos.', C, 'CRAVO', 'CRAVO: "Participou do “Show de maio”, com renda revertida para o fundo de greve dos metalúrgicos de São Paulo"; "em São Bernardo do Campo, com cinco mil pessoas presentes".', 'O Diário do Grande ABC fala em ao menos 6 mil.', acha='fundo de greve dos metalúrgicos'),
    f('Sete anos antes, tinha sido o palco do Exército.', C, 'UFU', 'UFU: "compondo a programação cultural da III Olimpíada do Exército".', acha='III Olimpíada do Exército')]),
@@ -148,8 +149,9 @@ SEMANA = dict(comeca='2027-01-26', shorts=[
         u('Em 1972, enterraram Elis Regina viva. Num cemitério de papel.', 'Em 1972, Elis'),
         u('O coveiro era um cartunista: Henfil. Ele tinha um personagem, dono de um cemitério.', 'O autor era', 'A resposta veio'),
         u('E enterrava ali os famosos que chegavam perto da ditadura.', 'Era lá que'),
-        u('O que Elis tinha feito? Cantado na Olimpíada do Exército.', 'Em maio de 1972'),
-        u('Primeiro, ele a desenhou regendo um coral de mortos-vivos. Na edição seguinte, ela já estava no túmulo.', 'Primeiro, por causa'),
+        u('O que Elis tinha feito? Primeiro, chamou o povo na TV para cantar o hino, numa festa do governo.', 'Também tinha aparecido'),
+        u('Ele a desenhou regendo um coral de mortos-vivos.', 'Primeiro, por causa'),
+        u('Depois, ela cantou na Olimpíada do Exército. Na edição seguinte, já estava no túmulo.', 'Em maio de 1972', 'Primeiro, por causa'),
         u('Por que ela aceitou cantar? Ela disse que foi por medo. Um ex-empresário disse que foi pelo dinheiro.', 'Em 1978', 'Marcos Lázaro'),
         f('E você, em quem acredita?', T)], pergunta='Henfil foi justo ou cruel?',
       capa=dict(foto='elis_1972', titulo='ENTERRADA|VIVA', faixa='num desenho, em 1972'),
@@ -167,8 +169,8 @@ SEMANA = dict(comeca='2027-01-26', shorts=[
       yt=['Vaiaram Elis Regina, e Caetano Veloso gritou', 'O dia em que Caetano defendeu Elis Regina'],
       desc='No Phono 73, em São Paulo, Elis Regina foi vaiada. Caetano Veloso saiu em defesa dela.', tags='Caetano Veloso, Phono 73, Cálice, Chico Buarque, Gilberto Gil, 1973'),
  dict(nome='hino', fala=[
-        u('Um cartunista enterrou Elis Regina num desenho. Sete anos depois, desenhou o perdão.', 'O autor era', 'O homem que a tinha'),
-        f('O que aconteceu no meio? Uma música.', T),
+        u('Um cartunista enterrou Elis Regina num desenho. Sete anos depois, desenhou uma homenagem.', 'O autor era', 'Ainda em 1979', 'Os dois já'),
+        f('O que aconteceu no meio? Uma conversa num restaurante, um choro e uma música.', C, 'UFU2', 'UFU2: "aconteceu na mesa de um restaurante"; "Elis, chorando, mostrou-se arrependida"; "passou a ser um grande amigo da cantora e declarou que se arrependera de tê-la “enterrado”".', acha='mostrou-se arrependida'),
         u('Natal de 1977. Morre Charlie Chaplin, e João Bosco começa a tocar uma canção dele. Dali sai outra melodia.', 'No Natal de 1977', 'Dali saiu'),
         u('Aldir Blanc escreve a letra. Elis escuta num camarim e quer gravar na hora.', 'Dali saiu', 'Em janeiro de 1979'),
         u('Era O bêbado e a equilibrista. Virou o hino da anistia.', 'Dali saiu', 'O disco saiu'),
@@ -184,7 +186,7 @@ SEMANA = dict(comeca='2027-01-26', shorts=[
         u('A briga era contra a americanização da música brasileira.', 'A guitarra era'),
         u('Agora pula para 1974. Elis vai aos Estados Unidos gravar um disco com Tom Jobim.', '"Elis e Tom" foi'),
         f('E quem reclama da guitarra elétrica no estúdio? Ele.', C, 'UEM', 'UEM: "Tom criticou o uso da guitarra elétrica".', acha='Tom criticou o uso da guitarra elétrica'),
-        f('Sete anos depois da passeata, a guitarra estava no disco dela.', I, 'UEM', 'UEM: "Tom criticou o uso da guitarra elétrica".', acha='Tom criticou o uso da guitarra elétrica')], pergunta='Você marcharia com ela?',
+        f('Dois anos depois da passeata, Elis já tinha guitarra na própria banda.', C, 'CRAVO', 'CRAVO: "acompanhada pela banda formada por Roberto Menescal (guitarra)".', 'Show no Teatro da Praia, em julho de 1969; a passeata foi em julho de 1967.', acha='Roberto Menescal (guitarra)')], pergunta='Você marcharia com ela?',
       capa=dict(foto='passeata_1967', titulo='CONTRA A|GUITARRA', faixa='a marcha de 1967'),
       yt=['Elis Regina marchou contra a guitarra elétrica', 'A passeata contra a guitarra elétrica existiu'],
       desc='Em 1967, Elis Regina, Gilberto Gil e Edu Lobo marcharam em São Paulo contra a americanização da música brasileira.', tags='guitarra elétrica, passeata, Gilberto Gil, Edu Lobo, MPB, 1967'),

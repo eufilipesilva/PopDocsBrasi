@@ -1378,7 +1378,7 @@
   "conferido": false
  },
  {
-  "frase": "Pode existir um Tom Jobim que ninguém nunca ouviu.",
+  "frase": "Pode existir um Tom Jobim que quase ninguém ouviu.",
   "situacao": "Atribuído à fonte",
   "fonte": "Diário do Rio, 12 músicas inéditas de Tom Jobim (20/11/2026)",
   "links": [
@@ -1424,7 +1424,7 @@
   "conferido": false
  },
  {
-  "frase": "Doze não apareciam em lugar nenhum.",
+  "frase": "Doze não apareciam em nenhum dos dois.",
   "situacao": "Atribuído à fonte",
   "fonte": "Diário do Rio, 12 músicas inéditas de Tom Jobim (20/11/2026)",
   "links": [
@@ -1435,18 +1435,18 @@
   "conferido": false
  },
  {
-  "frase": "Ou seja: podem ter ficado quase setenta anos no papel.",
+  "frase": "Uma delas só tinha saído na voz de outro cantor, em 1960. As outras podem ter ficado quase setenta anos no papel.",
   "situacao": "Atribuído à fonte",
-  "fonte": "Diário do Rio, 12 músicas inéditas de Tom Jobim (20/11/2026)",
+  "fonte": "Jornal Opção, as 12 composições de Tom Jobim (11/2026)",
   "links": [
-   "https://diariodorio.com/cultura/2026/11/20/pesquisador-encontra-12-musicas-ineditas-de-tom-jobim-guardadas-desde-1950-e-ja-tem-data-para-apresenta-las.html#:~:text=datem%20de%201952%20a%201959"
+   "https://www.jornalopcao.com.br/ultimas-noticias/pesquisador-descobre-12-composicoes-ineditas-de-tom-jobim-as-vesperas-de-seu-centenario-886813/#:~:text=registrada%20por%20Agostinho%20dos%20Santos%20em%201960"
   ],
-  "trecho": "RIO: \"datem de 1952 a 1959, período bem anterior à consolidação da Bossa Nova\". RIO: \"figuram 12 canções descobertas pelo pesquisador paulista Gabriel Gonzaga no acervo do Instituto Antônio Carlos Jobim\".",
-  "obs": "(Short ineditas)",
+  "trecho": "OPCAO: \"A canção chegou a ser registrada por Agostinho dos Santos em 1960, mas com outro arranjo, e não integra a discografia oficial de Jobim\".",
+  "obs": "\"Na solidão da noite\". (Short ineditas)",
   "conferido": false
  },
  {
-  "frase": "O livro com elas está previsto para 2027. O ano em que Tom faria cem anos.",
+  "frase": "O pesquisador quer lançar o livro em 2027. O ano em que Tom faria cem anos.",
   "situacao": "Confirmado",
   "fonte": "Diário do Rio, 12 músicas inéditas de Tom Jobim (20/11/2026)",
   "links": [

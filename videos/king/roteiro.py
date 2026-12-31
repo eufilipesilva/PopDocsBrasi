@@ -8,6 +8,9 @@ RECONFERIR = ['O sigilo das gravações do FBI continua? O governo conta o prazo
               'O Arquivo Nacional americano disse o que fará depois do prazo? O roteiro só afirma que o prazo termina.']
 _K = 'https://kinginstitute.stanford.edu/'
 F = {
+ 'IOL': ('IOL, como Martin Luther King Jr. mudou de nome, com o historiador Clayborne Carson', 'https://www.iol.co.za/news/world/how-martin-luther-king-jr-was-renamed-at-the-age-of-5-18827692'),
+ 'DOJ': ('Departamento de Justiça dos EUA, investigação do ano 2000 sobre a morte de King', 'https://www.justice.gov/crt/about/crm/mlk/part2.php'),
+ 'CAM': ('Arquivo Nacional dos EUA, conclusões do comitê da Câmara sobre a morte de King', 'https://www.archives.gov/research/jfk/select-committee-report/summary.html'),
  'YAHOO': ('Associated Press, no Yahoo News, juiz avalia pedido para abrir os registros do FBI (2025)', 'https://www.yahoo.com/news/judge-weighs-government-request-unseal-003338566.html'),
  'WAPO': ('The Washington Post, 1/2/1977', 'https://www.washingtonpost.com/archive/politics/1977/02/01/fbi-tap-data-on-king-to-go-to-archives/c9b33a16-3730-40f1-9585-f7b05a56aefa/'),
  'AMST': ('New York Amsterdam News, 4/12/2025', 'https://amsterdamnews.com/news/2025/12/04/judge-blocks-early-release-fbi-surveillance-files-martin-luther-king-jr/'),
@@ -127,10 +130,12 @@ R = [
  (dict(t='fact', kicker='LORRAINE MOTEL, QUARTO 306', big='4 DE ABRIL DE 1968', sub='pouco depois das seis da tarde', src='Instituto King, Universidade Stanford', bg='lorraine'),
   [f('Em 4 de abril de 1968, pouco depois das seis da tarde, ele saiu na sacada do quarto 306 do Lorraine Motel e foi atingido por um único tiro.', C, 'MOR', 'MOR: "At 6:05 P.M. on Thursday, 4 April 1968"; "stepped out onto the balcony of room 306"; "An assassin fired a single shot".', 'A comissão da Câmara dos EUA registra 18h01; o Instituto King, 18h05.', acha='stepped out onto the balcony of room 306'),
    f('Uma hora depois, estava morto. Tinha 39 anos.', C, 'MOR GEO', 'MOR: "doctors pronounced him dead at 7:05 P.M". GEO: "January 15, 1929".', 'Idade calculada pelas datas.', acha='pronounced him dead at 7:05')]),
- (dict(t='status', kicker='A INVESTIGAÇÃO', rows=[['1969', 'James Earl Ray confessa e pega 99 anos'], ['Depois', 'Ray volta atrás'], ['Anos 1970', 'Comitê da Câmara: pode ter havido cúmplices'], ['2000', 'Departamento de Justiça: faltam provas para reabrir']], src='Instituto King, Universidade Stanford', bg='fbi_cartaz'),
+ (dict(t='status', kicker='A INVESTIGAÇÃO', rows=[['1969', 'James Earl Ray confessa, pega 99 anos e volta atrás'], ['Anos 1970', 'Comitê da Câmara: foi ele, talvez com cúmplices'], ['1999', 'Júri civil dá razão à família'], ['2000', 'Departamento de Justiça: faltam provas para reabrir']], src='Instituto King, Universidade Stanford', bg='fbi_cartaz'),
   [f('James Earl Ray, um foragido da prisão, confessou o crime e foi condenado a 99 anos. Pouco depois, voltou atrás.', C, 'MOR', 'MOR: "a 40-year-old escaped fugitive, later confessed to the crime and was sentenced to a 99-year prison term"; "Ray recanted his confession soon after being sentenced".', acha='later confessed to the crime'),
-   f('Um comitê da Câmara disse que ele podia ter tido cúmplices, mas não achou prova convincente de participação do governo.', C, 'MOR', 'MOR: "suggested that Ray may have had co-conspirators"; "there was no convincing evidence of government complicity".', acha='Ray may have had co-conspirators'),
-   f('Parentes de King apoiaram um novo julgamento, e o filho Dexter defendeu que Ray era inocente. Em 2000, o Departamento de Justiça disse que não havia provas para reabrir o caso.', C, 'MOR', 'MOR: "In 1997 members of King’s family publicly supported Ray’s appeal for a new trial"; "King’s son Dexter Scott King supported Ray’s claims of innocence"; "had failed to find sufficient evidence to warrant a further investigation".', 'A página cita membros da família e o filho Dexter.', acha='supported Ray’s claims of innocence')]),
+   f('Um comitê da Câmara concluiu que foi ele quem atirou, talvez com cúmplices, e não achou prova de participação do governo.', C, 'CAM MOR', 'CAM: "James Earl Ray fired one shot at Dr. Martin Luther King"; "No Federal, State or local government agency was involved". MOR: "suggested that Ray may have had co-conspirators"; "there was no convincing evidence of government complicity".', acha='James Earl Ray fired one shot'),
+   f('Parentes de King apoiaram um novo julgamento, e o filho Dexter defendeu que Ray era inocente.', C, 'MOR', 'MOR: "In 1997 members of King’s family publicly supported Ray’s appeal for a new trial"; "King’s son Dexter Scott King supported Ray’s claims of innocence".', 'A página cita membros da família e o filho Dexter.', acha='supported Ray’s claims of innocence'),
+   f('Em 1999, um júri civil deu razão à família e falou em conspiração.', C, 'DOJ MOR', 'DOJ: "a jury returned a verdict finding that Jowers and unnamed others, including unspecified government agencies, participated in a conspiracy to assassinate Dr. King".', 'Processo da família King contra Loyd Jowers.', acha='a jury returned a verdict finding'),
+   f('Em 2000, o Departamento de Justiça disse que não havia provas para reabrir o caso.', C, 'MOR DOJ', 'MOR: "had failed to find sufficient evidence to warrant a further investigation". DOJ: "We have concluded that neither allegation is credible".', acha='had failed to find sufficient evidence')]),
 
  # 8
  cap('08', 'O que há nos arquivos trancados?', 'arquivo_nacional'),
@@ -212,17 +217,18 @@ SEMANA = dict(comeca='2027-01-12', shorts=[
         u('Memphis, 1968. King sai na sacada do quarto 306 de um motel. Um único tiro.', 'Em 4 de abril de 1968'),
         u('James Earl Ray, um foragido da prisão, confessa. Pega 99 anos. Caso encerrado?', 'James Earl Ray'),
         u('Pouco depois, ele volta atrás.', 'James Earl Ray'),
-        u('Um comitê do Congresso diz que ele podia ter cúmplices. Mas não acha prova convincente contra o governo.', 'Um comitê da Câmara'),
-        u('Parentes dele pedem um novo julgamento. E, em 2000, a Justiça americana responde que não há provas para reabrir o caso.', 'Parentes de King'),
+        u('Um comitê do Congresso conclui que foi ele quem atirou, talvez com cúmplices. E não acha prova contra o governo.', 'Um comitê da Câmara'),
+        u('Em 1999, um júri civil dá razão à família e fala em conspiração.', 'Em 1999'),
+        u('Em 2000, o governo americano responde que não há provas para reabrir o caso.', 'Em 2000'),
         f('E você, reabriria?', T)], pergunta='O caso deveria ser reaberto?',
       capa=dict(foto='lorraine', titulo='ELE CONFESSOU|E VOLTOU ATRÁS', faixa='o assassinato de King'),
       yt=['O homem que confessou matar Martin Luther King voltou atrás', 'Por que a família de King duvidou da versão oficial?'],
-      desc='James Earl Ray confessou, foi condenado e voltou atrás. Parentes de King apoiaram um novo julgamento. Em 2000, o Departamento de Justiça não achou provas para reabrir o caso.', tags='James Earl Ray, Lorraine Motel, Memphis, 1968'),
+      desc='James Earl Ray confessou, foi condenado e voltou atrás. Em 1999, um júri civil deu razão à família de King. Em 2000, o Departamento de Justiça não achou provas para reabrir o caso.', tags='James Earl Ray, Lorraine Motel, Memphis, 1968'),
  dict(nome='nome', fala=[
         u('Martin Luther King não nasceu Martin Luther King.', 'O nome era Michael'),
         u('Quando ele nasceu, em 1929, o nome era outro: Michael. Igual ao do pai.', 'Ele nasceu em Atlanta', 'O nome era Michael'),
         u('Aí o pai fez uma viagem à Europa. E voltou com outro nome na cabeça.', 'Em 1934, depois'),
-        u('Era o de um alemão que mexeu com a Igreja quatrocentos anos antes: Martinho Lutero. Em inglês, Martin Luther.', 'Em 1934, depois'),
+        f('A explicação mais contada é a homenagem a um alemão que mexeu com a Igreja quatrocentos anos antes: Martinho Lutero. Em inglês, Martin Luther.', C, 'GEO IOL', 'GEO: "changed his and his son’s name in honor of the sixteenth-century German church reformer Martin Luther". IOL: "he had an uncle named Martin and an uncle named Luther".', 'Outra versão: o pai disse que o nome veio de dois tios.', acha='in honor of the sixteenth-century German church reformer'),
         u('O pai trocou o próprio nome. E trocou o do filho também.', 'Em 1934, depois'),
         u('O menino cresceu num lugar onde a lei separava as pessoas pela cor.', 'Estudou em escolas'),
         u('E, anos depois, foi aquele nome emprestado que o mundo inteiro aprendeu.', 'O mundo o conhece', 'Em 1934, depois')], pergunta='Você sabia do nome verdadeiro dele?',

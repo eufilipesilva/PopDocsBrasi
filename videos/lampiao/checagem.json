@@ -180,7 +180,18 @@
   "conferido": false
  },
  {
-  "frase": "E a tal vingança nunca aconteceu. Os homens apontados como responsáveis viveram décadas a mais que os irmãos cangaceiros.",
+  "frase": "E a tal vingança ficou pela metade. Um processo de 1922 acusa Lampião de matar o homem que teria entregado o pai.",
+  "situacao": "Confirmado",
+  "fonte": "Aventuras na História, o processo de 1922 contra Lampião",
+  "links": [
+   "https://aventurasnahistoria.com.br/noticias/desventuras/vinganca-de-virgulino-lampiao-matou-delator-de-seu-pai.phtml#:~:text=que%20teria%20dedurado%20o%20pai%20do%20cangaceiro"
+  ],
+  "trecho": "AVEN: \"com o intuito de executar Manoel Cipriano de Souza, que teria dedurado o pai do cangaceiro\"; \"acabaram indiciados pela promotoria pública de Alagoas em 9 de outubro de 1922\".",
+  "obs": "O caso nunca foi julgado e foi extinto em 1939. (cena 12)",
+  "conferido": false
+ },
+ {
+  "frase": "Mas os apontados como principais culpados viveram décadas a mais que os irmãos cangaceiros.",
   "situacao": "Confirmado",
   "fonte": "O POVO+, Lampião: como o assassino brutal construiu a imagem de herói (2020), com base em Billy Jaynes Chandler",
   "links": [
@@ -703,7 +714,7 @@
   "conferido": false
  },
  {
-  "frase": "A família só conseguiu enterrar os restos em 1969. 31 anos depois. Mais tarde, os crânios saíram do cemitério e ficaram com a família.",
+  "frase": "A família só conseguiu enterrar os restos em 1969, mais de trinta anos depois. Mais tarde, os crânios saíram do cemitério e ficaram com a família.",
   "situacao": "Confirmado",
   "fonte": "CNN Brasil, os crânios de Lampião e Maria Bonita (20/8/2025)",
   "links": [
@@ -1137,18 +1148,18 @@
   "conferido": false
  },
  {
-  "frase": "E a vingança? Aqui vem o melhor. Ela nunca aconteceu.",
+  "frase": "E a vingança? Só pela metade. Um processo de 1922 acusa Lampião de matar o homem que teria entregado o pai.",
   "situacao": "Confirmado",
-  "fonte": "O POVO+, Lampião: como o assassino brutal construiu a imagem de herói (2020), com base em Billy Jaynes Chandler",
+  "fonte": "Aventuras na História, o processo de 1922 contra Lampião",
   "links": [
-   "https://mais.opovo.com.br/reportagens-especiais/lampiao-e-a-violencia-no-cangaco/2020/07/27/lampiao--como-o-assassino-brutal-construiu-a-imagem-de-heroi.html#:~:text=a%20vingan%C3%A7a%20nunca%20foi%20alcan%C3%A7ada"
+   "https://aventurasnahistoria.com.br/noticias/desventuras/vinganca-de-virgulino-lampiao-matou-delator-de-seu-pai.phtml#:~:text=que%20teria%20dedurado%20o%20pai%20do%20cangaceiro"
   ],
-  "trecho": "POVO20: \"a vingança nunca foi alcançada\"; \"sobreviveram em décadas aos irmãos cangaceiros\".",
+  "trecho": "AVEN: \"com o intuito de executar Manoel Cipriano de Souza, que teria dedurado o pai do cangaceiro\"; \"acabaram indiciados pela promotoria pública de Alagoas em 9 de outubro de 1922\".",
   "obs": "(Short vinganca)",
   "conferido": false
  },
  {
-  "frase": "Os homens apontados como culpados viveram décadas a mais que os irmãos cangaceiros.",
+  "frase": "Já os apontados como principais culpados viveram décadas a mais que os irmãos cangaceiros.",
   "situacao": "Confirmado",
   "fonte": "O POVO+, Lampião: como o assassino brutal construiu a imagem de herói (2020), com base em Billy Jaynes Chandler",
   "links": [
@@ -1168,13 +1179,13 @@
   "conferido": false
  },
  {
-  "frase": "Durante anos, festejaram o aniversário de Maria Bonita no dia errado.",
+  "frase": "O aniversário de Maria Bonita pode ter sido festejado no dia errado.",
   "situacao": "Confirmado",
   "fonte": "Moyses Suzart, Correio (Bahia), no O Povo, a certidão de batismo de Maria Bonita (17/11/2025)",
   "links": [
    "https://www.opovo.com.br/noticias/brasil/2025/11/17/descoberta-no-interior-da-bahia-muda-a-historia-de-maria-bonita.html#:~:text=em%20pleno%20dia%20da%20mulher"
   ],
-  "trecho": "POVO25: \"8 de março, em pleno dia da mulher\"; \"resolveram dar uma data, sem nenhuma comprovação\".",
+  "trecho": "POVO25: \"8 de março, em pleno dia da mulher\"; \"resolveram dar uma data, sem nenhuma comprovação\". POVO25: \"no dia 17 de janeiro de 1910 - e não em 1911\"; \"o registro batismal original de Maria Bonita\".",
   "obs": "(Short maria)",
   "conferido": false
  },
@@ -1234,7 +1245,7 @@
   "conferido": false
  },
  {
-  "frase": "Data errada, nome trocado, filha escondida. O que mais a lenda não contou?",
+  "frase": "Data em dúvida, nome trocado, filha escondida. O que mais a lenda não contou?",
   "situacao": "Texto autoral",
   "fonte": "Texto do canal",
   "links": [],
@@ -1299,7 +1310,7 @@
   "conferido": false
  },
  {
-  "frase": "Desta vez, ninguém pôde duvidar. Os soldados cortaram as cabeças.",
+  "frase": "Desta vez, havia prova. Os soldados cortaram as cabeças.",
   "situacao": "Confirmado",
   "fonte": "O Povo, notícias de julho e agosto de 1938, reproduzidas em 2025; CNN Brasil, os crânios de Lampião e Maria Bonita (20/8/2025)",
   "links": [
@@ -1311,7 +1322,7 @@
   "conferido": false
  },
  {
-  "frase": "As dos dois viraram peça de museu. A família só conseguiu enterrar 31 anos depois.",
+  "frase": "As dos dois viraram peça de museu. A família só conseguiu enterrar mais de trinta anos depois.",
   "situacao": "Confirmado",
   "fonte": "O Povo, notícias de julho e agosto de 1938, reproduzidas em 2025; CNN Brasil, os crânios de Lampião e Maria Bonita (20/8/2025)",
   "links": [

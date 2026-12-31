@@ -9,6 +9,8 @@ RECONFERIR = ['O Salgueiro desfilou mesmo com o enredo sobre Xica em 8/2/2027? E
 _T = 'https://www.tjmg.jus.br/portal-tjmg/noticias/'
 _N = 'Tribunal de Justiça de Minas Gerais, especial Chica da Silva: '
 F = {
+ 'AVEN': ('Aventuras na História, Chica da Silva: senhora de procedência', 'https://aventurasnahistoria.com.br/noticias/acervo/chica-silva-senhora-procedencia-435631.phtml'),
+ 'AGCRJ': ('Revista do Arquivo Geral da Cidade do Rio de Janeiro, João Gustavo Melo e Leonardo Antan, sobre o desfile de 1963', 'https://revistaagcrj.rio.br/index.php/ojs/article/download/403/376/748'),
  'CTX': (_N + 'contexto histórico', _T + 'chica-da-silva/contexto-historico.htm'),
  'MITO': (_N + 'a construção do mito', _T + 'chica-da-silva/construcao-do-mito.htm'),
  'DESC': (_N + 'desconstrução do mito', _T + 'chica-da-silva/desconstrucao-do-mito.htm'),
@@ -99,13 +101,13 @@ R = [
  (dict(t='photo', bg='mineracao', cap='Mineração de diamantes, em desenho do século 18', date=''),
   [f('A historiadora Júnia Furtado explica que, entre os libertos, isso era comum: era um modo de ser aceito no mundo dos livres.', A, 'DESC', 'DESC: "embora cause estranheza nos tempos atuais, era comum à época"; "um mecanismo essencial para sua inserção no mundo dos livres".', acha='um mecanismo essencial para sua inserção no mundo dos livres'),
    f('Isso explica, mas não apaga. Também é a história dela.', T),
-   f('E ela não foi a única a subir na vida. Em 1774, cerca de metade das casas do Tejuco era chefiada por mulheres que não eram brancas.', C, 'TEST', 'TEST: "cerca de 50% dos domicílios eram chefiados ‘por mulheres de cor’, a maioria delas africanas"; "um censo de 1774, que só abrangeu pessoas livres".', acha='dos domicílios eram chefiados'),
+   f('E ela não foi a única a subir na vida. Em 1774, quase duzentas das quinhentas e onze casas do Tejuco eram chefiadas por mulheres negras ou mestiças.', C, 'AVEN TEST', 'AVEN: "as outras 229 casas eram comandadas por mulheres livres ou forras. E, dessas, 197 eram negras ou mulatas". TEST: "cerca de 50% dos domicílios eram chefiados ‘por mulheres de cor’, a maioria delas africanas"; "um censo de 1774, que só abrangeu pessoas livres".', 'São 511 casas no censo.', acha='197 eram negras ou mulatas'),
    f('O historiador Eduardo França Paiva resume: são muitas as Chicas da Silva. Ela foi apenas a mais conhecida.', A, 'TEST', 'TEST: "São muitas as ‘Chicas da Silva’; ela foi apenas a mais conhecida".', acha='ela foi apenas a mais conhecida')]),
 
  # 7
  cap('07', 'Quem inventou a Xica cruel?', 'diamantina_riedel'),
  (dict(t='photo', bg='igreja_sao_francisco', cap='Igreja de São Francisco de Assis, em Diamantina', date=''),
-  [f('Francisca morreu em 15 de fevereiro de 1796. Foi enterrada na igreja de São Francisco de Assis, como tinha pedido.', C, 'TEST', 'TEST: "com a morte dela, em 15 de fevereiro de 1796, no Arraial do Tejuco"; "E assim foi feito. Nos assoalhos do interior da Igreja de São Francisco de Assis"; "Francisca foi enterrada".', acha='em 15 de fevereiro de 1796')]),
+  [f('Francisca morreu em fevereiro de 1796. Foi enterrada na igreja de São Francisco de Assis, como tinha pedido.', C, 'TEST', 'TEST: "com a morte dela, em 15 de fevereiro de 1796, no Arraial do Tejuco"; "E assim foi feito. Nos assoalhos do interior da Igreja de São Francisco de Assis"; "Francisca foi enterrada".', 'O Tribunal de Minas dá o dia 15; a biógrafa Júnia Furtado, o dia 16.', acha='em 15 de fevereiro de 1796')]),
  (dict(t='cols', kicker='COMO NASCEU A LENDA', cols=[['1868', 'Um livro sem documentos'], ['1966', 'Um romance com cenas inventadas']], src='Tribunal de Justiça de Minas Gerais', bg='diamantina_riedel'),
   [f('Em 1868, o advogado Joaquim Felício dos Santos publicou um livro sobre a região. Em pouco mais de duas páginas, falou de Xica da Silva.', C, 'MITO', 'MITO: "Em apenas um deles, em pouco mais de duas páginas, Joaquim Felício fala sobre Francisca da Silva".', acha='em pouco mais de duas páginas'),
    f('Escreveu que ela não tinha graça, nem beleza, nem espírito. Segundo Júnia Furtado, ele não se baseou em documentos.', C, 'MITO', 'MITO: "não possuía graças, não possuía beleza, não possuía espírito"; "Joaquim Felício não se baseia em documentações para falar sobre Chica da Silva".', acha='não se baseia em documentações'),
@@ -118,7 +120,7 @@ R = [
  cap('08', 'Como a verdade voltou?', 'carnaval'),
  (dict(t='fact', kicker='CARNAVAL DE 1963', big='CAMPEÃ', sub='o Salgueiro com Xica da Silva', src='Agência O Globo', bg='carnaval'),
   [f('No Carnaval de 1963, o Salgueiro levou Xica da Silva para a avenida.', C, 'FOLHA', 'FOLHA: "No carnaval de 1963, o Salgueiro apresentou "Xica da Silva"".', acha='No carnaval de 1963, o Salgueiro apresentou'),
-   f('Isabel Valença desfilou com uma peruca de mais de um metro e uma cauda de sete. E a escola ganhou o primeiro título só dela.', C, 'FOLHA CM', 'FOLHA: "peruca de 1,10m, enfeitada com pérolas, e cauda de sete metros de comprimento"; "o seu segundo titulo e o primeiro sozinha". CM: "conquistou o primeiro título só seu".', 'O título de 1960 foi dividido com outras quatro escolas.', acha='cauda de sete metros de comprimento'),
+   f('Isabel Valença desfilou com peruca de pérolas e uma fantasia de mais de vinte e cinco quilos. E a escola ganhou o primeiro título só dela.', C, 'FOLHA CM AGCRJ', 'AGCRJ: "pesando mais de 25 quilos". FOLHA: "enfeitada com pérolas"; "o seu segundo titulo e o primeiro sozinha". CM: "conquistou o primeiro título só seu".', 'O título de 1960 foi dividido com outras quatro escolas. A revista do Arquivo Geral mede a peruca em 55 centímetros e a cauda em 3 metros; a Folha dá 1,10 metro e 7 metros.', acha='enfeitada com pérolas'),
    f('Depois vieram o filme, com Zezé Motta, nos anos 1970, e a novela, com Taís Araújo, em 1996.', C, 'CM FOLHA', 'CM: "Zezé Motta, a do cinema dos anos 1970, e Taís Araújo, a da novela". FOLHA: "entre 1996 e 1997".', 'O filme, de Cacá Diegues, é de 1976 (TJMG).', acha='a do cinema dos anos 1970')]),
  (dict(t='photo', bg='serro', cap='Serro, Minas Gerais', date=''),
   [f('Enquanto isso, a mulher de verdade estava nos arquivos. Júnia Furtado achou a carta de alforria no Fórum do Serro.', C, 'DESC', 'DESC: "Vasculhando arquivos no Fórum do Serro, a professora Júnia Furtado localizou a Carta de Alforria de Francisca da Silva".', acha='localizou a Carta de Alforria de Francisca da Silva'),
@@ -137,13 +139,13 @@ R = [
 ANO = dict()
 SEMANA = dict(comeca='2027-02-16', shorts=[
  dict(nome='testamento', fala=[
-        f('O testamento de Xica da Silva ficou fechado por quase 26 anos. O que tinha lá dentro?', C, 'TEST', 'TEST: "sendo reaberto quase 26 anos depois, com a morte dela".', acha='sendo reaberto quase 26 anos depois'),
+        f('O testamento de Xica da Silva ficou fechado por mais de 25 anos. O que tinha lá dentro?', C, 'TEST', 'TEST: "sendo reaberto quase 26 anos depois, com a morte dela".', obs='De 12/11/1770 a 2/1796: 25 anos e três meses.', acha='sendo reaberto quase 26 anos depois'),
         f('Quatro folhas, fechadas com linha vermelha e lacre. Ela ditou em 1770.', C, 'TEST', 'TEST: "em quatro folhas de papel feito em tramas de linho e algodão"; "cerrado com cinco pontos de linha vermelha e outros tantos pingos de lacre"; "escrito em 12 de novembro de 1770".', acha='cinco pontos de linha vermelha'),
         u('Primeira surpresa: ela conta que nunca foi casada. E dá o nome dos catorze filhos.', 'Declarou que'),
         u('Manda dividir tudo em partes iguais, sem diferença alguma.', 'Declarou que'),
         u('E não esquece da mãe, que estava muito pobre: deixa ouro para ela.', 'E cuidou da mãe'),
         u('Agora, o que derruba a lenda. Diziam que ela ficou desamparada quando o companheiro foi embora.', 'Muita gente contou'),
-        u('Desamparada? Ela tinha joias, ouro e casas.', 'Muita gente contou')], pergunta='O que você deixaria escrito para os seus filhos?',
+        u('Desamparada? Ela tinha joias, ouro e casas. E também pessoas escravizadas.', 'Muita gente contou')], pergunta='O que você deixaria escrito para os seus filhos?',
       capa=dict(foto='papel_antigo', titulo='O TESTAMENTO|DE XICA', faixa='o que ela deixou escrito'),
       yt=['O testamento de Xica da Silva desmente a lenda', 'O que Xica da Silva deixou para os 14 filhos?'],
       desc='Em 12 de novembro de 1770, Francisca da Silva de Oliveira, a Xica da Silva, ditou o que deixaria para os catorze filhos e para a mãe.', tags='testamento, Macaúbas, 1770, Francisca da Silva de Oliveira'),
@@ -187,7 +189,7 @@ SEMANA = dict(comeca='2027-02-16', shorts=[
         u('Até a biógrafa de Xica da Silva tinha procurado. E não encontrou.', 'O testamento, ela'),
         u('Ele mostrava o livro a quem ia ao cartório. Mas começou a ter medo: e se alguém sumisse com aquilo?', 'Durante anos'),
         u('Foi aí que levou para o cofre.', 'Durante anos'),
-        u('Mais tarde, entregou tudo a uma juíza. E, em 2023, o Brasil ficou sabendo.', 'Mais tarde')], pergunta='Você teria guardado em casa?',
+        u('Mais tarde, entregou tudo a uma juíza. E, em 2023, o Tribunal de Justiça de Minas deu a notícia.', 'Mais tarde')], pergunta='Você teria guardado em casa?',
       capa=dict(foto='serro', titulo='GUARDADO|NUM COFRE', faixa='o testamento de Xica'),
       yt=['O homem que guardou o testamento de Xica da Silva num cofre', 'Como o testamento de Xica da Silva foi encontrado?'],
       desc='Um tabelião do Serro, com a ajuda de uma professora, achou o testamento de Xica da Silva nos anos 1980. O Tribunal de Justiça de Minas anunciou a descoberta em 2023.', tags='Serro, cartório, João Bosco de Moura e Silva, Maria Eremita de Souza'),
@@ -203,7 +205,7 @@ SEMANA = dict(comeca='2027-02-16', shorts=[
       yt=['A igreja com a torre no lugar errado e a lenda de Xica da Silva', 'Xica da Silva mandou mudar a torre da igreja?'],
       desc='A igreja do Carmo, em Diamantina, tem a torre nos fundos. A lenda diz que foi ordem de Xica da Silva. Fomos conferir.', tags='Igreja do Carmo, Diamantina, lenda, torre, sinos'),
  dict(nome='salgueiro', fala=[
-        u('Uma peruca de mais de um metro. Uma cauda de sete. E uma escola que nunca tinha ganhado sozinha.', 'Isabel Valença'),
+        u('Uma fantasia de mais de vinte e cinco quilos. Uma peruca de pérolas. E uma escola que nunca tinha ganhado sozinha.', 'Isabel Valença'),
         u('Carnaval de 1963. O Salgueiro entra na avenida com Xica da Silva.', 'No Carnaval de 1963'),
         u('Quem veste a peruca é Isabel Valença. E a escola é campeã.', 'Isabel Valença'),
         u('Dali, Xica foi para o cinema, com Zezé Motta. E para a novela, com Taís Araújo.', 'Depois vieram'),

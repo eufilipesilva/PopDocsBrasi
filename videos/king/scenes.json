@@ -230,15 +230,15 @@
   "rows": [
    [
     "1969",
-    "James Earl Ray confessa e pega 99 anos"
-   ],
-   [
-    "Depois",
-    "Ray volta atrás"
+    "James Earl Ray confessa, pega 99 anos e volta atrás"
    ],
    [
     "Anos 1970",
-    "Comitê da Câmara: pode ter havido cúmplices"
+    "Comitê da Câmara: foi ele, talvez com cúmplices"
+   ],
+   [
+    "1999",
+    "Júri civil dá razão à família"
    ],
    [
     "2000",
@@ -247,7 +247,7 @@
   ],
   "src": "Instituto King, Universidade Stanford",
   "bg": "fbi_cartaz",
-  "n": "James Earl Ray, um foragido da prisão, confessou o crime e foi condenado a 99 anos. Pouco depois, voltou atrás. Um comitê da Câmara disse que ele podia ter tido cúmplices, mas não achou prova convincente de participação do governo. Parentes de King apoiaram um novo julgamento, e o filho Dexter defendeu que Ray era inocente. Em 2000, o Departamento de Justiça disse que não havia provas para reabrir o caso."
+  "n": "James Earl Ray, um foragido da prisão, confessou o crime e foi condenado a 99 anos. Pouco depois, voltou atrás. Um comitê da Câmara concluiu que foi ele quem atirou, talvez com cúmplices, e não achou prova de participação do governo. Parentes de King apoiaram um novo julgamento, e o filho Dexter defendeu que Ray era inocente. Em 1999, um júri civil deu razão à família e falou em conspiração. Em 2000, o Departamento de Justiça disse que não havia provas para reabrir o caso."
  },
  {
   "t": "chapter",

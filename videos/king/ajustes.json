@@ -1852,7 +1852,7 @@
    "placas": [
     {
      "faixa": "1969",
-     "tx": "James Earl Ray confessa e pega 99 anos",
+     "tx": "James Earl Ray confessa, pega 99 anos e volta atrás",
      "x": 322,
      "topo": 400,
      "alt": 80,
@@ -1864,8 +1864,8 @@
      ]
     },
     {
-     "faixa": "DEPOIS",
-     "tx": "Ray volta atrás",
+     "faixa": "ANOS 1970",
+     "tx": "Comitê da Câmara: foi ele, talvez com cúmplices",
      "x": 748,
      "topo": 400,
      "alt": 80,
@@ -1873,12 +1873,12 @@
      "larg": 385,
      "q": [
       28,
-      "voltou atrás"
+      "Um comitê"
      ]
     },
     {
-     "faixa": "ANOS 1970",
-     "tx": "Comitê da Câmara: pode ter havido cúmplices",
+     "faixa": "1999",
+     "tx": "Júri civil dá razão à família",
      "x": 1172,
      "topo": 400,
      "alt": 80,
@@ -1886,7 +1886,7 @@
      "larg": 385,
      "q": [
       28,
-      "Um comitê"
+      "Em 1999"
      ]
     },
     {
