@@ -1,4 +1,4 @@
-# Roteiro: O Bruxo do Cosme Velho: a vida e as histórias de Machado de Assis
+# Roteiro: Machado de Assis: a vida e as histórias do Bruxo do Cosme Velho
 
 Longo: 46 cenas, 8254 caracteres, cerca de 10 minutos. Shorts: 6, 3292 caracteres de voz nova.
 
