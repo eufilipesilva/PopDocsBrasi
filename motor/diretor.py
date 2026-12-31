@@ -376,7 +376,7 @@ class Diretor:
             ms = [k for k in dict.fromkeys(x[3] for x in self.porque if x[3])][:44]; cr = bool(s.get("credits")); L = {"peca": {"mural": ms}, "c": c}
             mi = s.get("sub") or cfg.get("endNote", ""); T_ = {norm(w) for w in cfg.get("endTitle", "").split()}; mi = "" if sum(norm(w) in T_ for w in mi.split()) >= 3 else mi
             if not cr: return [{"q": [c, 0], "peca": {"mural": ms}, "cam": [[None, .44, .30, .60], [None, .56, .46, .60]], "placas": [{"faixa": cfg.get("endTitle", "").upper(), "mi": mi, "x": 960, "y": 500, "alt": 92, "tam": 34, "q": [c, .8]}]}]
-            return [{"q": [c, 0], "peca": {"mural": ms}, "cam": [[None, .56, .46, .60], [None, .44, .62, .60]], "placas": [{"faixa": "TODA SEMANA, UM NOVO DOSSIÊ", "tx": cfg.get("endCredits", ""), "x": 960, "topo": 330, "alt": 84, "tam": 25, "larg": 1180, "q": [c, .6]}]}]
+            return [{"q": [c, 0], "peca": {"mural": ms}, "cam": [[None, .56, .46, .60], [None, .44, .62, .60]], "placas": [{"faixa": "TODA SEMANA, UM NOVO VÍDEO", "tx": cfg.get("endCredits", ""), "x": 960, "topo": 330, "alt": 84, "tam": 25, "larg": 1180, "q": [c, .6]}]}]
         return self.foto(c)
 
     def trecho(self, c, i0=0, t1=None):
