@@ -78,9 +78,16 @@ def voz(cfg):
     return cfg.get('voice_id'), cfg.get('voice_model', MODELO_PADRAO), cfg.get('voice_settings', VOZ_PADRAO)
 
 
+def voz_da_fala(texto, cfg):
+    """Os ajustes de voz de UMA fala. "voz_refaz" do video.json ({texto: {voice_tag, voice_settings, voice_lang, tomada}}) troca so os dela, para
+    regravar uma fala que saiu com sotaque sem mexer na chave (e no custo) das outras. Quem escreve ali e motor/sotaque.py."""
+    return {**cfg, **(cfg.get("voz_refaz") or {}).get(texto, {})}
+
+
 def chave_narracao(texto, cfg):
     """Nome (sem .mp3) da narracao final de um texto: muda quando o texto ou a voz mudam."""
-    return H(texto, *voz(cfg), *([cfg["voice_tag"]] if cfg.get("voice_tag") else []))
+    c = voz_da_fala(texto, cfg)
+    return H(texto, *voz(c), *([c["voice_tag"]] if c.get("voice_tag") else []), *([c["voice_lang"]] if c.get("voice_lang") else []), *([c["tomada"]] if c.get("tomada") else []))
 
 
 # o acabamento que o Filipe escolheu em 30/12/2026 (amostra B): menos ronco, um pouco de presença, compressão leve e freio no "s"
@@ -129,8 +136,8 @@ def eleven_key():
 def eleven_grava(texto, cfg):
     """O mp3 (bytes) de uma fala na ElevenLabs. Gasta credito. "voice_tag" do video.json ("[serious] ") vai antes do texto e nao e falada."""
     import urllib.request
-    v, m, aj = voz(cfg); c = eleven_key()
-    r = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{v}?output_format=mp3_44100_128", data=json.dumps({"text": cfg.get("voice_tag", "") + texto, "model_id": m, "voice_settings": aj}).encode(), headers={"Content-Type": "application/json", **({"xi-api-key": c} if c else {})})
+    cfg = voz_da_fala(texto, cfg); v, m, aj = voz(cfg); c = eleven_key()
+    r = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{v}?output_format=mp3_44100_128", data=json.dumps({"text": cfg.get("voice_tag", "") + texto, "model_id": m, "voice_settings": aj, **({"language_code": cfg["voice_lang"]} if cfg.get("voice_lang") else {})}).encode(), headers={"Content-Type": "application/json", **({"xi-api-key": c} if c else {})})
     return urllib.request.urlopen(r, timeout=180).read()
 
 

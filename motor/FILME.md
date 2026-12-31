@@ -122,6 +122,7 @@ Todo Short da semana abre com o fato mais forte nos 3 primeiros segundos: corte 
 - No `semana.json`: `"abre": {"diz": "frase nova"}` ou `{"voz": [...]}` (trecho já gravado), com `"socos": [{"em": "palavras na voz", "texto": "LINHA|LINHA", "foto": "chave"}]`.
 - `python motor/voz_semana.py videos/<slug>` mostra as frases sem voz e o custo; com `--gravar`, grava. Roda na nuvem, onde está a chave.
 - **Voz do canal desde 30/12/2026:** a mesma voz no Eleven v4, com `"voice_tag": "[serious] "` e estabilidade 0,35 no `video.json` (escolha do Filipe). `python motor/regrava.py videos/<slug> ... --gravar` grava na nuvem tudo o que falta, longo e Shorts, conferindo saldo e teto antes. O som passa por `le_voz()` (`comum.py`) no longo e nos Shorts: todas as falas no mesmo volume, o acabamento aprovado e, no v4, um freio no "s" (`FREIO_S`), calibrado para ficar no nível da amostra que o Filipe aprovou. `"respiro": 0.2` no `video.json` dá 0,2 s a mais de silêncio depois de cada cena, porque o v4 fala mais rápido. Os Shorts usam `"ritmo": 1.0`.
+- `motor/sotaque.py videos/<slug> 5 33`: regrava só as falas que saíram com sotaque de Portugal, em três versões; `5=B 33=A --usa` põe a escolhida no vídeo (fica em `voz_refaz`, no `video.json`).
 - `python motor/semana.py videos/<slug> --final --teste` monta no PC com voz grátis, sem tocar nos arquivos finais.
 
 ## Tempo e tamanho
