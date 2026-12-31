@@ -4,7 +4,7 @@ uso:  python motor/sotaque.py videos/king 5 33                mostra as falas (n
       python motor/sotaque.py videos/king 5 33 --gravar       grava as versões que faltam em testes-voz/<slug>/sotaque/ (na nuvem, onde está a chave)
       python motor/sotaque.py videos/king 5=B 33=A --usa      põe a versão escolhida no vídeo, sem gastar nada. Depois: produz.py videos/king --final
 """
-import json, os, shutil, sys, urllib.error
+import glob, json, os, shutil, sys, urllib.error
 AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, AQUI)
 from comum import chave_narracao, eleven_grava, eleven_key
 LIMITE = 2500                                                   # caracteres pagos numa rodada
@@ -19,7 +19,7 @@ def main(V, cenas, gravar, usa):
     arq = lambda i, v: f"{D}/cena{i:02d}-{v}-{chave_narracao(S[i]['n'], com(i, v))[:6]}.mp3"; com = lambda i, v: {**cfg, "voz_refaz": {S[i]["n"]: VERSOES[v]}}
     if usa:
         for c in cenas:
-            i, v = c.split("="); i = int(i); o = arq(i, v); k = chave_narracao(S[i]["n"], com(i, v)); os.makedirs(f"{V}/audio", exist_ok=True)
+            i, v = c.split("="); i = int(i); o = arq(i, v); o = o if os.path.exists(o) else next(iter(glob.glob(f"{os.path.dirname(AQUI)}/testes-voz/*/sotaque/*{os.path.basename(o)[6:]}")), o); k = chave_narracao(S[i]["n"], com(i, v)); os.makedirs(f"{V}/audio", exist_ok=True)
             shutil.copy(o, f"{V}/audio/{k}.mp3"); cfg.setdefault("voz_refaz", {})[S[i]["n"]] = VERSOES[v]; print(f"   cena {i}: versão {v} no vídeo ({k}.mp3)")
         with open(f, "w", encoding="utf-8", newline="\n") as a: json.dump(cfg, a, ensure_ascii=False, indent=1)
         return
