@@ -7,7 +7,7 @@ O teto (TETO) e o saldo da conta são conferidos antes da primeira gravação.
 import json, os, sys, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, AQUI)
-import voz_semana
+import confronto, voz_semana
 from comum import achar_narracao, chave_narracao, eleven_grava, eleven_key
 TETO = 82000                                                    # caracteres numa rodada
 
@@ -31,6 +31,7 @@ def main(Vs):
     T = {V: falta(V) for V in Vs}; n = {V: sum(len(cfg.get("voice_tag", "") + t) for t in R.values()) for V, (cfg, R) in T.items()}; tot = sum(n.values())
     print(*[f"   {V}: {len(T[V][1])} falas, {n[V]} caracteres" for V in Vs], f"   total {tot} caracteres", sep="\n")
     if "--gravar" not in sys.argv or not tot: return
+    for V in Vs: confronto.trava(V)
     if os.name == "nt" and not eleven_key(): raise SystemExit("este PC não tem a chave da ElevenLabs: rode na nuvem (projeto Canal Dossiê IA)")
     if tot > TETO: raise SystemExit(f"passou do teto de {TETO} caracteres: nada foi gravado")
     s = saldo(); print(f"   saldo do plano: {s}")

@@ -32,6 +32,7 @@ def esc(f, t): open(f, "w", encoding="utf-8-sig", newline="\r\n").write(t.strip(
 
 
 def faz(V, nome, link):
+    import confronto; confronto.trava(V)
     slug = json.load(open(f"{V}/video.json", encoding="utf-8"))["slug"]; W = work_dir(slug) + "-mesa"; S = f"{V}/saidas/semana"; D = destino(nome)
     troca = lambda t: re.sub(r"https://youtu\.be/[\w-]+", link or FALTA, t).replace(FALTA, link or FALTA)
     L = f"{D}/0 - VIDEO LONGO"; os.makedirs(L, exist_ok=True)
@@ -49,4 +50,4 @@ def faz(V, nome, link):
     print(D); [print("  ", x) for x in sorted(os.listdir(D))]
 
 
-if __name__ == "__main__": faz(sys.argv[1].rstrip("/\\"), sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "")
+if __name__ == "__main__": (lambda a: faz(a[0].rstrip("/\\"), a[1], a[2] if len(a) > 2 else ""))([x for x in sys.argv[1:] if x[:2] != "--"])

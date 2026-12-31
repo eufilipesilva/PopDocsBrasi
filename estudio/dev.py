@@ -4,7 +4,7 @@ O manual de cada programa é lido na hora, do texto que está no começo do pró
 """
 import ast, glob, importlib.metadata, importlib.util, json, os, re, shutil, subprocess, sys, time
 AQUI = os.path.dirname(os.path.abspath(__file__)); RAIZ = os.path.dirname(AQUI); SJ = getattr(subprocess, "CREATE_NO_WINDOW", 0)
-GRUPOS = [("Os que você usa", "produz semana publicar programa servidor"), ("Roteiro e checagem", "dossie verificar fontes entrega"), ("Voz", "regrava voz_semana teste_voz comum"), ("Imagens", "acervo olhar baixar_imagens"), ("Vídeo longo", "diretor filme mesa tipografia cores trilhas tempos quadros"), ("Shorts e infográficos", "graficos palco gente pergunta dinamico"), ("O Estúdio", "dados cenas editor arte ia dev"), ("Redes", "redes"), ("Motor antigo, usado nos dossiês de antes", "motor clips trans deftrans align shorts capas studio")]
+GRUPOS = [("Os que você usa", "produz semana publicar programa servidor"), ("Roteiro e checagem", "dossie verificar fontes confronto entrega"), ("Voz", "regrava voz_semana teste_voz comum"), ("Imagens", "acervo olhar baixar_imagens"), ("Vídeo longo", "diretor filme mesa tipografia cores trilhas tempos quadros"), ("Shorts e infográficos", "graficos palco gente pergunta dinamico"), ("O Estúdio", "dados cenas editor arte ia dev"), ("Redes", "redes"), ("Motor antigo, usado nos dossiês de antes", "motor clips trans deftrans align shorts capas studio")]
 PACOTES = {"cv2": "opencv-python-headless", "PIL": "pillow", "faster_whisper": "faster-whisper", "soundfile": "soundfile", "edge_tts": "edge-tts", "yaml": "pyyaml", "winrt": "winrt", "webview": "pywebview", "win32com": "pywin32"}
 
 

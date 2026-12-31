@@ -22,7 +22,7 @@ def faltam(V):
 
 
 def grava(V):
-    cfg, L = faltam(V); c = eleven_key(); n = 0
+    import confronto; confronto.trava(V); cfg, L = faltam(V); c = eleven_key(); n = 0
     if L and not c and os.name == "nt": raise SystemExit("este PC não tem a chave da ElevenLabs: peça a voz na nuvem (projeto Canal Dossiê IA) e depois dê git pull")
     os.makedirs(f"{V}/audio", exist_ok=True)
     for k, t in L:
