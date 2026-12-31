@@ -77,7 +77,7 @@ R = [
    f('A Academia Brasileira de Letras resume assim: ele estudou como pôde.', C, 'ABL', 'ABL: "Sem meios para cursos regulares, estudou como pôde".', acha='estudou como pôde')]),
 
  # 2
- cap('02', 'Como um menino do morro virou escritor?', 'imprensa'),
+ cap('02', 'Como o menino do morro virou escritor?', 'imprensa'),
  (dict(t='timeline', kicker='OS PRIMEIROS VERSOS', ev=[['1854', 'Primeiro soneto publicado'], ['1855', 'O poema Ela, na revista de Paula Brito'], ['1856', 'Aprendiz de tipógrafo']], cur=0, bg='rio_1874'),
   [f('Em 1854, aos quinze anos, publicou o primeiro trabalho: um soneto, no Periódico dos Pobres.', C, 'ABL', 'ABL: "publicou o primeiro trabalho literário, o soneto “À Ilma. Sra. D.P.J.A.”, no Periódico dos Pobres, número datado de 3 de outubro de 1854".', 'A idade é conta do roteiro: 3/10/1854, nascido em 21/6/1839. A cronologia do Senado chama o poema Ela, de 1855, de primeiro poema.', acha='no Periódico dos Pobres'),
    f('No ano seguinte, começou a publicar na revista de Paula Brito, a Marmota Fluminense.', C, 'SEN', 'SEN: "De 12 de janeiro desse ano, data da publicação de seu primeiro poema, Ela, até 3 de maio de 1861, colabora na Marmota Fluminense de Paula Brito."', acha='colabora na Marmota Fluminense de Paula Brito')]),

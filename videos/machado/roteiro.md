@@ -1,6 +1,6 @@
 # Roteiro: O Bruxo do Cosme Velho: a vida e as histórias de Machado de Assis
 
-Longo: 46 cenas, 8255 caracteres, cerca de 10 minutos. Shorts: 6, 3292 caracteres de voz nova.
+Longo: 46 cenas, 8254 caracteres, cerca de 10 minutos. Shorts: 6, 3292 caracteres de voz nova.
 
 **1.** Um defunto que escreve as próprias memórias. Um médico que interna quatro quintos de uma cidade. E uma pergunta que o Brasil faz há mais de cem anos: Capitu traiu ou não traiu?  
 **2.** Todas essas histórias saíram da cabeça de um menino criado no Morro do Livramento, neto de escravizados, que estudou como pôde.  
@@ -13,7 +13,7 @@ Longo: 46 cenas, 8255 caracteres, cerca de 10 minutos. Shorts: 6, 3292 caractere
 **7.** Por muito tempo se contou que ele foi um menino miserável. Segundo a biógrafa Lúcia Miguel Pereira, não é bem assim: os pais viviam numa casa da Chácara do Livramento e eram benquistos por todos. A mesma biógrafa diz que a mãe morreu quando ele tinha uns dez anos.  
 **8.** Quem ensinou as primeiras letras a ele, segundo a biógrafa, foi a madrasta, Maria Inês, antes da escola pública. A Academia Brasileira de Letras resume assim: ele estudou como pôde.  
 
-## 02. Como um menino do morro virou escritor?
+## 02. Como o menino do morro virou escritor?
 
 **10.** Em 1854, aos quinze anos, publicou o primeiro trabalho: um soneto, no Periódico dos Pobres. No ano seguinte, começou a publicar na revista de Paula Brito, a Marmota Fluminense.  
 **11.** Em 1856, segundo a tradição biográfica, ele entrou como aprendiz de tipógrafo na Tipografia Nacional, a atual Imprensa Nacional. Lá conheceu o escritor Manuel Antônio de Almeida, que virou seu protetor.  
