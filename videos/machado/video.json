@@ -87,5 +87,19 @@
  "checagem": {
   "url": "https://claude.ai/artifact/UrvFcTxqsxWSU2GjQXEthg",
   "ok": true
+ },
+ "voz_refaz": {
+  "Ele abre um hospício, a Casa Verde, e começa a internar gente. Tanta gente que a vila se revolta, no que ficou conhecido como a revolta dos Canjicas, puxada pelo barbeiro Porfírio. Até que quatro quintos da população estão lá dentro.": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  },
+  "Ele seguiu escrevendo contos que o Brasil lê até hoje. A Cartomante começa com uma frase de Hamlet: há mais coisas no céu e na terra do que sonha a nossa filosofia. É a história de Rita, casada com Vilela, e de Camilo, amigo de infância dele.": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  },
+  "Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos. Toda semana, um novo vídeo. Até mais!": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  }
  }
 }

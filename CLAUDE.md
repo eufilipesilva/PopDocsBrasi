@@ -28,7 +28,7 @@ Canal de documentários no YouTube, estilo dossiê, sem rosto. Um vídeo por sem
 - Infográficos (`motor/graficos.py`, pedidos com `@` no `semana.json`): simples e chapados, creme e dourado, sem rosto nem cenário; só os bonecos levam um ou dois elementos coloridos. O que está escrito na tela nunca repete a legenda.
 - Entrega sempre completa: vídeo, capa, título, descrição, tags e comentário com as fontes, para o longo e para cada Short.
 - Nunca começar um vídeo ou Short com som de "s": a voz sai com chiado.
-- A narração é sempre com sotaque do Brasil. Fala que sair com sotaque de Portugal se regrava sozinha, sem mexer nas outras: `motor/sotaque.py videos/<slug> <cenas> --gravar` (na nuvem, três versões), o Filipe escolhe, e `--usa` põe no vídeo. Nunca mudar a voz do dossiê inteiro no `video.json` para isso: obrigaria a pagar todas as falas de novo.
+- A narração é sempre com sotaque do Brasil. Dossiê novo já nasce pedindo esse sotaque (`voice_tag` e `voice_lang` no `video.json`, versão B, escolhida pelo Filipe em 31/12/2026). Fala que sair com sotaque de Portugal se regrava sozinha, sem mexer nas outras: `motor/sotaque.py videos/<slug> <cenas> --gravar` (na nuvem, três versões), o Filipe escolhe, e `--usa` põe no vídeo. Nunca mudar a voz do dossiê inteiro no `video.json` para isso: obrigaria a pagar todas as falas de novo.
 - Nome que não pode aparecer sozinho (ex.: "cacique Raoni") vai em `SEMPRE` no roteiro.py; fato que pode mudar até a publicação vai em `RECONFERIR`.
 - O número do arquivo (ex.: "Arquivo Nº 004") é só de uso interno: nunca aparece no vídeo, na thumbnail, no título ou na descrição.
 

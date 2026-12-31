@@ -74,5 +74,19 @@
    "credit": "“Gnossienne nº 1”, Erik Satie (1890), gravação La Pianista · Wikimedia Commons · domínio público",
    "cena": 29
   }
- ]
+ ],
+ "voz_refaz": {
+  "Ele nasceu em Atlanta, no sul dos Estados Unidos, em 15 de janeiro de 1929. E não se chamava Martin. O nome era Michael, igual ao do pai. Em 1934, depois de uma viagem à Europa, o pai trocou o nome dos dois, em homenagem ao reformador alemão Martinho Lutero.": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  },
+  "No funeral, tocaram uma gravação em que ele dizia como queria ser lembrado: como alguém que tentou dar a vida servindo aos outros.": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  },
+  "Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos. Toda semana, um novo vídeo. Até mais!": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  }
+ }
 }
