@@ -7,7 +7,7 @@
  "subtitle": "",
  "endTitle": "Fontes no comentário fixado",
  "endNote": "Todas as fontes estão no comentário fixado.",
- "endCredits": "Música: “Lamento para King”, trilha original do canal, criada com IA (Stable Audio 3). Fotos: créditos na tela e na descrição.",
+ "endCredits": "Música: “Lamento para King”, trilha original PopDocsBrasil. Fotos: créditos na tela e na descrição.",
  "photoTag": "IMAGEM DE ARQUIVO",
  "voice_id": "UNBIyLbtFB9k7FKW8wJv",
  "voice_model": "eleven_v4",
@@ -19,7 +19,7 @@
  },
  "music": {
   "file": "musica/lamento_violoncelo.mp3",
-  "credit": "“Lamento para King”, trilha original do canal, criada com inteligência artificial (Stable Audio 3)"
+  "credit": "“Lamento para King”, trilha original PopDocsBrasil"
  },
  "music_volume": 0.63,
  "thumb": {
@@ -41,7 +41,7 @@
  "musicas": [
   {
    "file": "musica/lamento_violoncelo.mp3",
-   "credit": "“Lamento para King”, trilha original do canal, criada com inteligência artificial (Stable Audio 3)",
+   "credit": "“Lamento para King”, trilha original PopDocsBrasil",
    "cena": 1
   }
  ],
