@@ -270,7 +270,7 @@ class Video:
     def mix(self, so_som=False):
         P = json.load(open(self.w('plan.json'))); total = P[-1]['start'] + P[-1]['dur']
         out = f"{self.V}/saidas/{self.out}" + ('-som.wav' if so_som else '.mp4'); segs = self.cfg.get('musicas') or [dict(self.cfg['music'], cena=1)]
-        chave = H(P, segs, self.cfg.get('music_volume'), self.cfg.get('lufs'), fhash(self.w('narr.wav')), [fhash(m['file'] if os.path.isabs(m['file']) else f"{self.B}/{m['file']}") for m in segs],
+        chave = H(P, segs, self.cfg.get('music_volume'), self.cfg.get('music_cede'), self.cfg.get('lufs'), fhash(self.w('narr.wav')), [fhash(m['file'] if os.path.isabs(m['file']) else f"{self.B}/{m['file']}") for m in segs],
               None if so_som else [self.hashes.get(f'tr{i:02d}') for i in range(len(self.S))], [fhash(self.bgpath(s['bg'])) for s in self.S if s['t'] == 'clip' and s.get('bg')],
               [inspect.getsource(f) for f in (Video.mix, Video.music_loop, Video.ganho_voz, Video.cite_track, Video.voz_final, le_voz)], ACABAMENTO, FREIO_S, NIVEL)
         if os.path.exists(out) and self.hashes.get('som' if so_som else 'mix') == chave: print('  nada mudou:', out); return
@@ -290,11 +290,11 @@ class Video:
         fc += f'atrim=0:{total},afade=t=in:d=2,afade=t=out:st={total-7}:d=7[m]'
         run(['ffmpeg', '-loglevel', 'error', '-y', *ins, '-filter_complex', fc, '-map', '[m]', '-ar', '48000', '-ac', '2', self.w('music_bed.wav')])
         cites = self.cite_track(P, total)   # original sound of 'clip' scenes; music goes to zero under them
-        vol = self.cfg.get('music_volume', 0.20)
+        vol = self.cfg.get('music_volume', 0.20)   # music_cede: quanto a música baixa quando a voz entra (5 = padrão; 1.5 = quase não mexe, para trilha contínua e bem no fundo)
         limpo(out); self.voz_final(P)
         run(['ffmpeg', '-loglevel', 'error', '-y', *(['-f', 'lavfi', '-i', 'anullsrc'] if so_som else ['-i', self.w('video.mp4')]), '-i', self.w('narr48.wav'), '-i', self.w('music_bed.wav'), *(['-i', cites] if cites else []), '-filter_complex',
              f"[1:a]aresample=48000,volume={self.ganho_voz()}dB,alimiter=limit=0.89:attack=5:release=250:asc=1:level=false,aformat=channel_layouts=stereo,apad,asplit=2[n][sc];[2:a]volume={vol}[mu];"
-             "[mu][sc]sidechaincompress=threshold=0.02:ratio=5:attack=40:release=700:makeup=1[duck];"
+             f"[mu][sc]sidechaincompress=threshold=0.02:ratio={self.cfg.get('music_cede', 5)}:attack=40:release=700:makeup=1[duck];"
              + ("[3:a]aformat=sample_rates=48000:channel_layouts=stereo,apad[ct];[n][duck][ct]amix=inputs=3:normalize=0:duration=first,alimiter=limit=0.89:attack=5:release=250:asc=1:level=false[a]" if cites else
                 "[n][duck]amix=inputs=2:normalize=0:duration=shortest,alimiter=limit=0.89:attack=5:release=250:asc=1:level=false[a]"),
              *([] if so_som else ['-map', '0:v']), '-map', '[a]', *(['-c:a', 'pcm_s16le', '-t', f'{total:.2f}'] if so_som else ['-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-t', f'{total:.2f}', '-movflags', '+faststart']), out])
