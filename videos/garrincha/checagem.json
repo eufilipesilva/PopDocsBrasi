@@ -1,0 +1,835 @@
+[
+ {
+  "frase": "Pelé e Garrincha jogaram juntos 40 vezes pela Seleção. Não perderam nenhuma.",
+  "situacao": "Confirmado",
+  "fonte": "Al Jazeera, Garrincha: Brazil’s Joy of the People (13/12/2022); Lance!, os caras das Copas: Garrincha",
+  "links": [
+   "https://www.aljazeera.com/features/2022/12/13/football-portraits-manuel-francisco-dos-santos-aka-garrincha#:~:text=never%20lost%20in%2040%20games",
+   "https://www.lance.com.br/copa-do-mundo/caras-das-copas-garrincha-genio-que-chamou-responsa.html"
+  ],
+  "trecho": "AJ: \"Brazil never lost in 40 games\". LANCE: \"jamais perderam com a camisa do Brasil juntos, com 36 vitórias e quatro empates\".",
+  "obs": "(cena 1)",
+  "conferido": false
+ },
+ {
+  "frase": "Um virou rei. O outro não conseguiu nem empréstimo para comprar uma casa.",
+  "situacao": "Confirmado",
+  "fonte": "Al Jazeera, Garrincha: Brazil’s Joy of the People (13/12/2022)",
+  "links": [
+   "https://www.aljazeera.com/features/2022/12/13/football-portraits-manuel-francisco-dos-santos-aka-garrincha#:~:text=secure%20a%20loan%20to%20buy%20a%20house"
+  ],
+  "trecho": "AJ: \"He did not even have enough to help secure a loan to buy a house\".",
+  "obs": "(cena 1)",
+  "conferido": false
+ },
+ {
+  "frase": "Ele tinha as pernas tortas, uma mais curta que a outra. Um médico chegou a chamá-lo de aleijado.",
+  "situacao": "Confirmado",
+  "fonte": "Al Jazeera, Garrincha: Brazil’s Joy of the People (13/12/2022)",
+  "links": [
+   "https://www.aljazeera.com/features/2022/12/13/football-portraits-manuel-francisco-dos-santos-aka-garrincha#:~:text=A%20doctor%20would%20later%20examine%20him"
+  ],
+  "trecho": "AJ: \"A doctor would later examine him and declare him a “cripple”\".",
+  "obs": "A palavra é da fonte, usada para mostrar o erro do médico. (cena 2)",
+  "conferido": false
+ },
+ {
+  "frase": "E foi com essas pernas que ele fez o mundo rir.",
+  "situacao": "Confirmado",
+  "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
+  "links": [
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
+  ],
+  "trecho": "NYT: \"o estádio se encheu de risos\".",
+  "obs": "(cena 2)",
+  "conferido": false
+ },
+ {
+  "frase": "Este é o dossiê de Mané Garrincha.",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 3)",
+  "conferido": false
+ },
+ {
+  "frase": "Quem foi Garrincha?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 5)",
+  "conferido": false
+ },
+ {
+  "frase": "Manuel Francisco dos Santos nasceu em 28 de outubro de 1933, em Pau Grande, uma vila de Magé, no estado do Rio. Os avós tinham sido escravizados.",
+  "situacao": "Confirmado",
+  "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
+  "links": [
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
+  ],
+  "trecho": "NYT: \"Manuel Francisco dos Santos nasceu em 28 de outubro de 1933, em uma família empobrecida na vila de Pau Grande\"; \"seus avós haviam sido escravizados\".",
+  "obs": "(cena 6)",
+  "conferido": false
+ },
+ {
+  "frase": "A irmã Rosa achou o menino parecido com um passarinho do lugar, a garrincha. O apelido pegou.",
+  "situacao": "Confirmado",
+  "fonte": "Sesc São Paulo, com trechos da biografia de Ruy Castro; Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
+  "links": [
+   "https://portal.sescsp.org.br/online/artigo/compartilhar/9946_ANJO+EXTRAORDINARIO#:~:text=pela%20irm%C3%A3%20mais%20velha%2C%20Rosa",
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
+  ],
+  "trecho": "SESC: \"foi chamado de Garrincha pela primeira vez pela irmã mais velha, Rosa\"; \"O apelido pegou\". NYT: \"Sua irmã mais velha achava que ele se parecia com um passarinho\".",
+  "obs": "(cena 6)",
+  "conferido": false
+ },
+ {
+  "frase": "É um passarinho que canta bonito e não se adapta ao cativeiro, escreveu Ruy Castro, o biógrafo dele.",
+  "situacao": "Confirmado",
+  "fonte": "Sesc São Paulo, com trechos da biografia de Ruy Castro",
+  "links": [
+   "https://portal.sescsp.org.br/online/artigo/compartilhar/9946_ANJO+EXTRAORDINARIO#:~:text=n%C3%A3o%20se%20adapta%20ao%20cativeiro"
+  ],
+  "trecho": "SESC: \"que canta bonito e não se adapta ao cativeiro\".",
+  "obs": "(cena 7)",
+  "conferido": false
+ },
+ {
+  "frase": "A primeira bola foi feita com a meia de uma tia, cheia de jornal. Aos 14 anos, ele já era operário de fábrica.",
+  "situacao": "Confirmado",
+  "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026); Sesc São Paulo, com trechos da biografia de Ruy Castro",
+  "links": [
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf",
+   "https://portal.sescsp.org.br/online/artigo/compartilhar/9946_ANJO+EXTRAORDINARIO"
+  ],
+  "trecho": "NYT: \"Sua primeira bola foi feita de jornais enfiados nas meias de uma tia\". SESC: \"Começou a trabalhar adolescente, aos 14 anos, nos idos de 1947, na fábrica América Fabril\".",
+  "obs": "(cena 7)",
+  "conferido": false
+ },
+ {
+  "frase": "Aprendeu a driblar descalço, num campo de barro. Se perdesse a bola, ela rolava barranco abaixo.",
+  "situacao": "Confirmado",
+  "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
+  "links": [
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
+  ],
+  "trecho": "NYT: \"Ele aprendeu a jogar descalço, desenvolvendo seu drible astuto em um campo de barro irregular onde um passo em falso podia significar perder a bola em um barranco\".",
+  "obs": "(cena 8)",
+  "conferido": false
+ },
+ {
+  "frase": "Quanto custou o gênio?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 9)",
+  "conferido": false
+ },
+ {
+  "frase": "Os grandes clubes do Rio deixaram Garrincha passar.",
+  "situacao": "Confirmado",
+  "fonte": "Jornal do Brasil, 30 anos sem Garrincha (19/1/2013)",
+  "links": [
+   "https://www.jb.com.br/esportes/noticias/2013/01/19/amp/ha-30-anos-o-futebol-perdia-garrincha-o-anjo-das-pernas-tortas.html#:~:text=foi%20rejeitado%20em%20diversas"
+  ],
+  "trecho": "JB: \"foi rejeitado em diversas \"peneiras\"\".",
+  "obs": "(cena 10)",
+  "conferido": false
+ },
+ {
+  "frase": "No Vasco, ele nem treinou: tinha deixado a chuteira em casa, com vergonha, porque ela estava velha e rasgada.",
+  "situacao": "Confirmado",
+  "fonte": "Jornal do Brasil, 30 anos sem Garrincha (19/1/2013)",
+  "links": [
+   "https://www.jb.com.br/esportes/noticias/2013/01/19/amp/ha-30-anos-o-futebol-perdia-garrincha-o-anjo-das-pernas-tortas.html#:~:text=deixou%20a%20chuteira%20velha%20e%20rasgada%20em%20casa"
+  ],
+  "trecho": "JB: \"No Vasco da Gama (1950) nem chegou a treinar, pois deixou a chuteira velha e rasgada em casa, com vergonha\".",
+  "obs": "(cena 10)",
+  "conferido": false
+ },
+ {
+  "frase": "São Cristóvão e Fluminense não quiseram.",
+  "situacao": "Confirmado",
+  "fonte": "Jornal do Brasil, 30 anos sem Garrincha (19/1/2013)",
+  "links": [
+   "https://www.jb.com.br/esportes/noticias/2013/01/19/amp/ha-30-anos-o-futebol-perdia-garrincha-o-anjo-das-pernas-tortas.html#:~:text=desprezado%20pelo%20Fluminense"
+  ],
+  "trecho": "JB: \"Em 1951, não foi aproveitado pelo São Cristóvão e desprezado pelo Fluminense\".",
+  "obs": "(cena 10)",
+  "conferido": false
+ },
+ {
+  "frase": "Um jogador do Botafogo apitou uma pelada do time de Pau Grande e viu o ponta marcar cinco gols. Mandou ele aparecer no clube. Ele não foi.",
+  "situacao": "Confirmado",
+  "fonte": "Jornal do Brasil, 30 anos sem Garrincha (19/1/2013)",
+  "links": [
+   "https://www.jb.com.br/esportes/noticias/2013/01/19/amp/ha-30-anos-o-futebol-perdia-garrincha-o-anjo-das-pernas-tortas.html#:~:text=prometeu%20ir%2C%20mas%20jamais%20cumpriu%20o%20combinado"
+  ],
+  "trecho": "JB: \"foi convidado para apitar uma partida entre o Pau Grande\"; \"marcara nada menos que cinco gols\"; \"prometeu ir, mas jamais cumpriu o combinado\".",
+  "obs": "(cena 11)",
+  "conferido": false
+ },
+ {
+  "frase": "Só chegou lá em 1953, levado por um sócio. Custou 500 cruzeiros. O preço de uma bicicleta.",
+  "situacao": "Confirmado",
+  "fonte": "USP, Portal Contemporâneo da América Latina e Caribe: Garrincha; Jornal do Brasil, 30 anos sem Garrincha (19/1/2013)",
+  "links": [
+   "https://sites.usp.br/portalatinoamericano/garrincha-mane#:~:text=o%20pre%C3%A7o%20de%20uma%20bicicleta",
+   "https://www.jb.com.br/esportes/noticias/2013/01/19/amp/ha-30-anos-o-futebol-perdia-garrincha-o-anjo-das-pernas-tortas.html"
+  ],
+  "trecho": "USP: \"foi vendido ao Botafogo, aos vinte anos, por quinhentos cruzeiros (o equivalente a 27 dólares ou, na época, o preço de uma bicicleta)\". JB: \"levou Garrincha consigo ao clube\".",
+  "obs": "(cena 11)",
+  "conferido": false
+ },
+ {
+  "frase": "Na estreia, fez três gols.",
+  "situacao": "Confirmado",
+  "fonte": "Al Jazeera, Garrincha: Brazil’s Joy of the People (13/12/2022)",
+  "links": [
+   "https://www.aljazeera.com/features/2022/12/13/football-portraits-manuel-francisco-dos-santos-aka-garrincha#:~:text=he%20scored%20three%20times%20against%20Bonsucesso"
+  ],
+  "trecho": "AJ: \"on his debut for Botafogo in 1953, he scored three times against Bonsucesso\".",
+  "obs": "(cena 11)",
+  "conferido": false
+ },
+ {
+  "frase": "O que ele fez em três minutos?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 12)",
+  "conferido": false
+ },
+ {
+  "frase": "Copa de 1958, na Suécia. Garrincha começou no banco.",
+  "situacao": "Confirmado",
+  "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
+  "links": [
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
+  ],
+  "trecho": "NYT: \"o Brasil manteve Garrincha no banco nas duas primeiras partidas\".",
+  "obs": "(cena 13)",
+  "conferido": false
+ },
+ {
+  "frase": "No terceiro jogo, contra a poderosa União Soviética, o técnico mandou a campo Garrincha e um garoto de 17 anos, Pelé.",
+  "situacao": "Confirmado",
+  "fonte": "Lance!, os caras das Copas: Garrincha; Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
+  "links": [
+   "https://www.lance.com.br/copa-do-mundo/caras-das-copas-garrincha-genio-que-chamou-responsa.html#:~:text=tamb%C3%A9m%20seria%20a%20estreia%20de%20Pel%C3%A9",
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
+  ],
+  "trecho": "NYT: \"Ele começou a terceira como titular, com Pelé, então com 17 anos, contra a União Soviética\". LANCE: \"O duelo com a União Soviética também seria a estreia de Pelé\".",
+  "obs": "(cena 13)",
+  "conferido": false
+ },
+ {
+  "frase": "A bola rolou. O drible de Garrincha deixou três soviéticos no chão, e o estádio riu.",
+  "situacao": "Confirmado",
+  "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
+  "links": [
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
+  ],
+  "trecho": "NYT: \"o drible audacioso de Garrincha deixou três jogadores soviéticos no chão, e o estádio se encheu de risos\".",
+  "obs": "(cena 14)",
+  "conferido": false
+ },
+ {
+  "frase": "Ele chutou na trave. Passou para Pelé, que acertou o travessão. No terceiro minuto, gol de Vavá.",
+  "situacao": "Confirmado",
+  "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
+  "links": [
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
+  ],
+  "trecho": "NYT: \"Ele acertou um chute na trave, depois passou para Pelé em um chute que desviou no travessão. No terceiro minuto, o atacante Vavá marcou\".",
+  "obs": "(cena 14)",
+  "conferido": false
+ },
+ {
+  "frase": "Um jornalista francês chamou aquilo de os três maiores minutos da história do futebol.",
+  "situacao": "Confirmado",
+  "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
+  "links": [
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
+  ],
+  "trecho": "NYT: \"Gabriel Hanot, um jornalista francês, chamou de \"os três maiores minutos da história do futebol\"\".",
+  "obs": "(cena 15)",
+  "conferido": false
+ },
+ {
+  "frase": "Duas semanas depois, o Brasil era campeão do mundo pela primeira vez.",
+  "situacao": "Confirmado",
+  "fonte": "Al Jazeera, Garrincha: Brazil’s Joy of the People (13/12/2022)",
+  "links": [
+   "https://www.aljazeera.com/features/2022/12/13/football-portraits-manuel-francisco-dos-santos-aka-garrincha#:~:text=Brazil%20won%20their%20first%20World%20Cup"
+  ],
+  "trecho": "AJ: \"On June 29, 1958\"; \"Brazil won their first World Cup with a 5-2 win over Sweden\".",
+  "obs": "(cena 15)",
+  "conferido": false
+ },
+ {
+  "frase": "O técnico soviético disse que nunca tinha visto um jogador igual.",
+  "situacao": "Confirmado",
+  "fonte": "Lance!, os caras das Copas: Garrincha",
+  "links": [
+   "https://www.lance.com.br/copa-do-mundo/caras-das-copas-garrincha-genio-que-chamou-responsa.html#:~:text=%C3%89%20um%20jogador%20como%20jamais%20vi%20igual"
+  ],
+  "trecho": "LANCE: \"Garrincha é um verdadeiro assombro. É um jogador como jamais vi igual\".",
+  "obs": "(cena 16)",
+  "conferido": false
+ },
+ {
+  "frase": "E Garrincha nem usava a 7, o número que ele tornou famoso. Na Suécia, os números saíram quase por acaso. A dele foi a 11.",
+  "situacao": "Confirmado",
+  "fonte": "Lance!, os caras das Copas: Garrincha",
+  "links": [
+   "https://www.lance.com.br/copa-do-mundo/caras-das-copas-garrincha-genio-que-chamou-responsa.html#:~:text=baseada%20na%20ordem%20das%20malas%20dos%20jogadores"
+  ],
+  "trecho": "LANCE: \"Em 58, ele havia vestido a 11 - na Suécia, a numeração tinha sido definida de forma curiosa, baseada na ordem das malas dos jogadores em arrumação na porta de um hotel\".",
+  "obs": "A história das malas é uma versão. Outra, da Jovem Pan, diz que um dirigente uruguaio preencheu os números ao acaso. (cena 16)",
+  "conferido": false
+ },
+ {
+  "frase": "Como ele ganhou uma Copa sem Pelé?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 17)",
+  "conferido": false
+ },
+ {
+  "frase": "Copa de 1962, no Chile. No segundo jogo, Pelé se machucou e não voltou mais.",
+  "situacao": "Confirmado",
+  "fonte": "Lance!, os caras das Copas: Garrincha",
+  "links": [
+   "https://www.lance.com.br/copa-do-mundo/caras-das-copas-garrincha-genio-que-chamou-responsa.html#:~:text=ali%20a%20Copa%20terminou%20para%20ele"
+  ],
+  "trecho": "LANCE: \"Pelé sofreu um estiramento muscular e ali a Copa terminou para ele\".",
+  "obs": "(cena 18)",
+  "conferido": false
+ },
+ {
+  "frase": "Garrincha, o brincalhão, ficou sério. O jornalista Sandro Moreyra contou que ele fez o que nunca tinha feito: gol de cabeça e de pé esquerdo.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Lance!, os caras das Copas: Garrincha",
+  "links": [
+   "https://www.lance.com.br/copa-do-mundo/caras-das-copas-garrincha-genio-que-chamou-responsa.html#:~:text=De%20repente%20parou%20de%20brincar%2C%20virou%20s%C3%A9rio"
+  ],
+  "trecho": "LANCE: \"De repente parou de brincar, virou sério\"; \"Fez o que nunca tinha feito. Gols de cabeça, pé esquerdo\".",
+  "obs": "Relato do jornalista Sandro Moreyra. (cena 18)",
+  "conferido": false
+ },
+ {
+  "frase": "Foram dois gols na Inglaterra e dois no Chile, o dono da casa.",
+  "situacao": "Confirmado",
+  "fonte": "Lance!, os caras das Copas: Garrincha",
+  "links": [
+   "https://www.lance.com.br/copa-do-mundo/caras-das-copas-garrincha-genio-que-chamou-responsa.html#:~:text=marcou%20dois%20em%20vit%C3%B3ria%20por%203%20a%201"
+  ],
+  "trecho": "LANCE: \"marcou dois em vitória por 3 a 1\"; \"Mané fez os dois primeiros de triunfo brasileiro por 4 a 2\".",
+  "obs": "(cena 18)",
+  "conferido": false
+ },
+ {
+  "frase": "Um jornal chileno perguntou na manchete: Garrincha, de que planeta você veio?",
+  "situacao": "Confirmado",
+  "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
+  "links": [
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
+  ],
+  "trecho": "NYT: \"Um jornal chileno, El Mercurio, perguntou em uma manchete: \"Garrincha, de Que Planeta Você Veio?\"\".",
+  "obs": "(cena 19)",
+  "conferido": false
+ },
+ {
+  "frase": "Só que, na semifinal, cansado de apanhar, ele deu um chute no traseiro de um chileno. Foi expulso.",
+  "situacao": "Confirmado",
+  "fonte": "Lance!, os caras das Copas: Garrincha",
+  "links": [
+   "https://www.lance.com.br/copa-do-mundo/caras-das-copas-garrincha-genio-que-chamou-responsa.html#:~:text=cansado%20de%20apanhar%20do%20marcador%20Rojas"
+  ],
+  "trecho": "LANCE: \"cansado de apanhar do marcador Rojas, revidou uma entrada desleal com um pontapé no traseiro do lateral. O árbitro peruano Arturo Yamasaki expulsou Garrincha\".",
+  "obs": "(cena 20)",
+  "conferido": false
+ },
+ {
+  "frase": "Estava fora da final. Mas, no julgamento, a única testemunha, um bandeirinha uruguaio, não apareceu.",
+  "situacao": "Confirmado",
+  "fonte": "Lance!, os caras das Copas: Garrincha",
+  "links": [
+   "https://www.lance.com.br/copa-do-mundo/caras-das-copas-garrincha-genio-que-chamou-responsa.html#:~:text=n%C3%A3o%20apareceu%20para%20depor%20no%20julgamento"
+  ],
+  "trecho": "LANCE: \"o assistente uruguaio Esteban Marino não apareceu para depor no julgamento\"; \"teria bancado sua viagem para fora do país\".",
+  "obs": "(cena 20)",
+  "conferido": false
+ },
+ {
+  "frase": "Conta-se que os dirigentes brasileiros pagaram uma viagem para ele. Ex-jogadores ouviram falar disso, mas não confirmam.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Lance!, os caras das Copas: Garrincha",
+  "links": [
+   "https://www.lance.com.br/copa-do-mundo/caras-das-copas-garrincha-genio-que-chamou-responsa.html#:~:text=n%C3%A3o%20confirmam%20a%20hist%C3%B3ria"
+  ],
+  "trecho": "LANCE: \"a CBD teria bancado sua viagem para fora do país. Ex-jogadores da Seleção não confirmam a história\".",
+  "obs": "(cena 20)",
+  "conferido": false
+ },
+ {
+  "frase": "Garrincha jogou a final com febre. O Brasil foi bicampeão, e ele, o melhor da Copa.",
+  "situacao": "Confirmado",
+  "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
+  "links": [
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
+  ],
+  "trecho": "NYT: \"depois jogou com febre na final\"; \"eleito o melhor jogador da Copa do Mundo\".",
+  "obs": "(cena 20)",
+  "conferido": false
+ },
+ {
+  "frase": "Por que o povo o amava mais que Pelé?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 21)",
+  "conferido": false
+ },
+ {
+  "frase": "Garrincha driblava o marcador, deixava ele chegar perto outra vez e só então chutava para o gol.",
+  "situacao": "Confirmado",
+  "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
+  "links": [
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
+  ],
+  "trecho": "NYT: \"Driblava um marcador, depois deixava que ele o alcançasse antes de chutar zombeteiramente para o gol\".",
+  "obs": "(cena 22)",
+  "conferido": false
+ },
+ {
+  "frase": "Num jogo no México, em 1958, a torcida começou a gritar olé, como numa tourada. Dizem que o olé do futebol nasceu ali.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
+  "links": [
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
+  ],
+  "trecho": "NYT: \"Garrincha é frequentemente creditado por inspirar os primeiros gritos de \"Olé\" no futebol, durante uma partida pelo clube na Cidade do México em fevereiro de 1958\".",
+  "obs": "(cena 22)",
+  "conferido": false
+ },
+ {
+  "frase": "O escritor Eduardo Galeano resumiu: ninguém fez mais gente feliz.",
+  "situacao": "Confirmado",
+  "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
+  "links": [
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
+  ],
+  "trecho": "NYT: \"\"Em toda a história do futebol\", acrescentou Galeano, \"ninguém fez mais gente feliz.\"\".",
+  "obs": "(cena 22)",
+  "conferido": false
+ },
+ {
+  "frase": "O escritor Alex Bellos resumiu assim: o brasileiro põe Pelé num pedestal, mas não o ama como ama Garrincha.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
+  "links": [
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
+  ],
+  "trecho": "NYT: \"Enquanto os brasileiros colocam Pelé em um pedestal, eles não o amam da mesma forma que amam Garrincha\".",
+  "obs": "(cena 23)",
+  "conferido": false
+ },
+ {
+  "frase": "Um simboliza vencer. O outro, jogar pelo prazer de jogar.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
+  "links": [
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
+  ],
+  "trecho": "NYT: \"Pelé, acima de tudo, simboliza vencer. Garrincha simboliza jogar pelo prazer de jogar\".",
+  "obs": "(cena 23)",
+  "conferido": false
+ },
+ {
+  "frase": "O poeta Carlos Drummond de Andrade escreveu que, se existe um deus do futebol, ele é irônico e farsante. E Garrincha foi seu enviado, para zombar de tudo e de todos.",
+  "situacao": "Confirmado",
+  "fonte": "Jornal do Brasil, 30 anos sem Garrincha (19/1/2013)",
+  "links": [
+   "https://www.jb.com.br/esportes/noticias/2013/01/19/amp/ha-30-anos-o-futebol-perdia-garrincha-o-anjo-das-pernas-tortas.html#:~:text=esse%20deus%20%C3%A9%20sobretudo%20ir%C3%B4nico%20e%20farsante"
+  ],
+  "trecho": "JB: \"Se há um deus que regula o futebol, esse deus é sobretudo irônico e farsante, e Garrincha foi um de seus delegados incumbidos de zombar de tudo e de todos, nos estádios\".",
+  "obs": "(cena 24)",
+  "conferido": false
+ },
+ {
+  "frase": "O que parou Garrincha?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 25)",
+  "conferido": false
+ },
+ {
+  "frase": "As pernas que faziam o drible também doíam. Aos poucos, o joelho acabou.",
+  "situacao": "Confirmado",
+  "fonte": "Al Jazeera, Garrincha: Brazil’s Joy of the People (13/12/2022)",
+  "links": [
+   "https://www.aljazeera.com/features/2022/12/13/football-portraits-manuel-francisco-dos-santos-aka-garrincha#:~:text=was%20beginning%20to%20cause%20him%20terrible%20pain"
+  ],
+  "trecho": "AJ: \"The shape of his legs was beginning to cause him terrible pain\".",
+  "obs": "(cena 26)",
+  "conferido": false
+ },
+ {
+  "frase": "Os médicos queriam operar desde 1959. Ele fugiu da cirurgia até 1964. Já era tarde.",
+  "situacao": "Confirmado",
+  "fonte": "Al Jazeera, Garrincha: Brazil’s Joy of the People (13/12/2022)",
+  "links": [
+   "https://www.aljazeera.com/features/2022/12/13/football-portraits-manuel-francisco-dos-santos-aka-garrincha#:~:text=By%20then%20it%20was%20too%20late"
+  ],
+  "trecho": "AJ: \"He had been advised to have an operation to correct his legs as far back as 1959 but had refused until he was finally forced to in 1964. By then it was too late\".",
+  "obs": "(cena 26)",
+  "conferido": false
+ },
+ {
+  "frase": "No Botafogo, o herói de duas Copas ganhava menos que um companheiro mais novo, Amarildo.",
+  "situacao": "Confirmado",
+  "fonte": "Jornal do Brasil, 30 anos sem Garrincha (19/1/2013)",
+  "links": [
+   "https://www.jb.com.br/esportes/noticias/2013/01/19/amp/ha-30-anos-o-futebol-perdia-garrincha-o-anjo-das-pernas-tortas.html#:~:text=recebia%20um%20sal%C3%A1rio%20menor%20at%C3%A9%20mesmo"
+  ],
+  "trecho": "JB: \"recebia um salário menor até mesmo que o jovem companheiro de time Amarildo\".",
+  "obs": "(cena 27)",
+  "conferido": false
+ },
+ {
+  "frase": "Não guardou dinheiro. Ou gastou, ou se aproveitaram dele.",
+  "situacao": "Confirmado",
+  "fonte": "Al Jazeera, Garrincha: Brazil’s Joy of the People (13/12/2022)",
+  "links": [
+   "https://www.aljazeera.com/features/2022/12/13/football-portraits-manuel-francisco-dos-santos-aka-garrincha#:~:text=been%20taken%20advantage%20of%20by%20others"
+  ],
+  "trecho": "AJ: \"He had not saved any of his earnings from his career, either because he had spent them or been taken advantage of by others\".",
+  "obs": "(cena 27)",
+  "conferido": false
+ },
+ {
+  "frase": "Na Copa de 1966, contra a Hungria, ele fez a última partida pela Seleção. Foi a única que perdeu com aquela camisa.",
+  "situacao": "Confirmado",
+  "fonte": "Al Jazeera, Garrincha: Brazil’s Joy of the People (13/12/2022); Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
+  "links": [
+   "https://www.aljazeera.com/features/2022/12/13/football-portraits-manuel-francisco-dos-santos-aka-garrincha#:~:text=his%2050th%20and%20final%20appearance%20for%20Brazil",
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
+  ],
+  "trecho": "NYT: \"não perdeu nenhuma partida em que Garrincha jogou até seu 50º e último jogo oficial\". AJ: \"his 50th and final appearance for Brazil\".",
+  "obs": "O total de jogos varia: 50 (NYT e Al Jazeera), 55 (CBF), 60 (USP). Fica fora da voz. (cena 28)",
+  "conferido": false
+ },
+ {
+  "frase": "Podia ter ido embora. Juventus, Inter de Milão e Real Madrid ofereceram muito dinheiro. Ele preferiu ficar no Brasil.",
+  "situacao": "Confirmado",
+  "fonte": "Al Jazeera, Garrincha: Brazil’s Joy of the People (13/12/2022)",
+  "links": [
+   "https://www.aljazeera.com/features/2022/12/13/football-portraits-manuel-francisco-dos-santos-aka-garrincha#:~:text=was%20content%20to%20remain%20in%20Brazil"
+  ],
+  "trecho": "AJ: \"despite lucrative approaches from Juventus, Inter Milan and Real Madrid, Garrincha was content to remain in Brazil\".",
+  "obs": "(cena 29)",
+  "conferido": false
+ },
+ {
+  "frase": "Quem era Garrincha fora do campo?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 30)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 1962, ele conheceu a cantora Elza Soares, madrinha da Seleção na Copa. Era casado, com oito filhas.",
+  "situacao": "Confirmado",
+  "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026); Sesc São Paulo, com trechos da biografia de Ruy Castro",
+  "links": [
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf",
+   "https://portal.sescsp.org.br/online/artigo/compartilhar/9946_ANJO+EXTRAORDINARIO"
+  ],
+  "trecho": "SESC: \"que foi convidada para ser a madrinha da Copa do Mundo\". NYT: \"deixou sua primeira esposa, Nair Marques, e suas oito filhas\".",
+  "obs": "(cena 31)",
+  "conferido": false
+ },
+ {
+  "frase": "Quando ele foi viver com Elza, o país se escandalizou.",
+  "situacao": "Confirmado",
+  "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
+  "links": [
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
+  ],
+  "trecho": "NYT: \"uma união tumultuada que se tornou um escândalo nacional\".",
+  "obs": "(cena 31)",
+  "conferido": false
+ },
+ {
+  "frase": "A bebida foi tomando conta. Em 1969, ele bateu o carro. A mãe de Elza morreu no acidente.",
+  "situacao": "Confirmado",
+  "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026); Al Jazeera, Garrincha: Brazil’s Joy of the People (13/12/2022)",
+  "links": [
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf",
+   "https://www.aljazeera.com/features/2022/12/13/football-portraits-manuel-francisco-dos-santos-aka-garrincha"
+  ],
+  "trecho": "NYT: \"Em 1969, supostamente dirigindo bêbado e sem faróis no escuro, Garrincha sofreu um acidente que matou sua sogra\". AJ: \"killed his mother-in-law, Dona Rosario\".",
+  "obs": "A suspeita de embriaguez é da fonte, com \"supostamente\"; fica na planilha, não na voz. (cena 32)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 1977, Elza foi embora, depois que ele a agrediu com socos e chutes.",
+  "situacao": "Confirmado",
+  "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
+  "links": [
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
+  ],
+  "trecho": "NYT: \"Elza deixou Garrincha em 1977 depois que ele a socou e chutou\".",
+  "obs": "(cena 32)",
+  "conferido": false
+ },
+ {
+  "frase": "A alegria que ele deu ao povo não apaga isso.",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 32)",
+  "conferido": false
+ },
+ {
+  "frase": "Vieram as internações: quinze em quatro anos.",
+  "situacao": "Confirmado",
+  "fonte": "Sesc São Paulo, com trechos da biografia de Ruy Castro",
+  "links": [
+   "https://portal.sescsp.org.br/online/artigo/compartilhar/9946_ANJO+EXTRAORDINARIO#:~:text=chegaram%20a%20quinze%20num%20per%C3%ADodo%20de%20quatro%20anos"
+  ],
+  "trecho": "SESC: \"Internações eram frequentes e, como descrito em sua biografia, chegaram a quinze num período de quatro anos\".",
+  "obs": "(cena 33)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 1980, a Mangueira o homenageou na avenida. Ele desfilou sob efeito de calmantes, pouco depois de sair de uma clínica.",
+  "situacao": "Confirmado",
+  "fonte": "Sesc São Paulo, com trechos da biografia de Ruy Castro",
+  "links": [
+   "https://portal.sescsp.org.br/online/artigo/compartilhar/9946_ANJO+EXTRAORDINARIO#:~:text=apenas%20tr%C3%AAs%20dias%20depois%20de%20receber%20alta"
+  ],
+  "trecho": "SESC: \"Em 1980, foi homenageado pela escola de samba Estação Primeira de Mangueira\"; \"sob efeito de tranquilizantes, apenas três dias depois de receber alta de uma clínica\".",
+  "obs": "Um artigo acadêmico fala em alta no mês anterior; por isso \"pouco depois\". (cena 33)",
+  "conferido": false
+ },
+ {
+  "frase": "Como o Brasil se despediu de Garrincha?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 34)",
+  "conferido": false
+ },
+ {
+  "frase": "Em dezembro de 1973, fizeram um jogo no Maracanã para ajudar Garrincha, que estava sem dinheiro.",
+  "situacao": "Confirmado",
+  "fonte": "Jornal do Brasil, 30 anos sem Garrincha (19/1/2013); Jovem Pan, a despedida de 1973",
+  "links": [
+   "https://www.jb.com.br/esportes/noticias/2013/01/19/amp/ha-30-anos-o-futebol-perdia-garrincha-o-anjo-das-pernas-tortas.html#:~:text=aliviar%20a%20complicada%20situa%C3%A7%C3%A3o%20financeira%20do%20craque",
+   "https://jovempan.com.br/?p=4745"
+  ],
+  "trecho": "JB: \"também serviu para aliviar a complicada situação financeira do craque\". JP2: \"em 19 de dezembro de 1973, ficou conhecido como “jogo da gratidão”\".",
+  "obs": "(cena 35)",
+  "conferido": false
+ },
+ {
+  "frase": "Mais de 131 mil pessoas pagaram para ver um homem de 40 anos correr por meia hora.",
+  "situacao": "Confirmado",
+  "fonte": "Jornal do Brasil, 30 anos sem Garrincha (19/1/2013); Jovem Pan, a despedida de 1973",
+  "links": [
+   "https://www.jb.com.br/esportes/noticias/2013/01/19/amp/ha-30-anos-o-futebol-perdia-garrincha-o-anjo-das-pernas-tortas.html#:~:text=nada%20menos%20que%20131.555%20pagantes",
+   "https://jovempan.com.br/?p=4745"
+  ],
+  "trecho": "JB: \"reuniu nada menos que 131.555 pagantes\". JP2: \"Aos 40 anos de idade, o atleta esteve em campo na primeira meia hora de partida\".",
+  "obs": "(cena 35)",
+  "conferido": false
+ },
+ {
+  "frase": "Aos 30 minutos, o juiz parou o jogo. Garrincha deu a última volta olímpica, e muita gente chorou.",
+  "situacao": "Confirmado",
+  "fonte": "Jornal do Brasil, 30 anos sem Garrincha (19/1/2013)",
+  "links": [
+   "https://www.jb.com.br/esportes/noticias/2013/01/19/amp/ha-30-anos-o-futebol-perdia-garrincha-o-anjo-das-pernas-tortas.html#:~:text=desse%20sua%20%C3%BAltima%20volta%20ol%C3%ADmpica"
+  ],
+  "trecho": "JB: \"Aos 30 minutos do primeiro tempo, o árbitro Armando Marques parou o jogo para que Garrincha desse sua última volta olímpica\"; \"arrancando lágrimas de milhares de pessoas\".",
+  "obs": "(cena 35)",
+  "conferido": false
+ },
+ {
+  "frase": "Ele morreu em 20 de janeiro de 1983, no Rio, aos 49 anos, por complicações do alcoolismo.",
+  "situacao": "Confirmado",
+  "fonte": "Sesc São Paulo, com trechos da biografia de Ruy Castro; Jovem Pan, velado no Maracanã",
+  "links": [
+   "https://portal.sescsp.org.br/online/artigo/compartilhar/9946_ANJO+EXTRAORDINARIO#:~:text=complica%C3%A7%C3%B5es%20decorrentes%20do%20alcoolismo",
+   "https://jovempan.com.br/?p=6305"
+  ],
+  "trecho": "SESC: \"após frequentes internações e complicações decorrentes do alcoolismo\". JP: \"49 anos, morreu ontem às 6 horas, na Casa de Saúde Doutor Eiras, em Botafogo, Rio de Janeiro\".",
+  "obs": "(cena 36)",
+  "conferido": false
+ },
+ {
+  "frase": "O velório foi no Maracanã. O caixão deu mais uma volta no gramado, em cima de um caminhão dos bombeiros.",
+  "situacao": "Confirmado",
+  "fonte": "Jovem Pan, velado no Maracanã",
+  "links": [
+   "https://jovempan.com.br/?p=6305#:~:text=deu%20a%20volta%20ol%C3%ADmpica%20no%20gramado"
+  ],
+  "trecho": "JP: \"um caminhão dos Bombeiros deu a volta olímpica no gramado\".",
+  "obs": "(cena 36)",
+  "conferido": false
+ },
+ {
+  "frase": "Depois seguiu para Pau Grande. Foram 65 quilômetros com gente na beira da estrada e em cima das passarelas.",
+  "situacao": "Confirmado",
+  "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
+  "links": [
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
+  ],
+  "trecho": "NYT: \"se enfileiraram nas estradas e passarelas de pedestres\"; \"a cerca de 65 km de distância, perto de Pau Grande\".",
+  "obs": "(cena 36)",
+  "conferido": false
+ },
+ {
+  "frase": "Na lápide, está escrito: aqui descansa em paz aquele que foi a alegria do povo.",
+  "situacao": "Confirmado",
+  "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
+  "links": [
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
+  ],
+  "trecho": "NYT: \"Aqui descansa em paz aquele que foi a Alegria do Povo\".",
+  "obs": "(cena 37)",
+  "conferido": false
+ },
+ {
+  "frase": "O menino que tinha vergonha da chuteira rasgada parou o Maracanã duas vezes.",
+  "situacao": "Interpretação",
+  "fonte": "Jornal do Brasil, 30 anos sem Garrincha (19/1/2013); Jovem Pan, velado no Maracanã",
+  "links": [
+   "https://www.jb.com.br/esportes/noticias/2013/01/19/amp/ha-30-anos-o-futebol-perdia-garrincha-o-anjo-das-pernas-tortas.html#:~:text=com%20vergonha",
+   "https://jovempan.com.br/?p=6305"
+  ],
+  "trecho": "JB: \"com vergonha\"; \"parou o jogo\". JP: \"O corpo de Mané foi velado no Maracanã\".",
+  "obs": "(cena 37)",
+  "conferido": false
+ },
+ {
+  "frase": "Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 38)",
+  "conferido": false
+ },
+ {
+  "frase": "Se esta história te fez pensar, inscreva-se no canal.",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 39)",
+  "conferido": false
+ },
+ {
+  "frase": "Toda semana, um novo dossiê.",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 39)",
+  "conferido": false
+ },
+ {
+  "frase": "Em três minutos, Garrincha deixou três soviéticos no chão, e o Brasil já vencia.",
+  "situacao": "Confirmado",
+  "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
+  "links": [
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
+  ],
+  "trecho": "NYT: \"deixou três jogadores soviéticos no chão\"; \"No terceiro minuto, o atacante Vavá marcou\".",
+  "obs": "(Short tresminutos)",
+  "conferido": false
+ },
+ {
+  "frase": "Um gênio do futebol custou o preço de uma bicicleta.",
+  "situacao": "Confirmado",
+  "fonte": "USP, Portal Contemporâneo da América Latina e Caribe: Garrincha",
+  "links": [
+   "https://sites.usp.br/portalatinoamericano/garrincha-mane#:~:text=o%20pre%C3%A7o%20de%20uma%20bicicleta"
+  ],
+  "trecho": "USP: \"por quinhentos cruzeiros (o equivalente a 27 dólares ou, na época, o preço de uma bicicleta)\".",
+  "obs": "(Short bicicleta)",
+  "conferido": false
+ },
+ {
+  "frase": "Garrincha foi expulso na semifinal. E jogou a final da Copa.",
+  "situacao": "Confirmado",
+  "fonte": "Lance!, os caras das Copas: Garrincha",
+  "links": [
+   "https://www.lance.com.br/copa-do-mundo/caras-das-copas-garrincha-genio-que-chamou-responsa.html#:~:text=p%C3%B4de%20disputar%20a%20decis%C3%A3o"
+  ],
+  "trecho": "LANCE: \"Mané ficaria fora da final\"; \"pôde disputar a decisão\".",
+  "obs": "(Short expulso)",
+  "conferido": false
+ },
+ {
+  "frase": "Perdemos Pelé no segundo jogo da Copa. Aí apareceu outro Garrincha.",
+  "situacao": "Confirmado",
+  "fonte": "Lance!, os caras das Copas: Garrincha",
+  "links": [
+   "https://www.lance.com.br/copa-do-mundo/caras-das-copas-garrincha-genio-que-chamou-responsa.html#:~:text=descobriu-se%20um%20outro%20Garrincha"
+  ],
+  "trecho": "LANCE: \"com a contusão de Pelé, descobriu-se um outro Garrincha\".",
+  "obs": "(Short sempele)",
+  "conferido": false
+ },
+ {
+  "frase": "O grito de olé no futebol pode ter nascido por causa de Garrincha.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
+  "links": [
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
+  ],
+  "trecho": "NYT: \"frequentemente creditado por inspirar os primeiros gritos de \"Olé\" no futebol\".",
+  "obs": "(Short ole)",
+  "conferido": false
+ },
+ {
+  "frase": "Aos 30 minutos, o juiz parou o jogo. Não foi falta.",
+  "situacao": "Confirmado",
+  "fonte": "Jornal do Brasil, 30 anos sem Garrincha (19/1/2013)",
+  "links": [
+   "https://www.jb.com.br/esportes/noticias/2013/01/19/amp/ha-30-anos-o-futebol-perdia-garrincha-o-anjo-das-pernas-tortas.html#:~:text=o%20%C3%A1rbitro%20Armando%20Marques%20parou%20o%20jogo"
+  ],
+  "trecho": "JB: \"Aos 30 minutos do primeiro tempo, o árbitro Armando Marques parou o jogo\".",
+  "obs": "(Short gratidao)",
+  "conferido": false
+ },
+ {
+  "frase": "Uma estrada inteira parou para Garrincha passar.",
+  "situacao": "Confirmado",
+  "fonte": "Jeré Longman, The New York Times, na Folha de S.Paulo (11/7/2026)",
+  "links": [
+   "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf"
+  ],
+  "trecho": "NYT: \"se enfileiraram nas estradas e passarelas de pedestres enquanto levavam o caixão\".",
+  "obs": "(Short estrada)",
+  "conferido": false
+ }
+]

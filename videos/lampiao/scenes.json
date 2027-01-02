@@ -1,0 +1,349 @@
+[
+ {
+  "t": "photo",
+  "bg": "lampiao_abrahao_1936",
+  "cap": "Lampião e Benjamin Abrahão",
+  "date": "1936",
+  "n": "Lampião deu exclusividade a um cineasta. Por escrito, e com assinatura. O criminoso mais procurado do sertão tinha uma câmera apontada para ele, e gostava."
+ },
+ {
+  "t": "photo",
+  "bg": "lampiao_1927",
+  "cap": "Lampião",
+  "date": "1927",
+  "n": "Durante 16 anos, ele matou, roubou e cuidou da própria imagem. A imagem venceu. O que ela esconde está neste dossiê."
+ },
+ {
+  "t": "name",
+  "name": "LAMPIÃO",
+  "role": "Virgolino Ferreira da Silva · morto em 1938",
+  "src": "O POVO+",
+  "bg": "lampiao_1936",
+  "n": "Este é o dossiê de Lampião."
+ },
+ {
+  "t": "title",
+  "dur": 6,
+  "bg": "sertao",
+  "n": ""
+ },
+ {
+  "t": "chapter",
+  "num": "01",
+  "name": "Quem foi Lampião?",
+  "bg": "sertao",
+  "n": "Quem foi Lampião?"
+ },
+ {
+  "t": "photo",
+  "bg": "serra_talhada",
+  "cap": "Sertão de Pernambuco",
+  "date": "",
+  "n": "Virgolino Ferreira da Silva nasceu em Vila Bela, no sertão de Pernambuco. Hoje a cidade se chama Serra Talhada. Aprendeu a ler e a escrever e foi trabalhar com o pai, levando mercadorias em lombo de burro."
+ },
+ {
+  "t": "quote",
+  "q": "Tal qual um lampião.",
+  "who": "Virgolino, sobre o clarão da própria espingarda",
+  "src": "Tribuna do Sertão, 2021",
+  "bg": "lampiao_1927",
+  "n": "O apelido, conta-se, nasceu de uma bravata: na briga, a espingarda dele nunca ficava sem clarão, tal qual um lampião."
+ },
+ {
+  "t": "timeline",
+  "kicker": "A ENTRADA NO CANGAÇO",
+  "ev": [
+   [
+    "1918",
+    "Já anda armado"
+   ],
+   [
+    "1920",
+    "Entra num bando"
+   ],
+   [
+    "1922",
+    "Vira chefe"
+   ]
+  ],
+  "cur": 2,
+  "bg": "bando_1922",
+  "n": "Em 1918, ele e os irmãos já só andavam armados. Por volta de 1920, entrou de vez no cangaço, os bandos armados do sertão. Dois anos depois, o chefe Sinhô Pereira largou aquela vida e passou o comando para ele."
+ },
+ {
+  "t": "photo",
+  "bg": "lampiao_1936",
+  "cap": "Lampião",
+  "date": "1936",
+  "n": "Um galho feriu o olho direito dele, que foi ficando quase cego. Daí os óculos de lente colorida. Banho era raro, então o bando se encharcava de perfume. Às vezes, derramava até nos animais."
+ },
+ {
+  "t": "chapter",
+  "num": "02",
+  "name": "Ele entrou no crime para vingar o pai?",
+  "bg": "bando_1922",
+  "n": "Ele entrou no crime para vingar o pai?"
+ },
+ {
+  "t": "photo",
+  "bg": "bando_1922",
+  "cap": "Cangaceiros",
+  "date": "1922",
+  "n": "Era o que ele dizia: o pai, um inocente, foi morto pela polícia, e ele virou cangaceiro por vingança. O pai foi mesmo morto. Mas a ordem da história é outra."
+ },
+ {
+  "t": "cols",
+  "kicker": "A LENDA E O REGISTRO",
+  "cols": [
+   [
+    "O que ele contava",
+    "Vingança pelo pai"
+   ],
+   [
+    "O que as fontes mostram",
+    "Os crimes vieram antes"
+   ]
+  ],
+  "src": "O POVO+, com base em Billy Jaynes Chandler",
+  "bg": "sertao",
+  "n": "Antes da morte do pai já havia briga com vizinhos, acusação de roubo de gado e tiroteio. E a tal vingança ficou pela metade. Um processo de 1922 acusa Lampião de matar o homem que teria entregado o pai. Mas os apontados como principais culpados viveram décadas a mais que os irmãos cangaceiros."
+ },
+ {
+  "t": "chapter",
+  "num": "03",
+  "name": "Por que o bandido ganhou farda?",
+  "bg": "padre_cicero_1924",
+  "n": "Por que o bandido ganhou farda?"
+ },
+ {
+  "t": "photo",
+  "bg": "padre_cicero_1924",
+  "cap": "Padre Cícero",
+  "date": "1924",
+  "n": "Em março de 1926, Lampião entrou em Juazeiro do Norte, no Ceará, a cidade do Padre Cícero. Ninguém o prendeu. Quatro mil pessoas foram ver o bandido de perto. Muitas queriam esmola."
+ },
+ {
+  "t": "photo",
+  "bg": "coluna_prestes",
+  "cap": "A Coluna Prestes",
+  "date": "",
+  "n": "O governo combatia a Coluna Prestes, uma marcha de rebeldes que cruzava o país. E recrutava homens para combatê-la. O convite partiu de um deputado, Floro Bartolomeu, e passou pelo Padre Cícero. A oferta: perdão pelos crimes e patente de capitão."
+ },
+ {
+  "t": "fact",
+  "kicker": "A PATENTE DE CAPITÃO",
+  "big": "SEM VALOR",
+  "sub": "nem a anistia, nem o posto",
+  "src": "Tribuna do Sertão, 2021",
+  "bg": "lampiao_1927",
+  "n": "Bastou chegar a Pernambuco para a polícia ir atrás dele. O perdão e a patente não valiam nada. Lampião voltou ao crime. Mas guardou o título: dez anos depois, ainda assinava capitão."
+ },
+ {
+  "t": "fact",
+  "kicker": "LAMPIÃO EM 1926",
+  "big": "6 ANÉIS",
+  "sub": "e uma entrevista",
+  "src": "O POVO+, 2020",
+  "bg": "lampiao_1927",
+  "n": "Naquela visita, um repórter contou seis anéis nos dedos dele: rubi, topázio, esmeralda e três brilhantes. Lampião deu entrevista. Perguntaram se não o incomodava tirar dinheiro de fazendeiro à força. Ele respondeu que nunca fez isso. Apenas pedia dinheiro aos amigos."
+ },
+ {
+  "t": "chapter",
+  "num": "04",
+  "name": "Quem botou Lampião para correr?",
+  "bg": "mossoro",
+  "n": "Quem botou Lampião para correr?"
+ },
+ {
+  "t": "photo",
+  "bg": "mossoro",
+  "cap": "Mossoró, no Rio Grande do Norte",
+  "date": "",
+  "n": "Junho de 1927. Lampião cerca Mossoró, uma das cidades ricas do Nordeste, e manda a conta: 400 contos de réis, ou ele ataca. Um refém, o coronel Antônio Gurgel, escreveu ao prefeito Rodolfo Fernandes: penso que, para evitar o pânico, o sacrifício compensa. O prefeito não pagou. Aí Lampião escreveu ele mesmo."
+ },
+ {
+  "t": "quote",
+  "q": "Não vindo esta importância, eu entrarei até aí.",
+  "who": "Bilhete de Lampião ao prefeito de Mossoró",
+  "src": "Tribuna do Norte (grafia atualizada)",
+  "bg": "lampiao_1927",
+  "n": "Se o dinheiro não viesse, ele entraria, e ia haver muito estrago. Em vez de dinheiro, a cidade juntou homens e armas. Pôs atirador na torre das igrejas, no mercado, na cadeia e na casa do prefeito."
+ },
+ {
+  "t": "fact",
+  "kicker": "MOSSORÓ",
+  "big": "13 DE JUNHO DE 1927",
+  "sub": "a cidade que disse não",
+  "src": "Tribuna do Sertão, 2021",
+  "bg": "mossoro",
+  "n": "No dia 13 de junho, Lampião atacou. Foi rechaçado pelos moradores e bateu em retirada. Perseguido pela polícia de três estados, cruzou o rio São Francisco no ano seguinte, com poucos homens."
+ },
+ {
+  "t": "chapter",
+  "num": "05",
+  "name": "Lampião roubava dos ricos para dar aos pobres?",
+  "bg": "lampiao_1936",
+  "n": "Lampião roubava dos ricos para dar aos pobres?"
+ },
+ {
+  "t": "photo",
+  "bg": "jornal_1931",
+  "cap": "",
+  "date": "",
+  "n": "Em 1931, até o New York Times comparou Lampião a Robin Hood. Ele dava mesmo esmola. Dava com plateia, e as boas ações corriam o sertão, aumentadas."
+ },
+ {
+  "t": "status",
+  "kicker": "O QUE A LENDA ESCONDE",
+  "rows": [
+   [
+    "1925",
+    "Mortos sem briga com o bando"
+   ],
+   [
+    "Outubro de 1929",
+    "9 trabalhadores mortos"
+   ],
+   [
+    "Dezembro de 1929",
+    "7 policiais rendidos, mortos"
+   ]
+  ],
+  "src": "O POVO+, 2020",
+  "bg": "sertao",
+  "n": "Agora, o outro lado. Em 1925, o bando atacou povoados e matou pelo menos sete pessoas. Entre elas, uma criança e um idoso. Em outubro de 1929, na Bahia, matou nove trabalhadores que abriam uma estrada. Em dezembro, sete policiais que já tinham se rendido. Há relatos de estupros cometidos pelo bando, com a participação dele."
+ },
+ {
+  "t": "photo",
+  "bg": "estrada_sertao",
+  "cap": "",
+  "date": "",
+  "n": "Por que atacar uma estrada? Porque o isolamento era o esconderijo dele. Lampião queimava estação de trem, cortava fio de telégrafo e ameaçava quem abria caminho. Cada quilômetro de estrada deixava a polícia mais perto."
+ },
+ {
+  "t": "chapter",
+  "num": "06",
+  "name": "Quem foi Maria Bonita?",
+  "bg": "maria_bonita_1936",
+  "n": "Quem foi Maria Bonita?"
+ },
+ {
+  "t": "photo",
+  "bg": "maria_bonita_1936",
+  "cap": "Maria Bonita",
+  "date": "1936",
+  "n": "Maria Gomes de Oliveira, a Maria Bonita, era baiana. Por volta de 1930, largou o marido e entrou no bando. Em 1932, os dois tiveram uma filha, Expedita. A menina foi entregue a um aliado, em segredo."
+ },
+ {
+  "t": "cols",
+  "kicker": "O ANIVERSÁRIO DE MARIA BONITA",
+  "cols": [
+   [
+    "Na lenda",
+    "8 de março de 1911"
+   ],
+   [
+    "No registro de batismo",
+    "17 de janeiro de 1910"
+   ]
+  ],
+  "src": "Correio (Bahia), no O Povo, 2025",
+  "bg": "maria_bonita_1936",
+  "n": "Durante anos, o aniversário dela foi festejado em 8 de março, o Dia da Mulher. Bonito demais para ser verdade. Um registro de batismo achado no interior da Bahia, que pesquisadores dizem ser o dela, mostra outra data: 17 de janeiro de 1910."
+ },
+ {
+  "t": "photo",
+  "bg": "maria_bonita_1936",
+  "cap": "Maria Bonita",
+  "date": "1936",
+  "n": "No bando, ela não era Maria Bonita. Era dona Maria, ou a mulher do capitão. O respeito tinha limite. Segundo relatos, Lampião batia em mulher de cabelo curto ou de saia curta."
+ },
+ {
+  "t": "chapter",
+  "num": "07",
+  "name": "Quem filmou o cangaço?",
+  "bg": "lampiao_abrahao_1936",
+  "n": "Quem filmou o cangaço?"
+ },
+ {
+  "t": "photo",
+  "bg": "abrahao",
+  "cap": "Benjamin Abrahão",
+  "date": "",
+  "n": "Benjamin Abrahão era um mascate libanês que tinha sido secretário do Padre Cícero. Em maio de 1936, ele achou o que a polícia de vários estados procurava. E levava uma câmera. Também levava presentes: óculos alemães e cartões com a foto de Lampião."
+ },
+ {
+  "t": "quote",
+  "q": "Foi a primeira pessoa que conseguiu filmar eu com todo o meu pessoal.",
+  "who": "Bilhete de Lampião a Benjamin Abrahão",
+  "src": "Revista Fênix, 2007 (grafia atualizada)",
+  "bg": "lampiao_abrahao_1936",
+  "n": "Deu certo. O bando rezou, leu e posou com armas para a câmera. E Lampião assinou o bilhete: outra pessoa não conseguiu, nem conseguirá, nem mesmo eu consentirei mais."
+ },
+ {
+  "t": "fact",
+  "kicker": "O FILME",
+  "big": "PROIBIDO",
+  "sub": "a exibição foi barrada pela censura",
+  "src": "O Povo, 1938",
+  "bg": "lampiao_1936",
+  "n": "O filme foi proibido pela censura. E Benjamin Abrahão foi assassinado em 1938, meses antes de Lampião. Apenas uma parte das imagens sobreviveu."
+ },
+ {
+  "t": "chapter",
+  "num": "08",
+  "name": "Como acabou o rei do cangaço?",
+  "bg": "angico",
+  "n": "Como acabou o rei do cangaço?"
+ },
+ {
+  "t": "fact",
+  "kicker": "NOTÍCIAS FALSAS",
+  "big": "MORTO 8 VEZES",
+  "sub": "pelo menos, antes da morte de verdade",
+  "src": "O POVO+, 2020",
+  "bg": "jornal_1931",
+  "n": "A morte de Lampião já tinha sido anunciada pelo menos oito vezes. Em janeiro de 1938, a notícia era de que a tuberculose o tinha matado."
+ },
+ {
+  "t": "photo",
+  "bg": "angico",
+  "cap": "Grota do Angico, em Sergipe",
+  "date": "",
+  "n": "A verdadeira veio em 28 de julho de 1938. Ao amanhecer, a polícia de Alagoas cercou o bando na Grota do Angico, em Sergipe. Morreram Lampião, Maria Bonita e mais nove. E um soldado."
+ },
+ {
+  "t": "fact",
+  "kicker": "SEM ENTERRO",
+  "big": "MAIS DE 30 ANOS",
+  "sub": "de 1938 a 1969",
+  "src": "CNN Brasil, 2025",
+  "bg": "salvador",
+  "n": "Os soldados cortaram as cabeças dos mortos. As de Lampião e Maria Bonita viraram peça de museu, em Salvador. A família só conseguiu enterrar os restos em 1969, mais de trinta anos depois. Mais tarde, os crânios saíram do cemitério e ficaram com a família."
+ },
+ {
+  "t": "quote",
+  "q": "Não desaparece a malária pelo fato de morrerem alguns mosquitos.",
+  "who": "Lourenço Filho, educador, em agosto de 1938",
+  "src": "O Povo, 1938",
+  "bg": "sertao",
+  "n": "Dias depois da morte, o educador Lourenço Filho avisou que o cangaço não tinha acabado ali. A malária não some quando morrem alguns mosquitos, ele disse. Faltavam escola, trabalho e justiça."
+ },
+ {
+  "t": "photo",
+  "bg": "lampiao_1936",
+  "cap": "Lampião",
+  "date": "1936",
+  "n": "Lampião lia o que saía sobre ele nos jornais, e ficava zangado quando achava injusto. Quase um século depois, muita gente ainda conta a história do jeito que ele queria."
+ },
+ {
+  "t": "end",
+  "n": "Este dossiê foi feito só com fontes públicas, listadas no comentário fixado."
+ },
+ {
+  "t": "end",
+  "credits": true,
+  "bg": "sertao",
+  "n": "Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos. Toda semana, um novo vídeo. Até mais!"
+ }
+]

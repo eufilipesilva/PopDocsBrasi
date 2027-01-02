@@ -1,0 +1,126 @@
+{
+ "slug": "carmen",
+ "falas_conferidas": 82,
+ "achados": [
+  {
+   "onde": "Short gelo: abertura [78]",
+   "gravidade": "erro",
+   "texto_atual": "O povo a carregou nos braços. A elite virou a cara.",
+   "problema": "Em 1940 ninguém a carregou: ela desfilou em carro aberto. A própria ficha admite que é força de expressão. O engano é pior porque houve um episódio real em que o público a carregou, em São Paulo, em 1937 [20], e o Short, ouvido sozinho, troca um pelo outro.",
+   "prova": "ALESP: 'Em julho de 1940, retornou ao Brasil, e em carro aberto, teve uma triunfal acolhida pelas ruas do Rio de Janeiro'",
+   "link": "https://www.al.sp.gov.br/noticia/?id=270370",
+   "sugestao": "O povo foi para a rua receber Carmen Miranda. A elite virou a cara."
+  },
+  {
+   "onde": "[25]",
+   "gravidade": "duvida",
+   "texto_atual": "E entrou no filme que a deixou famosa por causa de um preço.",
+   "problema": "O que o preço trouxe para o filme foi a canção de Caymmi, não a roupa. A cena já era de tema baiano ('Na Baixa do Sapateiro'), tanto que a produção pediu outro compositor com 'temática baiana'. Além disso, a Encyclopedia.com diz que ela já usava o traje no palco. Que a roupa só entrou por causa do preço é inferência sem fonte.",
+   "prova": "CRAVO: 'interpretaria duas músicas de Ary Barroso, “Na Baixa do Sapateiro” e “Boneca de piche”. Como o compositor exigiu um preço altíssimo [...] o diretor Wallace Downey pediu a ela e a João de Barro que arranjassem outro compositor que tivesse composições com temática baiana.' ENCY, sobre os anos após 1932: 'Soon she began appearing on stage in bahiana clothing'",
+   "link": "https://dicionariompb.com.br/artista/carmen-miranda/",
+   "sugestao": "E a música que ela cantou com essa roupa entrou no filme por causa de um preço."
+  },
+  {
+   "onde": "Short baiana: abertura [77]",
+   "gravidade": "duvida",
+   "texto_atual": "A fantasia mais famosa do Brasil chegou ao cinema porque uma música saiu cara.",
+   "problema": "Mesma inferência da fala [25], com dois exageros: 'a fantasia mais famosa do Brasil' (superlativo sem fonte) e 'chegou ao cinema' (sugere que foi a primeira baiana das telas).",
+   "prova": "CRAVO: 'interpretaria duas músicas de Ary Barroso, “Na Baixa do Sapateiro” e “Boneca de piche”. Como o compositor exigiu um preço altíssimo [...] o diretor Wallace Downey pediu a ela e a João de Barro que arranjassem outro compositor que tivesse composições com temática baiana.' ENCY, sobre os anos após 1932: 'Soon she began appearing on stage in bahiana clothing'",
+   "link": "https://dicionariompb.com.br/artista/carmen-miranda/",
+   "sugestao": "Carmen Miranda só cantou esta música porque a outra saiu cara demais."
+  },
+  {
+   "onde": "Short baiana: títulos e YT: descrição",
+   "gravidade": "duvida",
+   "texto_atual": "A música cara que levou a baiana ao cinema / a baiana que nasceu de uma música cara",
+   "problema": "Mesma causa sem fonte, repetida no título e na descrição do vídeo longo.",
+   "prova": "CRAVO: 'interpretaria duas músicas de Ary Barroso, “Na Baixa do Sapateiro” e “Boneca de piche”. Como o compositor exigiu um preço altíssimo [...] o diretor Wallace Downey pediu a ela e a João de Barro que arranjassem outro compositor que tivesse composições com temática baiana.' ENCY, sobre os anos após 1932: 'Soon she began appearing on stage in bahiana clothing'",
+   "link": "https://dicionariompb.com.br/artista/carmen-miranda/",
+   "sugestao": "A música cara que pôs Dorival Caymmi no filme de Carmen Miranda / (YT) a canção da baiana que entrou no filme porque outra saiu cara"
+  },
+  {
+   "onde": "[43]",
+   "gravidade": "duvida",
+   "texto_atual": "Carmen saiu do palco chorando e cancelou os outros shows.",
+   "problema": "Só a Encyclopedia.com diz isso, no mesmo parágrafo em que fala de vaias, que o próprio roteiro descartou porque Ruy Castro nega. As fontes brasileiras (Cravo Albin, Alesp, DW) falam só em frieza. Não dá para descartar metade do parágrafo e afirmar a outra metade sem atribuir.",
+   "prova": "ENCY: 'the crowd responded with catcalls and little applause. Miranda left the stage in tears and immediately canceled the remainder of her schedule'. POVO: o livro de Ruy Castro 'desfaz alguns mal-entendidos [...] o de que ela teria sido vaiada no Cassino da Urca'",
+   "link": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/miranda-carmen-1909-1955",
+   "sugestao": "Segundo uma das biografias, Carmen saiu do palco chorando e cancelou os outros shows."
+  },
+  {
+   "onde": "[52]",
+   "gravidade": "ajuste",
+   "texto_atual": "E nem todo esse dinheiro ficava com ela. No começo, metade ia para o empresário Lee Shubert.",
+   "problema": "'Esse dinheiro' são os 201 mil dólares de 1945, mas o contrato com Shubert acabou em 1942, como diz a fala seguinte. A ligação entre as duas frases está errada no tempo.",
+   "prova": "ENCY: 'Miranda resented having to pay 50% to Lee Shubert [...]. In 1942, she bought her way out of it.'",
+   "link": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/miranda-carmen-1909-1955",
+   "sugestao": "E nem sempre o dinheiro ficou com ela. No começo da carreira americana, metade ia para o empresário Lee Shubert."
+  },
+  {
+   "onde": "Short pai: abertura [81]",
+   "gravidade": "ajuste",
+   "texto_atual": "Carmen Miranda inventou um nome para enganar o pai.",
+   "problema": "Contradiz a fala [9], que entra no mesmo Short: 'O apelido Carmen veio de um tio'. Ela não inventou o nome, usou o apelido de casa. O pai, aliás, conhecia o apelido.",
+   "prova": "CRAVO: 'Na infância era chamada pelos apelidos de Bituca e de Carmen por seus familiares' e 'apresentou-se pela primeira vez com o nome de Carmen Miranda, na tentativa de enganar o pai'",
+   "link": "https://dicionariompb.com.br/artista/carmen-miranda/",
+   "sugestao": "Carmen Miranda trocou de nome no rádio para o pai não descobrir."
+  },
+  {
+   "onde": "[68]",
+   "gravidade": "ajuste",
+   "texto_atual": "Uma semana depois, ela voltou ao Rio num caminhão dos bombeiros, coberta pela bandeira do Brasil.",
+   "problema": "Ela voltou de avião; o caminhão a levou do aeroporto ao centro. Do jeito que está, o caminhão a trouxe ao Rio.",
+   "prova": "ALESP: 'Somente na manhã do dia 12 de agosto, o avião Douglas DC-4 [...] pousava no Aeroporto do Galeão [...]. Em um caminhão aberto do Corpo de Bombeiros [...] foi levado para o centro da cidade'",
+   "link": "https://www.al.sp.gov.br/noticia/?id=270370",
+   "sugestao": "Uma semana depois, o corpo dela chegou ao Rio de avião. Cruzou a cidade num caminhão dos bombeiros, coberto pela bandeira do Brasil."
+  },
+  {
+   "onde": "Short tai: descrição",
+   "gravidade": "ajuste",
+   "texto_atual": "\"Taí\" vendeu 35 mil cópias em 1930 e fez de Carmen Miranda a cantora de rádio mais cara do Brasil.",
+   "problema": "As fontes não ligam uma coisa à outra: o que elas dizem que 'Taí' rendeu foi a fama nacional e um contrato com a gravadora.",
+   "prova": "CRAVO: 'Tal êxito lhe valeu um contrato de dois anos com a RCA Victor.' e, em outro trecho, 'foi também a cantora de Rádio mais cara do Brasil'",
+   "link": "https://dicionariompb.com.br/artista/carmen-miranda/",
+   "sugestao": "\"Taí\" vendeu 35 mil cópias em 1930 e lançou Carmen Miranda, que se tornou a cantora de rádio mais cara do Brasil."
+  },
+  {
+   "onde": "Lista de fontes: POVO (e telas que citam 'O Povo, 2025')",
+   "gravidade": "ajuste",
+   "texto_atual": "O Povo, 70 anos sem Carmen Miranda (6/8/2025)",
+   "problema": "O texto é da agência alemã DW, republicado no O Povo. O diálogo com Lee Shubert, por sua vez, vem do documentário 'Banana Is My Business' (1995), de Helena Solberg, e não de documento da época. Convém dizer isso na ficha de [32] e [33].",
+   "prova": "POVO: 'Autor DW'; 'O convite, lembra o documentário \"Banana Is My Business\" (1995), de Helena Solberg'",
+   "link": "https://www.opovo.com.br/vidaearte/2025/08/06/70-anos-sem-carmen-miranda-por-que-a-quotpequena-notavel-quot-ganhou-fama-internacional.html",
+   "sugestao": "DW, no O Povo, 70 anos sem Carmen Miranda (6/8/2025)"
+  }
+ ],
+ "nao_deu_para_conferir": [
+  "[54] 'no papel de argentina': a Encyclopedia.com diz 'posing as an Argentine', mas o elenco do filme no TCM (visto só no resultado da busca) a credita como 'Carmen Miranda', ou seja, ela mesma. AFI, IMDb e TCM não abriram para leitura automática. Conferir no filme; forma segura: 'num filme passado na Argentina'."
+ ],
+ "fontes_avaliadas": [
+  {
+   "chave": "CRAVO",
+   "confianca": "alta",
+   "motivo": "Obra de referência, com datas precisas (5/3/1929; cortejo de 12/8). Superlativos ('mito maior') são de tom, não de dado."
+  },
+  {
+   "chave": "ALESP",
+   "confianca": "media",
+   "motivo": "Texto do Acervo Histórico, sem assinatura e em tom de homenagem. Ótimo para as viagens a São Paulo e o funeral, mas repete a lenda da 'mulher que mais ganhou dinheiro naquele país, no ano de 1945', que o próprio vídeo desmente."
+  },
+  {
+   "chave": "ENCY",
+   "confianca": "media",
+   "motivo": "Verbete assinado (Kendall W. Brown), com bibliografia. Repete a lenda do salário e fala em vaias na Urca, que Ruy Castro nega; ano de alguns filmes também diverge. Sustenta sozinho as falas [43], [52], [53], [56], [57] e [62]. O link sem 'www' redireciona e abre."
+  },
+  {
+   "chave": "TIME",
+   "confianca": "alta",
+   "motivo": "Matéria original de 1/3/1948 com os números do Tesouro. É a fonte mais forte do dossiê; não cita Carmen, então a comparação com os 201 mil depende da Encyclopedia.com."
+  },
+  {
+   "chave": "POVO",
+   "confianca": "alta",
+   "motivo": "Reportagem da DW com biógrafos entrevistados (Tito Couto, Lisa Shaw, Ruy Castro citado). Creditar a DW."
+  }
+ ]
+}

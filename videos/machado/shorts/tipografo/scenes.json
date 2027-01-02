@@ -1,0 +1,47 @@
+[
+ {
+  "t": "photo",
+  "bg": "machado_1890",
+  "cap": "Machado de Assis, fotografado por Marc Ferrez",
+  "date": "1890",
+  "n": "Ele não pôde fazer escola regular. E virou o primeiro presidente da Academia Brasileira de Letras.",
+  "pre": 0.05,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "machado_1890",
+  "cap": "Machado de Assis, fotografado por Marc Ferrez",
+  "date": "1890",
+  "n": "Machado de Assis foi criado no Morro do Livramento, no Rio. Neto de escravizados, estudou como pôde.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "machado_1890",
+  "cap": "Machado de Assis, fotografado por Marc Ferrez",
+  "date": "1890",
+  "n": "Aos quinze anos, publicou o primeiro soneto. Depois foi aprendiz de tipógrafo, revisor e jornalista.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "machado_1890",
+  "cap": "Machado de Assis, fotografado por Marc Ferrez",
+  "date": "1890",
+  "n": "Em 1897, foi eleito o primeiro presidente da Academia. Para ela, é o escritor maior das letras brasileiras.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "machado_1890",
+  "cap": "Machado de Assis, fotografado por Marc Ferrez",
+  "date": "1890",
+  "n": "Quer saber o resto da história? O dossiê completo de Machado de Assis está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+  "pre": 0.1,
+  "post": 0.2
+ }
+]

@@ -1,0 +1,120 @@
+{
+ "slug": "timmaia",
+ "falas_conferidas": 75,
+ "achados": [
+  {
+   "onde": "[44]",
+   "gravidade": "duvida",
+   "texto_atual": "No fim de 1976, o disco voador ainda não tinha pousado. A paciência acabou.",
+   "problema": "A data só está no artigo da BBC. A biografia de Nelson Motta (citada em trabalho da PUC Goiás, p. 128 e 143) data a ruptura em 25 de setembro de 1975, mais de um ano antes. E o próprio Dicionário Cravo Albin registra que em 1976 ele já tinha gravado pela Polydor um LP comum, 'Tim Maia', fora da fase Racional, o que torna improvável o 'fim de 1976'.",
+   "prova": "PUC Goiás: 'até o seu rompimento com a seita no dia 25 de setembro de 1975. (MOTTA,2007, p. 128,143)'. BBC: 'pelo fim de 1976, o cantor percebeu que os discos voadores jamais pousariam'. CRAVO: 'No ano seguinte, gravou o LP “Tim Maia”, contendo sua canção “Dance enquanto é tempo”' (o ano anterior citado é 1975).",
+   "link": "https://repositorio.pucgoias.edu.br/jspui/bitstream/123456789/4564/1/TCC_WALTER_28.06.22%20Corre%c3%a7%c3%a3o%20Final.pdf",
+   "sugestao": "O tempo passou, e o disco voador não pousou. A paciência acabou."
+  },
+  {
+   "onde": "[47]",
+   "gravidade": "ajuste",
+   "texto_atual": "Tim gritou, sim. Mas estava vestido. Tinha gente da família na sala.",
+   "problema": "A fonte não fala em sala. O lugar exato foi acrescentado.",
+   "prova": "ESH: 'Mas ele estava vestido. Não estava nu. Até porque tinha gente da família dele lá.'",
+   "link": "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/",
+   "sugestao": "Tim gritou, sim. Mas estava vestido. Tinha gente da família dele lá."
+  },
+  {
+   "onde": "Short jim: descrição",
+   "gravidade": "ajuste",
+   "texto_atual": "Tim Maia viveu perto de Nova York, aprendeu a cantar numa igreja e foi deportado em 1964.",
+   "problema": "Dá a entender que ele não cantava antes. O próprio longo diz que ele cantava no coral aos oito anos [10] e teve os Sputniks em 1957 [8]. A fonte diz que ele aprendeu ali um jeito de cantar.",
+   "prova": "BRJ: 'costumava passar os sábados numa igreja da cidade, onde aprendeu o canto dos negros americanos'. EBIO: 'Com oito anos cantava no coral da Igreja.'",
+   "link": "https://braziljournal.com/o-legado-e-a-lacuna-de-tim-maia-26-anos-depois",
+   "sugestao": "Tim Maia viveu perto de Nova York, aprendeu numa igreja o canto dos negros americanos e foi deportado em 1964."
+  },
+  {
+   "onde": "[41]",
+   "gravidade": "ajuste",
+   "texto_atual": "Quase ninguém comprou. As rádios não tocavam, e os shows sumiram.",
+   "problema": "Absoluto demais: a fonte principal do dossiê abre uma exceção.",
+   "prova": "BBC: 'Com exceção de Que beleza , talvez a canção menos doutrinária dos dois discos, nenhuma outra faixa de Tim Maia Racional tocou nas rádios.'",
+   "link": "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html",
+   "sugestao": "Quase ninguém comprou. As rádios quase não tocavam, e os shows sumiram."
+  },
+  {
+   "onde": "[57]",
+   "gravidade": "ajuste",
+   "texto_atual": "Em 2006, ele voltou às lojas, em CD.",
+   "problema": "O capítulo fala dos 'dois discos', mas a fonte só confirma a volta do volume 1 em 2006.",
+   "prova": "CRAVO: 'Em 2006, seu LP “Tim Maia Racional volume 1”, gravado em 1975 [...] recebeu edição oficial em CD pela Trama'",
+   "link": "https://dicionariompb.com.br/artista/tim-maia/",
+   "sugestao": "Em 2006, o primeiro dos dois voltou às lojas, em CD. Tiveram de restaurar o som a partir de uma cópia: as fitas originais estavam perdidas."
+  },
+  {
+   "onde": "[14]",
+   "gravidade": "ajuste",
+   "texto_atual": "Aos sábados, ele ia a uma igreja da cidade. Foi lá que aprendeu o jeito de cantar dos negros americanos.",
+   "problema": "É lembrança de uma pessoa só (o colega Roger Bruno), mas a voz conta como fato estabelecido. O roteiro marca 'Atribuído à fonte' só na ficha interna.",
+   "prova": "BRJ: '\"Jim costumava passar os sábados numa igreja da cidade, onde aprendeu o canto dos negros americanos,\" Bruno me disse certa vez numa entrevista.'",
+   "link": "https://braziljournal.com/o-legado-e-a-lacuna-de-tim-maia-26-anos-depois",
+   "sugestao": "Segundo um colega de grupo, aos sábados ele ia a uma igreja da cidade. Foi lá que aprendeu o jeito de cantar dos negros americanos."
+  },
+  {
+   "onde": "TELA antes de [24]",
+   "gravidade": "ajuste",
+   "texto_atual": "ele produziu o primeiro disco de soul do Brasil",
+   "problema": "Superlativo com uma única fonte (artigo de opinião). A fala usa 'é considerado', a tela afirma seco. A tela precisa do mesmo cuidado da fala.",
+   "prova": "BRJ: 'A Onda é Bugaloo , que o cantor lançou em 1968 com produção do próprio Tim, é o primeiro disco de soul music brasileira.'",
+   "link": "https://braziljournal.com/o-legado-e-a-lacuna-de-tim-maia-26-anos-depois",
+   "sugestao": "produziu o que é considerado o primeiro disco de soul do Brasil"
+  },
+  {
+   "onde": "[26]",
+   "gravidade": "ajuste",
+   "texto_atual": "No segundo semestre de 1974, Tim foi à casa de um amigo, o compositor Tibério Gaspar. O amigo foi tomar banho. Em cima da mesa, havia um livro.",
+   "problema": "Há versões em conflito nas próprias fontes e a fala escolhe uma sem avisar. Na BBC, foi Tibério quem, preocupado com os excessos, levou Tim a um culto. A cena do livro vem do depoimento de Tibério.",
+   "prova": "BBC: 'Preocupado com os excessos do amigo, Tibério Gaspar decidiu levá-lo para assistir um culto da Universo em Desencanto em Nova Iguaçu'. ESH: 'pediu que ele o esperasse no quarto enquanto tomava banho.'",
+   "link": "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/",
+   "sugestao": "No segundo semestre de 1974, numa das versões da história, Tim foi à casa de um amigo, o compositor Tibério Gaspar. O amigo foi tomar banho. Em cima da mesa, havia um livro."
+  },
+  {
+   "onde": "Lista de fontes: ESH",
+   "gravidade": "ajuste",
+   "texto_atual": "ES Hoje, como Tim Maia fez os discos da fase Racional (7/2025)",
+   "problema": "O texto é reportagem da Folhapress assinada, e não do ES Hoje. É a fonte mais usada do dossiê e o crédito também vai para as telas [30], [46] e [48].",
+   "prova": "ESH: 'SÃO PAULO, SP (FOLHAPRESS) – LUCAS BRÊDA'",
+   "link": "https://eshoje.com.br/entretenimento/2025/07/como-tim-maia-fez-os-discos-da-fase-racional-que-ele-criou-ha-50-anos-e-tentou-enterrar/",
+   "sugestao": "Lucas Brêda, Folhapress, no ES Hoje (20/7/2025)"
+  }
+ ],
+ "nao_deu_para_conferir": [],
+ "fontes_avaliadas": [
+  {
+   "chave": "BBC",
+   "confianca": "alta",
+   "motivo": "Reportagem assinada (Tom Cardoso, BBC News Brasil), republicada no Correio Braziliense; link abre. Fraca só na data da ruptura (fim de 1976), que conflita com a biografia, e no nome da gravadora (Polydor; a Folhapress diz RCA Victor). O roteiro acerta ao não citar a gravadora."
+  },
+  {
+   "chave": "ESH",
+   "confianca": "alta",
+   "motivo": "É Folhapress, de Lucas Brêda, com entrevistas diretas aos músicos. Link abre. O crédito deve citar Lucas Brêda e a Folhapress."
+  },
+  {
+   "chave": "BRJ",
+   "confianca": "alta",
+   "motivo": "Artigo assinado por Sérgio Martins, crítico que entrevistou Roger Bruno. Bom para a fase americana; 'primeiro disco de soul' é opinião dele."
+  },
+  {
+   "chave": "CRAVO",
+   "confianca": "alta",
+   "motivo": "Obra de referência; boa para discografia e paradas. Diz 18 irmãos e conversão em 1975, em conflito com as demais."
+  },
+  {
+   "chave": "NOVA",
+   "confianca": "media",
+   "motivo": "Texto de rádio sem autor nem fontes citadas, mas o fato central (8/3/1998, não terminou os primeiros versos, morte em 15/3) é confirmado por Brazil Journal e Cravo Albin. O 'síndico na Barra' se apoia só nela."
+  },
+  {
+   "chave": "EBIO",
+   "confianca": "baixa",
+   "motivo": "Site escolar de biografias (7Graus), sem referências. Sustenta sozinho marmita, coral aos oito anos e a prisão de seis meses; a deportação é confirmada pelo Brazil Journal."
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+[
+ {
+  "t": "photo",
+  "bg": "machado_1890",
+  "cap": "Machado de Assis, fotografado por Marc Ferrez",
+  "date": "1890",
+  "n": "Na certidão de óbito de Machado de Assis, a cor registrada é branca.",
+  "pre": 0.05,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "machado_1890",
+  "cap": "Machado de Assis, fotografado por Marc Ferrez",
+  "date": "1890",
+  "n": "Machado era neto de escravizados. O pai, pintor e dourador, era filho de pretos forros.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "machado_1890",
+  "cap": "Machado de Assis, fotografado por Marc Ferrez",
+  "date": "1890",
+  "n": "Em 1908, Joaquim Nabuco escreveu: o Machado para mim era branco. Em 1939, uma revista infantil o desenhou branco.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "machado_1890",
+  "cap": "Machado de Assis, fotografado por Marc Ferrez",
+  "date": "1890",
+  "n": "Para a historiadora Raquel Campos, houve um processo de embranquecimento de Machado.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "machado_1890",
+  "cap": "Machado de Assis, fotografado por Marc Ferrez",
+  "date": "1890",
+  "n": "Quer saber o resto da história? O dossiê completo de Machado de Assis está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+  "pre": 0.1,
+  "post": 0.2
+ }
+]

@@ -1,0 +1,4014 @@
+{
+ "feito_por": "diretor.py",
+ "ate": 41,
+ "fotos": {
+  "jobim_chico_fic": {
+   "cap": "Tom Jobim e Chico Buarque no Festival Internacional da Canção",
+   "date": "1968",
+   "credit": "autor desconhecido , Restoration by Wilfredor / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tom_Jobim_e_Chico_Buarque_no_Festival_Internacional_da_Can%C3%A7%C3%A3o_(FIC)_restored.jpg",
+   "pagina": 180993469,
+   "obs": "Tom Jobim e Chico Buarque no Festival Internacional da Canção (FIC). Fundo documental: Correio da Manhã",
+   "file": "Tom Jobim e Chico Buarque no Festival Internacional da Canção (FIC) restored.jpg",
+   "larg": 3840,
+   "alt": 3704
+  },
+  "jobim_1965": {
+   "cap": "Tom Jobim",
+   "date": "1965",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tom_Jobim,_1965.jpg",
+   "pagina": 180998110,
+   "obs": "Tom Jobim, 1965. Fundo documental: Correio da Manhã",
+   "file": "Tom Jobim, 1965.jpg",
+   "larg": 2114,
+   "alt": 1938
+  },
+  "jobim_1965b": {
+   "cap": "Tom Jobim",
+   "date": "1965",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Ant%C3%B4nio_Carlos_Jobim.jpg",
+   "pagina": 93527197,
+   "obs": "Tom Jobim, 1965. Fundo documental: Correio da Manhã",
+   "file": "Antônio Carlos Jobim.jpg",
+   "larg": 1206,
+   "alt": 1063
+  },
+  "jobim_1972": {
+   "cap": "Tom Jobim",
+   "date": "1972",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tom_Jobim,_1972.tif",
+   "pagina": 69213289,
+   "obs": "Tom Jobim, 1972. Fundo documental: Correio da Manhã",
+   "file": "Tom Jobim, 1972.tif",
+   "larg": 960,
+   "alt": 816
+  },
+  "jobim_clarice": {
+   "cap": "Tom Jobim com a escritora Clarice Lispector",
+   "date": "sem data",
+   "credit": "George Gafner / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Clarice_Lispector_e_Tom_Jobim,_sem_data.tif",
+   "pagina": 69215182,
+   "obs": "Clarice Lispector e Tom Jobim, sem data. Fundo documental: Correio da Manhã",
+   "file": "Clarice Lispector e Tom Jobim, sem data.tif",
+   "larg": 3840,
+   "alt": 4494
+  },
+  "pai_jobim": {
+   "cap": "Jorge Jobim, o pai de Tom",
+   "date": "sem data",
+   "credit": "M. J. Garnier / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Jorge_Jobim,_por_M._J._Garnier.jpg",
+   "pagina": 148355974,
+   "obs": "Retrato de Jorge de Oliveira Jobim [189-?], em bico de pena por M. J. Garnier. Jorge Jobim foi escritor, diplomata e pai de Tom Jobim. Disponível na Biblioteca Digital Luso-Brasileira.",
+   "file": "Jorge Jobim, por M. J. Garnier.jpg",
+   "larg": 1027,
+   "alt": 1229
+  },
+  "vinicius_1960": {
+   "cap": "Vinicius de Moraes",
+   "date": "1960",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Vinicius_de_Moraes,_1960.tif",
+   "pagina": 69211323,
+   "obs": "Vinicius de Moraes, 1960. Fundo documental: Correio da Manhã",
+   "file": "Vinicius de Moraes, 1960.tif",
+   "larg": 500,
+   "alt": 703
+  },
+  "vinicius_1970": {
+   "cap": "Vinicius de Moraes",
+   "date": "1970",
+   "credit": "Ricardo Alfieri / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Vinicius.jpg",
+   "pagina": 4309420,
+   "obs": "Vinicius de Moraes",
+   "file": "Vinicius.jpg",
+   "larg": 2915,
+   "alt": 2915
+  },
+  "vinicius_1973": {
+   "cap": "Vinicius de Moraes",
+   "date": "1973",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Vinicius_de_Moraes,_1973.tif",
+   "pagina": 69212870,
+   "obs": "Vinicius de Moraes, 1973. Fundo documental: Correio da Manhã",
+   "file": "Vinicius de Moraes, 1973.tif",
+   "larg": 1920,
+   "alt": 2375
+  },
+  "elizeth_1960": {
+   "cap": "Elizeth Cardoso",
+   "date": "1960",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Elizeth_Cardoso_(1960).tif",
+   "pagina": 69989450,
+   "obs": "Fundo Correio da Manhã.",
+   "file": "Elizeth Cardoso (1960).tif",
+   "larg": 1920,
+   "alt": 2561
+  },
+  "elizeth_grava": {
+   "cap": "Elizeth Cardoso no estúdio",
+   "date": "1960",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Elizeth_Cardoso_durante_a_grava%C3%A7%C3%A3o_de_seu_LP_com_Moacyr_Silva.tif",
+   "pagina": 68737281,
+   "obs": "Fundo Correio da Manhã.",
+   "file": "Elizeth Cardoso durante a gravação de seu LP com Moacyr Silva.tif",
+   "larg": 3840,
+   "alt": 2838
+  },
+  "joao_getz": {
+   "cap": "João Gilberto e Stan Getz em Nova York",
+   "date": "1972",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Jo%C3%A3o_Gilberto_e_Stan_Getz_em_Nova_York_(1972).tif",
+   "pagina": 72856532,
+   "obs": "Imagem do Fundo Correio da Manhã.",
+   "file": "João Gilberto e Stan Getz em Nova York (1972).tif",
+   "larg": 1920,
+   "alt": 2551
+  },
+  "getz_1958": {
+   "cap": "Stan Getz, saxofonista",
+   "date": "1958",
+   "credit": "SAS Scandinavian Airlines / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Stan_Getz,_tenor_saxophonist_at_Kastrup_Airport_CPH,_Copenhagen.jpg",
+   "pagina": 35113847,
+   "obs": "Stan Getz, tenor saxophonist at Kastrup Airport CPH, Copenhagen, Denmark.",
+   "file": "Stan Getz, tenor saxophonist at Kastrup Airport CPH, Copenhagen.jpg",
+   "larg": 2518,
+   "alt": 3543
+  },
+  "getz_1959": {
+   "cap": "Stan Getz no palco, em Amsterdã",
+   "date": "1959",
+   "credit": "Wim van Rossem for Anefo / Wikimedia Commons · CC0",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Optreden_van_Jazz_at_the_Philharmonica_in_het_concertgebouw._Stan_Getz,_tenors,_Bestanddeelnr_910-2886.jpg",
+   "pagina": 73687209,
+   "obs": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Optreden van \"Jazz at the Philharmonica\" in het concertgebouw. Stan Getz, tenorsaxofoon en Lou Levy, piano. Datum : 11 april 1959 Locatie : Amsterdam, Noord-Holland Trefwoorden : jazz, optredens Persoonsnaam : ",
+   "file": "Optreden van Jazz at the Philharmonica in het concertgebouw. Stan Getz, tenors, Bestanddeelnr 910-2886.jpg",
+   "larg": 3840,
+   "alt": 2997
+  },
+  "astrud_1966": {
+   "cap": "Astrud Gilberto canta na Holanda",
+   "date": "1966",
+   "credit": "Kroon, Ron / Anefo / Wikimedia Commons · CC0",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Astrud_Gilberto_1966.jpg",
+   "pagina": 23114233,
+   "obs": "Optreden van de Amerikaans-Braziliaans zangeres Astrud Gilberto, Amsterdam 1966.",
+   "file": "Astrud Gilberto 1966.jpg",
+   "larg": 2448,
+   "alt": 3673
+  },
+  "astrud_1970": {
+   "cap": "Astrud Gilberto",
+   "date": "1970",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Astrude_Gilberto_(1970).jpg",
+   "pagina": 181159320,
+   "obs": "Imagem do Fundo Correio da Manhã.",
+   "file": "Astrude Gilberto (1970).jpg",
+   "larg": 3840,
+   "alt": 4869
+  },
+  "sinatra_1964": {
+   "cap": "Frank Sinatra",
+   "date": "1964",
+   "credit": "Distributed by Reprise Records. Photo taken by Ed Thrasher , who went / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Frank_Sinatra_(1964_Reprise_publicity_photo).jpg",
+   "pagina": 92809384,
+   "obs": "Frank Sinatra in the studio, 1964. Publicity photo for Reprise Records .",
+   "file": "Frank Sinatra (1964 Reprise publicity photo).jpg",
+   "larg": 1162,
+   "alt": 1529
+  },
+  "sinatra_1960": {
+   "cap": "Frank Sinatra",
+   "date": "1960",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Frank_Sinatra_laughing.jpg",
+   "pagina": 2824547,
+   "obs": "Frank Sinatra at Girl's Town Ball in Florida, March 12, 1960",
+   "file": "Frank Sinatra laughing.jpg",
+   "larg": 1186,
+   "alt": 1534
+  },
+  "sinatra_1962": {
+   "cap": "Frank Sinatra, à direita, com Laurence Harvey num filme",
+   "date": "1962",
+   "credit": "New York World-Telegram and the Sun staff photographer: \"Stanziola, / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Sinatra_and_Harvey_in_Manchurian_Candidate_NYWTS.jpg",
+   "pagina": 1307083,
+   "obs": "Laurence Harvey (left) and Frank Sinatra (right) filming a scene from The Manchurian Candidate in Central Park, New York. Harvey just walked off the pier.",
+   "file": "Sinatra and Harvey in Manchurian Candidate NYWTS.jpg",
+   "larg": 2129,
+   "alt": 2688
+  },
+  "vandre_1968": {
+   "cap": "Geraldo Vandré",
+   "date": "1968",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Geraldo_Vandr%C3%A9,_Fundo_Correio_da_Manh%C3%A3_-_2.tif",
+   "pagina": 73970350,
+   "obs": "Imagem do Fundo Correio da Manhã.",
+   "file": "Geraldo Vandré, Fundo Correio da Manhã - 2.tif",
+   "larg": 1920,
+   "alt": 2607
+  },
+  "vandre_1968b": {
+   "cap": "Geraldo Vandré",
+   "date": "1968",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Geraldo_Vandr%C3%A9,_Fundo_Correio_da_Manh%C3%A3.tif",
+   "pagina": 73969656,
+   "obs": "Imagem do Fundo Correio da Manhã.",
+   "file": "Geraldo Vandré, Fundo Correio da Manhã.tif",
+   "larg": 1920,
+   "alt": 1652
+  },
+  "fic_cartaz": {
+   "cap": "Cartaz do primeiro Festival Internacional da Canção",
+   "date": "1966",
+   "credit": "Secretaria de Tourismo do Estado da Guanabara / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Poster_for_the_Festival_Internacional_da_Can%C3%A7%C3%A3o_I_(1966).jpg",
+   "pagina": 157154812,
+   "obs": "A poster, designed by Ziraldo and commissioned by the State of Guanabara Tourism Ministry, to promote the first Festival Internacional da Canção",
+   "file": "Poster for the Festival Internacional da Canção I (1966).jpg",
+   "larg": 3840,
+   "alt": 6128
+  },
+  "elis_1970": {
+   "cap": "Elis Regina",
+   "date": "1970",
+   "credit": "Revista Boom (Rosario, Argentina). Nº 20. Abril de 1970 / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Elis_Regina_en_1970.png",
+   "pagina": 190720630,
+   "obs": "Elis Regina en 1970",
+   "file": "Elis Regina en 1970.png",
+   "larg": 1109,
+   "alt": 684
+  },
+  "elis_praia": {
+   "cap": "Elis Regina no Teatro da Praia",
+   "date": "1969",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Elis_Regina_no_Teatro_da_Praia.tif",
+   "pagina": 68392955,
+   "obs": "Elis Regina no Teatro da Praia. Fundo documental: Correio da Manhã",
+   "file": "Elis Regina no Teatro da Praia.tif",
+   "larg": 1920,
+   "alt": 1197
+  },
+  "mangueira_1992": {
+   "cap": "Desfile da Mangueira em homenagem a Tom Jobim",
+   "date": "1992",
+   "credit": "Armando Borges / Wikimedia Commons · CC BY-SA 2.0",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD,_1992_(2).jpg",
+   "pagina": 98200951,
+   "obs": "Desfile da Escola de Samba Estação Primeira de Mangueira - Sambódromo da Marquês de Sapucaí, 1992",
+   "file": "Desfile da Escola de Samba Estação Primeira de Mangueira - Sambódromo da Marquês de Sapucaí, 1992 (2).jpg",
+   "larg": 2000,
+   "alt": 2720
+  },
+  "aeroporto": {
+   "cap": "Aeroporto Tom Jobim, o Galeão",
+   "date": "2023",
+   "credit": "Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons · CC0",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rio_de_Janeiro_(state)-Gale%C3%A3o_-_Ant%C3%B4nio_Carlos_Jobim_International_Airport_00001_02.jpg",
+   "pagina": 137927620,
+   "obs": "Rio de Janeiro (state)/Galeão - Antônio Carlos Jobim International Airport",
+   "file": "Rio de Janeiro (state)-Galeão - Antônio Carlos Jobim International Airport 00001 02.jpg",
+   "larg": 3840,
+   "alt": 2730
+  },
+  "tunel": {
+   "cap": "Obras do Túnel Rebouças",
+   "date": "c. 1962-65",
+   "credit": "Fernando Bueno, Teleplan S/A (à serviço do governo do estado da / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Obras_do_T%C3%BAnel_Rebou%C3%A7as_(D%C3%A9cada_de_1960).jpg",
+   "pagina": 85493594,
+   "obs": "Vista da construção do emboque do Túnel Rebouças, entre 1962 e 1965.",
+   "file": "Obras do Túnel Rebouças (Década de 1960).jpg",
+   "larg": 742,
+   "alt": 520
+  },
+  "estatua": {
+   "cap": "Estátua de Tom Jobim em Ipanema",
+   "date": "2016",
+   "credit": "Edgardo W. Olivera / Wikimedia Commons · CC BY 2.0",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Estatua_de_Tom_Jobim,_R%C3%ADo_de_Janeiro,_Brasil_(31067573973).jpg",
+   "pagina": 128003788,
+   "obs": "Es una escultura de bronce ubicada en la entrada del Arpoador, en la playa de Ipanema, que homenajea al maestro y compositor brasileño Antônio Carlos Brasileiro de Almeida Jobim (Tom Jobim). Fue creada por la artista plástica Christina Motta a solicitud del gobierno municipal, inaugurándose el 8 de ",
+   "file": "Estatua de Tom Jobim, Río de Janeiro, Brasil (31067573973).jpg",
+   "larg": 3127,
+   "alt": 4169
+  }
+ },
+ "bases": {
+  "jobim_1965b": {
+   "recorte": [
+    0.02,
+    0.02,
+    0.98,
+    0.94
+   ]
+  },
+  "vinicius_1973": {
+   "recorte": [
+    0.175,
+    0.02,
+    0.79,
+    0.76
+   ]
+  },
+  "vinicius_1960": {
+   "niveis": [
+    35,
+    206
+   ]
+  }
+ },
+ "planos": [
+  {
+   "q": [
+    0,
+    0
+   ],
+   "peca": {
+    "doc": "jobim_chico_fic",
+    "w": 2000,
+    "c": 0,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5075,
+     0.5384,
+     0.985
+    ],
+    [
+     null,
+     0.5075,
+     0.4424,
+     0.985
+    ]
+   ],
+   "pq": "fala em \"Ele ganhou\""
+  },
+  {
+   "q": [
+    0,
+    "Depois",
+    -0.12
+   ],
+   "peca": {
+    "doc": "jobim_1965b",
+    "w": 2000,
+    "c": 0,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.4925,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.4925,
+     0.5,
+     0.985
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"sozinho no\""
+  },
+  {
+   "q": [
+    1,
+    0
+   ],
+   "peca": {
+    "doc": "jobim_1972",
+    "w": 2000,
+    "c": 1,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "jobim_1972",
+     "x": 960,
+     "y": 538,
+     "w": 781,
+     "giro": -0.8
+    }
+   ],
+   "pq": "fala em \"esse mesmo\""
+  },
+  {
+   "q": [
+    1,
+    "com Frank",
+    -0.12
+   ],
+   "peca": {
+    "doc": "sinatra_1964",
+    "w": 2000,
+    "c": 1,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "sinatra_1964",
+     "x": 960,
+     "y": 538,
+     "w": 507,
+     "giro": -0.8
+    }
+   ],
+   "pq": "fala em \"com Frank\""
+  },
+  {
+   "q": [
+    2,
+    0
+   ],
+   "peca": {
+    "doc": "jobim_chico_fic",
+    "w": 2000,
+    "c": 2,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5075,
+     0.4115,
+     0.985
+    ],
+    [
+     null,
+     0.5075,
+     0.559,
+     0.985
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "jobim_1965",
+     "recorte": [
+      0.1664,
+      0.0,
+      0.7791,
+      0.8355
+     ],
+     "x": 590,
+     "y": 520,
+     "w": 543,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "TOM JOBIM",
+     "tx": "Compositor, pianista e arranjador · 1927-1994",
+     "x": 1345,
+     "y": 510,
+     "alt": 118,
+     "tam": 34,
+     "larg": 880,
+     "q": [
+      2,
+      "Tom Jobim"
+     ]
+    }
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fundo do retrato"
+  },
+  {
+   "q": [
+    3,
+    0
+   ],
+   "peca": {
+    "doc": "jobim_1965b",
+    "w": 2000,
+    "c": 3,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5633,
+     0.5838,
+     0.8734
+    ],
+    [
+     null,
+     0.4367,
+     0.5838,
+     0.8734
+    ]
+   ],
+   "sobre": [
+    {
+     "titulo": "VENCEU E FOI VAIADO",
+     "kick": "POPDOCSBRASIL · DOSSIÊ",
+     "mi": "",
+     "y": 520,
+     "q": [
+      3,
+      0.5
+     ]
+    }
+   ],
+   "dur": 1.2,
+   "trans": "fusao",
+   "pq": "fundo do título"
+  },
+  {
+   "q": [
+    4,
+    0
+   ],
+   "capitulo": 4,
+   "pq": ""
+  },
+  {
+   "q": [
+    5,
+    0
+   ],
+   "peca": {
+    "doc": "pai_jobim",
+    "w": 2000,
+    "c": 5,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "pai_jobim",
+     "x": 960,
+     "y": 538,
+     "w": 558,
+     "giro": -0.8
+    }
+   ],
+   "pq": "fala em \"O pai\""
+  },
+  {
+   "q": [
+    6,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "ANTES DA FAMA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 6,
+    "semente": 26,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "ARQUITETO?",
+     "tx": "largou a faculdade",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      6,
+      0,
+      1.2
+     ]
+    },
+    {
+     "faixa": "CASADO",
+     "tx": "aos 22 anos",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      6,
+      "casou"
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    6,
+    "foi tocar",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "ANTES DA FAMA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 6,
+    "semente": 26,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "PIANISTA",
+     "tx": "nos bares e boates do Rio",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      6,
+      0.2
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    7,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "1952",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 7,
+    "semente": 27,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "BICHO DIURNO",
+     "tx": "era o que ele queria virar",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      7,
+      0,
+      1.2
+     ]
+    },
+    {
+     "faixa": "GRAVADORA",
+     "tx": "o novo emprego",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      7,
+      "arrumou"
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    7,
+    "O trabalho",
+    -0.12
+   ],
+   "peca": {
+    "doc": "elizeth_grava",
+    "w": 2335,
+    "c": 7,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    8,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O PRIMEIRO SUCESSO, 1954",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 8,
+    "semente": 28,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "TEREZA DA PRAIA",
+     "tx": "parceria com Billy Blanco",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      8,
+      0,
+      1.2
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    9,
+    0
+   ],
+   "capitulo": 9,
+   "pq": ""
+  },
+  {
+   "q": [
+    10,
+    0
+   ],
+   "peca": {
+    "doc": "jobim_1965",
+    "w": 2114,
+    "c": 10,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.4,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Tom aceitou\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    10,
+    "ao poeta",
+    -0.12
+   ],
+   "peca": {
+    "doc": "vinicius_1960",
+    "w": 2010,
+    "c": 10,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "vinicius_1960",
+     "x": 590,
+     "y": 530,
+     "w": 476,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "VINICIUS DE MORAES",
+     "tx": "poeta e diplomata",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      10,
+      0.3
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    10,
+    "Tom aceitou",
+    -0.12
+   ],
+   "peca": {
+    "doc": "jobim_1965b",
+    "w": 2010,
+    "c": 10,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "jobim_1965b",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    10,
+    "Em setembro",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "SETEMBRO DE 1956",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 10,
+    "semente": 30,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "ORFEU DA CONCEIÇÃO",
+     "tx": "estreia no Teatro Municipal do Rio",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      10,
+      0.2
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    11,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "linha",
+      385.3333333333334,
+      452,
+      960.0000000000001,
+      452,
+      {
+       "q": 2.51,
+       "cor": "ouro",
+       "esp": 9,
+       "dur": 0.6,
+       "c": 11
+      }
+     ],
+     [
+      "linha",
+      960.0000000000002,
+      452,
+      1534.666666666667,
+      452,
+      {
+       "q": 4.72,
+       "cor": "ouro",
+       "esp": 9,
+       "dur": 0.6,
+       "c": 11
+      }
+     ],
+     [
+      "txt",
+      130,
+      104,
+      "DO BAR AO DISCO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "tam": [
+     1920,
+     1080
+    ],
+    "c": 11,
+    "semente": 31,
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "1956",
+     "tx": "Conhece Vinicius",
+     "x": 385,
+     "topo": 400,
+     "alt": 112,
+     "tam": 40,
+     "larg": 510,
+     "q": [
+      11,
+      0.55
+     ]
+    },
+    {
+     "faixa": "1956",
+     "tx": "Orfeu da Conceição",
+     "x": 960,
+     "topo": 400,
+     "alt": 112,
+     "tam": 40,
+     "larg": 510,
+     "q": [
+      11,
+      2.76
+     ]
+    },
+    {
+     "faixa": "1958",
+     "tx": "Chega de Saudade",
+     "x": 1535,
+     "topo": 400,
+     "alt": 112,
+     "tam": 40,
+     "larg": 510,
+     "q": [
+      11,
+      4.97
+     ]
+    }
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "painel"
+  },
+  {
+   "q": [
+    11,
+    "No violão",
+    -0.12
+   ],
+   "peca": {
+    "doc": "jobim_1965",
+    "w": 2318,
+    "c": 11,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.4925,
+     0.3418,
+     0.985
+    ],
+    [
+     null,
+     0.4806,
+     0.3073,
+     0.8446
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "joao_getz",
+     "recorte": [
+      0.1144,
+      0.0697,
+      0.8141,
+      0.7449
+     ],
+     "x": 960,
+     "y": 520,
+     "w": 499,
+     "giro": -1.0,
+     "q": [
+      11,
+      "João Gilberto"
+     ]
+    }
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "abre a cena"
+  },
+  {
+   "q": [
+    12,
+    0
+   ],
+   "peca": {
+    "doc": "jobim_1965",
+    "w": 2000,
+    "c": 12,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.4925,
+     0.3022,
+     0.985
+    ],
+    [
+     null,
+     0.4925,
+     0.394,
+     0.985
+    ]
+   ],
+   "placas": [
+    {
+     "faixa": "UMA REVOLUÇÃO QUIETA",
+     "tx": "samba em escala íntima",
+     "esq": 90,
+     "base": 872,
+     "alt": 66,
+     "tam": 29,
+     "larg": 820,
+     "lado": 1,
+     "q": [
+      12,
+      0.9
+     ]
+    }
+   ],
+   "pq": "abre a cena"
+  },
+  {
+   "q": [
+    12,
+    "o samba",
+    -0.12
+   ],
+   "peca": {
+    "doc": "jobim_1965",
+    "w": 2000,
+    "c": 12,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.4925,
+     0.3923,
+     0.985
+    ],
+    [
+     null,
+     0.4925,
+     0.3022,
+     0.985
+    ]
+   ],
+   "pq": "detalhe da mesma imagem"
+  },
+  {
+   "q": [
+    13,
+    0
+   ],
+   "capitulo": 13,
+   "pq": ""
+  },
+  {
+   "q": [
+    14,
+    0
+   ],
+   "peca": {
+    "doc": "jobim_1965b",
+    "w": 2010,
+    "c": 14,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "jobim_1965b",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    },
+    {
+     "foto": "vinicius_1960",
+     "x": 1230,
+     "y": 530,
+     "w": 476,
+     "giro": -0.8
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    14,
+    "Dali viam",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "BAR VELOSO, EM IPANEMA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 14,
+    "semente": 34,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "HELOÍSA PINHEIRO",
+     "tx": "a moça que passava",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      14,
+      "Heloísa"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    14,
+    "Ela inspirou",
+    -0.12
+   ],
+   "peca": {
+    "doc": "jobim_1965",
+    "w": 2114,
+    "c": 14,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.4,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    15,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "linha",
+      628.0,
+      452,
+      1292.0,
+      452,
+      {
+       "q": 12.73,
+       "cor": "ouro",
+       "esp": 9,
+       "dur": 0.6,
+       "c": 15
+      }
+     ],
+     [
+      "txt",
+      130,
+      104,
+      "O NOME DA MÚSICA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "tam": [
+     1920,
+     1080
+    ],
+    "c": 15,
+    "semente": 35,
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "PRIMEIRO",
+     "tx": "Menina que Passa",
+     "x": 628,
+     "topo": 400,
+     "alt": 112,
+     "tam": 40,
+     "larg": 600,
+     "q": [
+      15,
+      3.51
+     ]
+    },
+    {
+     "faixa": "DEPOIS",
+     "tx": "Garota de Ipanema",
+     "x": 1292,
+     "topo": 400,
+     "alt": 112,
+     "tam": 40,
+     "larg": 600,
+     "q": [
+      15,
+      12.98
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "mao": 1,
+   "dur": 0.8,
+   "trans": "fusao"
+  },
+  {
+   "q": [
+    15,
+    "O público",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "AGOSTO DE 1962",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 15,
+    "semente": 35,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "AU BON GOURMET",
+     "tx": "restaurante em Copacabana",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      15,
+      "O público",
+      1.08
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    16,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "EM 2023, SEGUNDO O ECAD",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 16,
+    "semente": 36,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "442 GRAVAÇÕES",
+     "tx": "a música brasileira mais gravada até ali",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      16,
+      0,
+      1.2
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    17,
+    0
+   ],
+   "capitulo": 17,
+   "pq": ""
+  },
+  {
+   "q": [
+    18,
+    0
+   ],
+   "peca": {
+    "doc": "jobim_1965b",
+    "w": 2000,
+    "c": 18,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.4367,
+     0.5838,
+     0.8734
+    ],
+    [
+     null,
+     0.5633,
+     0.5838,
+     0.8734
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "joao_getz",
+     "recorte": [
+      0.1144,
+      0.0697,
+      0.8141,
+      0.7449
+     ],
+     "x": 960,
+     "y": 520,
+     "w": 499,
+     "giro": -1.0,
+     "q": [
+      18,
+      "ele tocou"
+     ]
+    }
+   ],
+   "pq": "fala em \"Tom Jobim\""
+  },
+  {
+   "q": [
+    19,
+    0
+   ],
+   "peca": {
+    "doc": "getz_1958",
+    "w": 3264,
+    "c": 19,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "astrud_1966",
+     "recorte": [
+      0.1556,
+      0.0712,
+      0.7719,
+      0.5978
+     ],
+     "x": 960,
+     "y": 520,
+     "w": 499,
+     "giro": -1.0
+    }
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"Getz avisou\""
+  },
+  {
+   "q": [
+    19,
+    "que ela",
+    -0.12
+   ],
+   "peca": {
+    "doc": "getz_1958",
+    "w": 2000,
+    "c": 19,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5075,
+     0.3138,
+     0.985
+    ],
+    [
+     null,
+     0.5075,
+     0.1969,
+     0.985
+    ]
+   ],
+   "pq": "detalhe da mesma imagem"
+  },
+  {
+   "q": [
+    20,
+    0
+   ],
+   "peca": {
+    "doc": "astrud_1970",
+    "w": 3264,
+    "c": 20,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "astrud_1970",
+     "x": 960,
+     "y": 538,
+     "w": 526,
+     "giro": -0.8
+    }
+   ],
+   "pq": "fala em \"E o\""
+  },
+  {
+   "q": [
+    21,
+    0
+   ],
+   "peca": {
+    "doc": "getz_1959",
+    "w": 2172,
+    "c": 21,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.4981,
+     0.384,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.3948,
+     0.901
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "astrud_1966",
+     "recorte": [
+      0.1556,
+      0.0712,
+      0.7719,
+      0.5978
+     ],
+     "x": 960,
+     "y": 520,
+     "w": 499,
+     "giro": -1.0,
+     "q": [
+      21,
+      "a gravação"
+     ]
+    }
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "abre a cena"
+  },
+  {
+   "q": [
+    21,
+    4.42
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "GRAMMY DE 1965",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "tam": [
+     1920,
+     1080
+    ],
+    "c": 21,
+    "semente": 41,
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "GRAVAÇÃO DO ANO",
+     "tx": "Stan Getz e Astrud Gilberto",
+     "x": 385,
+     "topo": 400,
+     "alt": 112,
+     "tam": 40,
+     "larg": 510,
+     "q": [
+      21,
+      5.07
+     ]
+    },
+    {
+     "faixa": "ÁLBUM DO ANO",
+     "tx": "Stan Getz e João Gilberto",
+     "x": 960,
+     "topo": 400,
+     "alt": 112,
+     "tam": 40,
+     "larg": 510,
+     "q": [
+      21,
+      7.37
+     ]
+    },
+    {
+     "faixa": "ARTISTA REVELAÇÃO",
+     "tx": "The Beatles",
+     "x": 1535,
+     "topo": 400,
+     "alt": 112,
+     "tam": 40,
+     "larg": 510,
+     "q": [
+      21,
+      10.93
+     ]
+    }
+   ],
+   "pq": "painel"
+  },
+  {
+   "q": [
+    22,
+    0
+   ],
+   "capitulo": 22,
+   "pq": ""
+  },
+  {
+   "q": [
+    23,
+    0
+   ],
+   "peca": {
+    "doc": "jobim_1965b",
+    "w": 2010,
+    "c": 23,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Tom Jobim\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "jobim_1965b",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    23,
+    "Tom Jobim estava",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "BAR VELOSO, EM IPANEMA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 23,
+    "semente": 43,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "O TELEFONE TOCA",
+     "tx": "uma ligação internacional",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      23,
+      "Tom Jobim estava",
+      1.08
+     ]
+    }
+   ],
+   "pq": "detalhe da mesma imagem",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    23,
+    "Do outro lado",
+    -0.12
+   ],
+   "peca": {
+    "doc": "sinatra_1964",
+    "w": 2010,
+    "c": 23,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Frank Sinatra\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "sinatra_1964",
+     "x": 590,
+     "y": 530,
+     "w": 509,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "FRANK SINATRA",
+     "tx": "queria um disco de bossa nova",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      23,
+      0.4
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    24,
+    0
+   ],
+   "peca": {
+    "doc": "jobim_1965",
+    "w": 2114,
+    "c": 24,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.4,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Tom aceitou\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    24,
+    "O pessoal",
+    -0.12
+   ],
+   "peca": {
+    "doc": "joao_getz",
+    "w": 2010,
+    "c": 24,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "joao_getz",
+     "x": 960,
+     "y": 530,
+     "w": 504,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    24,
+    "Sinatra cantava",
+    -0.12
+   ],
+   "peca": {
+    "doc": "sinatra_1962",
+    "w": 2129,
+    "c": 24,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.22441946847098215,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.20906010567801342,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Sinatra cantava\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    25,
+    0
+   ],
+   "peca": {
+    "doc": "sinatra_1964",
+    "w": 2000,
+    "c": 25,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "sinatra_1964",
+     "x": 960,
+     "y": 538,
+     "w": 507,
+     "giro": -0.8
+    }
+   ],
+   "pq": "abre a cena"
+  },
+  {
+   "q": [
+    25,
+    "ele brincou",
+    -0.12
+   ],
+   "peca": {
+    "doc": "sinatra_1964",
+    "w": 2000,
+    "c": 25,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "sinatra_1960",
+     "recorte": [
+      0.0,
+      0.0,
+      0.8509,
+      0.8434
+     ],
+     "x": 960,
+     "y": 520,
+     "w": 499,
+     "giro": -1.0
+    }
+   ],
+   "pq": "abre a cena"
+  },
+  {
+   "q": [
+    26,
+    0
+   ],
+   "capitulo": 26,
+   "pq": ""
+  },
+  {
+   "q": [
+    27,
+    0
+   ],
+   "peca": {
+    "doc": "jobim_chico_fic",
+    "w": 2000,
+    "c": 27,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5075,
+     0.4103,
+     0.985
+    ],
+    [
+     null,
+     0.5075,
+     0.5598,
+     0.985
+    ]
+   ],
+   "pq": "fala em \"Em setembro\""
+  },
+  {
+   "q": [
+    27,
+    "letra",
+    -0.12
+   ],
+   "peca": {
+    "doc": "jobim_chico_fic",
+    "w": 2000,
+    "c": 27,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5075,
+     0.5325,
+     0.985
+    ],
+    [
+     null,
+     0.5075,
+     0.4512,
+     0.985
+    ]
+   ],
+   "pq": "detalhe da mesma imagem"
+  },
+  {
+   "q": [
+    27,
+    "uma aposta",
+    -0.12
+   ],
+   "peca": {
+    "doc": "vinicius_1973",
+    "w": 2000,
+    "c": 27,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "vinicius_1973",
+     "x": 960,
+     "y": 538,
+     "w": 448,
+     "giro": -0.8
+    }
+   ],
+   "pq": "fala em \"uma aposta\""
+  },
+  {
+   "q": [
+    28,
+    0
+   ],
+   "peca": {
+    "doc": "vandre_1968",
+    "w": 3072,
+    "c": 28,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "vandre_1968",
+     "x": 960,
+     "y": 538,
+     "w": 491,
+     "giro": -0.8
+    }
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"O público\""
+  },
+  {
+   "q": [
+    28,
+    "uma música",
+    -0.12
+   ],
+   "peca": {
+    "doc": "vandre_1968b",
+    "w": 2162,
+    "c": 28,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5075,
+     0.5356,
+     0.985
+    ],
+    [
+     null,
+     0.5354,
+     0.5408,
+     0.9057
+    ]
+   ],
+   "pq": "fala em \"uma música\""
+  },
+  {
+   "q": [
+    28,
+    9.34
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "linha",
+      628.0,
+      452,
+      1292.0,
+      452,
+      {
+       "q": 11.37,
+       "cor": "ouro",
+       "esp": 9,
+       "dur": 0.6,
+       "c": 28
+      }
+     ],
+     [
+      "txt",
+      130,
+      104,
+      "O PLACAR DO JÚRI",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "tam": [
+     1920,
+     1080
+    ],
+    "c": 28,
+    "semente": 48,
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "SABIÁ",
+     "tx": "109 pontos",
+     "x": 628,
+     "topo": 400,
+     "alt": 112,
+     "tam": 40,
+     "larg": 600,
+     "q": [
+      28,
+      9.99
+     ]
+    },
+    {
+     "faixa": "PRA NÃO DIZER QUE NÃO FALEI DE FLORES",
+     "tx": "106 pontos",
+     "x": 1292,
+     "topo": 400,
+     "alt": 112,
+     "tam": 40,
+     "larg": 600,
+     "q": [
+      28,
+      11.62
+     ]
+    }
+   ],
+   "pq": "painel"
+  },
+  {
+   "q": [
+    29,
+    0
+   ],
+   "peca": {
+    "doc": "vandre_1968",
+    "w": 2010,
+    "c": 29,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Vandré pegou\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "vandre_1968",
+     "x": 960,
+     "y": 530,
+     "w": 493,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    29,
+    "Tom foi embora",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "DEPOIS DA VAIA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 29,
+    "semente": 49,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "SOZINHO",
+     "tx": "no seu fusca",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      29,
+      0.2
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    29,
+    "Dentro do",
+    -0.12
+   ],
+   "peca": {
+    "doc": "tunel",
+    "w": 2010,
+    "c": 29,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Dentro do\"",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    30,
+    0
+   ],
+   "peca": {
+    "doc": "fic_cartaz",
+    "w": 3264,
+    "c": 30,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "fic_cartaz",
+     "x": 960,
+     "y": 538,
+     "w": 418,
+     "giro": -0.8,
+     "cor": 1
+    }
+   ],
+   "pq": "fala em \"Faltava a\""
+  },
+  {
+   "q": [
+    30,
+    "ele mandou",
+    -0.12
+   ],
+   "peca": {
+    "doc": "jobim_chico_fic",
+    "w": 2000,
+    "c": 30,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5075,
+     0.5458,
+     0.985
+    ],
+    [
+     null,
+     0.5075,
+     0.4312,
+     0.985
+    ]
+   ],
+   "pq": "do mesmo capítulo"
+  },
+  {
+   "q": [
+    30,
+    "Chico pegou",
+    -0.12
+   ],
+   "peca": {
+    "doc": "jobim_chico_fic",
+    "w": 2000,
+    "c": 30,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5075,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.5075,
+     0.5,
+     0.985
+    ]
+   ],
+   "sobre": [
+    {
+     "aspas": "Venha urgente. Presença imprescindível. Temos que estar juntos.",
+     "quem": "Telegrama de Tom a Chico Buarque",
+     "esq": 90,
+     "base": 872,
+     "q": [
+      30,
+      "Chico pegou",
+      0.2
+     ]
+    }
+   ],
+   "pq": "fala em \"para dividir\""
+  },
+  {
+   "q": [
+    31,
+    0
+   ],
+   "capitulo": 31,
+   "pq": ""
+  },
+  {
+   "q": [
+    32,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "VERÃO DE 1972",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 32,
+    "semente": 52,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "UM SÍTIO",
+     "tx": "no interior do Rio",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      32,
+      0,
+      1.2
+     ]
+    },
+    {
+     "faixa": "UM BARRACO",
+     "tx": "enquanto a casa era construída",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      32,
+      "num barraco"
+     ]
+    }
+   ],
+   "pq": "fala em \"No verão\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    32,
+    "No fim de",
+    -0.12
+   ],
+   "peca": {
+    "doc": "jobim_1972",
+    "w": 2010,
+    "c": 32,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "jobim_1972",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    32,
+    "Ele escreveu",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "ÁGUAS DE MARÇO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 32,
+    "semente": 52,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "PAPEL DE PÃO",
+     "tx": "onde ele escreveu os versos",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      32,
+      0.3
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    33,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "1972",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 33,
+    "semente": 53,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "O PASQUIM",
+     "tx": "o jornal trazia o disco encartado",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      33,
+      0,
+      1.2
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    33,
+    "Chico Buarque",
+    -0.12
+   ],
+   "peca": {
+    "doc": "jobim_chico_fic",
+    "w": 2335,
+    "c": 33,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.3,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.3,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    34,
+    0
+   ],
+   "peca": {
+    "doc": "elis_praia",
+    "w": 2448,
+    "c": 34,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.4896,
+     0.5278,
+     0.8
+    ],
+    [
+     null,
+     0.4,
+     0.5278,
+     0.8
+    ]
+   ],
+   "pq": "fala em \"A versão\""
+  },
+  {
+   "q": [
+    34,
+    "em dueto",
+    -0.12
+   ],
+   "peca": {
+    "doc": "elis_praia",
+    "w": 3072,
+    "c": 34,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.3962,
+     0.4047,
+     0.58
+    ],
+    [
+     null,
+     0.479,
+     0.4047,
+     0.58
+    ]
+   ],
+   "pq": "detalhe da mesma imagem"
+  },
+  {
+   "q": [
+    34,
+    "Em Los",
+    -0.12
+   ],
+   "peca": {
+    "doc": "jobim_1972",
+    "w": 2000,
+    "c": 34,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "jobim_1972",
+     "x": 960,
+     "y": 538,
+     "w": 781,
+     "giro": -0.8
+    }
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"Tom implicou\""
+  },
+  {
+   "q": [
+    34,
+    "Também",
+    -0.12
+   ],
+   "peca": {
+    "doc": "elis_1970",
+    "w": 2000,
+    "c": 34,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.4944,
+     0.5508,
+     0.985
+    ],
+    [
+     null,
+     0.4944,
+     0.5508,
+     0.985
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "do mesmo capítulo"
+  },
+  {
+   "q": [
+    34,
+    "Elis pensou",
+    -0.12
+   ],
+   "peca": {
+    "doc": "elis_1970",
+    "w": 2000,
+    "c": 34,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.4944,
+     0.5508,
+     0.985
+    ],
+    [
+     null,
+     0.4944,
+     0.5508,
+     0.985
+    ]
+   ],
+   "pq": "fala em \"Elis pensou\""
+  },
+  {
+   "q": [
+    35,
+    0
+   ],
+   "capitulo": 35,
+   "pq": ""
+  },
+  {
+   "q": [
+    36,
+    0
+   ],
+   "peca": {
+    "doc": "mangueira_1992",
+    "w": 3200,
+    "c": 36,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "mangueira_1992",
+     "x": 960,
+     "y": 538,
+     "w": 491,
+     "giro": -0.8,
+     "cor": 1
+    }
+   ],
+   "pq": "fala em \"Em 1992\""
+  },
+  {
+   "q": [
+    36,
+    "Dois anos",
+    -0.12
+   ],
+   "peca": {
+    "doc": "jobim_1965b",
+    "w": 2000,
+    "c": 36,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5633,
+     0.5838,
+     0.8734
+    ],
+    [
+     null,
+     0.4367,
+     0.5838,
+     0.8734
+    ]
+   ],
+   "sobre": [
+    {
+     "data": "8/12/1994",
+     "x": 1590,
+     "y": 470,
+     "q": [
+      36,
+      "8 de"
+     ]
+    }
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"Dois anos\""
+  },
+  {
+   "q": [
+    37,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "1999",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 37,
+    "semente": 57,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "TOM JOBIM",
+     "tx": "o novo nome do Galeão",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      37,
+      0,
+      1.2
+     ]
+    }
+   ],
+   "pq": "fala em \"Quem chega\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    37,
+    "Quem chega",
+    -0.12
+   ],
+   "peca": {
+    "doc": "aeroporto",
+    "w": 2335,
+    "c": 37,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.91605
+    ]
+   ],
+   "pq": "detalhe da mesma imagem",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    38,
+    0
+   ],
+   "peca": {
+    "doc": "jobim_1965",
+    "w": 2114,
+    "c": 38,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.4,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Ele comparou\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    38,
+    "Estima-se",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "NO ACERVO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 38,
+    "semente": 58,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "ANOS 50",
+     "tx": "antes de a bossa nova se firmar",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      38,
+      0.3
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    38,
+    "Ele comparou",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "DISCO POR DISCO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 38,
+    "semente": 58,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "12 MÚSICAS",
+     "tx": "nenhuma aparecia",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      38,
+      "Ele comparou",
+      1.08
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    38,
+    "O livro",
+    -0.12
+   ],
+   "peca": {
+    "doc": "jobim_1965b",
+    "w": 2010,
+    "c": 38,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "jobim_1965b",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "2027",
+     "tx": "o ano do centenário",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      38,
+      "o ano do"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    39,
+    0
+   ],
+   "peca": {
+    "doc": "jobim_1972",
+    "w": 2010,
+    "c": 39,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Numa entrevista\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "jobim_1972",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    39,
+    "aprendido",
+    -0.12
+   ],
+   "peca": {
+    "doc": "estatua",
+    "w": 2335,
+    "c": 39,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.25,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.25,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"aprendido suas\"",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    40,
+    0
+   ],
+   "peca": {
+    "mural": [
+     "jobim_chico_fic",
+     "jobim_1965b",
+     "jobim_1972",
+     "sinatra_1964",
+     "jobim_1965",
+     "pai_jobim",
+     "elizeth_grava",
+     "vinicius_1960",
+     "joao_getz",
+     "fic_cartaz",
+     "getz_1959",
+     "getz_1958",
+     "sinatra_1962",
+     "astrud_1966",
+     "astrud_1970",
+     "sinatra_1960",
+     "vinicius_1973",
+     "vandre_1968",
+     "vandre_1968b",
+     "tunel",
+     "elis_praia",
+     "elis_1970",
+     "mangueira_1992",
+     "aeroporto",
+     "estatua"
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.44,
+     0.3,
+     0.6
+    ],
+    [
+     null,
+     0.56,
+     0.46,
+     0.6
+    ]
+   ],
+   "placas": [
+    {
+     "faixa": "FONTES NO COMENTÁRIO FIXADO",
+     "mi": "",
+     "x": 960,
+     "y": 500,
+     "alt": 92,
+     "tam": 34,
+     "q": [
+      40,
+      0.8
+     ]
+    }
+   ],
+   "dur": 1.2,
+   "trans": "fusao",
+   "pq": ""
+  },
+  {
+   "q": [
+    41,
+    0
+   ],
+   "peca": {
+    "mural": [
+     "jobim_chico_fic",
+     "jobim_1965b",
+     "jobim_1972",
+     "sinatra_1964",
+     "jobim_1965",
+     "pai_jobim",
+     "elizeth_grava",
+     "vinicius_1960",
+     "joao_getz",
+     "fic_cartaz",
+     "getz_1959",
+     "getz_1958",
+     "sinatra_1962",
+     "astrud_1966",
+     "astrud_1970",
+     "sinatra_1960",
+     "vinicius_1973",
+     "vandre_1968",
+     "vandre_1968b",
+     "tunel",
+     "elis_praia",
+     "elis_1970",
+     "mangueira_1992",
+     "aeroporto",
+     "estatua"
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.56,
+     0.46,
+     0.6
+    ],
+    [
+     null,
+     0.44,
+     0.62,
+     0.6
+    ]
+   ],
+   "placas": [
+    {
+     "faixa": "TODA SEMANA, UM NOVO VÍDEO",
+     "tx": "Música: “Entardecer em Ipanema”, trilha original PopDocsBrasil. Fotos: créditos na tela e na descrição.",
+     "x": 960,
+     "topo": 330,
+     "alt": 84,
+     "tam": 25,
+     "larg": 1180,
+     "q": [
+      41,
+      0.6
+     ]
+    }
+   ],
+   "dur": 1.2,
+   "trans": "fusao",
+   "pq": ""
+  }
+ ]
+}

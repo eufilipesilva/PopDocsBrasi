@@ -1,0 +1,3317 @@
+{
+ "0": [
+  {
+   "q": [
+    0,
+    0
+   ],
+   "peca": {
+    "doc": "carmen_1944",
+    "w": 2010,
+    "c": 0,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "carmen_1944",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "NA FRENTE DAS CÂMERAS",
+     "tx": "o ar faltou",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      0,
+      "perdeu o"
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    0,
+    "Ela brincou",
+    -0.12
+   ],
+   "peca": {
+    "doc": "carmen_1943",
+    "w": 2010,
+    "c": 0,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "carmen_1943",
+     "x": 960,
+     "y": 530,
+     "w": 497,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    0,
+    "Horas depois",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "5 DE AGOSTO DE 1955",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 0,
+    "semente": 20,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "HORAS DEPOIS",
+     "tx": "ela morreu em casa",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      0,
+      0.1
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "5": [
+  {
+   "q": [
+    5,
+    0
+   ],
+   "peca": {
+    "doc": "marco_canaveses",
+    "w": 2335,
+    "c": 5,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "marco_canaveses",
+     "x": 590,
+     "y": 530,
+     "w": 502,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "PORTUGAL",
+     "tx": "onde Carmen nasceu, em 1909",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      5,
+      "Portugal"
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    5,
+    "Veio para",
+    -0.12
+   ],
+   "peca": {
+    "doc": "av_rio_branco",
+    "w": 2335,
+    "c": 5,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8
+  },
+  {
+   "q": [
+    5,
+    "O pai era",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A FAMÍLIA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 5,
+    "semente": 25,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "O PAI",
+     "tx": "barbeiro",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      5,
+      0.1
+     ]
+    },
+    {
+     "faixa": "O APELIDO",
+     "tx": "veio de um tio, fã da ópera “Carmen”",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      5,
+      "O apelido"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "6": [
+  {
+   "q": [
+    6,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O PRIMEIRO TRABALHO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 6,
+    "semente": 26,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "AOS 15 ANOS",
+     "tx": "numa loja",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      6,
+      0.2
+     ]
+    },
+    {
+     "faixa": "CHAPÉUS",
+     "tx": "ela aprendeu a fazer",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      6,
+      "aprendeu"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    6,
+    "Anos depois",
+    -0.12
+   ],
+   "peca": {
+    "doc": "argentina_1940b",
+    "w": 2010,
+    "c": 6,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "argentina_1940b",
+     "x": 960,
+     "y": 530,
+     "w": 462,
+     "giro": 1.0
+    }
+   ]
+  }
+ ],
+ "7": [
+  {
+   "q": [
+    7,
+    0
+   ],
+   "peca": {
+    "doc": "carmen_1930",
+    "w": 2010,
+    "c": 7,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "carmen_1930",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "CARMEN MIRANDA",
+     "tx": "o nome artístico, em 1929",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      7,
+      "Carmen Miranda"
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    7,
+    "Era para",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O PAI",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 7,
+    "semente": 27,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "ELE NÃO SABIA",
+     "tx": "por isso o outro nome",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      7,
+      0.2
+     ]
+    },
+    {
+     "faixa": "ELE DESCOBRIU",
+     "tx": "e ficou furioso",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      7,
+      "descobriu"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    7,
+    "Mas a filha",
+    -0.12
+   ],
+   "peca": {
+    "doc": "estudantes_1935",
+    "w": 2010,
+    "c": 7,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "estudantes_1935",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ]
+  }
+ ],
+ "23": [
+  {
+   "q": [
+    23,
+    0
+   ],
+   "peca": {
+    "doc": "argentina_1940b",
+    "w": 2010,
+    "c": 23,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "argentina_1940b",
+     "x": 960,
+     "y": 530,
+     "w": 462,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    23,
+    "A resposta",
+    -0.12
+   ],
+   "peca": {
+    "doc": "urca",
+    "w": 2010,
+    "c": 23,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    23,
+    "O título já",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O SAMBA NOVO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 23,
+    "semente": 43,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "“AMERICANIZADA”",
+     "tx": "Disseram que eu voltei americanizada",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      23,
+      "americanizada"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    23,
+    "Mas doeu",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "DEPOIS DE 1940",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 23,
+    "semente": 43,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "14 ANOS",
+     "tx": "sem voltar ao Brasil",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      23,
+      "14 anos"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "27": [
+  {
+   "q": [
+    27,
+    0
+   ],
+   "peca": {
+    "doc": "carmen_1941",
+    "w": 2010,
+    "c": 27,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "carmen_1941",
+     "x": 960,
+     "y": 530,
+     "w": 515,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    27,
+    "No começo",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O CONTRATO COM LEE SHUBERT",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 27,
+    "semente": 47,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "50%",
+     "tx": "iam para o empresário",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      27,
+      "metade ia"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    27,
+    "Em 1942",
+    -0.12
+   ],
+   "peca": {
+    "doc": "carmen_1943",
+    "w": 2010,
+    "c": 27,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "carmen_1943",
+     "x": 590,
+     "y": 530,
+     "w": 497,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "LIVRE",
+     "tx": "ela pagou para sair do contrato",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      27,
+      "ela pagou"
+     ]
+    }
+   ]
+  }
+ ],
+ "29": [
+  {
+   "q": [
+    29,
+    0
+   ],
+   "peca": {
+    "doc": "boemia_1943",
+    "w": 2010,
+    "c": 29,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "boemia_1943",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "BANANAS",
+     "tx": "e morangos na cabeça",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      29,
+      "pôs bananas"
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    29,
+    "No Brasil",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A CENSURA DE GETÚLIO VARGAS",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 29,
+    "semente": 49,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "BANANAS DEMAIS",
+     "tx": "o filme irritou a censura",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      29,
+      "irritou"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "36": [
+  {
+   "q": [
+    36,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "RIO DE JANEIRO, AGOSTO DE 1955",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 36,
+    "semente": 56,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "A VOLTA",
+     "tx": "de avião, uma semana depois",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      36,
+      "de avião"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    36,
+    "Cruzou a",
+    -0.12
+   ],
+   "peca": {
+    "doc": "cortejo_1955",
+    "w": 2010,
+    "c": 36,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8
+  },
+  {
+   "q": [
+    36,
+    "Fala-se",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "NO CORTEJO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 36,
+    "semente": 56,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "MEIO MILHÃO",
+     "tx": "de pessoas, na estimativa mais repetida",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      36,
+      "meio milhão"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    36,
+    "O velho amigo",
+    -0.12
+   ],
+   "peca": {
+    "doc": "carmen_1935",
+    "w": 2010,
+    "c": 36,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "carmen_1935",
+     "x": 960,
+     "y": 530,
+     "w": 533,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    36,
+    "Quem o",
+    -0.12
+   ],
+   "peca": {
+    "doc": "caymmi_1941",
+    "w": 2010,
+    "c": 36,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "caymmi_1941",
+     "x": 590,
+     "y": 530,
+     "w": 460,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "DORIVAL CAYMMI",
+     "tx": "amparou o amigo",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      36,
+      "foi Dorival"
+     ]
+    }
+   ]
+  }
+ ],
+ "10": [
+  {
+   "q": [
+    10,
+    0
+   ],
+   "peca": {
+    "doc": "estudantes_1935",
+    "w": 2010,
+    "c": 10,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.35,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.35,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    10,
+    "Ela virou",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "NO RÁDIO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 10,
+    "semente": 30,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "A MAIS CARA",
+     "tx": "entre as cantoras do Brasil",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      10,
+      "mais cara"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    10,
+    "Foi um locutor",
+    -0.12
+   ],
+   "peca": {
+    "doc": "carmen_1935b",
+    "w": 2010,
+    "c": 10,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "carmen_1935b",
+     "x": 590,
+     "y": 530,
+     "w": 469,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "A PEQUENA NOTÁVEL",
+     "tx": "1,50 m e poucos",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      10,
+      "a Pequena"
+     ]
+    }
+   ]
+  }
+ ],
+ "11": [
+  {
+   "q": [
+    11,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "SÃO PAULO, 1937",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 11,
+    "semente": 31,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "NOS OMBROS",
+     "tx": "do teatro até a sacada da rádio Record",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      11,
+      "nos ombros"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    11,
+    "Dali",
+    -0.12
+   ],
+   "peca": {
+    "doc": "alo_1935",
+    "w": 2010,
+    "c": 11,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "alo_1935",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ]
+  }
+ ],
+ "14": [
+  {
+   "q": [
+    14,
+    0
+   ],
+   "peca": {
+    "doc": "argentina_1940c",
+    "w": 2010,
+    "c": 14,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "argentina_1940c",
+     "x": 960,
+     "y": 530,
+     "w": 534,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    14,
+    "Era das",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A DONA DA ROUPA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 14,
+    "semente": 34,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "MULHERES NEGRAS",
+     "tx": "da Bahia, que já se vestiam assim",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      14,
+      "mulheres negras"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    14,
+    "E a canção",
+    -0.12
+   ],
+   "peca": {
+    "doc": "argentina_1940b",
+    "w": 2010,
+    "c": 14,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "argentina_1940b",
+     "x": 960,
+     "y": 530,
+     "w": 462,
+     "giro": 1.0
+    }
+   ]
+  }
+ ],
+ "15": [
+  {
+   "q": [
+    15,
+    0
+   ],
+   "peca": {
+    "doc": "ary_1939",
+    "w": 2010,
+    "c": 15,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "ary_1939",
+     "x": 590,
+     "y": 530,
+     "w": 381,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "ARY BARROSO",
+     "tx": "cobrou caro demais",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      15,
+      "Ele cobrou"
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    15,
+    "Aí se",
+    -0.12
+   ],
+   "peca": {
+    "doc": "carmen_1935",
+    "w": 2010,
+    "c": 15,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "carmen_1935",
+     "x": 960,
+     "y": 530,
+     "w": 533,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    15,
+    "Era Dorival",
+    -0.12
+   ],
+   "peca": {
+    "doc": "caymmi_1938",
+    "w": 2010,
+    "c": 15,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "caymmi_1938",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "DORIVAL CAYMMI",
+     "tx": "o jovem da canção sobre a Bahia",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      15,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    15,
+    "A música era",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A MÚSICA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 15,
+    "semente": 35,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "O QUE É QUE A BAIANA TEM?",
+     "tx": "de Dorival Caymmi",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      15,
+      "\"O que"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    15,
+    "Para cantar",
+    -0.12
+   ],
+   "peca": {
+    "doc": "argentina_1940",
+    "w": 2010,
+    "c": 15,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "argentina_1940",
+     "x": 960,
+     "y": 530,
+     "w": 420,
+     "giro": 1.0
+    }
+   ]
+  }
+ ],
+ "20": [
+  {
+   "q": [
+    20,
+    0
+   ],
+   "peca": {
+    "doc": "argentina_1940c",
+    "w": 2010,
+    "c": 20,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "argentina_1940c",
+     "x": 590,
+     "y": 530,
+     "w": 534,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "NAS LOJAS",
+     "tx": "roupas, sapatos e turbantes copiados",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      20,
+      "copiaram"
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    20,
+    "A moça que",
+    -0.12
+   ],
+   "peca": {
+    "doc": "carmen_1939",
+    "w": 2010,
+    "c": 20,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "carmen_1939",
+     "x": 960,
+     "y": 530,
+     "w": 511,
+     "giro": 1.0
+    }
+   ]
+  }
+ ],
+ "22": [
+  {
+   "q": [
+    22,
+    0
+   ],
+   "peca": {
+    "doc": "av_rio_branco",
+    "w": 2335,
+    "c": 22,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    22,
+    "Dias depois",
+    -0.12
+   ],
+   "peca": {
+    "doc": "urca",
+    "w": 2010,
+    "c": 22,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8
+  },
+  {
+   "q": [
+    22,
+    "Cumprimentou",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "CASSINO DA URCA, 1940",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 22,
+    "semente": 42,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "EM INGLÊS",
+     "tx": "o cumprimento",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      22,
+      "em inglês"
+     ]
+    },
+    {
+     "faixa": "GELO",
+     "tx": "a resposta da plateia",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      22,
+      "A plateia"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    22,
+    "Diziam",
+    -0.12
+   ],
+   "peca": {
+    "doc": "carmen_1939",
+    "w": 2010,
+    "c": 22,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "carmen_1939",
+     "x": 960,
+     "y": 530,
+     "w": 511,
+     "giro": 1.0
+    }
+   ]
+  }
+ ],
+ "25": [
+  {
+   "q": [
+    25,
+    0
+   ],
+   "peca": {
+    "doc": "noite_1941",
+    "w": 2010,
+    "c": 25,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    25,
+    "Em plena",
+    -0.12
+   ],
+   "peca": {
+    "doc": "havana_1941",
+    "w": 2010,
+    "c": 25,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "havana_1941",
+     "x": 960,
+     "y": 530,
+     "w": 516,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    25,
+    "Em março",
+    -0.12
+   ],
+   "peca": {
+    "doc": "chines",
+    "w": 2010,
+    "c": 25,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "chines",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "TEATRO CHINÊS",
+     "tx": "mãos e sapatos no cimento, 1941",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      25,
+      "Teatro Chinês"
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    25,
+    "Foi a primeira",
+    -0.12
+   ],
+   "peca": {
+    "doc": "carmen_1941",
+    "w": 2010,
+    "c": 25,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "carmen_1941",
+     "x": 960,
+     "y": 530,
+     "w": 515,
+     "giro": 1.0
+    }
+   ]
+  }
+ ],
+ "28": [
+  {
+   "q": [
+    28,
+    0
+   ],
+   "peca": {
+    "doc": "argentina_1940",
+    "w": 2010,
+    "c": 28,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "argentina_1940",
+     "x": 960,
+     "y": 530,
+     "w": 420,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    28,
+    "uma brasileira",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O PRIMEIRO FILME AMERICANO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 28,
+    "semente": 48,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "BRASILEIRA",
+     "tx": "vestida de baiana",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      28,
+      0
+     ]
+    },
+    {
+     "faixa": "ARGENTINA",
+     "tx": "o papel no filme",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      28,
+      "no papel"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    28,
+    "Hollywood não",
+    -0.12
+   ],
+   "peca": {
+    "doc": "argentina_1940b",
+    "w": 2010,
+    "c": 28,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "argentina_1940b",
+     "x": 960,
+     "y": 530,
+     "w": 462,
+     "giro": 1.0
+    }
+   ]
+  }
+ ],
+ "31": [
+  {
+   "q": [
+    31,
+    0
+   ],
+   "peca": {
+    "doc": "carmen_1943",
+    "w": 2010,
+    "c": 31,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "carmen_1943",
+     "x": 960,
+     "y": 530,
+     "w": 497,
+     "giro": 1.0
+    }
+   ]
+  },
+  {
+   "q": [
+    31,
+    "E a guerra",
+    -0.12
+   ],
+   "peca": {
+    "doc": "carmen_1944",
+    "w": 2010,
+    "c": 31,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "carmen_1944",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "A GUERRA ACABOU",
+     "tx": "e os papéis bons também",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      31,
+      "acabou"
+     ]
+    }
+   ]
+  }
+ ],
+ "32": [
+  {
+   "q": [
+    32,
+    0
+   ],
+   "peca": {
+    "doc": "copacabana_1947",
+    "w": 2010,
+    "c": 32,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.38303837953091685,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.3565756929637527,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    32,
+    "Fez shows",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "DEPOIS DA GUERRA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 32,
+    "semente": 52,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "INGLATERRA",
+     "tx": "shows",
+     "x": 386.66666666666663,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      32,
+      "na Inglaterra"
+     ]
+    },
+    {
+     "faixa": "HAVAÍ",
+     "tx": "shows",
+     "x": 960.0,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      32,
+      "no Havaí"
+     ]
+    },
+    {
+     "faixa": "EUROPA",
+     "tx": "da Itália à Escandinávia",
+     "x": 1533.3333333333335,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      32,
+      "pela Europa"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    32,
+    "Tomava remédio",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "LONGE DO PALCO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 32,
+    "semente": 52,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "REMÉDIO",
+     "tx": "para acordar e para dormir",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      32,
+      0.2
+     ]
+    },
+    {
+     "faixa": "DEPRESSÃO",
+     "tx": "e uma clínica, com choques elétricos",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      32,
+      "A depressão"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "33": [
+  {
+   "q": [
+    33,
+    0
+   ],
+   "peca": {
+    "doc": "assis_1954",
+    "w": 2010,
+    "c": 33,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "assis_1954",
+     "x": 590,
+     "y": 530,
+     "w": 488,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "DEZEMBRO DE 1954",
+     "tx": "14 anos depois",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      33,
+      "enfim"
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    33,
+    "viu os",
+    -0.12
+   ],
+   "peca": {
+    "doc": "carmen_ary",
+    "w": 2010,
+    "c": 33,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.4,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    33,
+    "Passou quatro",
+    -0.12
+   ],
+   "peca": {
+    "doc": "scena_1955",
+    "w": 2010,
+    "c": 33,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "scena_1955",
+     "x": 960,
+     "y": 530,
+     "w": 472,
+     "giro": 1.0
+    }
+   ]
+  }
+ ],
+ "35": [
+  {
+   "q": [
+    35,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "PROGRAMA DE JIMMY DURANTE",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 35,
+    "semente": 55,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "A ÚLTIMA GRAVAÇÃO",
+     "tx": "4 de agosto de 1955",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      35,
+      0.3
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    35,
+    "Foi ali",
+    -0.12
+   ],
+   "peca": {
+    "doc": "scena_1955",
+    "w": 2010,
+    "c": 35,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "scena_1955",
+     "x": 590,
+     "y": 530,
+     "w": 472,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "“NÃO CONSIGO RESPIRAR”",
+     "tx": "disse, sorrindo",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      35,
+      "Não consigo"
+     ]
+    }
+   ]
+  },
+  {
+   "q": [
+    35,
+    "De madrugada",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "EM CASA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 35,
+    "semente": 55,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "46 ANOS",
+     "tx": "o coração parou",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      35,
+      "Tinha 46"
+     ]
+    }
+   ],
+   "pq": "quadro do canal",
+   "trans": "corte"
+  }
+ ],
+ "37": [
+  {
+   "q": [
+    37,
+    0
+   ],
+   "peca": {
+    "doc": "cortejo_1955",
+    "w": 2010,
+    "c": 37,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "corte"
+  },
+  {
+   "q": [
+    37,
+    "Disseram",
+    -0.12
+   ],
+   "peca": {
+    "doc": "carmen_1935",
+    "w": 2010,
+    "c": 37,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "escolhida à mão",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "carmen_1935",
+     "x": 960,
+     "y": 530,
+     "w": 533,
+     "giro": 1.0
+    }
+   ]
+  }
+ ],
+ "3": [
+  {
+   "q": [
+    3,
+    0
+   ],
+   "peca": {
+    "doc": "urca",
+    "w": 2048,
+    "c": 3,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.4925,
+     0.6306,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.6069,
+     0.8582
+    ]
+   ],
+   "sobre": [
+    {
+     "titulo": "A ELITE VIROU A CARA",
+     "alt": 180,
+     "kick": "POPDOCSBRASIL · DOSSIÊ",
+     "mi": "",
+     "y": 640,
+     "q": [
+      3,
+      0.5
+     ]
+    }
+   ],
+   "dur": 1.2,
+   "trans": "fusao",
+   "pq": "fundo do título",
+   "cards": [],
+   "mao": 1
+  }
+ ],
+ "19.1": {
+  "cards": [
+   {
+    "foto": "bando_1942",
+    "x": 960,
+    "y": 538,
+    "w": 960,
+    "giro": -0.8,
+    "ate": [
+     19,
+     "Cantava"
+    ]
+   },
+   {
+    "foto": "carmen_1939",
+    "recorte": [
+     0.081,
+     0,
+     1,
+     0.8989
+    ],
+    "x": 960,
+    "y": 520,
+    "w": 499,
+    "giro": -1.0,
+    "cor": 1,
+    "q": [
+     19,
+     "Cantava"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "slug": "timmaia",
+ "falas_conferidas": 75,
+ "achados": [
+  {
+   "onde": "[41]",
+   "gravidade": "ajuste",
+   "texto_atual": "Quase ninguém comprou. As rádios não tocavam, e os shows sumiram.",
+   "problema": "A BBC registra uma exceção: \"Que Beleza\" tocou.",
+   "prova": "Com exceção de Que beleza , talvez a canção menos doutrinária dos dois discos, nenhuma outra faixa de Tim Maia Racional tocou nas rádios.",
+   "link": "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html",
+   "sugestao": "Quase ninguém comprou. As rádios só tocavam uma música, e os shows sumiram."
+  },
+  {
+   "onde": "[57] e TELA antes de [57]",
+   "gravidade": "ajuste",
+   "texto_atual": "Em 2006, ele voltou às lojas, em CD.",
+   "problema": "A fonte fala só do volume 1. O roteiro trata de dois discos.",
+   "prova": "Em 2006, seu LP “Tim Maia Racional volume 1”, gravado em 1975",
+   "link": "https://dicionariompb.com.br/artista/tim-maia/",
+   "sugestao": "Em 2006, o primeiro volume voltou às lojas, em CD. Tiveram de restaurar o som a partir de uma cópia: as fitas originais estavam perdidas."
+  },
+  {
+   "onde": "[20]",
+   "gravidade": "ajuste",
+   "texto_atual": "Elis Regina o chamou para um dueto.",
+   "problema": "A fonte diz que ele foi convidado para gravar com Elis, sem dizer quem convidou.",
+   "prova": "foi convidado para gravar, em dueto com Elis Regina, a faixa “These are the songs”",
+   "link": "https://dicionariompb.com.br/artista/tim-maia/",
+   "sugestao": "Aos poucos, as portas abriram. Roberto gravou uma música dele. E Tim foi convidado para um dueto com Elis Regina."
+  },
+  {
+   "onde": "YT: título",
+   "gravidade": "ajuste",
+   "texto_atual": "Tim Maia: o disco que ele passou a vida tentando apagar",
+   "problema": "Os discos são de 1975 e 1976, quando ele já tinha mais de 30 anos. A fala [1] diz certo: o resto da vida.",
+   "prova": "Já Tim passou a renegar, até o fim da vida, tudo que remetesse a essa fase",
+   "link": "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html",
+   "sugestao": "Tim Maia: o disco que ele tentou apagar até o fim da vida"
+  },
+  {
+   "onde": "YT: descrição",
+   "gravidade": "ajuste",
+   "texto_atual": "as lendas que os próprios músicos desmentem",
+   "problema": "Quem desmente é Paulinho Guitarra. Serginho Trombone, também da banda, confirma a dos instrumentos brancos, como mostram as falas [48] e [49].",
+   "prova": "Pintamos todos os instrumentos de branco, até a bateria",
+   "link": "https://www.correiobraziliense.com.br/mundo/2025/04/7100802-tim-maia-racional-por-que-cantor-fez-de-tudo-para-que-disco-sumisse-do-mapa.html",
+   "sugestao": "as lendas que dividem os próprios músicos"
+  }
+ ],
+ "nao_deu_para_conferir": [
+  "Datas e legendas das fotos de tela: as fontes de texto não tratam das fotos, não foram conferidas."
+ ]
+}

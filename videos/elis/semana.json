@@ -1,0 +1,390 @@
+{
+ "assunto": "Elis Regina",
+ "comeca": "2027-01-26",
+ "chamada": [
+  "diz",
+  "O dossiê completo está no canal PopDocsBrasil. Te vejo lá!"
+ ],
+ "papel": [
+  "chaplin_1918",
+  "edu_1967",
+  "protesto_1968"
+ ],
+ "shorts": [
+  {
+   "nome": "tumulo",
+   "pergunta": "Henfil foi justo ou cruel?",
+   "yt": [
+    "Elis Regina foi enterrada viva num desenho",
+    "O cartum que enterrou Elis Regina"
+   ],
+   "desc": "Em 1972, Elis Regina cantou na Olimpíada do Exército. Henfil respondeu no Pasquim com um túmulo desenhado.",
+   "tags": "Henfil, O Pasquim, ditadura militar, Olimpíada do Exército, 1972",
+   "voz": [
+    [
+     "diz",
+     "O coveiro era um cartunista: Henfil. Ele tinha um personagem, dono de um cemitério. E enterrava ali os famosos que chegavam perto da ditadura. O que Elis tinha feito? Primeiro, chamou o povo na TV para cantar o hino, numa festa do governo. Ele a desenhou regendo um coral de mortos-vivos. Depois, ela cantou na Olimpíada do Exército. Na edição seguinte, já estava no túmulo. Por que ela aceitou cantar? Ela disse que foi por medo. Um ex-empresário disse que foi pelo dinheiro. E você, em quem acredita?"
+    ]
+   ],
+   "abre": {
+    "diz": "Em 1972, enterraram Elis Regina viva. Num cemitério de papel.",
+    "socos": [
+     {
+      "em": "Num cemitério",
+      "texto": "NUM CEMITÉRIO|DE PAPEL",
+      "foto": "henfil_1971b"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "elis_1971",
+    "titulo": "ENTERRADA|VIVA",
+    "faixa": "num desenho, em 1972"
+   },
+   "fontes_fala": [
+    "UFU"
+   ],
+   "fotos": {
+    "O coveiro era": "henfil_1971b",
+    "Ele tinha um": "#CABÔCO|MAMADÔ",
+    "E enterrava ali": "henfil_1971b",
+    "chegavam perto": "tanques_1968",
+    "O que Elis": "elis_1972b",
+    "Por que ela": "elis_1971",
+    "E você": "elis_1972",
+    "Primeiro, chamou": "@icone television",
+    "Ele a desenhou": "@gente 9/9 skull",
+    "Depois, ela": "@ano 1972",
+    "Na edição": "@icone cross",
+    "Ela disse que": "@icone smiley-nervous",
+    "Um ex-empresário": "@icone money",
+    "E você, em": "@icone smiley-nervous?money"
+   },
+   "epocas": {
+    "chegavam perto": 0
+   }
+  },
+  {
+   "nome": "vaia",
+   "pergunta": "Quem é a maior cantora do Brasil?",
+   "yt": [
+    "Vaiaram Elis Regina, e Caetano Veloso gritou",
+    "O dia em que Caetano defendeu Elis Regina"
+   ],
+   "desc": "No Phono 73, em São Paulo, Elis Regina foi vaiada. Caetano Veloso saiu em defesa dela.",
+   "tags": "Caetano Veloso, Phono 73, Cálice, Chico Buarque, Gilberto Gil, 1973",
+   "voz": [
+    [
+     "diz",
+     "São Paulo, 1973. Alguém grita da plateia: vai cantar na Olimpíada do Exército! Um ano antes, Elis Regina tinha cantado para os militares. O público não esqueceu. Aí, no meio do barulho, outra voz corta tudo. Pede respeito à maior cantora do Brasil. Quem era? Caetano Veloso. E o dia ainda guardava mais uma. Cortaram os microfones de Chico Buarque e Gilberto Gil, que cantavam Cálice. E Elis? Três meses depois, foi cantar para estudantes: 36 dias de shows em universidades."
+    ]
+   ],
+   "abre": {
+    "diz": "A maior cantora do Brasil entra no palco. E recebe uma vaia.",
+    "socos": [
+     {
+      "em": "E recebe",
+      "texto": "E RECEBE|UMA VAIA",
+      "foto": "elis_1972"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "elis_1972b",
+    "titulo": "VAIARAM|ELIS REGINA",
+    "faixa": "e Caetano respondeu"
+   },
+   "fontes_fala": [
+    "UFU",
+    "CRAVO"
+   ],
+   "fotos": {
+    "Um ano antes": "elis_1972",
+    "O público não": "censura_1968",
+    "Aí, no meio": "elis_1972b",
+    "Quem era?": "caetano_1968",
+    "E o dia ainda": "chico_1968",
+    "e Gilberto Gil": "gil_1972",
+    "E Elis?": "elis_1971",
+    "São Paulo, 1973": "@mapa São Paulo|1973",
+    "vai cantar na": "@icone megaphone",
+    "Pede respeito": "@icone hand-palm",
+    "Cortaram os": "@icone x:microphone-stage",
+    "36 dias": "@dias 36"
+   },
+   "epocas": {
+    "O público não": 0,
+    "Quem era": 0,
+    "E o dia": 0
+   }
+  },
+  {
+   "nome": "hino",
+   "pergunta": "Você perdoaria?",
+   "yt": [
+    "Como nasceu o hino da anistia na voz de Elis Regina",
+    "A música de Elis que virou hino da anistia"
+   ],
+   "desc": "\"O bêbado e a equilibrista\" nasceu no dia da morte de Chaplin e virou o hino da anistia em 1979.",
+   "tags": "O bêbado e a equilibrista, João Bosco, Aldir Blanc, Betinho, Henfil, anistia",
+   "voz": [
+    [
+     "diz",
+     "O que aconteceu no meio? Uma conversa num restaurante, um choro e uma música. Natal de 1977. Morre Charlie Chaplin, e João Bosco começa a tocar uma canção dele. Dali sai outra melodia. Aldir Blanc escreve a letra. Elis escuta num camarim e quer gravar na hora. Era O bêbado e a equilibrista. Virou o hino da anistia. E um dos exilados que o país queria de volta era irmão do cartunista. Do Henfil. Ele desenhou de novo. E, desta vez, escreveu: Elis sabe o que está cantando."
+    ]
+   ],
+   "abre": {
+    "diz": "Um cartunista enterrou Elis Regina num desenho. Sete anos depois, desenhou uma homenagem.",
+    "socos": [
+     {
+      "em": "Sete anos",
+      "texto": "DEPOIS,|A HOMENAGEM",
+      "foto": "henfil_1971b"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "elis_praia",
+    "titulo": "O HINO|DA ANISTIA",
+    "faixa": "na voz de Elis Regina"
+   },
+   "fontes_fala": [
+    "UFU",
+    "UFU2",
+    "BOSCO",
+    "CRAVO"
+   ],
+   "fotos": {
+    "O que aconteceu": "elis_1979",
+    "Morre Charlie": "chaplin_1918",
+    "Dali sai": "chaplin_1918b",
+    "Elis escuta": "elis_1979",
+    "Era O bêbado": "#O BÊBADO|E A EQUILIBRISTA",
+    "Virou o hino": "protesto_1968b",
+    "Do Henfil": "henfil_1971b",
+    "Ele desenhou": "henfil_1971b",
+    "E, desta vez": "elis_1979",
+    "Natal de 1977": "@data 25 dezembro 1977",
+    "Aldir Blanc": "@icone pencil",
+    "E um dos": "@icone airplane-takeoff>house"
+   },
+   "epocas": {
+    "Morre Charlie": 0,
+    "Dali sai": 0,
+    "Virou o hino": 0,
+    "E um dos": 0
+   }
+  },
+  {
+   "nome": "guitarra",
+   "pergunta": "Você marcharia com ela?",
+   "yt": [
+    "Elis Regina marchou contra a guitarra elétrica",
+    "A passeata contra a guitarra elétrica existiu"
+   ],
+   "desc": "Em 1967, Elis Regina, Gilberto Gil e Edu Lobo marcharam em São Paulo contra a americanização da música brasileira.",
+   "tags": "guitarra elétrica, passeata, Gilberto Gil, Edu Lobo, MPB, 1967",
+   "voz": [
+    [
+     "diz",
+     "São Paulo, 1967. Uma das líderes é Elis Regina. Ao lado dela, Gilberto Gil. O que a guitarra fez de errado? Nada. Ela era só o símbolo. A briga era contra a americanização da música brasileira. Agora pula para 1974. Elis vai aos Estados Unidos gravar um disco com Tom Jobim. E quem reclama da guitarra elétrica no estúdio? Ele. Dois anos depois da passeata, Elis já tinha guitarra na própria banda."
+    ]
+   ],
+   "abre": {
+    "diz": "Já teve passeata contra a guitarra elétrica no Brasil. E olha quem estava na frente.",
+    "socos": [
+     {
+      "em": "E olha",
+      "texto": "OLHA QUEM|ESTAVA LÁ",
+      "foto": "elis_1965"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "elis_1972",
+    "titulo": "CONTRA A|GUITARRA",
+    "faixa": "a marcha de 1967"
+   },
+   "fontes_fala": [
+    "UFU",
+    "CRAVO",
+    "UEM"
+   ],
+   "fotos": {
+    "Uma das líderes": "elis_1965",
+    "Ao lado dela": "gil_1967",
+    "A briga era": "edu_1967",
+    "E quem reclama": "elis_1971",
+    "Ele.": "jobim_1972",
+    "Dois anos depois": "elis_1970",
+    "São Paulo, 1967": "@mapa São Paulo|1967",
+    "O que a guitarra": "@icone guitarra",
+    "Ela era só": "@icone x:guitarra",
+    "Agora pula": "@periodo 1967-1974",
+    "Elis vai aos": "@mapa Los Angeles|1974"
+   }
+  },
+  {
+   "nome": "guri",
+   "pergunta": "Você já travou na hora H?",
+   "yt": [
+    "Elis Regina se recusou a cantar aos 7 anos",
+    "O começo de Elis Regina no rádio"
+   ],
+   "desc": "Aos sete anos, Elis foi ao Clube do Guri e se recusou a cantar. Voltou em 1956 e não parou mais.",
+   "tags": "Clube do Guri, Porto Alegre, Arrastão, Pimentinha, rádio",
+   "voz": [
+    [
+     "diz",
+     "Porto Alegre. Ela tem sete anos e vai a um programa infantil. Chega a hora, e ela se recusa. Podia ter acabado ali. Em 1956, ela volta. E desta vez canta. Fica no elenco, com um pequeno cachê e presente dos patrocinadores. Ainda no colégio, vem o primeiro contrato. A mãe deixa, com uma condição: nota boa. E aos vinte anos? A menina que não quis cantar comandava um programa toda semana na televisão."
+    ]
+   ],
+   "abre": {
+    "diz": "Na primeira vez no rádio, Elis Regina não cantou.",
+    "socos": [
+     {
+      "em": "Elis Regina",
+      "texto": "ELA NÃO|CANTOU",
+      "foto": "elis_1965"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "elis_1965",
+    "titulo": "ELA SE RECUSOU|A CANTAR",
+    "faixa": "Elis Regina, aos 7 anos"
+   },
+   "fontes_fala": [
+    "CRAVO",
+    "ECO"
+   ],
+   "fotos": {
+    "Podia ter": "casa_infancia",
+    "Fica no elenco": "porto_alegre_50",
+    "E desta vez canta": "elis_1965",
+    "A mãe deixa": "porto_alegre_50",
+    "A menina que": "elis_jair",
+    "Porto Alegre.": "@mapa Porto Alegre",
+    "Ela tem sete": "@icone radio",
+    "Chega a hora": "@icone x:microphone-stage",
+    "Em 1956": "@ano 1956",
+    "Ainda no colégio": "@icone graduation-cap>signature",
+    "com uma condição": "@icone exam",
+    "E aos vinte": "@icone television"
+   },
+   "epocas": {
+    "Ela tem": 0,
+    "Podia": 0,
+    "E aos": 0
+   }
+  },
+  {
+   "nome": "brilhante",
+   "pergunta": "Qual presente você pediria?",
+   "yt": [
+    "O presente que Elis Regina pediu à gravadora",
+    "Elis Regina podia pedir um carro e pediu Tom Jobim"
+   ],
+   "desc": "De \"Elis e Tom\" a \"Falso Brilhante\": 257 apresentações e 280 mil pessoas.",
+   "tags": "Elis e Tom, Falso Brilhante, Belchior, Tom Jobim, 1974",
+   "voz": [
+    [
+     "diz",
+     "Elis Regina fazia dez anos de gravadora. Outros artistas pediam carro, pediam dinheiro. Ela pediu um disco. Com Tom Jobim. Foram gravar em Los Angeles. E o presente quase azedou: teve conflito no estúdio, e ela quis fazer as malas. Ficou. E nasceu Elis e Tom. No ano seguinte, ela foi mais longe: juntou música e teatro num espetáculo só. Falso Brilhante. 280 mil pessoas foram assistir. Quem ia querer o carro?"
+    ]
+   ],
+   "abre": {
+    "diz": "Ela podia pedir um carro de presente. Pediu uma coisa que ninguém pedia.",
+    "socos": [
+     {
+      "em": "Pediu uma",
+      "texto": "PEDIU OUTRA|COISA",
+      "foto": "elis_1974"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "elis_1970",
+    "titulo": "O PRESENTE|DE ELIS",
+    "faixa": "um disco com Tom Jobim"
+   },
+   "fontes_fala": [
+    "BOSCO",
+    "CRAVO",
+    "UEM"
+   ],
+   "fotos": {
+    "Elis Regina fazia": "elis_1972",
+    "Ela pediu um": "elis_1974",
+    "Com Tom": "jobim_1972",
+    "E o presente": "elis_1974",
+    "Ficou.": "jobim_1972",
+    "No ano seguinte": "elis_1971",
+    "Falso Brilhante": "#FALSO|BRILHANTE",
+    "Quem ia": "elis_1972b",
+    "Outros artistas": "@icone car-profile?money",
+    "Foram gravar": "@mapa Los Angeles|1974",
+    "e ela quis": "@icone suitcase-rolling",
+    "E nasceu": "@icone vinyl-record",
+    "juntou música": "@icone music-notes+mask-happy",
+    "280 mil": "@multidao",
+    "Quem ia querer": "@icone x:car-profile"
+   }
+  },
+  {
+   "nome": "camiseta",
+   "pergunta": "O que você escreveria na sua bandeira?",
+   "yt": [
+    "A camiseta que Elis Regina não pôde usar",
+    "O nome de Elis no lugar de Ordem e Progresso"
+   ],
+   "desc": "No velório, Elis vestia uma camiseta com a bandeira do Brasil e o nome dela no lugar de \"Ordem e Progresso\".",
+   "tags": "Saudade do Brasil, Teatro Bandeirantes, 1982, bandeira do Brasil",
+   "voz": [
+    [
+     "diz",
+     "Era uma camiseta. O que ela tinha de tão grave? Era a bandeira do Brasil. Só que faltava uma coisa. No lugar de Ordem e Progresso, estava escrito o nome dela. Ela quis usar num show. Não pôde. Dois anos depois, em janeiro de 1982, Elis morreu. Tinha 36 anos. Milhares de pessoas seguiram o corpo até o cemitério, a pé, de carro, de moto. E ali, na despedida, a camiseta que não subiu ao palco foi com ela."
+    ]
+   ],
+   "abre": {
+    "diz": "Elis Regina foi velada com uma roupa que não pôde usar no palco.",
+    "socos": [
+     {
+      "em": "que não pôde",
+      "texto": "NÃO PÔDE|USAR",
+      "foto": "elis_1972b"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "elis_1979",
+    "titulo": "A CAMISETA|DE ELIS",
+    "faixa": "a despedida, em 1982"
+   },
+   "fontes_fala": [
+    "CRAVO",
+    "OPOVO"
+   ],
+   "fotos": {
+    "Ela quis usar": "elis_1979",
+    "E ali": "elis_praia",
+    "Era uma camiseta": "@icone t-shirt",
+    "Era a bandeira": "@bandeira ORDEM E PROGRESSO",
+    "No lugar de": "@bandeira ELIS REGINA",
+    "Não pôde": "@icone x:t-shirt",
+    "Dois anos depois": "@data 19 janeiro 1982",
+    "Milhares de": "@gente 40/40"
+   }
+  }
+ ],
+ "ritmo": 1.0,
+ "legenda": "faixa",
+ "reserva": [
+  "elis_1972",
+  "elis_1972b",
+  "elis_1970",
+  "elis_praia",
+  "elis_1971"
+ ],
+ "focos": {}
+}

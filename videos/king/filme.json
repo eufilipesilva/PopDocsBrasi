@@ -1,0 +1,4245 @@
+{
+ "feito_por": "diretor.py",
+ "ate": 35,
+ "fotos": {
+  "king_1964": {
+   "cap": "Martin Luther King",
+   "date": "1964",
+   "credit": "Marion S. Trikosko / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Martin_Luther_King_press_conference_01269u_edit.jpg",
+   "pagina": 17218777,
+   "obs": "Dr. Martin Luther King at a press conference.",
+   "file": "Martin Luther King press conference 01269u edit.jpg",
+   "larg": 3369,
+   "alt": 5015
+  },
+  "king_1964b": {
+   "cap": "Martin Luther King",
+   "date": "1964",
+   "credit": "Trikosko, Marion S / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Martin-Luther-King-1964-leaning-on-a-lectern.jpg",
+   "pagina": 32456,
+   "obs": "1964: Martin Luther King",
+   "file": "Martin-Luther-King-1964-leaning-on-a-lectern.jpg",
+   "larg": 3327,
+   "alt": 4590
+  },
+  "king_nyw": {
+   "cap": "Martin Luther King dá entrevista",
+   "date": "1964",
+   "credit": "New York World-Telegram and the Sun staff photographer: DeMarsico, / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Martin_Luther_King_Jr_NYWTS_2.jpg",
+   "pagina": 1306986,
+   "obs": "Gracie Mansion, Rev. Martin Luther King press conference / World Telegram & Sun photo by Dick DeMarsico.",
+   "file": "Martin Luther King Jr NYWTS 2.jpg",
+   "larg": 2126,
+   "alt": 2736
+  },
+  "king_ahmann": {
+   "cap": "King na Marcha sobre Washington",
+   "date": "1963",
+   "credit": "Rowland Scherman / Adam Cuerden / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Civil_Rights_March_on_Washington,_D.C._(Dr._Martin_Luther_King,_Jr._and_Mathew_Ahmann_in_a_crowd.)_-_NARA_-_542015_-_Restoration.jpg",
+   "pagina": 46527326,
+   "obs": "Martin Luther King Jr. during the 1963 March on Washington for Jobs and Freedom , during which he delivered his historic \" I Have a Dream \" speech, calling for an end to racism.",
+   "file": "Civil Rights March on Washington, D.C. (Dr. Martin Luther King, Jr. and Mathew Ahmann in a crowd.) - NARA - 542015 - Restoration.jpg",
+   "larg": 1974,
+   "alt": 1565
+  },
+  "king_washington": {
+   "cap": "King na Marcha sobre Washington",
+   "date": "1963",
+   "credit": "Rowland Scherman / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Dr._Martin_Luther_King_Jr._at_a_civil_rights_march_on_Washington_D.C._in_1963.jpg",
+   "pagina": 9383743,
+   "obs": "Dr. Martin Luther King, Jr., president of the Southern Christian Leadership Conference, and Mathew Ahmann, executive director of the National Catholic Conference for Interrracial Justice, at a civil rights march on Washington, D.C.",
+   "file": "Dr. Martin Luther King Jr. at a civil rights march on Washington D.C. in 1963.jpg",
+   "larg": 2328,
+   "alt": 2932
+  },
+  "king_discurso": {
+   "cap": "King discursa em Washington",
+   "date": "1963",
+   "credit": "Rowland Scherman / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Civil_Rights_March_on_Washington,_D.C._(Dr._Martin_Luther_King,_Jr._speaking.)_-_NARA_-_542069.tif",
+   "pagina": 16633354,
+   "obs": "",
+   "file": "Civil Rights March on Washington, D.C. (Dr. Martin Luther King, Jr. speaking.) - NARA - 542069.tif",
+   "larg": 1280,
+   "alt": 1598
+  },
+  "marcha_washington": {
+   "cap": "A multidão vista do alto, em Washington",
+   "date": "1963",
+   "credit": "Trikosko, Marion S., photographer / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_crowd_stage_march_on_washington_37248u.tif",
+   "pagina": 30162749,
+   "obs": "Aerial view of crowd and stage at the March on Washington, 1963",
+   "file": "Aerial view crowd stage march on washington 37248u.tif",
+   "larg": 3840,
+   "alt": 2629
+  },
+  "marcha_espelho": {
+   "cap": "Marcha sobre Washington, 28 de agosto",
+   "date": "1963",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Civil_Rights_March_on_Washington,_D.C._(A_wide-angle_view_of_marchers_along_the_mall,_showing_the_Reflecting_Pool_and..._-_NARA_-_542045.tif",
+   "pagina": 16633016,
+   "obs": "",
+   "file": "Civil Rights March on Washington, D.C. (A wide-angle view of marchers along the mall, showing the Reflecting Pool and... - NARA - 542045.tif",
+   "larg": 1920,
+   "alt": 1512
+  },
+  "marcha_multidao": {
+   "cap": "O público da Marcha sobre Washington",
+   "date": "1963",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Civil_Rights_March_on_Washington,_D.C._(Crowd_of_marchers_at_the_Lincoln_Memorial.)_-_NARA_-_542055.tif",
+   "pagina": 16633057,
+   "obs": "",
+   "file": "Civil Rights March on Washington, D.C. (Crowd of marchers at the Lincoln Memorial.) - NARA - 542055.tif",
+   "larg": 1920,
+   "alt": 1892
+  },
+  "ebenezer": {
+   "cap": "Igreja Batista Ebenezer, em Atlanta, hoje",
+   "date": "2015",
+   "credit": "Marc Merlin / Wikimedia Commons · CC BY-SA 4.0",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Historic_Ebenezer_Baptist_Church_in_Atlanta,_June_2015.jpg",
+   "pagina": 178835272,
+   "obs": "Historic Ebenezer Baptist Church in Atlanta, June 2015",
+   "file": "Historic Ebenezer Baptist Church in Atlanta, June 2015.jpg",
+   "larg": 3840,
+   "alt": 2561
+  },
+  "lutero": {
+   "cap": "Martinho Lutero, por Lucas Cranach",
+   "date": "1528",
+   "credit": "Lucas Cranach the Elder / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Martin_Luther,_1528_(Veste_Coburg).jpg",
+   "pagina": 23260036,
+   "obs": "",
+   "file": "Lucas Cranach d.Ä. - Martin Luther, 1528 (Veste Coburg).jpg",
+   "larg": 2148,
+   "alt": 3400
+  },
+  "segregacao": {
+   "cap": "Sala de espera “para pessoas de cor”, Carolina do Norte",
+   "date": "1940",
+   "credit": "Jack Delano / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:JimCrowInDurhamNC.jpg",
+   "pagina": 3894347,
+   "obs": "\"At the bus station in Durham, North Carolina.\" May 1940, Jack Delano. The photo shows the waiting area reserved for the Colored during racial segregation in the American South . In the bottom left of the image, an advertisement for True Story magazine reads \"Hitler's Love Life Revealed\".",
+   "file": "JimCrowInDurhamNC.jpg",
+   "larg": 3840,
+   "alt": 2556
+  },
+  "dexter": {
+   "cap": "Igreja Batista da avenida Dexter, em Montgomery",
+   "date": "1980–2006",
+   "credit": "Carol M. Highsmith / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Dexter_Avenue_Baptist_Church_where_Martin_Luther_King_served_as_pastor,_Montgomery,_Alabama_LCCN2011631499.tif",
+   "pagina": 52092280,
+   "obs": "Title: Dexter Avenue Baptist Church where Martin Luther King served as pastor, Montgomery, Alabama Physical description: 1 transparency : color ; 4 x 5 in. or smaller. Notes: Title, date, and keywords provided by the photographer.; Digital image produced by Carol M. Highsmith to represent her origin",
+   "file": "Dexter Avenue Baptist Church where Martin Luther King served as pastor, Montgomery, Alabama LCCN2011631499.tif",
+   "larg": 1920,
+   "alt": 2428
+  },
+  "rosa_parks": {
+   "cap": "Rosa Parks em Montgomery",
+   "date": "1956",
+   "credit": "Associated Press / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Rosa_Parks_1955.jpg",
+   "pagina": 173963489,
+   "obs": "Rosa Parks arrives at circuit court to be arraigned in the racial bus boycott, Feb. 24, 1956 in Montgomery, Ala. The boycott started last Dec. 5, when Mrs. Parks was fined for refusing to move to the black section of a city bus. (AP Photo)",
+   "file": "Rosa Parks 1955.jpg",
+   "larg": 2600,
+   "alt": 1862
+  },
+  "rosa_parks2": {
+   "cap": "Rosa Parks em Montgomery",
+   "date": "1956",
+   "credit": "Associated Press / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Rosa_Parks_1955_3.jpg",
+   "pagina": 173963487,
+   "obs": "Mrs. Rosa Parks and E.D. Nixon, left, former president of the Alabama NAACP, arrive at court in Montgomery March 19, 1956 for the trial in the racial bus boycott.",
+   "file": "Rosa Parks 1955 3.jpg",
+   "larg": 2092,
+   "alt": 2600
+  },
+  "rosa_ficha": {
+   "cap": "Rosa Parks é fichada pela polícia",
+   "date": "1956",
+   "credit": "Gene Herrick for the Associated Press; restored by Adam Cuerden / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22,_1956,_during_the_Montgomery_bus_boycott.jpg",
+   "pagina": 81795628,
+   "obs": "Rosa Parks being fingerprinted on February 22, 1956, by Lieutenant D.H. Lackey as one of the people indicted as leaders of the Montgomery bus boycott . She was one of 73 people rounded up by deputies that day after a grand jury charged 113 African Americans for organizing the boycott. This was a few",
+   "file": "Rosa Parks being fingerprinted by Deputy Sheriff D.H. Lackey after being arrested on February 22, 1956, during the Montgomery bus boycott.jpg",
+   "larg": 3840,
+   "alt": 3039
+  },
+  "rosa_onibus": {
+   "cap": "Rosa Parks num ônibus, depois do fim da separação",
+   "date": "1956",
+   "credit": "UPI / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Rosa_Parks_1956.jpg",
+   "pagina": 185211990,
+   "obs": "American civil rights activist Rosa Parks sits in the front of a bus in Montgomery, Alabama, after the Supreme Court ruled segregation illegal on the city bus system on December 21st, 1956; the man sitting behind Parks is Nicholas C Chriss, a reporter for United Press International out of Atlanta. P",
+   "file": "Rosa Parks 1956.jpg",
+   "larg": 3840,
+   "alt": 3821
+  },
+  "onibus_2857": {
+   "cap": "O ônibus de Rosa Parks, hoje num museu",
+   "date": "2015",
+   "credit": "Alvintrusty / Wikimedia Commons · CC BY-SA 4.0",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bus_Number_2857_-_Rosa_Parks_-_The_Henry_Ford.JPG",
+   "pagina": 46369438,
+   "obs": "The bus Rosa Parks was riding at around 6 p.m., Thursday, December 1, 1955, in downtown Montgomery.",
+   "file": "Bus Number 2857 - Rosa Parks - The Henry Ford.JPG",
+   "larg": 3000,
+   "alt": 2250
+  },
+  "mia_panfleto": {
+   "cap": "Panfleto: “Os negros agora podem sentar em qualquer lugar”",
+   "date": "c. 1956",
+   "credit": "Montgomery Improvement Association / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Montgomery_Improvement_Association,_flyer_on_bus_desegregation,_c._1956_(NYPL).jpg",
+   "pagina": 153297300,
+   "obs": "Flyer posted by the Montgomery Improvement Association of Montgomery, Alabama, regarding desegregated seating in buses.",
+   "file": "Montgomery Improvement Association, flyer on bus desegregation, c. 1956 (NYPL).jpg",
+   "larg": 2340,
+   "alt": 3426
+  },
+  "birmingham_1963": {
+   "cap": "A polícia ataca com cães, em Birmingham",
+   "date": "1963",
+   "credit": "Bill Hudson / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Walter_Gadsden_attacked_by_dogs.jpg",
+   "pagina": 179989422,
+   "obs": "Walter Gadsden, a 15-year-old African American high school student, attacked by police dogs during the Children’s Crusade in Birmingham, Alabama, May 3, 1963. more information",
+   "file": "Walter Gadsden attacked by dogs.jpg",
+   "larg": 2136,
+   "alt": 1472
+  },
+  "birmingham_jovens": {
+   "cap": "Jovens na cruzada de Birmingham",
+   "date": "1963",
+   "credit": "autor desconhecido / Wikimedia Commons · CC BY 2.0",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Chlidren%27s_Crusade_1963.jpg",
+   "pagina": 160769794,
+   "obs": "Children protesting during the 1963 Children's Crusade in Birmingham. From May 2 to 10, 1963, more than 1,000 young African American schoolchildren marched in Birmingham for civil rights, taking the place of their parents who risked losing their jobs or being imprisoned if they protested against the",
+   "file": "Chlidren's Crusade 1963.jpg",
+   "larg": 1346,
+   "alt": 758
+  },
+  "mahalia": {
+   "cap": "Mahalia Jackson",
+   "date": "1961",
+   "credit": "Dave Brinkman (ANEFO) / Wikimedia Commons · CC0",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:MahaliaJackson.jpg",
+   "pagina": 39804184,
+   "obs": "Mahalia Jackson in concert, Concertgebouw Amsterdam (the Netherlands), 23 April 1961",
+   "file": "MahaliaJackson.jpg",
+   "larg": 2497,
+   "alt": 2528
+  },
+  "hoover": {
+   "cap": "J. Edgar Hoover, diretor do FBI",
+   "date": "1961",
+   "credit": "Marion S. Trikosko / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Hoover-JEdgar-LOC.jpg",
+   "pagina": 64381,
+   "obs": "J. Edgar Hoover, head of the U.S. Federal Bureau of Investigation, 1961.",
+   "file": "Hoover-JEdgar-LOC.jpg",
+   "larg": 2406,
+   "alt": 3036
+  },
+  "hoover_1953": {
+   "cap": "J. Edgar Hoover, diretor do FBI",
+   "date": "c. 1953",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_FBI_Director_J._Edgar_Hoover._(no_original_caption)_-_NARA_-_518187.jpg",
+   "pagina": 17033759,
+   "obs": "",
+   "file": "Portrait of FBI Director J. Edgar Hoover. (no original caption) - NARA - 518187.jpg",
+   "larg": 2390,
+   "alt": 3000
+  },
+  "king_nobel": {
+   "cap": "King é recebido em Baltimore depois de ganhar o Nobel",
+   "date": "1964",
+   "credit": "Paul H. Hutchins Jr [1] / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Rev._Dr._Martin_Luther_King_greets_thousands_of_admirers_on_North_Gay_Street_after_winning_the_Nobel_Peace_Prize.jpg",
+   "pagina": 182829692,
+   "obs": "The Rev. Dr. Martin Luther King greets thousands of admirers on North Gay Street after winning the Nobel Peace Prize",
+   "file": "The Rev. Dr. Martin Luther King greets thousands of admirers on North Gay Street after winning the Nobel Peace Prize.jpg",
+   "larg": 2048,
+   "alt": 1638
+  },
+  "medalha": {
+   "cap": "A medalha do Nobel de King",
+   "date": "2023",
+   "credit": "Streetsoda / Wikimedia Commons · CC BY-SA 4.0",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:MLK_Jr_-_Nobel_Peace_Prize_Medal.jpg",
+   "pagina": 127505873,
+   "obs": "Nobel Peace Prize awarded to Martin Luther King Jr. in 1964. It is displayed at Martin Luther King, Jr. National Historical Park, Atlanta, US.",
+   "file": "MLK Jr - Nobel Peace Prize Medal.jpg",
+   "larg": 1975,
+   "alt": 2468
+  },
+  "selma_1965": {
+   "cap": "Manifestantes na marcha de Selma a Montgomery",
+   "date": "1965",
+   "credit": "Peter Pettus / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Selma_to_Montgomery_Marches_protesters.jpg",
+   "pagina": 5697323,
+   "obs": "The civil rights march from Selma to Montgomery, Alabama in 1965. Photograph shows some participants in the civil rights march sitting on a wall resting, one holds a placard which reads, \"We march together, Catholics, Jews, Protestant, for dignity and brotherhood of all men under God, Now!\"",
+   "file": "Selma to Montgomery Marches protesters.jpg",
+   "larg": 3840,
+   "alt": 2601
+  },
+  "selma_apoio": {
+   "cap": "“Marchamos com Selma”: ato de apoio em Nova York",
+   "date": "1965",
+   "credit": "Stanley Wolfson, New York World Telegram & Sun / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:We_March_With_Selma_cph.3c35695.jpg",
+   "pagina": 31403442,
+   "obs": "Photograph shows marchers carrying banner \"We march with Selma!\" on street in Harlem, New York City, New York.",
+   "file": "We March With Selma cph.3c35695.jpg",
+   "larg": 3840,
+   "alt": 2793
+  },
+  "king_johnson": {
+   "cap": "Johnson e King na assinatura da lei do voto",
+   "date": "1965",
+   "credit": "Yoichi Okamoto / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_and_Martin_Luther_King,_Jr._-_Voting_Rights_Act.jpg",
+   "pagina": 1303469,
+   "obs": "President Lyndon B. Johnson meets with Martin Luther King, Jr. , at the signing of the Voting Rights Act of 1965",
+   "file": "Lyndon Johnson and Martin Luther King, Jr. - Voting Rights Act.jpg",
+   "larg": 2000,
+   "alt": 1339
+  },
+  "king_johnson66": {
+   "cap": "Johnson e King na Casa Branca",
+   "date": "1966",
+   "credit": "Yoichi Okamoto / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Martin_Luther_King,_Jr._and_Lyndon_Johnson_2.jpg",
+   "pagina": 1303413,
+   "obs": "President Lyndon B. Johnson meets with Martin Luther King, Jr. in the White House Cabinet Room",
+   "file": "Martin Luther King, Jr. and Lyndon Johnson 2.jpg",
+   "larg": 3000,
+   "alt": 2002
+  },
+  "lorraine": {
+   "cap": "Lorraine Motel, em Memphis, hoje museu",
+   "date": "2019",
+   "credit": "Y.Leclercq© / Wikimedia Commons · CC BY-SA 4.0",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lorraine_Motel_Memphis.jpg",
+   "pagina": 127831421,
+   "obs": "Lorraine Motel à Memphis",
+   "file": "Lorraine Motel Memphis.jpg",
+   "larg": 3840,
+   "alt": 2560
+  },
+  "sou_homem": {
+   "cap": "Monumento “Eu sou um homem”, em Memphis",
+   "date": "2019",
+   "credit": "WillyBearden / Wikimedia Commons · CC BY-SA 4.0",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:I_Am_A_Man_monument_Memphis,_TN.jpg",
+   "pagina": 87542040,
+   "obs": "This church is where the 1968 Memphis sanitation strikers met and marched from, led by Dr. Martin Luther King, Jr.",
+   "file": "I Am A Man monument Memphis, TN.jpg",
+   "larg": 3840,
+   "alt": 2880
+  },
+  "ray_1968": {
+   "cap": "James Earl Ray",
+   "date": "1968",
+   "credit": "Federal Bureau of Investigation / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:James_Earl_Ray_1968_Photograph.jpg",
+   "pagina": 129268384,
+   "obs": "Photograph of James Earl Ray distributed during his fugitive state.",
+   "file": "James Earl Ray 1968 Photograph.jpg",
+   "larg": 2010,
+   "alt": 2581
+  },
+  "fbi_cartaz": {
+   "cap": "Cartaz de procurado do FBI",
+   "date": "1968",
+   "credit": "United States Federal Bureau of Investigation / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:James_Earl_Ray-F.B.I._wanted_poster-.jpg",
+   "pagina": 25355194,
+   "obs": "FBI wanted poster fugitive poster of James Earl Ray; the later convicted murderer of civil rights leader and anti-war activist, Dr. Martin Luther King, Jr.",
+   "file": "James Earl Ray-F.B.I. wanted poster-.jpg",
+   "larg": 1962,
+   "alt": 3000
+  },
+  "feriado_reagan": {
+   "cap": "Reagan assina a lei do feriado",
+   "date": "1983",
+   "credit": "White House Photo Office / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Reagan_signs_Martin_Luther_King_bill.jpg",
+   "pagina": 3534326,
+   "obs": "President Ronald Reagan signs the bill commemorating Martin Luther King Jr. 's birthday as a national holiday on Nov. 2, 1983 in the White House rose garden.",
+   "file": "Reagan signs Martin Luther King bill.jpg",
+   "larg": 2070,
+   "alt": 1401
+  },
+  "coretta": {
+   "cap": "Coretta Scott King, viúva de King, na cerimônia",
+   "date": "1983",
+   "credit": "President (1981-1989 : Reagan). White House Photographic Office. / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_Listening_to_Coretta_Scott_King_During_The_Signing_Ceremony_for_H.R._3706,_Making_The_Birthday_of_Martin_Luther_King_Jr._a_National_Holiday_in_The_Rose_Garde_-_DPLA_-_a0a2fafdf06821e267fa7bf8070651a3.jpg",
+   "pagina": 103664642,
+   "obs": "",
+   "file": "President Ronald Reagan Listening to Coretta Scott King During The Signing Ceremony for H.R. 3706, Making The Birthday of Martin Luther King Jr. a National Holiday in The Rose Garde - DPLA - a0a2fafdf06821e267fa7bf8070651a3.jpg",
+   "larg": 3840,
+   "alt": 2540
+  },
+  "arquivo_nacional": {
+   "cap": "Arquivo Nacional dos Estados Unidos, em Washington",
+   "date": "2010",
+   "credit": "David Samuel, User:Hellodavey1902 / Wikimedia Commons · CC BY-SA 3.0",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:US_National_Archives_Building.jpg",
+   "pagina": 11108896,
+   "obs": "Photograph of the United States National Archives Building, Washington D.C.",
+   "file": "US National Archives Building.jpg",
+   "larg": 3840,
+   "alt": 2267
+  },
+  "lei_1964": {
+   "cap": "Johnson assina a lei contra a segregação",
+   "date": "1964",
+   "credit": "Cecil Stoughton, White House Press Office (WHPO) / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_signing_Civil_Rights_Act,_July_2,_1964.jpg",
+   "pagina": 1395374,
+   "obs": "President Lyndon B. Johnson signs the 1964 Civil Rights Act as Martin Luther King, Jr. , and others, look on.",
+   "file": "Lyndon Johnson signing Civil Rights Act, July 2, 1964.jpg",
+   "larg": 3840,
+   "alt": 2571
+  },
+  "king_tribunal": {
+   "cap": "King sai do tribunal, em Montgomery",
+   "date": "1956",
+   "credit": "Gene Herrick / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Martin_Luther_King_Jr._is_welcomed_with_a_kiss_from_his_wife,_Coretta_Scott_King,_after_leaving_court_in_Montgomery,_AL,_on_March_22,_1956.jpg",
+   "pagina": 158752084,
+   "obs": "Martin Luther King Jr. is welcomed with a kiss from his wife, Coretta Scott King, after leaving court in Montgomery, AL, on March 22, 1956.",
+   "file": "Martin Luther King Jr. is welcomed with a kiss from his wife, Coretta Scott King, after leaving court in Montgomery, AL, on March 22, 1956.jpg",
+   "larg": 2997,
+   "alt": 2311
+  }
+ },
+ "bases": {
+  "marcha_espelho": {
+   "recorte": [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ]
+  },
+  "marcha_multidao": {
+   "recorte": [
+    0.02,
+    0.02,
+    0.98,
+    0.97
+   ]
+  },
+  "hoover_1953": {
+   "recorte": [
+    0.05,
+    0.04,
+    0.95,
+    0.95
+   ],
+   "niveis": [
+    30,
+    197
+   ]
+  }
+ },
+ "planos": [
+  {
+   "q": [
+    0,
+    0
+   ],
+   "peca": {
+    "doc": "arquivo_nacional",
+    "w": 2254,
+    "c": 0,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.4925,
+     0.5307,
+     0.985
+    ],
+    [
+     null,
+     0.4836,
+     0.5517,
+     0.8688
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "king_1964",
+     "recorte": [
+      0.0,
+      0.0,
+      1.0,
+      0.8613
+     ],
+     "x": 960,
+     "y": 520,
+     "w": 499,
+     "giro": -1.0
+    }
+   ],
+   "pq": "fala em \"O prazo\""
+  },
+  {
+   "q": [
+    0,
+    "O prazo",
+    -0.12
+   ],
+   "peca": {
+    "doc": "arquivo_nacional",
+    "w": 3376,
+    "c": 0,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5669,
+     0.5447,
+     0.58
+    ],
+    [
+     null,
+     0.3909,
+     0.5447,
+     0.58
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "king_nyw",
+     "recorte": [
+      0.3168,
+      0.0287,
+      0.7897,
+      0.4998
+     ],
+     "x": 960,
+     "y": 520,
+     "w": 499,
+     "giro": -1.0,
+     "q": [
+      0,
+      "A organização"
+     ]
+    }
+   ],
+   "pq": "detalhe da mesma imagem"
+  },
+  {
+   "q": [
+    1,
+    0
+   ],
+   "peca": {
+    "doc": "king_washington",
+    "w": 3264,
+    "c": 1,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "king_washington",
+     "x": 960,
+     "y": 538,
+     "w": 530,
+     "giro": -0.8
+    }
+   ],
+   "dur": 0.8,
+   "trans": "preto",
+   "pq": "fala em \"O mundo\""
+  },
+  {
+   "q": [
+    1,
+    "Só que",
+    -0.12
+   ],
+   "peca": {
+    "doc": "king_discurso",
+    "w": 2000,
+    "c": 1,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.31,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.31,
+     0.91605
+    ]
+   ],
+   "mao": 1,
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"Só que\""
+  },
+  {
+   "q": [
+    1,
+    "E ele",
+    -0.12
+   ],
+   "peca": {
+    "doc": "king_ahmann",
+    "w": 2448,
+    "c": 1,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.4696,
+     0.5,
+     0.8
+    ],
+    [
+     null,
+     0.5992,
+     0.5,
+     0.8
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "king_nyw",
+     "recorte": [
+      0.3168,
+      0.0287,
+      0.7897,
+      0.4998
+     ],
+     "x": 960,
+     "y": 520,
+     "w": 499,
+     "giro": -1.0,
+     "q": [
+      1,
+      "cinco"
+     ]
+    }
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"E ele\""
+  },
+  {
+   "q": [
+    2,
+    0
+   ],
+   "peca": {
+    "doc": "marcha_washington",
+    "w": 2276,
+    "c": 2,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5954,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.6467,
+     0.8599
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "king_1964b",
+     "recorte": [
+      0.0,
+      0.0,
+      1.0,
+      0.906
+     ],
+     "x": 590,
+     "y": 520,
+     "w": 544,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "MARTIN LUTHER KING",
+     "tx": "Pastor e líder da luta pelos direitos civis · 1929-1968",
+     "x": 1345,
+     "y": 510,
+     "alt": 118,
+     "tam": 34,
+     "larg": 880,
+     "q": [
+      2,
+      "Martin"
+     ]
+    }
+   ],
+   "pq": "fundo do retrato"
+  },
+  {
+   "q": [
+    3,
+    0
+   ],
+   "peca": {
+    "doc": "marcha_washington",
+    "w": 2280,
+    "c": 3,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.6475,
+     0.8582
+    ],
+    [
+     null,
+     0.5,
+     0.5954,
+     0.985
+    ]
+   ],
+   "sobre": [
+    {
+     "titulo": "O QUE O FBI GRAVOU?",
+     "kick": "POPDOCSBRASIL · DOSSIÊ",
+     "mi": "",
+     "y": 520,
+     "q": [
+      3,
+      0.5
+     ]
+    }
+   ],
+   "dur": 1.2,
+   "trans": "fusao",
+   "pq": "fundo do título"
+  },
+  {
+   "q": [
+    4,
+    0
+   ],
+   "capitulo": 4,
+   "pq": ""
+  },
+  {
+   "q": [
+    5,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "ATLANTA, SUL DOS ESTADOS UNIDOS",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 5,
+    "semente": 25,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "MICHAEL KING",
+     "tx": "o nome de nascimento",
+     "x": 1290,
+     "topo": 360,
+     "alt": 150,
+     "tam": 44,
+     "larg": 760,
+     "q": [
+      5,
+      "O nome era"
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "sobre": [
+    {
+     "data": "15/1/1929",
+     "x": 560,
+     "y": 450,
+     "q": [
+      5,
+      0.2
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    5,
+    "igual ao",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "PAI E FILHO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 5,
+    "semente": 25,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "MICHAEL KING",
+     "tx": "até 1934",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      5,
+      0.1
+     ]
+    },
+    {
+     "faixa": "MARTIN LUTHER KING",
+     "tx": "depois da viagem do pai à Europa",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      5,
+      "Em 1934"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    5,
+    "em homenagem",
+    -0.12
+   ],
+   "peca": {
+    "doc": "lutero",
+    "w": 2148,
+    "c": 5,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "lutero",
+     "x": 590,
+     "y": 530,
+     "w": 423,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "MARTINHO LUTERO",
+     "tx": "reformador alemão",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      5,
+      "Martinho"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    6,
+    0
+   ],
+   "peca": {
+    "doc": "segregacao",
+    "w": 2202,
+    "c": 6,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.4925,
+     0.5838,
+     0.985
+    ],
+    [
+     null,
+     0.4444,
+     0.6245,
+     0.8887
+    ]
+   ],
+   "placas": [
+    {
+     "faixa": "AOS 15 ANOS",
+     "tx": "terminou a escola",
+     "esq": 90,
+     "base": 872,
+     "alt": 66,
+     "tam": 29,
+     "larg": 820,
+     "lado": 1,
+     "q": [
+      6,
+      0.9
+     ]
+    }
+   ],
+   "dur": 0.8,
+   "trans": "preto",
+   "pq": "fala em \"Estudou em\""
+  },
+  {
+   "q": [
+    6,
+    "Terminou",
+    -0.12
+   ],
+   "peca": {
+    "doc": "segregacao",
+    "w": 3376,
+    "c": 6,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.29,
+     0.653,
+     0.58
+    ],
+    [
+     null,
+     0.3956,
+     0.653,
+     0.58
+    ]
+   ],
+   "pq": "detalhe da mesma imagem"
+  },
+  {
+   "q": [
+    6,
+    "Em 1954",
+    -0.12
+   ],
+   "peca": {
+    "doc": "dexter",
+    "w": 3072,
+    "c": 6,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "dexter",
+     "x": 960,
+     "y": 538,
+     "w": 528,
+     "giro": -0.8
+    }
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"Em 1954\""
+  },
+  {
+   "q": [
+    7,
+    0
+   ],
+   "capitulo": 7,
+   "pq": ""
+  },
+  {
+   "q": [
+    8,
+    0
+   ],
+   "peca": {
+    "doc": "rosa_parks",
+    "w": 3264,
+    "c": 8,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "rosa_parks",
+     "x": 960,
+     "y": 538,
+     "w": 927,
+     "giro": -0.8
+    }
+   ],
+   "pq": "abre a cena"
+  },
+  {
+   "q": [
+    8,
+    "Rosa Parks",
+    -0.12
+   ],
+   "peca": {
+    "doc": "rosa_ficha",
+    "w": 2214,
+    "c": 8,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5579,
+     0.3143,
+     0.8843
+    ],
+    [
+     null,
+     0.5075,
+     0.35,
+     0.985
+    ]
+   ],
+   "pq": "fala em \"Rosa Parks\""
+  },
+  {
+   "q": [
+    8,
+    "Outras",
+    -0.12
+   ],
+   "peca": {
+    "doc": "rosa_ficha",
+    "w": 3376,
+    "c": 8,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.71,
+     0.3237,
+     0.58
+    ],
+    [
+     null,
+     0.5668,
+     0.3237,
+     0.58
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "rosa_parks2",
+     "recorte": [
+      0.0,
+      0.0,
+      0.9694,
+      1
+     ],
+     "x": 960,
+     "y": 520,
+     "w": 499,
+     "giro": -1.0,
+     "q": [
+      8,
+      "Desta"
+     ]
+    }
+   ],
+   "pq": "detalhe da mesma imagem"
+  },
+  {
+   "q": [
+    8,
+    "Quatro dias",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O BOICOTE AOS ÔNIBUS",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ],
+     [
+      "gente",
+      285.0,
+      430.0,
+      150,
+      10,
+      9,
+      10,
+      "pessoa",
+      240,
+      {
+       "c": 8,
+       "cor": "apagado"
+      }
+     ],
+     [
+      "gente",
+      285.0,
+      430.0,
+      150,
+      10,
+      0,
+      9,
+      "pessoa",
+      240,
+      {
+       "c": 8,
+       "q": "nove em",
+       "dur": 1.0,
+       "cor": "ouro"
+      }
+     ]
+    ],
+    "c": 8,
+    "semente": 28,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "9 EM CADA 10",
+     "tx": "não pegaram ônibus",
+     "x": 960,
+     "topo": 630,
+     "alt": 124,
+     "tam": 34,
+     "larg": 980,
+     "q": [
+      8,
+      "nove em"
+     ]
+    }
+   ],
+   "pq": "fala em \"Quatro dias\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    8,
+    "Para liderar",
+    -0.12
+   ],
+   "peca": {
+    "doc": "onibus_2857",
+    "w": 3600,
+    "c": 8,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.405,
+     0.4465,
+     0.62
+    ],
+    [
+     null,
+     0.3854,
+     0.4406,
+     0.5417
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "detalhe da mesma imagem"
+  },
+  {
+   "q": [
+    9,
+    0
+   ],
+   "peca": {
+    "doc": "king_tribunal",
+    "w": 2448,
+    "c": 9,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "king_tribunal",
+     "x": 960,
+     "y": 530,
+     "w": 860,
+     "giro": 0.8
+    }
+   ],
+   "mao": 1,
+   "dur": 0.8,
+   "trans": "preto",
+   "pq": "abre a cena"
+  },
+  {
+   "q": [
+    9,
+    "E o",
+    -0.12
+   ],
+   "peca": {
+    "doc": "mia_panfleto",
+    "w": 2000,
+    "c": 9,
+    "lapis": [],
+    "tom": [
+     233,
+     222,
+     194
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.4925,
+     0.2662,
+     0.985
+    ],
+    [
+     null,
+     0.4925,
+     0.3451,
+     0.985
+    ]
+   ],
+   "sobre": [
+    {
+     "aspas": "Decidimos trocar almas cansadas por pés cansados.",
+     "quem": "Martin Luther King, sobre o boicote",
+     "esq": 90,
+     "base": 872,
+     "q": [
+      9,
+      "Em dezembro",
+      0.2
+     ]
+    }
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "descansa o plano longo"
+  },
+  {
+   "q": [
+    9,
+    "a separação",
+    -0.12
+   ],
+   "peca": {
+    "doc": "rosa_onibus",
+    "w": 2234,
+    "c": 9,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5075,
+     0.367,
+     0.985
+    ],
+    [
+     null,
+     0.5619,
+     0.3486,
+     0.8762
+    ]
+   ],
+   "sobre": [
+    {
+     "aspas": "Decidimos trocar almas cansadas por pés cansados.",
+     "quem": "Martin Luther King, sobre o boicote",
+     "esq": 90,
+     "base": 872,
+     "fixo": 1
+    }
+   ],
+   "pq": "fala em \"a separação\""
+  },
+  {
+   "q": [
+    10,
+    0
+   ],
+   "capitulo": 10,
+   "pq": ""
+  },
+  {
+   "q": [
+    11,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "NOVA YORK",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 11,
+    "semente": 31,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "UMA LOJA",
+     "tx": "sessão de autógrafos",
+     "x": 1290,
+     "topo": 360,
+     "alt": 150,
+     "tam": 44,
+     "larg": 760,
+     "q": [
+      11,
+      "dava autógrafos"
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "sobre": [
+    {
+     "data": "20/9/1958",
+     "x": 560,
+     "y": 450,
+     "q": [
+      11,
+      0.2
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    11,
+    "Uma mulher",
+    -0.12
+   ],
+   "peca": {
+    "doc": "king_1964",
+    "w": 2335,
+    "c": 11,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "king_1964",
+     "x": 960,
+     "y": 530,
+     "w": 450,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    12,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A CIRURGIA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 12,
+    "semente": 32,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "MAIS DE 2 HORAS",
+     "tx": "de operação",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      12,
+      0.2
+     ]
+    },
+    {
+     "faixa": "JUNTO DA AORTA",
+     "tx": "onde a lâmina parou",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      12,
+      "A lâmina"
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    12,
+    "Os médicos",
+    -0.12
+   ],
+   "peca": {
+    "doc": "king_nyw",
+    "w": 2126,
+    "c": 12,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.25,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.25,
+     0.91605
+    ]
+   ],
+   "pq": "detalhe da mesma imagem",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    12,
+    "Ele tinha 29",
+    -0.12
+   ],
+   "peca": {
+    "doc": "king_ahmann",
+    "w": 2010,
+    "c": 12,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.463025,
+     0.5,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    13,
+    0
+   ],
+   "capitulo": 13,
+   "pq": ""
+  },
+  {
+   "q": [
+    14,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "ABRIL DE 1963",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 14,
+    "semente": 34,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "BIRMINGHAM",
+     "tx": "Alabama: King é preso",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      14,
+      0,
+      1.2
+     ]
+    }
+   ],
+   "pq": "fala em \"Semanas depois\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    14,
+    "Sozinho",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "NA CELA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 14,
+    "semente": 34,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "CARTA DA CADEIA",
+     "tx": "escrita nas margens de um jornal",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      14,
+      "ele começou"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    14,
+    "Semanas depois",
+    -0.12
+   ],
+   "peca": {
+    "doc": "birmingham_jovens",
+    "w": 2010,
+    "c": 14,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    14,
+    "a polícia atacando",
+    -0.12
+   ],
+   "peca": {
+    "doc": "birmingham_1963",
+    "w": 2136,
+    "c": 14,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "pq": "fala em \"a polícia\"",
+   "trans": "corte",
+   "mao": 1,
+   "cards": [
+    {
+     "foto": "birmingham_1963",
+     "x": 960,
+     "y": 538,
+     "w": 1000,
+     "giro": -0.8
+    }
+   ]
+  },
+  {
+   "q": [
+    15,
+    0
+   ],
+   "peca": {
+    "doc": "marcha_washington",
+    "w": 2162,
+    "c": 15,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.6282,
+     0.905
+    ],
+    [
+     null,
+     0.5,
+     0.5954,
+     0.985
+    ]
+   ],
+   "sobre": [
+    {
+     "data": "28/8/1963",
+     "x": 1590,
+     "y": 470,
+     "q": [
+      15,
+      "28 de"
+     ]
+    }
+   ],
+   "pq": "abre a cena"
+  },
+  {
+   "q": [
+    15,
+    "cerca",
+    -0.12
+   ],
+   "peca": {
+    "doc": "marcha_espelho",
+    "w": 2160,
+    "c": 15,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.4925,
+     0.6481,
+     0.985
+    ],
+    [
+     null,
+     0.4883,
+     0.6762,
+     0.9064
+    ]
+   ],
+   "pq": "fala em \"cerca de\""
+  },
+  {
+   "q": [
+    15,
+    "Antes",
+    -0.12
+   ],
+   "peca": {
+    "doc": "mahalia",
+    "w": 2000,
+    "c": 15,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.4925,
+     0.3488,
+     0.985
+    ],
+    [
+     null,
+     0.4925,
+     0.2736,
+     0.985
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"cantou Mahalia\""
+  },
+  {
+   "q": [
+    15,
+    "King escreveu",
+    -0.12
+   ],
+   "peca": {
+    "doc": "king_washington",
+    "w": 3264,
+    "c": 15,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "king_washington",
+     "x": 960,
+     "y": 538,
+     "w": 530,
+     "giro": -0.8
+    }
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"King escreveu\""
+  },
+  {
+   "q": [
+    15,
+    "Ele tinha",
+    -0.12
+   ],
+   "peca": {
+    "doc": "marcha_multidao",
+    "w": 2000,
+    "c": 15,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.4925,
+     0.5739,
+     0.985
+    ],
+    [
+     null,
+     0.4925,
+     0.6668,
+     0.985
+    ]
+   ],
+   "pq": "fala em \"Ele tinha\""
+  },
+  {
+   "q": [
+    16,
+    0
+   ],
+   "peca": {
+    "doc": "king_discurso",
+    "w": 2000,
+    "c": 16,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.31,
+     0.91605
+    ],
+    [
+     null,
+     0.5,
+     0.31,
+     0.985
+    ]
+   ],
+   "mao": 1,
+   "pq": "fala em \"Ele começou\""
+  },
+  {
+   "q": [
+    16,
+    "E de",
+    -0.12
+   ],
+   "peca": {
+    "doc": "king_ahmann",
+    "w": 2000,
+    "c": 16,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.4925,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.4925,
+     0.5,
+     0.985
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"E, de\""
+  },
+  {
+   "q": [
+    16,
+    "Eu tenho",
+    -0.12
+   ],
+   "peca": {
+    "doc": "king_washington",
+    "w": 3264,
+    "c": 16,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "king_washington",
+     "x": 960,
+     "y": 538,
+     "w": 530,
+     "giro": -0.8
+    }
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"Eu tenho\""
+  },
+  {
+   "q": [
+    16,
+    11.72
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "linha",
+      628.0,
+      452,
+      1292.0,
+      452,
+      {
+       "q": 12.87,
+       "cor": "ouro",
+       "esp": 9,
+       "dur": 0.6,
+       "c": 16
+      }
+     ],
+     [
+      "txt",
+      130,
+      104,
+      "O DISCURSO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "tam": [
+     1920,
+     1080
+    ],
+    "c": 16,
+    "semente": 36,
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "NO PAPEL",
+     "tx": "O texto terminado às 3h30",
+     "x": 628,
+     "topo": 400,
+     "alt": 112,
+     "tam": 40,
+     "larg": 600,
+     "q": [
+      16,
+      12.37
+     ]
+    },
+    {
+     "faixa": "NA HORA",
+     "tx": "O sonho",
+     "x": 1292,
+     "topo": 400,
+     "alt": 112,
+     "tam": 40,
+     "larg": 600,
+     "q": [
+      16,
+      13.12
+     ]
+    }
+   ],
+   "pq": "painel"
+  },
+  {
+   "q": [
+    17,
+    0
+   ],
+   "capitulo": 17,
+   "pq": ""
+  },
+  {
+   "q": [
+    18,
+    0
+   ],
+   "peca": {
+    "doc": "hoover",
+    "w": 2335,
+    "c": 18,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "hoover",
+     "x": 590,
+     "y": 530,
+     "w": 530,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "J. EDGAR HOOVER",
+     "tx": "diretor do FBI",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      18,
+      "J. Edgar"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    18,
+    "Em outubro",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O GRAMPO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 18,
+    "semente": 38,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "OUTUBRO DE 1963",
+     "tx": "o governo autoriza grampear o telefone da casa dele",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      18,
+      0.2
+     ]
+    }
+   ],
+   "pq": "detalhe da mesma imagem",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    18,
+    "Prova de",
+    -0.12
+   ],
+   "peca": {
+    "doc": "king_discurso",
+    "w": 2010,
+    "c": 18,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.36,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.36,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    19,
+    0
+   ],
+   "peca": {
+    "doc": "king_nobel",
+    "w": 2048,
+    "c": 19,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.4,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Em 1964\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    19,
+    "Prometeu",
+    -0.12
+   ],
+   "peca": {
+    "doc": "medalha",
+    "w": 2010,
+    "c": 19,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.4,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    19,
+    "Ainda em",
+    -0.12
+   ],
+   "peca": {
+    "doc": "lei_1964",
+    "w": 2335,
+    "c": 19,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    19,
+    "Só que no",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "linha",
+      628.0,
+      452,
+      1292.0,
+      452,
+      {
+       "q": 23.4,
+       "cor": "ouro",
+       "esp": 9,
+       "dur": 0.6,
+       "c": 19
+      }
+     ],
+     [
+      "txt",
+      130,
+      104,
+      "1964",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "tam": [
+     1920,
+     1080
+    ],
+    "c": 19,
+    "semente": 39,
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "O MUNDO",
+     "tx": "Nobel da Paz",
+     "x": 628,
+     "topo": 400,
+     "alt": 112,
+     "tam": 40,
+     "larg": 600,
+     "q": [
+      19,
+      7.69
+     ]
+    },
+    {
+     "faixa": "O FBI",
+     "tx": "“O mais notório mentiroso do país”",
+     "x": 1292,
+     "topo": 400,
+     "alt": 112,
+     "tam": 40,
+     "larg": 600,
+     "q": [
+      19,
+      23.65
+     ]
+    }
+   ],
+   "pq": "",
+   "mao": 1,
+   "dur": 0.8,
+   "trans": "fusao"
+  },
+  {
+   "q": [
+    20,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "POR VOLTA DE 1964",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 20,
+    "semente": 40,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "UMA GRAVAÇÃO",
+     "tx": "sem dizer de quem vinha",
+     "x": 564.4,
+     "topo": 430,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      20,
+      0,
+      1.2
+     ]
+    },
+    {
+     "faixa": "UMA CARTA",
+     "tx": "sem assinatura",
+     "x": 1355.6,
+     "topo": 430,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      20,
+      "E uma carta"
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    20,
+    "A equipe",
+    -0.12
+   ],
+   "peca": {
+    "doc": "king_1964",
+    "w": 2335,
+    "c": 20,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "king_1964",
+     "x": 960,
+     "y": 530,
+     "w": 450,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    21,
+    0
+   ],
+   "capitulo": 21,
+   "pq": ""
+  },
+  {
+   "q": [
+    22,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "SELMA, ALABAMA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ],
+     [
+      "gente",
+      240.0,
+      299.2,
+      60.0,
+      25,
+      2,
+      100,
+      "pessoa",
+      63,
+      {
+       "c": 22,
+       "cor": "apagado"
+      }
+     ],
+     [
+      "gente",
+      240.0,
+      299.2,
+      60.0,
+      25,
+      0,
+      2,
+      "pessoa",
+      63,
+      {
+       "c": 22,
+       "q": "só dois",
+       "dur": 1.0,
+       "cor": "ouro"
+      }
+     ]
+    ],
+    "c": 22,
+    "semente": 42,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "SÓ 2 EM CADA 100",
+     "tx": "negros na lista de eleitores",
+     "x": 960,
+     "topo": 580,
+     "alt": 100,
+     "tam": 34,
+     "larg": 980,
+     "q": [
+      22,
+      "só dois"
+     ]
+    }
+   ],
+   "pq": "fala em \"Duas semanas\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    22,
+    "Em 7 de",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A MARCHA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 22,
+    "semente": 42,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "A POLÍCIA ATACA",
+     "tx": "com cassetetes e gás",
+     "x": 1290,
+     "topo": 360,
+     "alt": 150,
+     "tam": 44,
+     "larg": 760,
+     "q": [
+      22,
+      "A polícia"
+     ]
+    }
+   ],
+   "pq": "detalhe da mesma imagem",
+   "trans": "corte",
+   "sobre": [
+    {
+     "data": "7/3/1965",
+     "x": 560,
+     "y": 450,
+     "q": [
+      22,
+      "Em 7 de"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    22,
+    "Duas semanas",
+    -0.12
+   ],
+   "peca": {
+    "doc": "selma_1965",
+    "w": 2335,
+    "c": 22,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1,
+   "cards": [
+    {
+     "foto": "selma_1965",
+     "x": 960,
+     "y": 538,
+     "w": 1010,
+     "giro": 0.8
+    }
+   ]
+  },
+  {
+   "q": [
+    22,
+    "No último",
+    -0.12
+   ],
+   "peca": {
+    "doc": "selma_apoio",
+    "w": 2335,
+    "c": 22,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.4,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"No último\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    23,
+    0
+   ],
+   "peca": {
+    "doc": "king_johnson",
+    "w": 2448,
+    "c": 23,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.528,
+     0.5984,
+     0.8
+    ],
+    [
+     null,
+     0.4,
+     0.5984,
+     0.8
+    ]
+   ],
+   "pq": "fala em \"Naquele mesmo\""
+  },
+  {
+   "q": [
+    23,
+    "E em",
+    -0.12
+   ],
+   "peca": {
+    "doc": "king_johnson",
+    "w": 3200,
+    "c": 23,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.4525,
+     0.5958,
+     0.62
+    ],
+    [
+     null,
+     0.5,
+     0.5535,
+     0.5535
+    ]
+   ],
+   "pq": "detalhe da mesma imagem"
+  },
+  {
+   "q": [
+    23,
+    "condenou",
+    -0.12
+   ],
+   "peca": {
+    "doc": "king_johnson66",
+    "w": 2448,
+    "c": 23,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.4,
+     0.5326,
+     0.8
+    ],
+    [
+     null,
+     0.5596,
+     0.5326,
+     0.8
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"condenou a\""
+  },
+  {
+   "q": [
+    24,
+    0
+   ],
+   "capitulo": 24,
+   "pq": ""
+  },
+  {
+   "q": [
+    25,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "MEMPHIS, 1968",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 25,
+    "semente": 45,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "2 MORTOS",
+     "tx": "esmagados por um caminhão com defeito",
+     "x": 564.4,
+     "topo": 430,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      25,
+      0,
+      1.2
+     ]
+    },
+    {
+     "faixa": "1.300 PARADOS",
+     "tx": "coletores de lixo em greve",
+     "x": 1355.6,
+     "topo": 430,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      25,
+      "Os outros"
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    26,
+    0
+   ],
+   "peca": {
+    "doc": "sou_homem",
+    "w": 2335,
+    "c": 26,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.536975,
+     0.5,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"eu sou\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    26,
+    "Na noite",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "MEMPHIS",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 26,
+    "semente": 46,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "O ÚLTIMO DISCURSO",
+     "tx": "na véspera da morte",
+     "x": 1290,
+     "topo": 360,
+     "alt": 150,
+     "tam": 44,
+     "larg": 760,
+     "q": [
+      26,
+      "eles foram"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "sobre": [
+    {
+     "data": "3/4/1968",
+     "x": 560,
+     "y": 450,
+     "q": [
+      26,
+      "Na noite"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    26,
+    "Disse que",
+    -0.12
+   ],
+   "peca": {
+    "doc": "king_discurso",
+    "w": 2010,
+    "c": 26,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.36,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.36,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    27,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "LORRAINE MOTEL, MEMPHIS",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 27,
+    "semente": 47,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "QUARTO 306",
+     "tx": "pouco depois das seis da tarde",
+     "x": 1290,
+     "topo": 360,
+     "alt": 150,
+     "tam": 44,
+     "larg": 760,
+     "q": [
+      27,
+      "pouco depois"
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "sobre": [
+    {
+     "data": "4/4/1968",
+     "x": 560,
+     "y": 450,
+     "q": [
+      27,
+      0.2
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    27,
+    "ele saiu",
+    -0.12
+   ],
+   "peca": {
+    "doc": "lorraine",
+    "w": 2335,
+    "c": 27,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45,
+     0.985
+    ],
+    [
+     null,
+     0.536975,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "detalhe da mesma imagem",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    27,
+    "Uma hora",
+    -0.12
+   ],
+   "peca": {
+    "doc": "king_1964b",
+    "w": 2335,
+    "c": 27,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "preto",
+   "cards": [
+    {
+     "foto": "king_1964b",
+     "x": 590,
+     "y": 530,
+     "w": 485,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "1929 – 1968",
+     "tx": "morreu aos 39 anos",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      27,
+      "Tinha 39"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    28,
+    0
+   ],
+   "peca": {
+    "doc": "ray_1968",
+    "w": 2010,
+    "c": 28,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "painel",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "ray_1968",
+     "x": 590,
+     "y": 530,
+     "w": 521,
+     "giro": 1.0
+    },
+    {
+     "foto": "fbi_cartaz",
+     "x": 1230,
+     "y": 530,
+     "w": 438,
+     "giro": -0.8
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    28,
+    "Pouco depois",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A INVESTIGAÇÃO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "tam": [
+     1920,
+     1080
+    ],
+    "c": 28,
+    "semente": 48,
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "1969",
+     "tx": "James Earl Ray confessa, pega 99 anos e volta atrás",
+     "x": 322,
+     "topo": 400,
+     "alt": 80,
+     "tam": 34,
+     "larg": 385,
+     "q": [
+      28,
+      "Pouco depois"
+     ]
+    },
+    {
+     "faixa": "ANOS 1970",
+     "tx": "Comitê da Câmara: foi ele, talvez com cúmplices",
+     "x": 748,
+     "topo": 400,
+     "alt": 80,
+     "tam": 34,
+     "larg": 385,
+     "q": [
+      28,
+      "Um comitê"
+     ]
+    },
+    {
+     "faixa": "1999",
+     "tx": "Júri civil dá razão à família",
+     "x": 1172,
+     "topo": 400,
+     "alt": 80,
+     "tam": 34,
+     "larg": 385,
+     "q": [
+      28,
+      "Em 1999"
+     ]
+    },
+    {
+     "faixa": "2000",
+     "tx": "Departamento de Justiça: faltam provas para reabrir",
+     "x": 1598,
+     "topo": 400,
+     "alt": 80,
+     "tam": 34,
+     "larg": 385,
+     "q": [
+      28,
+      "Em 2000"
+     ]
+    }
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "",
+   "mao": 1
+  },
+  {
+   "q": [
+    29,
+    0
+   ],
+   "capitulo": 29,
+   "pq": ""
+  },
+  {
+   "q": [
+    30,
+    0
+   ],
+   "peca": {
+    "doc": "coretta",
+    "w": 2448,
+    "c": 30,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.4912,
+     0.5959,
+     0.8
+    ],
+    [
+     null,
+     0.6,
+     0.5959,
+     0.8
+    ]
+   ],
+   "pq": "fala em \"Quatro dias\""
+  },
+  {
+   "q": [
+    30,
+    "A lei",
+    -0.12
+   ],
+   "peca": {
+    "doc": "feriado_reagan",
+    "w": 2000,
+    "c": 30,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.4925,
+     0.4093,
+     0.985
+    ],
+    [
+     null,
+     0.4925,
+     0.4093,
+     0.985
+    ]
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fala em \"A lei\""
+  },
+  {
+   "q": [
+    30,
+    "No debate",
+    -0.12
+   ],
+   "peca": {
+    "doc": "feriado_reagan",
+    "w": 3312,
+    "c": 30,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.4525,
+     0.5969,
+     0.62
+    ],
+    [
+     null,
+     0.4437,
+     0.2285,
+     0.5499
+    ]
+   ],
+   "pq": "detalhe da mesma imagem"
+  },
+  {
+   "q": [
+    31,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "linha",
+      322.5,
+      452,
+      747.5,
+      452,
+      {
+       "q": 11.42,
+       "cor": "ouro",
+       "esp": 9,
+       "dur": 0.6,
+       "c": 31
+      }
+     ],
+     [
+      "linha",
+      747.5,
+      452,
+      1172.5,
+      452,
+      {
+       "q": 29.66,
+       "cor": "ouro",
+       "esp": 9,
+       "dur": 0.6,
+       "c": 31
+      }
+     ],
+     [
+      "linha",
+      1172.5,
+      452,
+      1597.5,
+      452,
+      {
+       "q": 30.65,
+       "cor": "ouro",
+       "esp": 9,
+       "dur": 0.6,
+       "c": 31
+      }
+     ],
+     [
+      "txt",
+      130,
+      104,
+      "O SEGREDO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "tam": [
+     1920,
+     1080
+    ],
+    "c": 31,
+    "semente": 51,
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "1977",
+     "tx": "Sigilo de 50 anos",
+     "x": 322,
+     "topo": 400,
+     "alt": 80,
+     "tam": 34,
+     "larg": 385,
+     "q": [
+      31,
+      0.55
+     ]
+    },
+    {
+     "faixa": "JULHO DE 2025",
+     "tx": "240 mil páginas publicadas",
+     "x": 748,
+     "topo": 400,
+     "alt": 80,
+     "tam": 34,
+     "larg": 385,
+     "q": [
+      31,
+      11.67
+     ]
+    },
+    {
+     "faixa": "FIM DE 2025",
+     "tx": "Juiz mantém o resto fechado",
+     "x": 1172,
+     "topo": 400,
+     "alt": 80,
+     "tam": 34,
+     "larg": 385,
+     "q": [
+      31,
+      29.91
+     ]
+    },
+    {
+     "faixa": "2027",
+     "tx": "O prazo termina",
+     "x": 1598,
+     "topo": 400,
+     "alt": 80,
+     "tam": 34,
+     "larg": 385,
+     "q": [
+      31,
+      30.9
+     ]
+    }
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "painel"
+  },
+  {
+   "q": [
+    32,
+    0
+   ],
+   "peca": {
+    "doc": "arquivo_nacional",
+    "w": 2448,
+    "c": 32,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5228,
+     0.5476,
+     0.8
+    ],
+    [
+     null,
+     0.4,
+     0.5476,
+     0.8
+    ]
+   ],
+   "placas": [
+    {
+     "faixa": "O PRAZO TERMINA",
+     "tx": "em janeiro, para o governo; em outubro, para a organização de King",
+     "esq": 90,
+     "base": 872,
+     "alt": 66,
+     "tam": 29,
+     "larg": 820,
+     "lado": 1,
+     "q": [
+      32,
+      0.9
+     ]
+    }
+   ],
+   "pq": "abre a cena"
+  },
+  {
+   "q": [
+    32,
+    "E prazo",
+    -0.12
+   ],
+   "peca": {
+    "doc": "arquivo_nacional",
+    "w": 3456,
+    "c": 32,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.546,
+     0.5665
+    ],
+    [
+     null,
+     0.4525,
+     0.5409,
+     0.62
+    ]
+   ],
+   "pq": "detalhe da mesma imagem"
+  },
+  {
+   "q": [
+    33,
+    0
+   ],
+   "peca": {
+    "doc": "king_1964",
+    "w": 2335,
+    "c": 33,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "king_1964",
+     "x": 960,
+     "y": 530,
+     "w": 450,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    33,
+    "como alguém",
+    -0.12
+   ],
+   "peca": {
+    "doc": "marcha_espelho",
+    "w": 2010,
+    "c": 33,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    34,
+    0
+   ],
+   "peca": {
+    "mural": [
+     "arquivo_nacional",
+     "king_1964",
+     "king_nyw",
+     "king_washington",
+     "king_discurso",
+     "king_ahmann",
+     "marcha_washington",
+     "king_1964b",
+     "ebenezer",
+     "lutero",
+     "segregacao",
+     "dexter",
+     "rosa_parks",
+     "rosa_ficha",
+     "rosa_parks2",
+     "onibus_2857",
+     "king_tribunal",
+     "mia_panfleto",
+     "rosa_onibus",
+     "mahalia",
+     "birmingham_1963",
+     "birmingham_jovens",
+     "marcha_espelho",
+     "marcha_multidao",
+     "king_nobel",
+     "hoover",
+     "lei_1964",
+     "selma_1965",
+     "selma_apoio",
+     "king_johnson",
+     "king_johnson66",
+     "lorraine",
+     "sou_homem",
+     "coretta",
+     "feriado_reagan"
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.44,
+     0.3,
+     0.6
+    ],
+    [
+     null,
+     0.56,
+     0.46,
+     0.6
+    ]
+   ],
+   "placas": [
+    {
+     "faixa": "FONTES NO COMENTÁRIO FIXADO",
+     "mi": "",
+     "x": 960,
+     "y": 500,
+     "alt": 92,
+     "tam": 34,
+     "q": [
+      34,
+      0.8
+     ]
+    }
+   ],
+   "dur": 1.2,
+   "trans": "fusao",
+   "pq": ""
+  },
+  {
+   "q": [
+    35,
+    0
+   ],
+   "peca": {
+    "mural": [
+     "arquivo_nacional",
+     "king_1964",
+     "king_nyw",
+     "king_washington",
+     "king_discurso",
+     "king_ahmann",
+     "marcha_washington",
+     "king_1964b",
+     "ebenezer",
+     "lutero",
+     "segregacao",
+     "dexter",
+     "rosa_parks",
+     "rosa_ficha",
+     "rosa_parks2",
+     "onibus_2857",
+     "king_tribunal",
+     "mia_panfleto",
+     "rosa_onibus",
+     "mahalia",
+     "birmingham_1963",
+     "birmingham_jovens",
+     "marcha_espelho",
+     "marcha_multidao",
+     "king_nobel",
+     "hoover",
+     "lei_1964",
+     "selma_1965",
+     "selma_apoio",
+     "king_johnson",
+     "king_johnson66",
+     "lorraine",
+     "sou_homem",
+     "coretta",
+     "feriado_reagan"
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.56,
+     0.46,
+     0.6
+    ],
+    [
+     null,
+     0.44,
+     0.62,
+     0.6
+    ]
+   ],
+   "placas": [
+    {
+     "faixa": "TODA SEMANA, UM NOVO VÍDEO",
+     "tx": "Música: “Lamento para King”, trilha original PopDocsBrasil. Fotos: créditos na tela e na descrição.",
+     "x": 960,
+     "topo": 330,
+     "alt": 84,
+     "tam": 25,
+     "larg": 1180,
+     "q": [
+      35,
+      0.6
+     ]
+    }
+   ],
+   "dur": 1.2,
+   "trans": "fusao",
+   "pq": ""
+  }
+ ]
+}

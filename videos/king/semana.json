@@ -1,0 +1,389 @@
+{
+ "assunto": "Martin Luther King",
+ "comeca": "2027-01-12",
+ "chamada": [
+  "diz",
+  "O dossiê completo está no canal PopDocsBrasil. Te vejo lá!"
+ ],
+ "shorts": [
+  {
+   "nome": "segredo",
+   "pergunta": "Esses arquivos deveriam ser abertos ou não?",
+   "yt": [
+    "As gravações do FBI sobre Martin Luther King, trancadas por 50 anos",
+    "O que o FBI guardou sobre Martin Luther King?"
+   ],
+   "desc": "Em 1977, a Justiça trancou por 50 anos as gravações do FBI sobre Martin Luther King. Em 2025, saíram mais de 240 mil páginas, mas uma parte segue fechada. O prazo vence em 2027.",
+   "tags": "FBI, arquivos secretos, sigilo, Bernice King, Arquivo Nacional",
+   "voz": [
+    [
+     "diz",
+     "Quem gravou foi o FBI, espionando. Em 1977, a Justiça mandou trancar tudo por cinquenta anos. Em 2025, o governo americano soltou mais de 240 mil páginas. Só que uma parte continuou fechada. O que tem lá dentro? Nem quem brigava por isso na Justiça sabia dizer. A filha dele quer que fique fechado para sempre. Ou que seja destruído. E o prazo da Justiça vence em 2027. Se dependesse de você: abre ou deixa trancado?"
+    ]
+   ],
+   "abre": {
+    "diz": "Existem gravações de Martin Luther King que ninguém pode ouvir.",
+    "socos": [
+     {
+      "em": "que ninguém",
+      "texto": "NINGUÉM|PODE OUVIR",
+      "foto": "king_1964b"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "king_1964",
+    "titulo": "TRANCADO|POR 50 ANOS",
+    "faixa": "o segredo do FBI sobre King"
+   },
+   "fontes_fala": [
+    "YAHOO",
+    "WAPO",
+    "ORDEM",
+    "WHYY",
+    "STAN",
+    "AMST",
+    "SCLC"
+   ],
+   "fotos": {
+    "Quem gravou foi": "hoover",
+    "O que tem lá": "hoover_1953",
+    "A filha dele": "king_nyw",
+    "Se dependesse": "king_ahmann",
+    "páginas": "arquivo_nacional",
+    "Em 1977,": "@icone microphone>lock-key",
+    "Em 2025,": "@conta 240000||files",
+    "Só que uma parte": "@icone files>lock-key",
+    "Ou que seja": "@icone lock-key?fire",
+    "E o prazo": "@periodo 1977-2027|50 ANOS"
+   },
+   "epocas": {
+    "O que tem lá": 0,
+    "Se dependesse": 0
+   }
+  },
+  {
+   "nome": "sonho",
+   "pergunta": "Você já improvisou na hora mais importante?",
+   "yt": [
+    "\"Eu tenho um sonho\" não estava no papel",
+    "A frase mais famosa de Martin Luther King não estava no papel"
+   ],
+   "desc": "King terminou o texto às três e meia da madrugada. Diante de 250 mil pessoas, largou o papel.",
+   "tags": "eu tenho um sonho, discurso, Marcha sobre Washington, 1963",
+   "voz": [
+    [
+     "diz",
+     "Ele só terminou o discurso às três e meia da madrugada. Horas depois, na frente de 250 mil pessoas, começou a ler. A multidão respondia. E aí ele fez uma coisa arriscada, bem no meio: largou o papel. O que saiu da boca dele não estava escrito ali. Eu tenho um sonho. Ele já tinha usado essa ideia antes, em outros discursos. Naquele dia, ela entrou para a história. E o texto que ele levou a madrugada para terminar? Ele não voltou mais a ele."
+    ]
+   ],
+   "abre": {
+    "diz": "A frase mais famosa de Martin Luther King não estava no papel.",
+    "socos": [
+     {
+      "em": "não estava",
+      "texto": "NÃO ESTAVA|NO PAPEL",
+      "foto": "king_discurso"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "king_ahmann",
+    "titulo": "NÃO ESTAVA|NO PAPEL",
+    "faixa": "o discurso do sonho, 1963"
+   },
+   "fontes_fala": [
+    "SON",
+    "NOBEL"
+   ],
+   "fotos": {
+    "Horas depois,": "marcha_espelho",
+    "A multidão respondia": "marcha_multidao",
+    "E aí ele fez": "king_washington",
+    "O que saiu": "king_discurso",
+    "Eu tenho um sonho": "#EU TENHO|UM SONHO",
+    "Naquele dia,": "marcha_washington",
+    "E o texto": "king_ahmann",
+    "Ele só terminou": "@relogio 3:30",
+    "largou o papel": "@icone x:file-text",
+    "E o texto que": "@icone scroll"
+   }
+  },
+  {
+   "nome": "espirro",
+   "pergunta": "Você perdoaria?",
+   "yt": [
+    "Um espirro teria matado Martin Luther King",
+    "O dia em que Martin Luther King quase morreu, dez anos antes"
+   ],
+   "desc": "Em 1958, uma lâmina parou junto da aorta de Martin Luther King. Os médicos disseram que um espirro bastaria.",
+   "tags": "atentado, Harlem, 1958, perdão",
+   "voz": [
+    [
+     "diz",
+     "Nova York, 1958. King está numa loja, dando autógrafos. Uma mulher chega perto. Ela tem um abridor de cartas de aço na mão. E crava no peito dele. A lâmina para junto da maior artéria do corpo. Um espirro, uma tosse, e acabava tudo. São mais de duas horas de cirurgia. Ele tem 29 anos. O discurso do sonho? Ainda faltavam cinco anos. Quase não existiu. E o que ele disse da mulher que o atacou? Que não guardava mágoa dela."
+    ]
+   ],
+   "abre": {
+    "diz": "Bastava um espirro, e Martin Luther King teria morrido ali mesmo.",
+    "socos": [
+     {
+      "em": "Martin Luther",
+      "texto": "TERIA MORRIDO|ALI MESMO",
+      "foto": "king_1964"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "king_nyw",
+    "titulo": "A UM ESPIRRO|DA MORTE",
+    "faixa": "Martin Luther King, 1958"
+   },
+   "fontes_fala": [
+    "IZO"
+   ],
+   "fotos": {
+    "A lâmina para": "@icone heartbeat",
+    "O discurso do sonho": "king_discurso",
+    "Quase não existiu": "marcha_espelho",
+    "E o que ele": "king_nyw",
+    "Nova York, 1958": "@mapa Nova York|1958",
+    "Ela tem um": "@icone envelope-open",
+    "São mais de": "@relogio 2:00",
+    "Ainda faltavam": "@periodo 1958-1963",
+    "E crava no": "@icone knife",
+    "Um espirro": "@icone wind"
+   }
+  },
+  {
+   "nome": "carta",
+   "pergunta": "Quem vigia quem vigia?",
+   "yt": [
+    "A carta anônima que o FBI mandou para Martin Luther King",
+    "Nobel da Paz e alvo do FBI no mesmo ano"
+   ],
+   "desc": "Em 1964, enquanto recebia o Nobel da Paz, Martin Luther King era alvo de uma campanha do FBI.",
+   "tags": "FBI, J. Edgar Hoover, Nobel da Paz, 1964",
+   "voz": [
+    [
+     "diz",
+     "O ano é 1964. Ele acaba de se tornar o homem mais jovem a ganhar o Nobel da Paz até ali. Nessa época, chega uma gravação comprometedora da vida particular dele. Junto, uma carta. Sem assinatura. Quem leu, na equipe dele, entendeu o recado: queriam que King tirasse a própria vida. E quem mandou aquilo? O FBI. A polícia federal do próprio país. Fazia anos que vigiavam King, atrás de influência comunista. Prova, nunca acharam."
+    ]
+   ],
+   "abre": {
+    "diz": "Martin Luther King recebeu uma carta anônima. Olha só quem mandou.",
+    "socos": [
+     {
+      "em": "Olha só",
+      "texto": "OLHA QUEM|MANDOU",
+      "foto": "hoover"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "king_1964b",
+    "titulo": "A CARTA|DO FBI",
+    "faixa": "para um Nobel da Paz"
+   },
+   "fontes_fala": [
+    "FBI",
+    "NOBEL"
+   ],
+   "fotos": {
+    "Nessa época": "king_ahmann",
+    "Quem leu,": "king_1964",
+    "O FBI.": "hoover",
+    "Fazia anos": "@icone binoculars",
+    "O ano é": "@ano 1964",
+    "Junto,": "@icone envelope",
+    "Sem assinatura": "@icone x:signature",
+    "Prova,": "@icone x:magnifying-glass",
+    "chega uma gravação": "@icone cassette-tape"
+   }
+  },
+  {
+   "nome": "onibus",
+   "pergunta": "Você ficaria um ano sem ônibus por uma causa?",
+   "yt": [
+    "Eles ficaram mais de um ano sem pegar ônibus",
+    "O protesto que revelou Martin Luther King"
+   ],
+   "desc": "Depois da prisão de Rosa Parks, os moradores negros de Montgomery deixaram os ônibus vazios até a Suprema Corte acabar com a separação.",
+   "tags": "Rosa Parks, boicote aos ônibus, Montgomery, direitos civis",
+   "voz": [
+    [
+     "diz",
+     "O nome dela era Rosa Parks. Queriam o lugar dela para um passageiro branco. Ela não deu, e foi presa. Quatro dias depois, nove em cada dez moradores negros não pegaram ônibus. Faltava alguém para liderar. Escolheram um pastor de 26 anos, novo na cidade. Jogaram uma bomba na casa dele. Ele foi preso. E o povo continuou indo a pé. Quanto tempo você aguentaria? Eles aguentaram mais de um ano. Até a Suprema Corte acabar com a separação nos ônibus. E o tal pastor? Martin Luther King."
+    ]
+   ],
+   "abre": {
+    "diz": "Uma mulher não levantou do banco. E milhares de pessoas pararam de pegar ônibus.",
+    "socos": [
+     {
+      "em": "E milhares",
+      "texto": "MILHARES|PARARAM",
+      "foto": "rosa_parks"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "rosa_parks2",
+    "titulo": "UM ANO SEM|PEGAR ÔNIBUS",
+    "faixa": "Montgomery, 1955"
+   },
+   "fontes_fala": [
+    "GEO",
+    "BOI"
+   ],
+   "fotos": {
+    "O nome dela": "rosa_parks2",
+    "Queriam o lugar": "segregacao",
+    "Ela não deu,": "rosa_ficha",
+    "Quatro dias depois,": "@gente 9/10",
+    "Faltava alguém": "rosa_parks",
+    "Escolheram um": "king_tribunal",
+    "novo na cidade": "@mapa Montgomery|1955",
+    "Jogaram uma": "@cai bomb+house",
+    "Ele foi preso": "@grades person",
+    "E o povo": "@pessoa homem anda|mulher anda|homem anda",
+    "Quanto tempo": "rosa_parks2",
+    "Eles aguentaram": "@periodo 1955-1956",
+    "Até a Suprema": "@icone gavel",
+    "com a separação": "rosa_onibus",
+    "E o tal pastor": "king_tribunal",
+    "negros não pegaram": "@icone x:bus"
+   }
+  },
+  {
+   "nome": "memphis",
+   "pergunta": "O caso deveria ser reaberto?",
+   "yt": [
+    "O homem que confessou matar Martin Luther King voltou atrás",
+    "Por que a família de King duvidou da versão oficial?"
+   ],
+   "desc": "James Earl Ray confessou, foi condenado e voltou atrás. Em 1999, um júri civil deu razão à família de King. Em 2000, o Departamento de Justiça não achou provas para reabrir o caso.",
+   "tags": "James Earl Ray, Lorraine Motel, Memphis, 1968",
+   "voz": [
+    [
+     "diz",
+     "Memphis, 1968. King sai na sacada do quarto 306 de um motel. Um único tiro. James Earl Ray, um foragido da prisão, confessa. Pega 99 anos. Caso encerrado? Pouco depois, ele volta atrás. Um comitê do Congresso conclui que foi ele quem atirou, talvez com cúmplices. E não acha prova contra o governo. Em 1999, um júri civil dá razão à família e fala em conspiração. Em 2000, o governo americano responde que não há provas para reabrir o caso. E você, reabriria?"
+    ]
+   ],
+   "abre": {
+    "diz": "Um homem foi condenado por matar Martin Luther King. E o filho de King disse: não foi ele.",
+    "socos": [
+     {
+      "em": "Martin Luther",
+      "texto": "O CASO|KING",
+      "foto": "king_1964b"
+     },
+     {
+      "em": "E o filho",
+      "texto": "NÃO FOI|ELE?",
+      "foto": "king_1964"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "ray_1968",
+    "titulo": "ELE CONFESSOU|E VOLTOU ATRÁS",
+    "faixa": "o assassinato de King"
+   },
+   "fontes_fala": [
+    "MOR",
+    "CAM",
+    "DOJ"
+   ],
+   "fotos": {
+    "King sai": "king_1964b",
+    "James Earl Ray,": "ray_1968",
+    "Pouco depois,": "fbi_cartaz",
+    "E não acha": "king_nyw",
+    "E você,": "king_1964",
+    "Memphis, 1968": "@mapa Memphis|1968",
+    "Um único tiro": "@icone crosshair",
+    "Pega 99": "@grades person",
+    "Um comitê": "@icone person?users-three",
+    "Em 1999": "@icone gavel",
+    "Em 2000": "@ano 2000",
+    "não há provas": "@icone x:file-text"
+   },
+   "epocas": {
+    "para reabrir": 0
+   }
+  },
+  {
+   "nome": "nome",
+   "pergunta": "Você sabia do nome verdadeiro dele?",
+   "yt": [
+    "Martin Luther King nasceu com outro nome",
+    "Por que o pai de Martin Luther King trocou o nome dos dois?"
+   ],
+   "desc": "Ele nasceu Michael. Em 1934, depois de uma viagem à Europa, o pai trocou o nome dos dois.",
+   "tags": "Michael King, Martinho Lutero, Atlanta, infância",
+   "voz": [
+    [
+     "diz",
+     "Quando ele nasceu, em 1929, o nome era outro: Michael. Igual ao do pai. Aí o pai fez uma viagem à Europa. E voltou com outro nome na cabeça. A explicação mais contada é a homenagem a um alemão que mexeu com a Igreja quatrocentos anos antes: Martinho Lutero. Em inglês, Martin Luther. O pai trocou o próprio nome. E trocou o do filho também. O menino cresceu num lugar onde a lei separava as pessoas pela cor. E, anos depois, foi aquele nome emprestado que o mundo inteiro aprendeu."
+    ]
+   ],
+   "abre": {
+    "diz": "Martin Luther King não nasceu Martin Luther King.",
+    "socos": [
+     {
+      "em": "não nasceu",
+      "texto": "NÃO NASCEU|COM ESSE NOME",
+      "foto": "king_1964b"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "king_1964",
+    "titulo": "O NOME DELE|ERA OUTRO",
+    "faixa": "Martin Luther King"
+   },
+   "fontes_fala": [
+    "GEO",
+    "IOL",
+    "NOBEL",
+    "SON"
+   ],
+   "fotos": {
+    "Igual ao": "king_1964b",
+    "a homenagem": "lutero",
+    "E trocou o": "king_ahmann",
+    "O menino cresceu": "segregacao",
+    "E, anos depois,": "marcha_espelho",
+    "Quando ele nasceu": "@ano 1929",
+    "Aí o pai": "@icone globe-hemisphere-east",
+    "E voltou com": "@icone identification-card",
+    "O pai trocou": "@troca MICHAEL>MARTIN"
+   },
+   "epocas": {
+    "o nome era": 0,
+    "O menino cresceu": 1935,
+    "E, anos depois,": 1963
+   }
+  }
+ ],
+ "ritmo": 1.0,
+ "legenda": "faixa",
+ "reserva": [
+  "king_1964",
+  "king_1964b",
+  "king_washington",
+  "king_ahmann",
+  "king_nyw",
+  "king_discurso"
+ ],
+ "focos": {
+  "rosa_parks": [
+   0.52,
+   0.3
+  ],
+  "segregacao": [
+   0.24,
+   0.3
+  ]
+ }
+}

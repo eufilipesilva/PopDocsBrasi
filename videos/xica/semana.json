@@ -1,0 +1,434 @@
+{
+ "assunto": "Xica da Silva",
+ "comeca": "2027-02-16",
+ "chamada": [
+  "diz",
+  "O dossiê completo está no canal PopDocsBrasil. Te vejo lá!"
+ ],
+ "shorts": [
+  {
+   "nome": "testamento",
+   "pergunta": "O que você deixaria escrito para os seus filhos?",
+   "yt": [
+    "O testamento de Xica da Silva desmente a lenda",
+    "O que Xica da Silva deixou para os 14 filhos?"
+   ],
+   "desc": "Em 12 de novembro de 1770, Francisca da Silva de Oliveira, a Xica da Silva, ditou o que deixaria para os catorze filhos e para a mãe.",
+   "tags": "testamento, Macaúbas, 1770, Francisca da Silva de Oliveira",
+   "voz": [
+    [
+     "diz",
+     "Quatro folhas, fechadas com linha vermelha e lacre. Ela ditou em 1770. Primeira surpresa: ela conta que nunca foi casada. E dá o nome dos catorze filhos. Manda dividir tudo em partes iguais, sem diferença alguma. E não esquece da mãe, que estava muito pobre: deixa ouro para ela. Agora, o que derruba a lenda. Diziam que ela ficou desamparada quando o companheiro foi embora. Desamparada? Ela tinha joias, ouro e casas. E também pessoas escravizadas."
+    ]
+   ],
+   "abre": {
+    "diz": "O testamento de Xica da Silva ficou fechado por mais de 25 anos. O que tinha lá dentro?",
+    "socos": [
+     {
+      "em": "O que tinha",
+      "texto": "O QUE TINHA|LÁ DENTRO?",
+      "foto": "casa2"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "casa_2014",
+    "titulo": "O TESTAMENTO|DE XICA",
+    "faixa": "o que ela deixou escrito"
+   },
+   "fontes_fala": [
+    "TEST"
+   ],
+   "fotos": {
+    "Primeira surpresa": "mulheres2",
+    "E não esquece": "mulheres",
+    "Agora, o que": "casa_interna",
+    "Diziam que": "soldado",
+    "Quatro folhas": "@documento lacre",
+    "Ela ditou": "@ano 1770",
+    "E dá o nome": "@gente 14/14",
+    "Manda dividir": "@gente 14/14 coin",
+    "Ela tinha": "@icone diamond+coins+house",
+    "E também": "@icone scroll"
+   },
+   "epocas": {
+    "Primeira surpresa": 0,
+    "E não esquece": 0,
+    "Agora, o que": 0,
+    "Diziam que": 0,
+    "Ela tinha": 0
+   }
+  },
+  {
+   "nome": "dentes",
+   "pergunta": "Você já tinha ouvido essa história?",
+   "yt": [
+    "A história mais cruel sobre Xica da Silva é inventada",
+    "Quem inventou a Xica da Silva cruel?"
+   ],
+   "desc": "A cena dos dentes na bandeja vem de um romance de 1966. O livro fez tanto sucesso que a ficção virou memória.",
+   "tags": "Chica que manda, Agripa Vasconcelos, lenda, mito",
+   "voz": [
+    [
+     "diz",
+     "E que mandou servir numa bandeja de prata. Muita gente jura que é verdade. Você já ouviu essa? Pois ela saiu daqui: um romance de 1966, chamado Chica que manda. O escritor inventou a cena. E o livro fez tanto sucesso que a invenção virou memória. Quando ele escreveu isso, a Xica da Silva de verdade já tinha morrido fazia 170 anos. Ela não pôde responder. Mas deixou um testamento."
+    ]
+   ],
+   "abre": {
+    "diz": "Contam que Xica da Silva mandou arrancar os dentes de uma mulher. Por ciúme.",
+    "socos": [
+     {
+      "em": "Por ciúme",
+      "texto": "POR|CIÚME?",
+      "foto": "mulheres"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "mulheres2",
+    "titulo": "ISSO NUNCA|ACONTECEU",
+    "faixa": "a lenda da Xica cruel"
+   },
+   "fontes_fala": [
+    "MITO",
+    "TEST"
+   ],
+   "fotos": {
+    "Muita gente": "casa_2024",
+    "O escritor": "mulheres",
+    "Quando ele": "sao_francisco",
+    "Ela não": "casa_2014",
+    "E que mandou": "@icone tooth",
+    "Pois ela": "@ano 1966",
+    "chamado Chica": "@icone book",
+    "E o livro": "@icone book>brain",
+    "já tinha": "@periodo 1796-1966",
+    "Mas deixou": "@icone scroll"
+   },
+   "epocas": {
+    "Muita gente": 0,
+    "O escritor": 0,
+    "Quando ele": 0,
+    "Ela não": 0,
+    "Mas deixou": 0
+   }
+  },
+  {
+   "nome": "alforria",
+   "pergunta": "Você conhecia essa parte da história?",
+   "yt": [
+    "Como Xica da Silva ficou livre",
+    "Ele comprou Xica da Silva e a libertou poucos meses depois"
+   ],
+   "desc": "A carta de alforria de Francisca da Silva foi registrada em 25 de dezembro de 1753. Libertar a companheira ainda em vida não era comum.",
+   "tags": "alforria, João Fernandes de Oliveira, Tejuco, 1753",
+   "voz": [
+    [
+     "diz",
+     "Minas Gerais, 1753. João Fernandes chega para comandar o contrato dos diamantes. Tem 26 anos. Ela, cerca de 20. Poucos meses depois da compra, ele dá a ela a liberdade. O que tem de estranho nisso? Segundo a historiadora Júnia Furtado, os homens costumavam fazer isso só no testamento. Os dois nunca se casaram. Mas viveram juntos, à vista de todos, por cerca de 17 anos. Tiveram treze filhos. E a carta de liberdade dela foi registrada num dia fácil de lembrar: o Natal."
+    ]
+   ],
+   "abre": {
+    "diz": "Um homem comprou Xica da Silva. E fez o que quase nenhum fazia.",
+    "socos": [
+     {
+      "em": "E fez o que",
+      "texto": "O QUE QUASE|NENHUM FAZIA",
+      "foto": "pessoas"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "pessoas",
+    "titulo": "COMPRADA|E LIBERTADA",
+    "faixa": "Xica da Silva, 1753"
+   },
+   "fontes_fala": [
+    "DESC",
+    "FAP",
+    "CTX",
+    "TEST"
+   ],
+   "fotos": {
+    "João Fernandes": "diamantes1",
+    "Poucos meses": "casa_2014",
+    "O que tem": "mulheres2",
+    "Segundo a": "mulheres",
+    "Os dois": "casa_2024",
+    "E a carta": "diamantina",
+    "Minas Gerais, 1753": "@mapa Arraial do Tejuco|1753",
+    "para comandar": "@icone diamond",
+    "Tem 26": "@gente 2/2",
+    "ele dá": "@icone lock-key-open",
+    "os homens costumavam": "@icone scroll",
+    "por cerca": "@periodo 1753-1770",
+    "Tiveram": "@gente 13/13",
+    "o Natal": "@data 25 dezembro 1753"
+   },
+   "epocas": {
+    "João Fernandes": 0,
+    "Poucos meses": 0,
+    "O que tem": 0,
+    "Segundo a": 0,
+    "Os dois": 0,
+    "E a carta": 0
+   }
+  },
+  {
+   "nome": "filhas",
+   "pergunta": "Quem lutou pelos seus estudos?",
+   "yt": [
+    "Xica da Silva e as nove filhas alfabetizadas no século 18",
+    "O que Xica da Silva quis para os filhos?"
+   ],
+   "desc": "As nove filhas de Xica da Silva foram alfabetizadas no Recolhimento de Macaúbas, o principal educandário da época em Minas.",
+   "tags": "Macaúbas, educação, século 18, mulheres na história",
+   "voz": [
+    [
+     "diz",
+     "Hoje parece pouco. Naquele tempo, não era. O nome dela era Xica da Silva. E as meninas foram para o principal colégio da época para moças. Ela não quis ficar longe. O casal mandou construir uma casa bem ao lado, para visitar as filhas. E os meninos? O companheiro dela teve de ir a Portugal, e levou três deles. Levou também Simão, que nem era filho dele. Para a historiadora Júnia Furtado, era o empenho dos dois em dar aos filhos a melhor educação."
+    ]
+   ],
+   "abre": {
+    "diz": "No século dezoito, uma mulher que nasceu escravizada pôs as nove filhas para estudar.",
+    "socos": [
+     {
+      "em": "pôs as nove",
+      "texto": "NOVE FILHAS|PARA ESTUDAR",
+      "foto": "mulheres"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "macaubas",
+    "titulo": "NOVE FILHAS|ALFABETIZADAS",
+    "faixa": "no século 18"
+   },
+   "fontes_fala": [
+    "DESC",
+    "CTX"
+   ],
+   "fotos": {
+    "Hoje parece": "mulheres2",
+    "O nome dela": "casa_2014",
+    "Ela não quis": "macaubas2",
+    "O companheiro": "soldado",
+    "Para a historiadora": "pessoas",
+    "E as meninas": "@gente 9/9 student",
+    "O casal": "@icone house+house",
+    "E os meninos": "@gente 4/4",
+    "O companheiro dela": "@rota Diamantina>Portugal",
+    "Levou também": "@icone user-plus"
+   },
+   "epocas": {
+    "Hoje parece": 0,
+    "O nome dela": 0,
+    "Ela não quis": 0,
+    "O companheiro": 0,
+    "Para a historiadora": 0
+   }
+  },
+  {
+   "nome": "cofre",
+   "pergunta": "Você teria guardado em casa?",
+   "yt": [
+    "O homem que guardou o testamento de Xica da Silva num cofre",
+    "Como o testamento de Xica da Silva foi encontrado?"
+   ],
+   "desc": "Um tabelião do Serro, com a ajuda de uma professora, achou o testamento de Xica da Silva nos anos 1980. O Tribunal de Justiça de Minas anunciou a descoberta em 2023.",
+   "tags": "Serro, cartório, João Bosco de Moura e Silva, Maria Eremita de Souza",
+   "voz": [
+    [
+     "diz",
+     "Ladrão? Não. Tabelião. Nos anos 1980, com a ajuda de uma professora, João Bosco de Moura e Silva achou o documento no fórum. Até a biógrafa de Xica da Silva tinha procurado. E não encontrou. Ele mostrava o livro a quem ia ao cartório. Mas começou a ter medo: e se alguém sumisse com aquilo? Foi aí que levou para o cofre. Mais tarde, entregou tudo a uma juíza. E, em 2023, o Tribunal de Justiça de Minas deu a notícia."
+    ]
+   ],
+   "abre": {
+    "diz": "Um homem guardou o testamento de Xica da Silva num cofre. Dentro de casa.",
+    "socos": [
+     {
+      "em": "num cofre",
+      "texto": "NUM COFRE.|EM CASA.",
+      "foto": "serro2"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "serro",
+    "titulo": "GUARDADO|NUM COFRE",
+    "faixa": "o testamento de Xica"
+   },
+   "fontes_fala": [
+    "TEST",
+    "DESC",
+    "TJ25"
+   ],
+   "fotos": {
+    "Nos anos 1980": "serro2",
+    "João Bosco": "serro",
+    "achou o documento": "casarao",
+    "Até a biógrafa": "casa_2014",
+    "Ele mostrava": "serro",
+    "Foi aí": "casa_2024",
+    "Mais tarde": "serro2",
+    "Ladrão?": "@icone detective?stamp",
+    "E não encontrou": "@icone x:magnifying-glass",
+    "Mas começou": "@icone smiley-nervous",
+    "Foi aí que": "@icone vault",
+    "E, em 2023": "@ano 2023"
+   },
+   "epocas": {
+    "Nos anos 1980": 0,
+    "João Bosco": 0,
+    "achou o documento": 0,
+    "Até a biógrafa": 0,
+    "Ele mostrava": 0,
+    "Foi aí": 0,
+    "Mais tarde": 0
+   }
+  },
+  {
+   "nome": "torre",
+   "pergunta": "Qual lenda da sua cidade você queria conferir?",
+   "yt": [
+    "A igreja com a torre no lugar errado e a lenda de Xica da Silva",
+    "Xica da Silva mandou mudar a torre da igreja?"
+   ],
+   "desc": "A igreja do Carmo, em Diamantina, tem a torre nos fundos. A lenda diz que foi ordem de Xica da Silva. Fomos conferir.",
+   "tags": "Igreja do Carmo, Diamantina, lenda, torre, sinos",
+   "fontes_fala": [
+    "DESC"
+   ],
+   "voz": [
+    [
+     "diz",
+     "Ela fica nos fundos. E a lenda tem duas explicações. A primeira: Xica não queria ouvir os sinos. A segunda: negros não podiam passar da torre. Então ela mandou pôr a torre lá atrás. Boas histórias. Só que não param em pé. A casa dela ficava a poucos passos: o sino chegaria lá do mesmo jeito. E ela já entrava nas igrejas, porque era das principais irmandades do lugar. Então por que a torre ficou atrás? Isso a nossa pesquisa não encontrou."
+    ]
+   ],
+   "abre": {
+    "diz": "Uma igreja de Diamantina tem a torre no lugar errado. E puseram a culpa em Xica da Silva.",
+    "socos": [
+     {
+      "em": "E puseram",
+      "texto": "A CULPA|FOI PARA XICA",
+      "foto": "casa_2014"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "carmo",
+    "titulo": "A TORRE NO|LUGAR ERRADO",
+    "faixa": "e a culpa foi para Xica",
+    "foco": [
+     0.74,
+     0.5
+    ]
+   },
+   "fotos": {
+    "Ela fica": "carmo2",
+    "Então ela": "carmo",
+    "Boas histórias": "casa_2024",
+    "o sino": "carmo2",
+    "E ela já": "sao_francisco2",
+    "Então por": "carmo",
+    "A primeira": "@icone x:bell",
+    "A segunda": "@icone prohibit",
+    "Só que não": "@icone x:book-open",
+    "A casa dela": "@icone house+church",
+    "Isso a nossa": "@icone question"
+   },
+   "epocas": {
+    "Ela fica": 0,
+    "Então ela": 0,
+    "Boas histórias": 0,
+    "A casa dela": 0,
+    "o sino": 0,
+    "E ela já": 0,
+    "Então por": 0
+   }
+  },
+  {
+   "nome": "salgueiro",
+   "pergunta": "Qual desfile você nunca esqueceu?",
+   "yt": [
+    "O desfile de Xica da Silva que deu o título ao Salgueiro",
+    "Xica da Silva no Carnaval: de 1963 a 2027"
+   ],
+   "desc": "Em 1963, o Salgueiro ganhou o primeiro título só seu com Xica da Silva. Em 2027, a escola voltou ao enredo, com o testamento como base.",
+   "tags": "Salgueiro, Carnaval, Isabel Valença, samba-enredo",
+   "voz": [
+    [
+     "diz",
+     "Carnaval de 1963. O Salgueiro entra na avenida com Xica da Silva. Quem veste a peruca é Isabel Valença. E a escola é campeã. Dali, Xica foi para o cinema, com Zezé Motta. E para a novela, com Taís Araújo. Só que essa era a Xica da lenda. A de verdade estava guardada em Minas, num testamento. E, para o Carnaval de 2027, o Salgueiro escolheu Xica de novo. Desta vez, com o testamento como base."
+    ]
+   ],
+   "abre": {
+    "diz": "Uma fantasia de mais de vinte e cinco quilos. Uma peruca de pérolas. E uma escola que nunca tinha ganhado sozinha.",
+    "socos": [
+     {
+      "em": "vinte e cinco",
+      "texto": "FANTASIA DE|25 QUILOS",
+      "foto": "salg_1965b"
+     },
+     {
+      "em": "E uma escola",
+      "texto": "UM TÍTULO|SÓ DELA",
+      "foto": "salg_1965"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "salg_1965",
+    "titulo": "XICA CAMPEÃ|DO CARNAVAL",
+    "faixa": "Salgueiro, 1963"
+   },
+   "fontes_fala": [
+    "FOLHA",
+    "CM",
+    "AGCRJ",
+    "MITO",
+    "DESC",
+    "TEST"
+   ],
+   "fotos": {
+    "O Salgueiro entra": "salg_1965b",
+    "com Zezé": "zeze_2025",
+    "Só que essa": "mulheres2",
+    "A de verdade": "casa_2014",
+    "Desta vez": "salgueiro1",
+    "Carnaval de 1963": "@ano 1963",
+    "Quem veste": "@icone crown",
+    "E a escola": "@icone trophy",
+    "Dali, Xica": "@icone film-slate",
+    "E para a novela": "@icone television",
+    "E, para o": "@ano 2027"
+   },
+   "epocas": {
+    "O Salgueiro entra": 0,
+    "Dali, Xica": 0,
+    "com Zezé": 0,
+    "Só que essa": 0,
+    "A de verdade": 0,
+    "Desta vez": 0
+   }
+  }
+ ],
+ "ritmo": 1.0,
+ "legenda": "faixa",
+ "reserva": [
+  "casa_2014",
+  "casa2",
+  "casa_2024",
+  "mulheres2"
+ ],
+ "focos": {
+  "carmo": [
+   0.7,
+   0.45
+  ],
+  "carmo2": [
+   0.8,
+   0.45
+  ]
+ }
+}

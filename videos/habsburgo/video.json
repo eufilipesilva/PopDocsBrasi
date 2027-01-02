@@ -1,0 +1,65 @@
+{
+ "slug": "habsburgo",
+ "archive": "ARQUIVO Nº 008",
+ "brand": "POPDOCSBRASIL · DOSSIÊ HABSBURGO",
+ "titleKick": "POPDOCSBRASIL · DOSSIÊ",
+ "title": "645 ANOS DE COROA",
+ "subtitle": "Os Habsburgo, de um castelo na Suíça ao exílio na Madeira",
+ "endTitle": "Fontes no comentário fixado",
+ "endNote": "Pesquisa concluída em 04/12/2026. Onde as fontes divergem, o vídeo avisa; as fontes estão no comentário fixado.",
+ "endCredits": "Música: “Gnossienne nº 1” e “Gymnopédie nº 1”, Erik Satie, gravações de La Pianista e Robin Alciatore (Musopen), domínio público, via Wikimedia Commons. Fotos e pinturas: Wikimedia Commons (domínio público, CC0 e CC BY 4.0), créditos na tela e na descrição.",
+ "photoTag": "IMAGEM DE ARQUIVO",
+ "voice_id": "4XmhZ74tBbUVCXIYNMMo",
+ "voice_model": "eleven_multilingual_v2",
+ "voice_settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75
+ },
+ "music": {
+  "file": "musica/gnossienne1.mp3",
+  "credit": "“Gnossienne nº 1”, Erik Satie (1890), gravação La Pianista · Wikimedia Commons · domínio público"
+ },
+ "music_volume": 0.2,
+ "thumb": {
+  "band": "Do castelo ao exílio",
+  "face_x": 0.5,
+  "kick": "DOSSIÊ · HABSBURGO",
+  "photo": "carlos2",
+  "size": 140,
+  "stamp": "SEM HERDEIRO",
+  "title": "645 ANOS DE COROA"
+ },
+ "cores": {
+  "fundo": "#120F14",
+  "texto": "#EEE6D8",
+  "destaque": "#B8924A",
+  "papel": "#E8DEC8",
+  "fotos": "tom"
+ },
+ "checagem": {
+  "url": "",
+  "ok": false
+ },
+ "musicas": [
+  {
+   "file": "musica/gnossienne1.mp3",
+   "credit": "“Gnossienne nº 1”, Erik Satie (1890), gravação La Pianista · Wikimedia Commons · domínio público",
+   "cena": 1
+  },
+  {
+   "file": "musica/gymnopedie1.mp3",
+   "credit": "“Gymnopédie nº 1”, Erik Satie (1888), gravação Robin Alciatore (Musopen) · Wikimedia Commons · domínio público",
+   "cena": 15
+  },
+  {
+   "file": "musica/gnossienne1.mp3",
+   "credit": "“Gnossienne nº 1”, Erik Satie (1890), gravação La Pianista · Wikimedia Commons · domínio público",
+   "cena": 26
+  },
+  {
+   "file": "musica/gymnopedie1.mp3",
+   "credit": "“Gymnopédie nº 1”, Erik Satie (1888), gravação Robin Alciatore (Musopen) · Wikimedia Commons · domínio público",
+   "cena": 40
+  }
+ ]
+}

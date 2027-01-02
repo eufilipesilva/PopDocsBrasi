@@ -1,0 +1,13 @@
+[
+ {"id": "", "nome": "Oswald", "para": "a letra do canal", "arquivo": "Oswald.ttf", "licenca": "OFL"},
+ {"id": "anton", "nome": "Anton", "para": "manchete pesada", "arquivo": "Anton.ttf", "licenca": "OFL"},
+ {"id": "bebas", "nome": "Bebas Neue", "para": "cartaz de cinema", "arquivo": "BebasNeue.ttf", "licenca": "OFL"},
+ {"id": "orbitron", "nome": "Orbitron", "para": "espaço e futuro", "arquivo": "Orbitron.ttf", "licenca": "OFL", "cabe": 0.68},
+ {"id": "chakra", "nome": "Chakra Petch", "para": "tecnologia", "arquivo": "Chakra.ttf", "licenca": "OFL", "cabe": 0.86},
+ {"id": "maquina", "nome": "Special Elite", "para": "máquina de escrever, polícia", "arquivo": "SpecialElite.ttf", "licenca": "Apache 2.0", "cabe": 0.91},
+ {"id": "playfair", "nome": "Playfair", "para": "livro, arte, realeza", "arquivo": "Playfair.ttf", "licenca": "OFL", "cabe": 0.84},
+ {"id": "alfa", "nome": "Alfa Slab", "para": "faroeste, jornal antigo", "arquivo": "AlfaSlab.ttf", "licenca": "OFL", "cabe": 0.75},
+ {"id": "limelight", "nome": "Limelight", "para": "anos 20 e 30, teatro", "arquivo": "Limelight.ttf", "licenca": "OFL", "cabe": 0.78},
+ {"id": "staat", "nome": "Staatliches", "para": "esporte, cartaz moderno", "arquivo": "Staatliches.ttf", "licenca": "OFL"},
+ {"id": "bangers", "nome": "Bangers", "para": "quadrinhos", "arquivo": "Bangers.ttf", "licenca": "OFL"}
+]

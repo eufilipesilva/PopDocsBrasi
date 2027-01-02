@@ -1,0 +1,93 @@
+{
+ "ponzi_mug": {
+  "cap": "Charles Ponzi, foto policial",
+  "credit": "Foto: US Goverment / Wikimedia Commons · Public domain",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Charles_Ponzi_mug_shot.jpg",
+  "file": "File:Charles Ponzi mug shot.jpg"
+ },
+ "ponzi_1920": {
+  "cap": "Charles Ponzi em Boston",
+  "credit": "Foto: Boston Library (NYT); en.wikipedia.org / Wikimedia Commons · Public domain",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Charles_Ponzi.jpg",
+  "file": "File:Charles Ponzi.jpg"
+ },
+ "dont_ponzied": {
+  "cap": "Anúncio de banco em Seattle, publicado na The Town Crier",
+  "credit": "Foto: Washington Mutual Savings Bank / Wikimedia Commons · Public domain",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Don%27t_Be_Ponzied.jpg",
+  "file": "File:Don't Be Ponzied.jpg"
+ },
+ "boston_post": {
+  "cap": "Prédio do Boston Post, Washington Street",
+  "credit": "Foto: Autor desconhecido / Wikimedia Commons · Public domain",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Boston_Post_building,_255_Washington_Street_-_DPLA_-_cf21df11ba529311b44d7946c7ba3910.jpg",
+  "file": "File:Boston Post building, 255 Washington Street - DPLA - cf21df11ba529311b44d7946c7ba3910.jpg"
+ },
+ "boston_1920": {
+  "cap": "Tremont Street, Boston",
+  "credit": "Foto: Abdalian, Leon H., 1884-1967 / Wikimedia Commons · CC BY 2.0",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bird%27s_eye_view_of_Tremont_Street,_June_1920.jpg",
+  "file": "File:Bird's eye view of Tremont Street, June 1920.jpg"
+ },
+ "boston_1910": {
+  "cap": "Washington Street, Boston",
+  "credit": "Foto: Boston Transit Commission / Wikimedia Commons · Public domain",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:East_side_of_Washington,_north_corner_of_Franklin_Street_(12440073364).jpg",
+  "file": "File:East side of Washington, north corner of Franklin Street (12440073364).jpg"
+ },
+ "boston_1900": {
+  "cap": "Scollay Square, Boston (cartão-postal)",
+  "credit": "Foto: Autor desconhecido / Wikimedia Commons · Public domain",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Scollay_Square_headhouse_postcard.jpg",
+  "file": "File:Scollay Square headhouse postcard.jpg"
+ },
+ "atlanta_pen": {
+  "cap": "Entrada da penitenciária federal de Atlanta",
+  "credit": "Foto: George Grantham Bain Collection / Wikimedia Commons · Public domain",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_federal_penitentiary,_Atlanta_LCCN2002698072.jpg",
+  "file": "File:Entrance to the federal penitentiary, Atlanta LCCN2002698072.jpg"
+ },
+ "montreal_1900": {
+  "cap": "Rua Craig, Montreal",
+  "credit": "Foto: Philippe Du Berger from Montréal / Wikimedia Commons · CC BY 2.0",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Montr%C3%A9al_1905._Rue_Craig,_coin_Saint-Laurent._(5469685903).jpg",
+  "file": "File:Montréal 1905. Rue Craig, coin Saint-Laurent. (5469685903).jpg"
+ },
+ "irc_cupom": {
+  "cap": "Cupom de resposta postal internacional (modelo 1907-1930, Bélgica)",
+  "credit": "Foto: uploaded by Nickpo / Wikimedia Commons · Public domain",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:IRC1907-1930Belgium.jpg",
+  "file": "File:IRC1907-1930Belgium.jpg"
+ },
+ "lati_aviao": {
+  "cap": "Savoia-Marchetti SM.83, protótipo. Modelo do primeiro voo Roma-Rio da LATI",
+  "credit": "Foto: San Diego Air & Space Museum Archives / Wikimedia Commons · Public domain",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Savoia-Marchetti_SM.83_Savoia-Marchetti_SM.83_(I-LUCE_c-n_34001)._The_SM.83_long_range_civil_transport_stemmed_directly_from_the_famous_bomber_SM.79._The_photograph_depicts_the_prototype,_registered_(16946705901).jpg",
+  "file": "File:Savoia-Marchetti SM.83 Savoia-Marchetti SM.83 (I-LUCE c-n 34001). The SM.83 long range civil transport stemmed directly from the famous bomber SM.79. The photograph depicts the prototype, registered (16946705901).jpg"
+ },
+ "rio_1940": {
+  "cap": "Avenida Francisco Bicalho, Rio de Janeiro",
+  "credit": "Foto: Autor desconhecido / Wikimedia Commons · Public domain",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Avenida_Francisco_Bicalho,_Rio_de_Janeiro_(RJ).tif",
+  "file": "File:Avenida Francisco Bicalho, Rio de Janeiro (RJ).tif"
+ },
+ "rio_1940b": {
+  "cap": "Avenida Presidente Vargas, Rio de Janeiro",
+  "credit": "Foto: Núcleo de digitalização / IMS / Wikimedia Commons · Public domain",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Parada_militar_de_7_de_setembro_na_avenida_Presidente_Vargas_(002014RJRJ015).jpg",
+  "file": "File:Parada militar de 7 de setembro na avenida Presidente Vargas (002014RJRJ015).jpg"
+ }
+}

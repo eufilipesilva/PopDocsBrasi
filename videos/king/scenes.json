@@ -1,0 +1,318 @@
+[
+ {
+  "t": "photo",
+  "bg": "king_1964",
+  "cap": "Martin Luther King",
+  "date": "1964",
+  "n": "Há cinquenta anos, a Justiça americana trancou as gravações que o FBI fez espionando este homem. O prazo vence em 2027. O governo diz que é em janeiro. A organização que King liderava diz que é em outubro."
+ },
+ {
+  "t": "photo",
+  "bg": "marcha_washington",
+  "cap": "Marcha sobre Washington",
+  "date": "1963",
+  "n": "O mundo o conhece por um discurso. Só que a frase mais famosa não estava no papel. E ele quase não chegou vivo até lá: cinco anos antes, um espirro teria bastado para matá-lo."
+ },
+ {
+  "t": "name",
+  "name": "MARTIN LUTHER KING",
+  "role": "Pastor e líder da luta pelos direitos civis · 1929-1968",
+  "src": "Instituto King, Universidade Stanford",
+  "bg": "king_1964b",
+  "n": "Este é o dossiê de Martin Luther King: o sonho que todo mundo ouviu e o segredo que ficou trancado."
+ },
+ {
+  "t": "title",
+  "dur": 6,
+  "bg": "marcha_washington",
+  "n": ""
+ },
+ {
+  "t": "chapter",
+  "num": "01",
+  "name": "Quem foi Martin Luther King?",
+  "bg": "ebenezer",
+  "n": "Quem foi Martin Luther King?"
+ },
+ {
+  "t": "photo",
+  "bg": "ebenezer",
+  "cap": "Igreja Batista Ebenezer, em Atlanta",
+  "date": "",
+  "n": "Ele nasceu em Atlanta, no sul dos Estados Unidos, em 15 de janeiro de 1929. E não se chamava Martin. O nome era Michael, igual ao do pai. Em 1934, depois de uma viagem à Europa, o pai trocou o nome dos dois, em homenagem ao reformador alemão Martinho Lutero."
+ },
+ {
+  "t": "fact",
+  "kicker": "OS ESTUDOS",
+  "big": "AOS 15 ANOS",
+  "sub": "terminou a escola",
+  "src": "Prêmio Nobel",
+  "bg": "atlanta",
+  "n": "Estudou em escolas só para negros, porque a lei separava as pessoas pela cor. Terminou o colégio aos quinze anos e virou pastor, como o pai e o avô materno. Em 1954, assumiu uma igreja em Montgomery, no Alabama. No ano seguinte, a cidade mudaria a vida dele."
+ },
+ {
+  "t": "chapter",
+  "num": "02",
+  "name": "Como um ônibus mudou a história?",
+  "bg": "rosa_parks",
+  "n": "Como um ônibus mudou a história?"
+ },
+ {
+  "t": "photo",
+  "bg": "rosa_parks",
+  "cap": "Rosa Parks",
+  "date": "",
+  "n": "Em primeiro de dezembro de 1955, Rosa Parks foi presa em Montgomery por não ceder o lugar no ônibus a um passageiro branco. Outras passageiras já tinham sido presas naquele ano pelo mesmo motivo. Desta vez, a cidade reagiu. Quatro dias depois, nove em cada dez moradores negros da cidade não pegaram ônibus. Para liderar o protesto, escolheram um pastor recém-chegado, de 26 anos: Martin Luther King."
+ },
+ {
+  "t": "quote",
+  "q": "Decidimos trocar almas cansadas por pés cansados.",
+  "who": "Martin Luther King, sobre o boicote",
+  "src": "Instituto King, Universidade Stanford",
+  "bg": "king_1956",
+  "n": "A casa dele foi atacada com uma bomba. Ele foi preso e condenado. E o povo continuou andando a pé por mais de um ano. Em dezembro de 1956, a separação nos ônibus caiu por ordem da Suprema Corte, e ele embarcou num ônibus para todos."
+ },
+ {
+  "t": "chapter",
+  "num": "03",
+  "name": "O que um espirro teria mudado?",
+  "bg": "harlem",
+  "n": "O que um espirro teria mudado?"
+ },
+ {
+  "t": "photo",
+  "bg": "harlem",
+  "cap": "Harlem, em Nova York",
+  "date": "",
+  "n": "Em 20 de setembro de 1958, Martin Luther King dava autógrafos numa loja em Nova York. Uma mulher com transtornos mentais se aproximou e cravou no peito dele um abridor de cartas de aço."
+ },
+ {
+  "t": "quote",
+  "q": "Ele esteve a um espirro da morte.",
+  "who": "Os médicos que o operaram",
+  "src": "Instituto King, Universidade Stanford",
+  "bg": "king_1958",
+  "n": "A cirurgia levou mais de duas horas. A lâmina tinha parado junto da aorta, a maior artéria do corpo. Os médicos disseram: se ele tivesse espirrado ou tossido, a lâmina teria furado a artéria. Ele tinha 29 anos. E, quando saiu do hospital, disse que não guardava mágoa dela."
+ },
+ {
+  "t": "chapter",
+  "num": "04",
+  "name": "A frase do sonho estava no papel?",
+  "bg": "marcha_washington",
+  "n": "A frase do sonho estava no papel?"
+ },
+ {
+  "t": "photo",
+  "bg": "birmingham_1963",
+  "cap": "Birmingham, Alabama",
+  "date": "1963",
+  "n": "Em abril de 1963, King foi preso em Birmingham, uma cidade que resistia ao fim da segregação. Sozinho na cela, ele começou a escrever uma carta nas margens de um jornal. Semanas depois, a televisão mostrou a polícia atacando jovens manifestantes com cães e jatos de água. O mundo se revoltou."
+ },
+ {
+  "t": "photo",
+  "bg": "marcha_washington",
+  "cap": "Marcha sobre Washington, 28 de agosto",
+  "date": "1963",
+  "n": "Em 28 de agosto de 1963, cerca de 250 mil pessoas foram a Washington. Antes dele, cantou Mahalia Jackson, a rainha do gospel. King escreveu a ela que já subiu para falar feliz. Ele tinha terminado o texto do discurso às três e meia da madrugada."
+ },
+ {
+  "t": "cols",
+  "kicker": "O DISCURSO",
+  "cols": [
+   [
+    "No papel",
+    "O texto terminado às 3h30"
+   ],
+   [
+    "Na hora",
+    "O sonho"
+   ]
+  ],
+  "src": "Instituto King, Universidade Stanford",
+  "bg": "king_washington",
+  "n": "Ele começou lendo. A multidão respondia. E, de repente, veio uma ideia que já tinha usado em outros discursos. Eu tenho um sonho. King contou depois que largou o papel ali mesmo e não voltou mais a ele."
+ },
+ {
+  "t": "chapter",
+  "num": "05",
+  "name": "Por que o FBI espionava King?",
+  "bg": "hoover",
+  "n": "Por que o FBI espionava King?"
+ },
+ {
+  "t": "photo",
+  "bg": "hoover",
+  "cap": "J. Edgar Hoover, diretor do FBI",
+  "date": "",
+  "n": "Desde 1955, o FBI vigiava Martin Luther King. O diretor, J. Edgar Hoover, achava que ele era influenciado por comunistas. Em outubro de 1963, dois meses depois do discurso do sonho, o governo autorizou grampear o telefone da casa dele. Prova de influência comunista, o FBI nunca encontrou."
+ },
+ {
+  "t": "cols",
+  "kicker": "1964",
+  "cols": [
+   [
+    "O mundo",
+    "Nobel da Paz"
+   ],
+   [
+    "O FBI",
+    "“O mais notório mentiroso do país”"
+   ]
+  ],
+  "src": "Prêmio Nobel; Instituto King",
+  "bg": "king_nobel",
+  "n": "Em 1964, aos 35 anos, King se tornou o homem mais jovem a receber o Nobel da Paz até então. Prometeu doar todo o dinheiro ao movimento. Ainda em 1964, o Congresso proibiu a segregação em lugares públicos. Só que, no mesmo ano, Hoover o chamou de o mentiroso mais notório do país."
+ },
+ {
+  "t": "fact",
+  "kicker": "SEM ASSINATURA",
+  "big": "UMA FITA E UMA CARTA",
+  "sub": "enviadas pelo FBI em 1964",
+  "src": "Instituto King, Universidade Stanford",
+  "bg": "maquina_escrever",
+  "n": "Por volta dessa época, o FBI mandou a King, sem se identificar, uma gravação comprometedora da vida particular dele. E uma carta. A equipe dele entendeu a carta como uma pressão para que King tirasse a própria vida."
+ },
+ {
+  "t": "chapter",
+  "num": "06",
+  "name": "O que ele fez depois do Nobel?",
+  "bg": "selma_1965",
+  "n": "O que ele fez depois do Nobel?"
+ },
+ {
+  "t": "photo",
+  "bg": "selma_1965",
+  "cap": "Marcha de Selma a Montgomery",
+  "date": "1965",
+  "n": "Em Selma, no Alabama, só dois por cento dos moradores negros estavam na lista de eleitores. Em 7 de março de 1965, manifestantes tentaram marchar até a capital do estado. A polícia os atacou com cassetetes e gás, diante das câmeras. Duas semanas depois, King liderou uma nova marcha. No último dia, eram 25 mil pessoas."
+ },
+ {
+  "t": "photo",
+  "bg": "king_johnson",
+  "cap": "King e o presidente Lyndon Johnson",
+  "date": "1965",
+  "n": "Naquele mesmo mês, o presidente Johnson mandou ao Congresso a lei que protegia o direito ao voto. E, em 4 de abril de 1967, King fez algo que lhe custou aliados: condenou a guerra do Vietnã, contra o governo do mesmo Johnson. Faltava exatamente um ano para a morte dele."
+ },
+ {
+  "t": "chapter",
+  "num": "07",
+  "name": "Quem matou Martin Luther King?",
+  "bg": "lorraine",
+  "n": "Quem matou Martin Luther King?"
+ },
+ {
+  "t": "photo",
+  "bg": "greve_memphis",
+  "cap": "Memphis, Tennessee",
+  "date": "",
+  "n": "Martin Luther King estava em Memphis por causa de uma greve de coletores de lixo. Dois deles tinham morrido esmagados por um caminhão com defeito. Os outros 1.300 pararam."
+ },
+ {
+  "t": "quote",
+  "q": "Eu vi a Terra Prometida. Talvez eu não chegue lá com vocês.",
+  "who": "Martin Luther King, na véspera da morte",
+  "src": "Instituto King, Universidade Stanford",
+  "bg": "greve_memphis",
+  "n": "Nas ruas, os grevistas carregavam cartazes com uma frase só: eu sou um homem. Na noite de 3 de abril, debaixo de tempestade, eles foram ouvir King. Ele falou da própria morte. Disse que gostaria de viver muito, que tinha visto a Terra Prometida, e que talvez não chegasse lá com eles."
+ },
+ {
+  "t": "fact",
+  "kicker": "LORRAINE MOTEL, QUARTO 306",
+  "big": "4 DE ABRIL DE 1968",
+  "sub": "pouco depois das seis da tarde",
+  "src": "Instituto King, Universidade Stanford",
+  "bg": "lorraine",
+  "n": "Em 4 de abril de 1968, pouco depois das seis da tarde, ele saiu na sacada do quarto 306 do Lorraine Motel e foi atingido por um único tiro. Uma hora depois, estava morto. Tinha 39 anos."
+ },
+ {
+  "t": "status",
+  "kicker": "A INVESTIGAÇÃO",
+  "rows": [
+   [
+    "1969",
+    "James Earl Ray confessa, pega 99 anos e volta atrás"
+   ],
+   [
+    "Anos 1970",
+    "Comitê da Câmara: foi ele, talvez com cúmplices"
+   ],
+   [
+    "1999",
+    "Júri civil dá razão à família"
+   ],
+   [
+    "2000",
+    "Departamento de Justiça: faltam provas para reabrir"
+   ]
+  ],
+  "src": "Instituto King, Universidade Stanford",
+  "bg": "fbi_cartaz",
+  "n": "James Earl Ray, um foragido da prisão, confessou o crime e foi condenado a 99 anos. Pouco depois, voltou atrás. Um comitê da Câmara concluiu que foi ele quem atirou, talvez com cúmplices, e não achou prova de participação do governo. Parentes de King apoiaram um novo julgamento, e o filho Dexter defendeu que Ray era inocente. Em 1999, um júri civil deu razão à família e falou em conspiração. Em 2000, o Departamento de Justiça disse que não havia provas para reabrir o caso."
+ },
+ {
+  "t": "chapter",
+  "num": "08",
+  "name": "O que há nos arquivos trancados?",
+  "bg": "arquivo_nacional",
+  "n": "O que há nos arquivos trancados?"
+ },
+ {
+  "t": "photo",
+  "bg": "feriado_reagan",
+  "cap": "O presidente Ronald Reagan assina a lei do feriado",
+  "date": "1983",
+  "n": "Quatro dias depois do assassinato, um deputado propôs um feriado para King. A lei só foi assinada quinze anos depois. No debate, um senador contrário pediu que abrissem as gravações do FBI. Não conseguiu."
+ },
+ {
+  "t": "timeline",
+  "kicker": "O SEGREDO",
+  "ev": [
+   [
+    "1977",
+    "Sigilo de 50 anos"
+   ],
+   [
+    "Julho de 2025",
+    "240 mil páginas publicadas"
+   ],
+   [
+    "Fim de 2025",
+    "Juiz mantém o resto fechado"
+   ],
+   [
+    "2027",
+    "O prazo termina"
+   ]
+  ],
+  "cur": 3,
+  "bg": "arquivo_nacional",
+  "n": "Em 1977, a Justiça mandou o FBI entregar as gravações e as transcrições ao Arquivo Nacional e fechou o material por cinquenta anos. Em julho de 2025, o governo americano publicou mais de 240 mil páginas do FBI sobre King, contra a vontade da família. Mas uma parte continuou trancada. O governo quis abrir antes da hora, e o juiz negou. A filha Bernice King quer que os arquivos fiquem fechados para sempre, ou que sejam destruídos."
+ },
+ {
+  "t": "fact",
+  "kicker": "2027",
+  "big": "O PRAZO TERMINA",
+  "sub": "em janeiro, para o governo; em outubro, para a organização de King",
+  "src": "Associated Press e petição da SCLC, 2025",
+  "bg": "arquivo_nacional",
+  "n": "Em 2025, ninguém envolvido no processo sabia dizer o que há ali dentro. E prazo vencido não quer dizer arquivo aberto no dia seguinte."
+ },
+ {
+  "t": "quote",
+  "q": "Eu gostaria que alguém dissesse que Martin Luther King tentou dar a vida servindo aos outros.",
+  "who": "Martin Luther King, em gravação tocada no próprio velório",
+  "src": "Instituto King, Universidade Stanford",
+  "bg": "king_1964",
+  "n": "No funeral, tocaram uma gravação em que ele dizia como queria ser lembrado: como alguém que tentou dar a vida servindo aos outros."
+ },
+ {
+  "t": "end",
+  "n": "Este dossiê foi feito só com fontes públicas, listadas no comentário fixado."
+ },
+ {
+  "t": "end",
+  "credits": true,
+  "bg": "marcha_washington",
+  "n": "Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos. Toda semana, um novo vídeo. Até mais!"
+ }
+]

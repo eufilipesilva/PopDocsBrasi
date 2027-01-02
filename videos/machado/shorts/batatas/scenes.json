@@ -1,0 +1,47 @@
+[
+ {
+  "t": "photo",
+  "bg": "machado_1890",
+  "cap": "Machado de Assis, fotografado por Marc Ferrez",
+  "date": "1890",
+  "n": "Ao vencedor, as batatas. Você sabe de onde vem essa frase?",
+  "pre": 0.05,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "machado_1890",
+  "cap": "Machado de Assis, fotografado por Marc Ferrez",
+  "date": "1890",
+  "n": "É de Quincas Borba, romance de Machado de Assis, de 1891. O personagem é um filósofo que inventou uma doutrina, o Humanitismo.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "machado_1890",
+  "cap": "Machado de Assis, fotografado por Marc Ferrez",
+  "date": "1890",
+  "n": "Ele explica ao amigo Rubião: imagine um campo de batatas e duas tribos famintas. Se dividirem em paz, as duas morrem de inanição. Então uma tem que vencer a outra. Ao vencido, ódio ou compaixão. Ao vencedor, as batatas.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "machado_1890",
+  "cap": "Machado de Assis, fotografado por Marc Ferrez",
+  "date": "1890",
+  "n": "Agora, o fim do livro. Rubião enlouquece, se proclama imperador e repete a lição: ao vencedor, as batatas! A frase que parecia a regra dos vencedores termina na boca de um homem derrotado.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "photo",
+  "bg": "machado_1890",
+  "cap": "Machado de Assis, fotografado por Marc Ferrez",
+  "date": "1890",
+  "n": "Quer saber o resto da história? O dossiê completo de Machado de Assis está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+  "pre": 0.1,
+  "post": 0.2
+ }
+]

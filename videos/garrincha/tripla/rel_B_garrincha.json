@@ -1,0 +1,86 @@
+{
+ "slug": "garrincha",
+ "falas_conferidas": 49,
+ "achados": [
+  {
+   "onde": "[49]",
+   "gravidade": "duvida",
+   "texto_atual": "Na Copa de 1966, contra a Hungria, ele fez a última partida pela Seleção. Em 50 jogos, foi a única que perdeu.",
+   "problema": "A única derrota confere, mas a própria CBF conta 55 partidas, não 50; outras fontes contam 60 ou 61.",
+   "prova": "o jogo com a Hungria marcou a despedida de Garrincha da Seleção Brasileira - foram 55 partidas ao todo",
+   "link": "https://www.cbf.com.br/selecao-brasileira/noticias/selecao-masculina/a/brasil-nas-copas-1966-a-despedida-de-garrincha-da-selecao",
+   "sugestao": "Na Copa de 1966, contra a Hungria, ele fez a última partida pela Seleção. Foi a única que perdeu com aquela camisa."
+  },
+  {
+   "onde": "[27]",
+   "gravidade": "duvida",
+   "texto_atual": "E Garrincha nem usava a 7, o número que ele tornou famoso. Na Suécia, a camisa saiu pela ordem das malas na porta do hotel. A dele foi a 11.",
+   "problema": "A camisa 11 confere. A história das malas é só uma versão: outras fontes dizem que a CBD esqueceu os números e um dirigente uruguaio preencheu.",
+   "prova": "O uruguaio Lorenzo Villizio, representante sul-americano no Comitê Organizador da Copa, preencheu aleatoriamente os números",
+   "link": "https://jovempan.com.br/?p=25275",
+   "sugestao": "E Garrincha nem usava a 7, o número que ele tornou famoso. Na Suécia, os números saíram quase por acaso. A dele foi a 11."
+  },
+  {
+   "onde": "TELA antes de [26]",
+   "gravidade": "duvida",
+   "texto_atual": "CAMISA 11 / pela ordem das malas na porta do hotel",
+   "problema": "Mesma divergência da fala [27].",
+   "prova": "a confederação se esqueceu de informar os números das camisas dos atletas",
+   "link": "https://jovempan.com.br/?p=25275",
+   "sugestao": "CAMISA 11 / numeração definida quase por acaso"
+  },
+  {
+   "onde": "[58]",
+   "gravidade": "duvida",
+   "texto_atual": "Em 1980, a Mangueira o homenageou na avenida. Ele desfilou sob efeito de calmantes, três dias depois de sair de uma clínica.",
+   "problema": "Artigo acadêmico diz que ele tinha saído do hospital no mês anterior, não três dias antes.",
+   "prova": "he had come out of the hospital in the preceding month",
+   "link": "https://www.redalyc.org/pdf/4069/406941908007.pdf",
+   "sugestao": "Em 1980, a Mangueira o homenageou na avenida. Ele desfilou abatido, pouco depois de sair de uma internação."
+  }
+ ],
+ "nao_deu_para_conferir": [
+  "[2] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[3] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[7] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[9] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[10] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[11] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[14] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[16] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[17] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[22] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[26] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[30] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[36] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[38] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[40] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[41] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[42] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[46] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[47] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[48] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[50] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[53] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[57] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[61] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[62] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[66] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[72] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[76] sem segunda fonte aberta que diga o mesmo; só a do dossiê"
+ ],
+ "fontes_independentes": [
+  "https://diariodonordeste.verdesmares.com.br/jogada/futebol/copa-do-mundo/curiosidades-da-copa-selecao-jamais-perdeu-com-os-genios-pele-e-garrincha-juntos-veja-historico-1.3300786",
+  "https://www.goal.com/en/news/the-angel-with-bent-legs-how-garrincha-left-the-unknown-to/bltfee5dc4aca1b7b7e",
+  "https://trivela.com.br/copa-do-mundo/as-copas-em-15-de-junho-os-maiores-tres-minutos-da-historia-do-futebol/",
+  "https://inside.fifa.com/tournaments/mens/worldcup/1962chile/news/brazilian-alien-submits-chile",
+  "https://inside.fifa.com/fr/news/20-janvier-1983-la-tristesse-et-la-joie-du-peuple",
+  "https://jovempan.com.br/?p=28253",
+  "https://jovempan.com.br/?p=25275",
+  "https://www.cbf.com.br/selecao-brasileira/noticias/selecao-masculina/a/brasil-nas-copas-1966-a-despedida-de-garrincha-da-selecao",
+  "https://encyclopedia.com/education/news-wires-white-papers-and-books/dos-santos-manuel-francisco",
+  "https://www.ebiografia.com/garrincha/",
+  "https://www.redalyc.org/pdf/4069/406941908007.pdf",
+  "https://artsandculture.google.com/asset/farewell-to-garrincha/EAEqQsZomlFnOA?hl=pt-br"
+ ]
+}

@@ -1,0 +1,1459 @@
+[
+ {
+  "frase": "Ele ganhou o festival e levou uma vaia do ginásio lotado.",
+  "situacao": "Confirmado",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=mas%20o%20p%C3%BAblico%20vaiou"
+  ],
+  "trecho": "CORREIO: \"o cantor e compositor ganhou o III Festival Internacional da Canção; o júri escolheu Sabiá, mas o público vaiou\"; \"25 mil pessoas lotaram o ginásio\".",
+  "obs": "29 de setembro de 1968, no Maracanãzinho. (cena 1)",
+  "conferido": false
+ },
+ {
+  "frase": "Depois, sozinho no carro, chorou.",
+  "situacao": "Confirmado",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=pegou%20seu%20fusca%20e%20seguiu%2C%20sozinho"
+  ],
+  "trecho": "CORREIO: \"pegou seu fusca e seguiu, sozinho\"; \"chorou: \"Um pouquinho só\", admitiu\".",
+  "obs": "(cena 1)",
+  "conferido": false
+ },
+ {
+  "frase": "Um ano antes, esse mesmo homem tinha gravado um disco inteiro com Frank Sinatra.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim; uDiscover Music, 50 anos do disco com Sinatra (2017)",
+  "links": [
+   "https://dicionariompb.com.br/artista/tom-jobim/#:~:text=Em%201967%20gravou%20com%20Frank%20Sinatra",
+   "https://www.udiscovermusic.com/new-releases/50th-anniversary-reissue-of-frank-sinatra-antonio-carlos-jobims-bossa-nova-classic/"
+  ],
+  "trecho": "CRAVO: \"Em 1967 gravou com Frank Sinatra o LP\". UDIS: \"was recorded in a mere three days, from 30 January to 1 February 1967\".",
+  "obs": "(cena 2)",
+  "conferido": false
+ },
+ {
+  "frase": "E, mais de trinta anos depois da morte dele, um pesquisador diz ter achado 12 músicas suas que ficaram inéditas.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Diário do Rio, 12 músicas inéditas de Tom Jobim (20/11/2026)",
+  "links": [
+   "https://diariodorio.com/cultura/2026/11/20/pesquisador-encontra-12-musicas-ineditas-de-tom-jobim-guardadas-desde-1950-e-ja-tem-data-para-apresenta-las.html#:~:text=12%20can%C3%A7%C3%B5es%20descobertas%20pelo%20pesquisador"
+  ],
+  "trecho": "RIO: \"12 canções descobertas pelo pesquisador paulista Gabriel Gonzaga no acervo do Instituto Antônio Carlos Jobim\".",
+  "obs": "Morreu em dezembro de 1994; a notícia é de novembro de 2026. (cena 2)",
+  "conferido": false
+ },
+ {
+  "frase": "Este é o dossiê de Tom Jobim, que faria cem anos em 25 de janeiro de 2027.",
+  "situacao": "Confirmado",
+  "fonte": "Juarez Fonseca, Jornal do Comércio (2024)",
+  "links": [
+   "https://www.jornaldocomercio.com/especiais/reportagem-cultural/2024/12/1184690-tom-jobim-30-anos-depois-memorias-e-depoimentos-do-icone-da-bossa-nova.html#:~:text=Nascido%20em%2025%20de%20janeiro%20de%201927"
+  ],
+  "trecho": "JC: \"Nascido em 25 de janeiro de 1927\"; \"Em 2027, comemoraremos o centenário de nascimento\".",
+  "obs": "(cena 3)",
+  "conferido": false
+ },
+ {
+  "frase": "Quem foi Tom Jobim?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 5)",
+  "conferido": false
+ },
+ {
+  "frase": "Antonio Carlos Brasileiro de Almeida Jobim nasceu na Tijuca, no Rio, e foi morar em Ipanema ainda criança.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim; Juarez Fonseca, Jornal do Comércio (2024)",
+  "links": [
+   "https://dicionariompb.com.br/artista/tom-jobim/#:~:text=mudou-se%20para%20Ipanema%20em%201931",
+   "https://www.jornaldocomercio.com/especiais/reportagem-cultural/2024/12/1184690-tom-jobim-30-anos-depois-memorias-e-depoimentos-do-icone-da-bossa-nova.html"
+  ],
+  "trecho": "CRAVO: \"Nascido na Tijuca, mudou-se para Ipanema em 1931\". JC: \"Antonio Carlos Brasileiro de Almeida Jobim era filho de Jorge de Oliveira Jobim\".",
+  "obs": "(cena 6)",
+  "conferido": false
+ },
+ {
+  "frase": "O pai morreu cedo.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim",
+  "links": [
+   "https://dicionariompb.com.br/artista/tom-jobim/#:~:text=morte%20prematura%20do%20pai"
+  ],
+  "trecho": "CRAVO: \"Depois da morte prematura do pai\".",
+  "obs": "(cena 6)",
+  "conferido": false
+ },
+ {
+  "frase": "O padrasto, Celso Frota Pessoa, incentivou o menino na música e lhe deu um piano.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim",
+  "links": [
+   "https://dicionariompb.com.br/artista/tom-jobim/#:~:text=presentear%20com%20um%20piano"
+  ],
+  "trecho": "CRAVO: \"sua mãe casou-se com Celso Frota Pessoa, que lhe deu muito incentivo para a vida musical, chegando a lhe presentear com um piano\".",
+  "obs": "(cena 6)",
+  "conferido": false
+ },
+ {
+  "frase": "Ele ainda tentou ser arquiteto.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim",
+  "links": [
+   "https://dicionariompb.com.br/artista/tom-jobim/#:~:text=Cursou%20a%20Faculdade%20de%20Arquitetura"
+  ],
+  "trecho": "CRAVO: \"Cursou a Faculdade de Arquitetura, chegando a trabalhar em um escritório, por um curto período\".",
+  "obs": "(cena 7)",
+  "conferido": false
+ },
+ {
+  "frase": "Mas largou a faculdade, casou aos 22 anos e foi tocar piano nos bares e boates do Rio para sustentar a casa.",
+  "situacao": "Confirmado",
+  "fonte": "Juarez Fonseca, Jornal do Comércio (2024)",
+  "links": [
+   "https://www.jornaldocomercio.com/especiais/reportagem-cultural/2024/12/1184690-tom-jobim-30-anos-depois-memorias-e-depoimentos-do-icone-da-bossa-nova.html#:~:text=come%C3%A7ou%20a%20tocar%20em%20bares"
+  ],
+  "trecho": "JC: \"Em 1949 se casaram, ele com 22 anos, ela com 19\"; \"precisava trabalhar para sustentar a casa. Foi quando começou a tocar em bares, boates e inferninhos\".",
+  "obs": "(cena 7)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 1952, cansou da noite.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim",
+  "links": [
+   "https://dicionariompb.com.br/artista/tom-jobim/#:~:text=trocar%20a%20vida%20bo%C3%AAmia%20e%20noturna%20pela%20diurna"
+  ],
+  "trecho": "CRAVO: \"Em 1952 foi contratado pela Continental Discos\"; \"Decidido a trocar a vida boêmia e noturna pela diurna\".",
+  "obs": "(cena 8)",
+  "conferido": false
+ },
+ {
+  "frase": "Disse que queria virar bicho diurno e arrumou emprego numa gravadora.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim",
+  "links": [
+   "https://dicionariompb.com.br/artista/tom-jobim/#:~:text=Para%20ser%20bicho%20diurno"
+  ],
+  "trecho": "CRAVO: \"Para ser bicho diurno, arranjei emprego na Continental Discos\".",
+  "obs": "(cena 8)",
+  "conferido": false
+ },
+ {
+  "frase": "O trabalho era curioso: alguém cantava batendo numa caixa de fósforo, e ele passava a melodia para o papel.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim",
+  "links": [
+   "https://dicionariompb.com.br/artista/tom-jobim/#:~:text=batendo%20na%20caixa%20de%20f%C3%B3sforo"
+  ],
+  "trecho": "CRAVO: \"Alguém cantava uma música, batendo na caixa de fósforo, e eu punha a melodia no papel\".",
+  "obs": "(cena 8)",
+  "conferido": false
+ },
+ {
+  "frase": "O primeiro sucesso veio em 1954: \"Tereza da Praia\", parceria com Billy Blanco.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim",
+  "links": [
+   "https://dicionariompb.com.br/artista/tom-jobim/#:~:text=Seu%20primeiro%20sucesso%20foi"
+  ],
+  "trecho": "CRAVO: \"Seu primeiro sucesso foi \"Tereza da praia\" (c/ Billy Blanco), gravada em 1954 por Dick Farney e Lúcio Alves\".",
+  "obs": "(cena 9)",
+  "conferido": false
+ },
+ {
+  "frase": "Como nasceu a bossa nova?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 10)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 1956, num bar em frente à Academia Brasileira de Letras, um amigo apresentou Tom ao poeta Vinicius de Moraes.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim",
+  "links": [
+   "https://dicionariompb.com.br/artista/tom-jobim/#:~:text=no%20Bar%20Gouveia"
+  ],
+  "trecho": "CRAVO: \"Em 1956, foi apresentado a Vinicius de Moraes\"; \"O encontro se deu através de Lúcio Rangel, no Bar Gouveia, em frente à Academia Brasileira de Letras\".",
+  "obs": "(cena 11)",
+  "conferido": false
+ },
+ {
+  "frase": "Vinicius procurava alguém para musicar uma peça de teatro, \"Orfeu da Conceição\". Tom aceitou.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim",
+  "links": [
+   "https://dicionariompb.com.br/artista/tom-jobim/#:~:text=foi%20convidado%20por%20Vinicius%20a%20musicar"
+  ],
+  "trecho": "CRAVO: \"foi convidado por Vinicius a musicar a peça \"Orfeu da Conceição\"\".",
+  "obs": "(cena 11)",
+  "conferido": false
+ },
+ {
+  "frase": "Em setembro daquele ano, a peça estreava no Teatro Municipal do Rio.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim",
+  "links": [
+   "https://dicionariompb.com.br/artista/tom-jobim/#:~:text=estreou%20no%20dia%2025%20de%20setembro%20de%201956"
+  ],
+  "trecho": "CRAVO: \"O espetáculo estreou no dia 25 de setembro de 1956, no Teatro Municipal do Rio de Janeiro\".",
+  "obs": "(cena 11)",
+  "conferido": false
+ },
+ {
+  "frase": "Dois anos depois, uma música dos dois abriu um caminho novo: \"Chega de Saudade\".",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim",
+  "links": [
+   "https://dicionariompb.com.br/artista/tom-jobim/#:~:text=que%20marcou%20o%20in%C3%ADcio%20da%20bossa%20nova"
+  ],
+  "trecho": "CRAVO: \"Compôs, com Vinicius de Moraes, a canção \"Chega de saudade\", que marcou o início da bossa nova e que foi lançada por Elizeth Cardoso, em 1958\".",
+  "obs": "(cena 12)",
+  "conferido": false
+ },
+ {
+  "frase": "Quem cantava era Elizeth Cardoso. No violão, um baiano mostrava em disco, pela primeira vez, uma batida nova: João Gilberto.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim",
+  "links": [
+   "https://dicionariompb.com.br/artista/tom-jobim/#:~:text=Jo%C3%A3o%20Gilberto%20aparece%20pela%20primeira%20vez%20em%20grava%C3%A7%C3%A3o"
+  ],
+  "trecho": "CRAVO: \"Nesse disco, João Gilberto aparece pela primeira vez em gravação, tocando, no violão, a batida que caracterizaria a bossa nova\".",
+  "obs": "João Gilberto nasceu em Juazeiro, na Bahia. Ele já tinha gravado em 1951 e 1952; nova era a batida. (cena 12)",
+  "conferido": false
+ },
+ {
+  "frase": "Aquela batida de violão ia virar a marca da bossa nova.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim",
+  "links": [
+   "https://dicionariompb.com.br/artista/tom-jobim/#:~:text=a%20batida%20que%20caracterizaria%20a%20bossa%20nova"
+  ],
+  "trecho": "CRAVO: \"a batida que caracterizaria a bossa nova\".",
+  "obs": "(cena 12)",
+  "conferido": false
+ },
+ {
+  "frase": "O New York Times chamou a bossa nova de revolução quieta: o samba da multidão, cantado quase num sussurro.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "The New York Times, obituário de 9/12/1994, reproduzido por Art Music Theatre",
+  "links": [
+   "https://artmusictheatre.blogspot.com/1994/12#:~:text=Bossa%20nova%20was%20a%20quiet%20revolution"
+  ],
+  "trecho": "NYT: \"Bossa nova was a quiet revolution in Brazilian music. Built on the samba, it transferred the rhythms and messages of public celebrations to an intimate scale\"; \"often sung in a whisper\".",
+  "obs": "(cena 13)",
+  "conferido": false
+ },
+ {
+  "frase": "Quem era a garota de Ipanema?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 14)",
+  "conferido": false
+ },
+ {
+  "frase": "Tom e Vinicius eram clientes do bar Veloso, em Ipanema.",
+  "situacao": "Confirmado",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "links": [
+   "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=Clientes%20ass%C3%ADduos%20do%20bar%20Veloso"
+  ],
+  "trecho": "POVO23: \"Clientes assíduos do bar Veloso, em Ipanema, zona sul do Rio\".",
+  "obs": "(cena 15)",
+  "conferido": false
+ },
+ {
+  "frase": "Dali viam passar Heloísa Pinheiro, uma moradora do bairro. Ela inspirou a música mais famosa dos dois.",
+  "situacao": "Confirmado",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "links": [
+   "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=viam%20passar%20diariamente%20a%20jovem%20Helo%C3%ADsa%20Pinheiro"
+  ],
+  "trecho": "POVO23: \"eles viam passar diariamente a jovem Heloísa Pinheiro, então com 17 anos, que os inspirou\".",
+  "obs": "A idade e a descrição física ficam fora da narração de propósito. (cena 15)",
+  "conferido": false
+ },
+ {
+  "frase": "Só que ela não se chamava \"Garota de Ipanema\". O primeiro título era \"Menina que Passa\".",
+  "situacao": "Confirmado",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "links": [
+   "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=Menina%20que%20Passa"
+  ],
+  "trecho": "POVO23: \"cujo título original foi \"Menina que Passa\"\".",
+  "obs": "(cena 16)",
+  "conferido": false
+ },
+ {
+  "frase": "O público ouviu pela primeira vez em agosto de 1962, num restaurante de Copacabana, o Au Bon Gourmet.",
+  "situacao": "Confirmado",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023); Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim",
+  "links": [
+   "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=em%20agosto%20de%201962",
+   "https://dicionariompb.com.br/artista/tom-jobim/"
+  ],
+  "trecho": "POVO23: \"no restaurante Au Bon Gourmet, em Copacabana, em agosto de 1962\". CRAVO: \"foram ouvidas pela primeira vez pelo público\".",
+  "obs": "(cena 16)",
+  "conferido": false
+ },
+ {
+  "frase": "No palco estavam Tom, Vinicius, João Gilberto e o grupo Os Cariocas.",
+  "situacao": "Confirmado",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "links": [
+   "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=Os%20Cariocas"
+  ],
+  "trecho": "POVO23: \"durante uma apresentação de Tom, Vinícius, João Gilberto & Os Cariocas\".",
+  "obs": "(cena 16)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 2023, o Ecad, que cuida dos direitos autorais, contava 442 gravações.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "links": [
+   "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=a%20can%C3%A7%C3%A3o%20foi%20gravada%20442%20vezes"
+  ],
+  "trecho": "POVO23: \"Desde então, a canção foi gravada 442 vezes\"; \"segundo o ECAD, entidade brasileira responsável pela arrecadação e distribuição de direitos autorais\".",
+  "obs": "(cena 17)",
+  "conferido": false
+ },
+ {
+  "frase": "Naquele ano, era a música brasileira mais gravada de todos os tempos.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "links": [
+   "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=a%20mais%20gravada%20de%20todos%20os%20tempos"
+  ],
+  "trecho": "POVO23: \"superando qualquer outra música brasileira como a mais gravada de todos os tempos\".",
+  "obs": "A liderança do Ecad muda: em outubro de 2021 era Aquarela do Brasil. (cena 17)",
+  "conferido": false
+ },
+ {
+  "frase": "Quem ganhou com a Garota de Ipanema?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 18)",
+  "conferido": false
+ },
+ {
+  "frase": "Em novembro de 1962, Tom Jobim fez a primeira viagem aos Estados Unidos, para tocar numa noite de bossa nova no Carnegie Hall.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim; Juarez Fonseca, Jornal do Comércio (2024)",
+  "links": [
+   "https://dicionariompb.com.br/artista/tom-jobim/#:~:text=viajou%20pela%20primeira%20vez%20aos%20Estados%20Unidos",
+   "https://www.jornaldocomercio.com/especiais/reportagem-cultural/2024/12/1184690-tom-jobim-30-anos-depois-memorias-e-depoimentos-do-icone-da-bossa-nova.html"
+  ],
+  "trecho": "CRAVO: \"Ainda em 1962, viajou pela primeira vez aos Estados Unidos, onde participou, ao lado de outros artistas brasileiros, do Show da Bossa Nova, apresentado no Carnegie Hall de Nova York\". JC: \"em 21 de novembro de 1962\".",
+  "obs": "(cena 19)",
+  "conferido": false
+ },
+ {
+  "frase": "No ano seguinte, em Nova York, ele tocou piano num disco do saxofonista Stan Getz com João Gilberto.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim; The New York Times, obituário de 9/12/1994, reproduzido por Art Music Theatre",
+  "links": [
+   "https://dicionariompb.com.br/artista/tom-jobim/#:~:text=realizada%20em%201963",
+   "https://artmusictheatre.blogspot.com/1994/12"
+  ],
+  "trecho": "CRAVO: \"histórica gravação de Astrud Gilberto, ao lado de João Gilberto, Stan Getz e do próprio compositor, realizada em 1963\". NYT: \"Mr. Jobim played piano on some songs\".",
+  "obs": "(cena 19)",
+  "conferido": false
+ },
+ {
+  "frase": "Astrud, a mulher de João, contava que o pedido veio de surpresa, no ensaio: que ela cantasse em inglês \"Garota de Ipanema\".",
+  "situacao": "Atribuído à fonte",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "links": [
+   "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=um%20pedido%20inesperado%20de%20Gilberto"
+  ],
+  "trecho": "POVO23: \"um pedido inesperado de Gilberto, durante um ensaio com Getz, para que cantasse em inglês\".",
+  "obs": "É o relato da própria Astrud. (cena 20)",
+  "conferido": false
+ },
+ {
+  "frase": "Segundo Astrud, Getz avisou: esta canção vai te deixar famosa.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "links": [
+   "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=Esta%20can%C3%A7%C3%A3o%20te%20tornar%C3%A1%20famosa"
+  ],
+  "trecho": "POVO23: \"\"Esta canção te tornará famosa\", profetizou o saxofonista no estúdio de gravação\".",
+  "obs": "(cena 20)",
+  "conferido": false
+ },
+ {
+  "frase": "Ele acertou. O disco vendeu milhões de cópias.",
+  "situacao": "Confirmado",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "links": [
+   "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=vendeu%20cinco%20milh%C3%B5es%20de%20c%C3%B3pias"
+  ],
+  "trecho": "POVO23: \"vendeu cinco milhões de cópias\".",
+  "obs": "(cena 21)",
+  "conferido": false
+ },
+ {
+  "frase": "Mas, segundo o escritor Ruy Castro, Astrud recebeu só 120 dólares, o que se pagava a um músico por uma noite de trabalho.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "links": [
+   "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=recebeu%20apenas%20120%20d%C3%B3lares"
+  ],
+  "trecho": "POVO23: \"recebeu apenas 120 dólares por sua participação\"; \"o que o sindicato de músicos americanos pagava por uma noite de trabalho, de acordo com o livro \"Chega de saudade\".",
+  "obs": "(cena 21)",
+  "conferido": false
+ },
+ {
+  "frase": "E o nome dela nem apareceu nos créditos da primeira versão do disco.",
+  "situacao": "Confirmado",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "links": [
+   "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=n%C3%A3o%20foi%20inclu%C3%ADda%20nos%20cr%C3%A9ditos"
+  ],
+  "trecho": "POVO23: \"A cantora não foi incluída nos créditos da primeira versão do álbum\".",
+  "obs": "(cena 21)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 1965, a gravação de Astrud ganhou o Grammy de Gravação do Ano, e o disco foi o Álbum do Ano.",
+  "situacao": "Confirmado",
+  "fonte": "Recording Academy, 7º Grammy (1965)",
+  "links": [
+   "https://www.grammy.com/awards/7th-annual-grammy-awards#:~:text=Record%20of%20the%20Year%20going%20to"
+  ],
+  "trecho": "GRAMMY: \"with Record of the Year going to \"The Girl from Ipanema\" by Astrud Gilberto and Stan Getz and Album of the Year going to the Getz/Gilberto album by Stan Getz and João Gilberto\".",
+  "obs": "(cena 22)",
+  "conferido": false
+ },
+ {
+  "frase": "Tom, o autor da música, concorreu a Artista Revelação. Perdeu para um grupo inglês chamado The Beatles.",
+  "situacao": "Confirmado",
+  "fonte": "Recording Academy, 7º Grammy (1965)",
+  "links": [
+   "https://www.grammy.com/awards/7th-annual-grammy-awards#:~:text=Best%20New%20Artist"
+  ],
+  "trecho": "GRAMMY: \"Winner Nominees The Beatles Astrud Gilberto Antonio Carlos Jobim\".",
+  "obs": "O prêmio é o \"Best New Artist of 1964\". Os vencedores aparecem primeiro na lista do site. (cena 22)",
+  "conferido": false
+ },
+ {
+  "frase": "Por que Sinatra ligou para um bar?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 23)",
+  "conferido": false
+ },
+ {
+  "frase": "A história é contada como lenda, e pode ter sido enfeitada com os anos.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Ernest Barteldes, revista Brazzil, sobre o disco com Sinatra",
+  "links": [
+   "https://www.brazzil.com/8214-brazilian-sound-sinatra-jobim-encounter-resisted-these-40-years/#:~:text=the%20thing%20of%20legend"
+  ],
+  "trecho": "BRAZZIL: \"The story of this album is the thing of legend, whether it is true or not\".",
+  "obs": "(cena 24)",
+  "conferido": false
+ },
+ {
+  "frase": "Tom Jobim estava no bar Veloso quando o telefone tocou. Era uma ligação internacional.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Ernest Barteldes, revista Brazzil, sobre o disco com Sinatra",
+  "links": [
+   "https://www.brazzil.com/8214-brazilian-sound-sinatra-jobim-encounter-resisted-these-40-years/#:~:text=when%20the%20phone%20rang"
+  ],
+  "trecho": "BRAZZIL: \"was at the Veloso Bar, his local hangout in Rio at Montenegro Street, when the phone rang\"; \"It was an international phone call from Hollywood\".",
+  "obs": "(cena 24)",
+  "conferido": false
+ },
+ {
+  "frase": "Do outro lado da linha, Frank Sinatra queria fazer um disco de bossa nova com ele.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Ernest Barteldes, revista Brazzil, sobre o disco com Sinatra",
+  "links": [
+   "https://www.brazzil.com/8214-brazilian-sound-sinatra-jobim-encounter-resisted-these-40-years/#:~:text=none%20other%20than%20Frank%20Sinatra"
+  ],
+  "trecho": "BRAZZIL: \"none other than Frank Sinatra\"; \"he felt it was the time for him to make a Bossa-Nova album\".",
+  "obs": "(cena 24)",
+  "conferido": false
+ },
+ {
+  "frase": "Tom aceitou na hora, mas com um incômodo: ele era pianista, e Sinatra queria que tocasse violão.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Ernest Barteldes, revista Brazzil, sobre o disco com Sinatra",
+  "links": [
+   "https://www.brazzil.com/8214-brazilian-sound-sinatra-jobim-encounter-resisted-these-40-years/#:~:text=Jobim%20immediately%20accepted%20the%20invitation"
+  ],
+  "trecho": "BRAZZIL: \"Jobim immediately accepted the invitation, even though he was a bit annoyed by the fact that Sinatra wanted him to play guitar – and not piano – during the sessions\".",
+  "obs": "(cena 25)",
+  "conferido": false
+ },
+ {
+  "frase": "O pessoal da bossa nova tinha outro medo. Sinatra cantava com orquestras grandes e barulhentas. Podia estragar tudo.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Ernest Barteldes, revista Brazzil, sobre o disco com Sinatra",
+  "links": [
+   "https://www.brazzil.com/8214-brazilian-sound-sinatra-jobim-encounter-resisted-these-40-years/#:~:text=backed%20by%20a%20big%2C%20loud%20band"
+  ],
+  "trecho": "BRAZZIL: \"The singer was used to sing show tunes backed by a big, loud band\"; \"many feared that the Italian-American singer would somehow bastardize the genre\".",
+  "obs": "(cena 25)",
+  "conferido": false
+ },
+ {
+  "frase": "Aconteceu o contrário. O disco foi gravado em três dias, no começo de 1967, e Sinatra cantou quase sussurrando.",
+  "situacao": "Confirmado",
+  "fonte": "uDiscover Music, 50 anos do disco com Sinatra (2017); Ernest Barteldes, revista Brazzil, sobre o disco com Sinatra",
+  "links": [
+   "https://www.udiscovermusic.com/new-releases/50th-anniversary-reissue-of-frank-sinatra-antonio-carlos-jobims-bossa-nova-classic/#:~:text=recorded%20in%20a%20mere%20three%20days",
+   "https://www.brazzil.com/8214-brazilian-sound-sinatra-jobim-encounter-resisted-these-40-years/"
+  ],
+  "trecho": "UDIS: \"was recorded in a mere three days, from 30 January to 1 February 1967\". BRAZZIL: \"Sinatra sounds as subdued as he'd ever been\".",
+  "obs": "\"Quase sussurrando\" traduz \"as subdued as he'd ever been\", o mais contido que ele já soou. (cena 26)",
+  "conferido": false
+ },
+ {
+  "frase": "Na primeira noite, ele brincou: não canto tão baixinho desde que tive laringite.",
+  "situacao": "Confirmado",
+  "fonte": "uDiscover Music, 50 anos do disco com Sinatra (2017)",
+  "links": [
+   "https://www.udiscovermusic.com/new-releases/50th-anniversary-reissue-of-frank-sinatra-antonio-carlos-jobims-bossa-nova-classic/#:~:text=Sinatra%20joked%20during%20the%20first%20evening"
+  ],
+  "trecho": "UDIS: \"\"I haven’t sung so soft since I had the laryngitis,\" Sinatra joked during the first evening’s sessions\".",
+  "obs": "(cena 26)",
+  "conferido": false
+ },
+ {
+  "frase": "O disco ficou 28 semanas na parada americana.",
+  "situacao": "Confirmado",
+  "fonte": "uDiscover Music, 50 anos do disco com Sinatra (2017)",
+  "links": [
+   "https://www.udiscovermusic.com/new-releases/50th-anniversary-reissue-of-frank-sinatra-antonio-carlos-jobims-bossa-nova-classic/#:~:text=sat%20on%20the%20charts%20for%2028%20weeks"
+  ],
+  "trecho": "UDIS: \"climbed to No.19 in the US, and sat on the charts for 28 weeks\".",
+  "obs": "(cena 26)",
+  "conferido": false
+ },
+ {
+  "frase": "Por que Tom Jobim foi vaiado?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 27)",
+  "conferido": false
+ },
+ {
+  "frase": "Em setembro de 1968, Tom Jobim foi à final do Festival Internacional da Canção com \"Sabiá\", letra de Chico Buarque.",
+  "situacao": "Confirmado",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=Tom%20Jobim%20n%C3%A3o%20acreditava%20que"
+  ],
+  "trecho": "CORREIO: \"Tom Jobim não acreditava que Sabiá , uma melodia sua com letra de Chico Buarque , pudesse ganhar o 3º Festival Internacional da Canção, de 1968\".",
+  "obs": "(cena 28)",
+  "conferido": false
+ },
+ {
+  "frase": "Ele tinha tanta certeza da derrota que fez uma aposta com Vinicius: se ganhasse, pagava uma caixa de uísque.",
+  "situacao": "Confirmado",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=dias%20antes%20da%20final%2C%20apostou%20com"
+  ],
+  "trecho": "CORREIO: \"dias antes da final, apostou com Vinicius de Moraes . Se ganhasse, compraria uma caixa de uísque Black Label para o amigo e parceiro\".",
+  "obs": "(cena 28)",
+  "conferido": false
+ },
+ {
+  "frase": "O público queria Geraldo Vandré, com \"Pra não dizer que não falei de flores\", uma música que incomodava os generais da ditadura.",
+  "situacao": "Confirmado",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=mas%20o%20p%C3%BAblico%20preferia"
+  ],
+  "trecho": "CORREIO: \"O júri escolheu Sabiá , mas o público preferia Pra não dizer que não falei de flores , de Geraldo Vandré\"; \"escrever um hino que incomodava os generais da ditadura\".",
+  "obs": "A segunda parte é fala de Dori Caymmi na matéria. (cena 29)",
+  "conferido": false
+ },
+ {
+  "frase": "O júri deu a vitória a \"Sabiá\" por três pontos. E o Maracanãzinho veio abaixo em vaias.",
+  "situacao": "Confirmado",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=foi%20de%20apenas%20tr%C3%AAs%20pontos"
+  ],
+  "trecho": "CORREIO: \"foi de apenas três pontos: 109 a 106\"; \"levou uma vaia \"ensurdecedora\"\".",
+  "obs": "(cena 29)",
+  "conferido": false
+ },
+ {
+  "frase": "Vandré pegou o microfone e pediu respeito a Tom e a Chico. Disse que a vida não se resume a festivais. Não adiantou.",
+  "situacao": "Confirmado",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=A%20vida%20n%C3%A3o%20se%20resume%20a%20festivais"
+  ],
+  "trecho": "CORREIO: \"Vocês não me ajudam desrespeitando Jobim e Chico. A vida não se resume a festivais\". De nada adiantou\".",
+  "obs": "(cena 30)",
+  "conferido": false
+ },
+ {
+  "frase": "Tom foi embora sozinho, no seu fusca. Dentro do túnel Rebouças, chorou.",
+  "situacao": "Confirmado",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=Quando%20entrou%20no%20Rebou%C3%A7as"
+  ],
+  "trecho": "CORREIO: \"Lá, pegou seu fusca e seguiu, sozinho\"; \"Quando entrou no Rebouças, túnel que liga a Zona Norte à Zona Sul, chorou\".",
+  "obs": "(cena 30)",
+  "conferido": false
+ },
+ {
+  "frase": "Faltava a fase internacional, uma semana depois. Com medo de outra vaia, ele mandou um telegrama a Chico, que estava na Itália.",
+  "situacao": "Confirmado",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=Com%20medo%20de%20levar%20outra%20vaia"
+  ],
+  "trecho": "CORREIO: \"Com medo de levar outra vaia, mandou um telegrama para Chico, na Itália\"; \"No dia 6 de outubro de 1968, Tom Jobim voltou ao Maracanãzinho para a etapa internacional do festival\".",
+  "obs": "(cena 31)",
+  "conferido": false
+ },
+ {
+  "frase": "Venha urgente, presença imprescindível.",
+  "situacao": "Confirmado",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=VENHA%20URGENTE"
+  ],
+  "trecho": "CORREIO: \"VENHA URGENTE PRESENÇA IMPRESCINDÍVEL TEMOS QUE ESTAR JUNTOS PRECISO DE VOCÊ TOM JOBIM\".",
+  "obs": "(cena 31)",
+  "conferido": false
+ },
+ {
+  "frase": "Chico pegou o primeiro avião para dividir as vaias. E \"Sabiá\" ganhou de novo.",
+  "situacao": "Confirmado",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=pegou%20o%20primeiro%20avi%C3%A3o%20para%20o%20Rio"
+  ],
+  "trecho": "CORREIO: \"pegou o primeiro avião para o Rio. \"Vamos dividir as vaias\", pensou, resignado\"; \"Além de ganhar a etapa nacional, Sabiá ganhou, também, a internacional\".",
+  "obs": "O Correio diz que só houve aplausos; o Cravo Albin fala em vaias também na final internacional. O texto não entra nisso. (cena 31)",
+  "conferido": false
+ },
+ {
+  "frase": "Como nasceu Águas de Março?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 32)",
+  "conferido": false
+ },
+ {
+  "frase": "No verão de 1972, Tom Jobim estava num sítio no interior do Rio, num barraco provisório, enquanto a casa dele era construída no alto do morro.",
+  "situacao": "Confirmado",
+  "fonte": "Arthur Nestrovski, \"O samba mais bonito do mundo\", revista Teresa, USP (2004)",
+  "links": [
+   "https://revistas.usp.br/teresa/article/download/116372/113961/213364#:~:text=Era%20ver%C3%A3o%20de%201972"
+  ],
+  "trecho": "USP: \"Era verão de 1972\"; \"no Barraco 2, habitação provisória enquanto a casa definitiva ia sendo construída no alto do morro\".",
+  "obs": "(cena 33)",
+  "conferido": false
+ },
+ {
+  "frase": "No fim de um dia de trabalho, uma ideia veio pronta, com melodia e palavras. Ele escreveu os versos em papel de embrulhar pão.",
+  "situacao": "Confirmado",
+  "fonte": "Arthur Nestrovski, \"O samba mais bonito do mundo\", revista Teresa, USP (2004)",
+  "links": [
+   "https://revistas.usp.br/teresa/article/download/116372/113961/213364#:~:text=papel%20de%20embrulhar%20p%C3%A3o"
+  ],
+  "trecho": "USP: \"uma idéia nova lhe veio à cabeça — melodia e palavras\"; \"do papel de embrulhar pão, Tom foi escrevendo, de embolada, versos e mais ver\".",
+  "obs": "O autor junta as várias versões da história, entre elas a da irmã, Helena Jobim. No PDF, \"Usando\" está partido por hífen no fim da linha. (cena 33)",
+  "conferido": false
+ },
+ {
+  "frase": "Era \"Águas de Março\".",
+  "situacao": "Confirmado",
+  "fonte": "Arthur Nestrovski, \"O samba mais bonito do mundo\", revista Teresa, USP (2004)",
+  "links": [
+   "https://revistas.usp.br/teresa/article/download/116372/113961/213364#:~:text=compacto%20encartado"
+  ],
+  "trecho": "USP: \"no lado A de um compacto encartado no Pas\".",
+  "obs": "(cena 33)",
+  "conferido": false
+ },
+ {
+  "frase": "A primeira gravação saiu num lugar curioso: encartada no jornal O Pasquim.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim",
+  "links": [
+   "https://dicionariompb.com.br/artista/tom-jobim/#:~:text=um%20compacto%20encartado%20no%20seman%C3%A1rio"
+  ],
+  "trecho": "CRAVO: \"cuja primeira gravação saiu em um compacto encartado no semanário \"O Pasquim\", em 1972\".",
+  "obs": "(cena 34)",
+  "conferido": false
+ },
+ {
+  "frase": "Chico Buarque chegou a dizer que é o samba mais bonito do mundo.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Rolling Stone Brasil, \"Águas de Março\"",
+  "links": [
+   "https://rollingstone.com.br/?p=10015#:~:text=o%20samba%20mais%20bonito%20do%20mundo"
+  ],
+  "trecho": "RS: \"Chico Buarque chegou a dizer que “Águas de Março” é o samba mais bonito do mundo\".",
+  "obs": "(cena 34)",
+  "conferido": false
+ },
+ {
+  "frase": "A versão que ficou na memória é de 1974, em dueto com Elis Regina. E quase não aconteceu.",
+  "situacao": "Confirmado",
+  "fonte": "Rolling Stone Brasil, \"Águas de Março\"; Universidade Estadual de Maringá, a história do álbum Elis & Tom (2024)",
+  "links": [
+   "https://rollingstone.com.br/?p=10015#:~:text=a%20vers%C3%A3o%20que%20muitos%20consideram%20definitiva",
+   "https://uemfm.uem.br/index.php/2294-entre-os-conflitos-a-harmonia-conheca-a-historia-do-album-elis-tom"
+  ],
+  "trecho": "RS: \"a versão que muitos consideram definitiva foi registrada por Elis e Tom no disco de mesmo nome, lançado em 1974\". UEM: \"Ele quase se transformou o maior disco não feito da história\".",
+  "obs": "(cena 35)",
+  "conferido": false
+ },
+ {
+  "frase": "Em Los Angeles, Tom implicou com o piano elétrico e com a guitarra. Também fez pouco do arranjador, César Camargo Mariano, marido de Elis.",
+  "situacao": "Confirmado",
+  "fonte": "Universidade Estadual de Maringá, a história do álbum Elis & Tom (2024); Rolling Stone Brasil, \"Águas de Março\"",
+  "links": [
+   "https://uemfm.uem.br/index.php/2294-entre-os-conflitos-a-harmonia-conheca-a-historia-do-album-elis-tom#:~:text=desdenhado%20do%20marido%20de%20Elis",
+   "https://rollingstone.com.br/?p=10015"
+  ],
+  "trecho": "UEM: \"Tom ter desdenhado do marido de Elis, César Camargo Mariano, como arranjador das músicas do álbum\"; \"Tom criticou o uso da guitarra elétrica\". RS: \"Tom não queria o piano elétrico de Cesar na gravação\".",
+  "obs": "Los Angeles: Dicionário Cravo Albin. (cena 35)",
+  "conferido": false
+ },
+ {
+  "frase": "Elis pensou em fazer as malas e voltar para o Brasil.",
+  "situacao": "Confirmado",
+  "fonte": "Universidade Estadual de Maringá, a história do álbum Elis & Tom (2024)",
+  "links": [
+   "https://uemfm.uem.br/index.php/2294-entre-os-conflitos-a-harmonia-conheca-a-historia-do-album-elis-tom#:~:text=quis%20desistir%20e%20fazer%20as%20malas"
+  ],
+  "trecho": "UEM: \"a cantora até quis desistir e fazer as malas para voltar para o Brasil\".",
+  "obs": "(cena 35)",
+  "conferido": false
+ },
+ {
+  "frase": "Os dois se entenderam no estúdio. No fim da gravação, dá para ouvir a risada dela.",
+  "situacao": "Confirmado",
+  "fonte": "Rolling Stone Brasil, \"Águas de Março\"",
+  "links": [
+   "https://rollingstone.com.br/?p=10015#:~:text=o%20registro%20inclui%20as%20risadas%20de%20Elis"
+  ],
+  "trecho": "RS: \"Elis e Jobim cantam juntos de forma descontraída, e o registro inclui as risadas de Elis\"; \"logo superado\".",
+  "obs": "(cena 35)",
+  "conferido": false
+ },
+ {
+  "frase": "O que Tom Jobim deixou?",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 36)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 1992, Tom foi homenageado pela Mangueira no carnaval do Rio.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim",
+  "links": [
+   "https://dicionariompb.com.br/artista/tom-jobim/#:~:text=Esta%C3%A7%C3%A3o%20Primeira%20de%20Mangueira%20%28RJ%29%2C%20em%201992"
+  ],
+  "trecho": "CRAVO: \"Foi homenageado pela escola de samba Estação Primeira de Mangueira (RJ), em 1992\".",
+  "obs": "(cena 37)",
+  "conferido": false
+ },
+ {
+  "frase": "Dois anos depois, em 8 de dezembro de 1994, Tom Jobim morreu em Nova York, aos 67 anos. Estava internado, e o coração parou.",
+  "situacao": "Confirmado",
+  "fonte": "The New York Times, obituário de 9/12/1994, reproduzido por Art Music Theatre; O Povo, edição de dezembro de 1994, reproduzida em 2024",
+  "links": [
+   "https://artmusictheatre.blogspot.com/1994/12#:~:text=The%20cause%20was%20heart%20failure",
+   "https://mais.opovo.com.br/colunistas/opovo-e-historia/2024/12/08/o-mundo-perde-tom-jobim.html"
+  ],
+  "trecho": "NYT: \"The cause was heart failure\"; \"entered the hospital on Monday for treatment of blocked arteries\". POVO94: \"de parada cardíaca, após ter sido submetido a uma angioplastia, no Hospital Monte Sinai, em Nova York\".",
+  "obs": "O motivo da internação varia: artérias (NYT) ou recuperação de cirurgia na bexiga (Rolling Stone). Fica fora da voz. (cena 37)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 1999, uma lei deu o nome dele ao aeroporto internacional do Rio.",
+  "situacao": "Confirmado",
+  "fonte": "Lei 9.778, de 5/1/1999, Planalto",
+  "links": [
+   "https://www.planalto.gov.br/ccivil_03/leis/l9778.htm#:~:text=Antonio%20Carlos%20Jobim"
+  ],
+  "trecho": "LEI: \"Antonio Carlos Jobim\", localizado na cidade de mesmo nome, Estado do Rio de Janeiro\".",
+  "obs": "Lei 9.778, de 5 de janeiro de 1999. (cena 38)",
+  "conferido": false
+ },
+ {
+  "frase": "Quem chega à cidade pelo Galeão chega pelo aeroporto Tom Jobim.",
+  "situacao": "Interpretação",
+  "fonte": "Lei 9.778, de 5/1/1999, Planalto",
+  "links": [
+   "https://www.planalto.gov.br/ccivil_03/leis/l9778.htm"
+  ],
+  "trecho": "",
+  "obs": "Frase do canal, a partir da lei. (cena 38)",
+  "conferido": false
+ },
+ {
+  "frase": "E a obra ainda não acabou. Nos papéis guardados pelo Instituto Antonio Carlos Jobim, o pesquisador Gabriel Gonzaga diz ter achado 12 músicas inéditas.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Diário do Rio, 12 músicas inéditas de Tom Jobim (20/11/2026)",
+  "links": [
+   "https://diariodorio.com/cultura/2026/11/20/pesquisador-encontra-12-musicas-ineditas-de-tom-jobim-guardadas-desde-1950-e-ja-tem-data-para-apresenta-las.html#:~:text=12%20can%C3%A7%C3%B5es%20descobertas%20pelo%20pesquisador"
+  ],
+  "trecho": "RIO: \"figuram 12 canções descobertas pelo pesquisador paulista Gabriel Gonzaga no acervo do Instituto Antônio Carlos Jobim\".",
+  "obs": "(cena 39)",
+  "conferido": false
+ },
+ {
+  "frase": "Estima-se que sejam dos anos 50, de antes de a bossa nova se firmar.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Diário do Rio, 12 músicas inéditas de Tom Jobim (20/11/2026)",
+  "links": [
+   "https://diariodorio.com/cultura/2026/11/20/pesquisador-encontra-12-musicas-ineditas-de-tom-jobim-guardadas-desde-1950-e-ja-tem-data-para-apresenta-las.html#:~:text=datem%20de%201952%20a%201959"
+  ],
+  "trecho": "RIO: \"datem de 1952 a 1959, período bem anterior à consolidação da Bossa Nova\".",
+  "obs": "(cena 39) Também em: Short ineditas.",
+  "conferido": false
+ },
+ {
+  "frase": "Ele comparou cada uma com os discos e com as partituras já publicadas. Nenhuma aparecia.",
+  "situacao": "Confirmado",
+  "fonte": "Diário do Rio, 12 músicas inéditas de Tom Jobim (20/11/2026)",
+  "links": [
+   "https://diariodorio.com/cultura/2026/11/20/pesquisador-encontra-12-musicas-ineditas-de-tom-jobim-guardadas-desde-1950-e-ja-tem-data-para-apresenta-las.html#:~:text=nenhuma%20das%20pe%C3%A7as%20aparecia%20nesses%20registros"
+  ],
+  "trecho": "RIO: \"O estudioso analisou tanto a discografia oficial quanto a coleção de livros Cancioneiro Jobim, e constatou que nenhuma das peças aparecia nesses registros\".",
+  "obs": "(cena 39)",
+  "conferido": false
+ },
+ {
+  "frase": "O livro com as 12 está previsto para 2027, o ano do centenário.",
+  "situacao": "Confirmado",
+  "fonte": "Diário do Rio, 12 músicas inéditas de Tom Jobim (20/11/2026)",
+  "links": [
+   "https://diariodorio.com/cultura/2026/11/20/pesquisador-encontra-12-musicas-ineditas-de-tom-jobim-guardadas-desde-1950-e-ja-tem-data-para-apresenta-las.html#:~:text=previsto%20para%20ser%20lan%C3%A7ado%20em%20janeiro%20de%202027"
+  ],
+  "trecho": "RIO: \"previsto para ser lançado em janeiro de 2027, à época do centenário do maestro\".",
+  "obs": "Reconferir antes de gravar e na véspera. (cena 39)",
+  "conferido": false
+ },
+ {
+  "frase": "Numa entrevista de 1991, Tom disse que foi um menino de praia, e que acreditava ter aprendido suas canções com os pássaros da floresta brasileira.",
+  "situacao": "Confirmado",
+  "fonte": "The New York Times, obituário de 9/12/1994, reproduzido por Art Music Theatre",
+  "links": [
+   "https://artmusictheatre.blogspot.com/1994/12#:~:text=I%20was%20a%20beach%20boy"
+  ],
+  "trecho": "NYT: \"I was a beach boy, and I believe I learned my songs from the birds of the Brazilian forest,\" he told The Associated Press in a 1991 interview\".",
+  "obs": "(cena 40)",
+  "conferido": false
+ },
+ {
+  "frase": "Este dossiê foi feito só com fontes públicas, listadas no comentário fixado.",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 41)",
+  "conferido": false
+ },
+ {
+  "frase": "Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos.",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 42)",
+  "conferido": false
+ },
+ {
+  "frase": "Toda semana, um novo vídeo. Até mais!",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(cena 42)",
+  "conferido": false
+ },
+ {
+  "frase": "Ele ganhou o primeiro lugar. E saiu debaixo de vaia.",
+  "situacao": "Confirmado",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=mas%20o%20p%C3%BAblico%20vaiou"
+  ],
+  "trecho": "CORREIO: \"o cantor e compositor ganhou o III Festival Internacional da Canção; o júri escolheu Sabiá, mas o público vaiou\"; \"25 mil pessoas lotaram o ginásio\".",
+  "obs": "(Short vaia)",
+  "conferido": false
+ },
+ {
+  "frase": "Rio, 1968. Tom Jobim vai para a final do festival com uma certeza: vai perder.",
+  "situacao": "Confirmado",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=Tom%20Jobim%20n%C3%A3o%20acreditava%20que"
+  ],
+  "trecho": "CORREIO: \"Tom Jobim não acreditava que Sabiá , uma melodia sua com letra de Chico Buarque , pudesse ganhar o 3º Festival Internacional da Canção, de 1968\". CORREIO: \"dias antes da final, apostou com Vinicius de Moraes . Se ganhasse, compraria uma caixa de uísque Black Label para o amigo e parceiro\".",
+  "obs": "(Short vaia)",
+  "conferido": false
+ },
+ {
+  "frase": "Tanta certeza que fez uma aposta com Vinicius. Se ganhasse, pagava uma caixa de uísque.",
+  "situacao": "Confirmado",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=dias%20antes%20da%20final%2C%20apostou%20com"
+  ],
+  "trecho": "CORREIO: \"dias antes da final, apostou com Vinicius de Moraes . Se ganhasse, compraria uma caixa de uísque Black Label para o amigo e parceiro\".",
+  "obs": "(Short vaia)",
+  "conferido": false
+ },
+ {
+  "frase": "O público já tinha outro favorito: uma música que incomodava os generais da ditadura.",
+  "situacao": "Confirmado",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=mas%20o%20p%C3%BAblico%20preferia"
+  ],
+  "trecho": "CORREIO: \"O júri escolheu Sabiá , mas o público preferia Pra não dizer que não falei de flores , de Geraldo Vandré\"; \"escrever um hino que incomodava os generais da ditadura\".",
+  "obs": "(Short vaia)",
+  "conferido": false
+ },
+ {
+  "frase": "Só que o júri escolheu Sabiá, de Tom e Chico Buarque. Por três pontos. E o ginásio veio abaixo em vaias.",
+  "situacao": "Confirmado",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=foi%20de%20apenas%20tr%C3%AAs%20pontos"
+  ],
+  "trecho": "CORREIO: \"foi de apenas três pontos: 109 a 106\"; \"levou uma vaia \"ensurdecedora\"\". CORREIO: \"Tom Jobim não acreditava que Sabiá , uma melodia sua com letra de Chico Buarque , pudesse ganhar o 3º Festival Internacional da Canção, de 1968\".",
+  "obs": "(Short vaia)",
+  "conferido": false
+ },
+ {
+  "frase": "Tom foi embora sozinho, no fusca. Dentro do túnel, chorou.",
+  "situacao": "Confirmado",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=Quando%20entrou%20no%20Rebou%C3%A7as"
+  ],
+  "trecho": "CORREIO: \"Lá, pegou seu fusca e seguiu, sozinho\"; \"Quando entrou no Rebouças, túnel que liga a Zona Norte à Zona Sul, chorou\".",
+  "obs": "(Short vaia)",
+  "conferido": false
+ },
+ {
+  "frase": "Ganhou o festival. E perdeu a aposta.",
+  "situacao": "Confirmado",
+  "fonte": "André Bernardo, BBC News Brasil, no Correio Braziliense, o dia em que o Maracanãzinho fez Tom Jobim chorar (2024)",
+  "links": [
+   "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html#:~:text=foi%20de%20apenas%20tr%C3%AAs%20pontos"
+  ],
+  "trecho": "CORREIO: \"foi de apenas três pontos: 109 a 106\"; \"levou uma vaia \"ensurdecedora\"\". CORREIO: \"dias antes da final, apostou com Vinicius de Moraes . Se ganhasse, compraria uma caixa de uísque Black Label para o amigo e parceiro\".",
+  "obs": "(Short vaia)",
+  "conferido": false
+ },
+ {
+  "frase": "Toca o telefone de um bar no Rio. Do outro lado da linha, Frank Sinatra.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Ernest Barteldes, revista Brazzil, sobre o disco com Sinatra",
+  "links": [
+   "https://www.brazzil.com/8214-brazilian-sound-sinatra-jobim-encounter-resisted-these-40-years/#:~:text=when%20the%20phone%20rang"
+  ],
+  "trecho": "BRAZZIL: \"was at the Veloso Bar, his local hangout in Rio at Montenegro Street, when the phone rang\"; \"It was an international phone call from Hollywood\". BRAZZIL: \"none other than Frank Sinatra\"; \"he felt it was the time for him to make a Bossa-Nova album\".",
+  "obs": "(Short sinatra)",
+  "conferido": false
+ },
+ {
+  "frase": "Parece mentira. Muita gente conta como lenda, e a história pode mesmo ter ganhado enfeite.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Ernest Barteldes, revista Brazzil, sobre o disco com Sinatra",
+  "links": [
+   "https://www.brazzil.com/8214-brazilian-sound-sinatra-jobim-encounter-resisted-these-40-years/#:~:text=the%20thing%20of%20legend"
+  ],
+  "trecho": "BRAZZIL: \"The story of this album is the thing of legend, whether it is true or not\".",
+  "obs": "(Short sinatra)",
+  "conferido": false
+ },
+ {
+  "frase": "Ele procurava um freguês do bar: Tom Jobim. Queria gravar um disco de bossa nova com ele.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Ernest Barteldes, revista Brazzil, sobre o disco com Sinatra",
+  "links": [
+   "https://www.brazzil.com/8214-brazilian-sound-sinatra-jobim-encounter-resisted-these-40-years/#:~:text=when%20the%20phone%20rang"
+  ],
+  "trecho": "BRAZZIL: \"was at the Veloso Bar, his local hangout in Rio at Montenegro Street, when the phone rang\"; \"It was an international phone call from Hollywood\". BRAZZIL: \"none other than Frank Sinatra\"; \"he felt it was the time for him to make a Bossa-Nova album\".",
+  "obs": "(Short sinatra)",
+  "conferido": false
+ },
+ {
+  "frase": "O pessoal da bossa nova ficou com medo. Sinatra cantava com orquestra grande, barulhenta. Ia estragar tudo.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Ernest Barteldes, revista Brazzil, sobre o disco com Sinatra",
+  "links": [
+   "https://www.brazzil.com/8214-brazilian-sound-sinatra-jobim-encounter-resisted-these-40-years/#:~:text=backed%20by%20a%20big%2C%20loud%20band"
+  ],
+  "trecho": "BRAZZIL: \"The singer was used to sing show tunes backed by a big, loud band\"; \"many feared that the Italian-American singer would somehow bastardize the genre\".",
+  "obs": "(Short sinatra)",
+  "conferido": false
+ },
+ {
+  "frase": "E aí, o que ele fez? Cantou quase sussurrando.",
+  "situacao": "Confirmado",
+  "fonte": "uDiscover Music, 50 anos do disco com Sinatra (2017); Ernest Barteldes, revista Brazzil, sobre o disco com Sinatra",
+  "links": [
+   "https://www.udiscovermusic.com/new-releases/50th-anniversary-reissue-of-frank-sinatra-antonio-carlos-jobims-bossa-nova-classic/#:~:text=recorded%20in%20a%20mere%20three%20days",
+   "https://www.brazzil.com/8214-brazilian-sound-sinatra-jobim-encounter-resisted-these-40-years/"
+  ],
+  "trecho": "UDIS: \"was recorded in a mere three days, from 30 January to 1 February 1967\". BRAZZIL: \"Sinatra sounds as subdued as he'd ever been\".",
+  "obs": "(Short sinatra)",
+  "conferido": false
+ },
+ {
+  "frase": "Ele mesmo brincou: não canto tão baixinho desde que tive laringite.",
+  "situacao": "Confirmado",
+  "fonte": "uDiscover Music, 50 anos do disco com Sinatra (2017)",
+  "links": [
+   "https://www.udiscovermusic.com/new-releases/50th-anniversary-reissue-of-frank-sinatra-antonio-carlos-jobims-bossa-nova-classic/#:~:text=Sinatra%20joked%20during%20the%20first%20evening"
+  ],
+  "trecho": "UDIS: \"\"I haven’t sung so soft since I had the laryngitis,\" Sinatra joked during the first evening’s sessions\".",
+  "obs": "(Short sinatra)",
+  "conferido": false
+ },
+ {
+  "frase": "O disco ficou 28 semanas na parada americana. Tudo por causa de um telefonema.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "uDiscover Music, 50 anos do disco com Sinatra (2017); Ernest Barteldes, revista Brazzil, sobre o disco com Sinatra",
+  "links": [
+   "https://www.udiscovermusic.com/new-releases/50th-anniversary-reissue-of-frank-sinatra-antonio-carlos-jobims-bossa-nova-classic/#:~:text=sat%20on%20the%20charts%20for%2028%20weeks",
+   "https://www.brazzil.com/8214-brazilian-sound-sinatra-jobim-encounter-resisted-these-40-years/"
+  ],
+  "trecho": "UDIS: \"climbed to No.19 in the US, and sat on the charts for 28 weeks\". BRAZZIL: \"was at the Veloso Bar, his local hangout in Rio at Montenegro Street, when the phone rang\"; \"It was an international phone call from Hollywood\".",
+  "obs": "(Short sinatra)",
+  "conferido": false
+ },
+ {
+  "frase": "Ela cantou um sucesso mundial. Quanto você acha que ela recebeu?",
+  "situacao": "Atribuído à fonte",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "links": [
+   "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=vendeu%20cinco%20milh%C3%B5es%20de%20c%C3%B3pias"
+  ],
+  "trecho": "POVO23: \"vendeu cinco milhões de cópias\". POVO23: \"recebeu apenas 120 dólares por sua participação\"; \"o que o sindicato de músicos americanos pagava por uma noite de trabalho, de acordo com o livro \"Chega de saudade\".",
+  "obs": "(Short astrud)",
+  "conferido": false
+ },
+ {
+  "frase": "Nova York, 1963. Astrud Gilberto está no ensaio do marido, João Gilberto, com Tom Jobim no piano.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim; The New York Times, obituário de 9/12/1994, reproduzido por Art Music Theatre; AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "links": [
+   "https://dicionariompb.com.br/artista/tom-jobim/#:~:text=realizada%20em%201963",
+   "https://artmusictheatre.blogspot.com/1994/12",
+   "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html"
+  ],
+  "trecho": "CRAVO: \"histórica gravação de Astrud Gilberto, ao lado de João Gilberto, Stan Getz e do próprio compositor, realizada em 1963\". NYT: \"Mr. Jobim played piano on some songs\". POVO23: \"um pedido inesperado de Gilberto, durante um ensaio com Getz, para que cantasse em inglês\".",
+  "obs": "(Short astrud)",
+  "conferido": false
+ },
+ {
+  "frase": "Ela contava que foi de surpresa: pediram que cantasse em inglês. A música? Garota de Ipanema.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "links": [
+   "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=um%20pedido%20inesperado%20de%20Gilberto"
+  ],
+  "trecho": "POVO23: \"um pedido inesperado de Gilberto, durante um ensaio com Getz, para que cantasse em inglês\".",
+  "obs": "(Short astrud)",
+  "conferido": false
+ },
+ {
+  "frase": "Segundo ela, o saxofonista avisou: esta canção vai te deixar famosa.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "links": [
+   "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=Esta%20can%C3%A7%C3%A3o%20te%20tornar%C3%A1%20famosa"
+  ],
+  "trecho": "POVO23: \"\"Esta canção te tornará famosa\", profetizou o saxofonista no estúdio de gravação\".",
+  "obs": "(Short astrud)",
+  "conferido": false
+ },
+ {
+  "frase": "Acertou em cheio. O disco vendeu milhões, e a gravação ganhou o Grammy.",
+  "situacao": "Confirmado",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023); Recording Academy, 7º Grammy (1965)",
+  "links": [
+   "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=vendeu%20cinco%20milh%C3%B5es%20de%20c%C3%B3pias",
+   "https://www.grammy.com/awards/7th-annual-grammy-awards"
+  ],
+  "trecho": "POVO23: \"vendeu cinco milhões de cópias\". GRAMMY: \"with Record of the Year going to \"The Girl from Ipanema\" by Astrud Gilberto and Stan Getz and Album of the Year going to the Getz/Gilberto album by Stan Getz and João Gilberto\".",
+  "obs": "(Short astrud)",
+  "conferido": false
+ },
+ {
+  "frase": "E o pagamento? Segundo o escritor Ruy Castro, 120 dólares. O preço de uma noite de trabalho.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "links": [
+   "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=recebeu%20apenas%20120%20d%C3%B3lares"
+  ],
+  "trecho": "POVO23: \"recebeu apenas 120 dólares por sua participação\"; \"o que o sindicato de músicos americanos pagava por uma noite de trabalho, de acordo com o livro \"Chega de saudade\".",
+  "obs": "(Short astrud)",
+  "conferido": false
+ },
+ {
+  "frase": "E o nome dela nem saiu na primeira versão do disco.",
+  "situacao": "Confirmado",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "links": [
+   "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=n%C3%A3o%20foi%20inclu%C3%ADda%20nos%20cr%C3%A9ditos"
+  ],
+  "trecho": "POVO23: \"A cantora não foi incluída nos créditos da primeira versão do álbum\".",
+  "obs": "(Short astrud)",
+  "conferido": false
+ },
+ {
+  "frase": "A música brasileira mais gravada de todas tinha outro nome.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "links": [
+   "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=a%20mais%20gravada%20de%20todos%20os%20tempos"
+  ],
+  "trecho": "POVO23: \"superando qualquer outra música brasileira como a mais gravada de todos os tempos\". POVO23: \"cujo título original foi \"Menina que Passa\"\".",
+  "obs": "(Short garota)",
+  "conferido": false
+ },
+ {
+  "frase": "Num bar de Ipanema, dois amigos viam uma moça passar. Os amigos eram Tom Jobim e Vinicius de Moraes.",
+  "situacao": "Confirmado",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "links": [
+   "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=Clientes%20ass%C3%ADduos%20do%20bar%20Veloso"
+  ],
+  "trecho": "POVO23: \"Clientes assíduos do bar Veloso, em Ipanema, zona sul do Rio\". POVO23: \"eles viam passar diariamente a jovem Heloísa Pinheiro, então com 17 anos, que os inspirou\".",
+  "obs": "(Short garota)",
+  "conferido": false
+ },
+ {
+  "frase": "A moça era Heloísa Pinheiro, moradora do bairro. E virou música.",
+  "situacao": "Confirmado",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "links": [
+   "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=viam%20passar%20diariamente%20a%20jovem%20Helo%C3%ADsa%20Pinheiro"
+  ],
+  "trecho": "POVO23: \"eles viam passar diariamente a jovem Heloísa Pinheiro, então com 17 anos, que os inspirou\".",
+  "obs": "(Short garota)",
+  "conferido": false
+ },
+ {
+  "frase": "Só que o título não era Garota de Ipanema. Era Menina que Passa.",
+  "situacao": "Confirmado",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "links": [
+   "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=Menina%20que%20Passa"
+  ],
+  "trecho": "POVO23: \"cujo título original foi \"Menina que Passa\"\".",
+  "obs": "(Short garota)",
+  "conferido": false
+ },
+ {
+  "frase": "Agora imagina o mundo inteiro cantando Menina que Passa.",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(Short garota)",
+  "conferido": false
+ },
+ {
+  "frase": "O nome mudou. E a estreia foi num restaurante de Copacabana, em 1962.",
+  "situacao": "Confirmado",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023); Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim",
+  "links": [
+   "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=Menina%20que%20Passa",
+   "https://dicionariompb.com.br/artista/tom-jobim/"
+  ],
+  "trecho": "POVO23: \"cujo título original foi \"Menina que Passa\"\". POVO23: \"no restaurante Au Bon Gourmet, em Copacabana, em agosto de 1962\". CRAVO: \"foram ouvidas pela primeira vez pelo público\".",
+  "obs": "(Short garota)",
+  "conferido": false
+ },
+ {
+  "frase": "Em 2023, já eram 442 gravações. E ela só estava passando.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "AFP, no O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+  "links": [
+   "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html#:~:text=a%20can%C3%A7%C3%A3o%20foi%20gravada%20442%20vezes"
+  ],
+  "trecho": "POVO23: \"Desde então, a canção foi gravada 442 vezes\"; \"segundo o ECAD, entidade brasileira responsável pela arrecadação e distribuição de direitos autorais\". POVO23: \"eles viam passar diariamente a jovem Heloísa Pinheiro, então com 17 anos, que os inspirou\".",
+  "obs": "(Short garota)",
+  "conferido": false
+ },
+ {
+  "frase": "Um dos maiores clássicos do Brasil foi escrito em papel de embrulhar pão.",
+  "situacao": "Confirmado",
+  "fonte": "Arthur Nestrovski, \"O samba mais bonito do mundo\", revista Teresa, USP (2004)",
+  "links": [
+   "https://revistas.usp.br/teresa/article/download/116372/113961/213364#:~:text=papel%20de%20embrulhar%20p%C3%A3o"
+  ],
+  "trecho": "USP: \"uma idéia nova lhe veio à cabeça — melodia e palavras\"; \"do papel de embrulhar pão, Tom foi escrevendo, de embolada, versos e mais ver\".",
+  "obs": "(Short aguas)",
+  "conferido": false
+ },
+ {
+  "frase": "1972. Tom Jobim está num sítio, num barraco provisório, enquanto constroem a casa dele.",
+  "situacao": "Confirmado",
+  "fonte": "Arthur Nestrovski, \"O samba mais bonito do mundo\", revista Teresa, USP (2004)",
+  "links": [
+   "https://revistas.usp.br/teresa/article/download/116372/113961/213364#:~:text=Era%20ver%C3%A3o%20de%201972"
+  ],
+  "trecho": "USP: \"Era verão de 1972\"; \"no Barraco 2, habitação provisória enquanto a casa definitiva ia sendo construída no alto do morro\".",
+  "obs": "(Short aguas)",
+  "conferido": false
+ },
+ {
+  "frase": "No fim de um dia de trabalho, a ideia vem inteira: letra e melodia, de uma vez.",
+  "situacao": "Confirmado",
+  "fonte": "Arthur Nestrovski, \"O samba mais bonito do mundo\", revista Teresa, USP (2004)",
+  "links": [
+   "https://revistas.usp.br/teresa/article/download/116372/113961/213364#:~:text=papel%20de%20embrulhar%20p%C3%A3o"
+  ],
+  "trecho": "USP: \"uma idéia nova lhe veio à cabeça — melodia e palavras\"; \"do papel de embrulhar pão, Tom foi escrevendo, de embolada, versos e mais ver\".",
+  "obs": "(Short aguas)",
+  "conferido": false
+ },
+ {
+  "frase": "E ele escreve ali mesmo, no papel de pão.",
+  "situacao": "Confirmado",
+  "fonte": "Arthur Nestrovski, \"O samba mais bonito do mundo\", revista Teresa, USP (2004)",
+  "links": [
+   "https://revistas.usp.br/teresa/article/download/116372/113961/213364#:~:text=papel%20de%20embrulhar%20p%C3%A3o"
+  ],
+  "trecho": "USP: \"uma idéia nova lhe veio à cabeça — melodia e palavras\"; \"do papel de embrulhar pão, Tom foi escrevendo, de embolada, versos e mais ver\".",
+  "obs": "(Short aguas)",
+  "conferido": false
+ },
+ {
+  "frase": "Já descobriu qual é? Chico Buarque chegou a dizer que é o samba mais bonito do mundo.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Rolling Stone Brasil, \"Águas de Março\"",
+  "links": [
+   "https://rollingstone.com.br/?p=10015#:~:text=o%20samba%20mais%20bonito%20do%20mundo"
+  ],
+  "trecho": "RS: \"Chico Buarque chegou a dizer que “Águas de Março” é o samba mais bonito do mundo\".",
+  "obs": "(Short aguas)",
+  "conferido": false
+ },
+ {
+  "frase": "Águas de Março.",
+  "situacao": "Confirmado",
+  "fonte": "Arthur Nestrovski, \"O samba mais bonito do mundo\", revista Teresa, USP (2004)",
+  "links": [
+   "https://revistas.usp.br/teresa/article/download/116372/113961/213364#:~:text=compacto%20encartado"
+  ],
+  "trecho": "USP: \"no lado A de um compacto encartado no Pas\".",
+  "obs": "(Short aguas)",
+  "conferido": false
+ },
+ {
+  "frase": "E sabe onde saiu a primeira gravação? Dentro de um jornal.",
+  "situacao": "Confirmado",
+  "fonte": "Dicionário Cravo Albin da Música Popular Brasileira: Tom Jobim",
+  "links": [
+   "https://dicionariompb.com.br/artista/tom-jobim/#:~:text=um%20compacto%20encartado%20no%20seman%C3%A1rio"
+  ],
+  "trecho": "CRAVO: \"cuja primeira gravação saiu em um compacto encartado no semanário \"O Pasquim\", em 1972\".",
+  "obs": "(Short aguas)",
+  "conferido": false
+ },
+ {
+  "frase": "Dois anos depois, veio o dueto com Elis Regina. E aí ninguém esqueceu mais.",
+  "situacao": "Confirmado",
+  "fonte": "Rolling Stone Brasil, \"Águas de Março\"; Universidade Estadual de Maringá, a história do álbum Elis & Tom (2024)",
+  "links": [
+   "https://rollingstone.com.br/?p=10015#:~:text=a%20vers%C3%A3o%20que%20muitos%20consideram%20definitiva",
+   "https://uemfm.uem.br/index.php/2294-entre-os-conflitos-a-harmonia-conheca-a-historia-do-album-elis-tom"
+  ],
+  "trecho": "RS: \"a versão que muitos consideram definitiva foi registrada por Elis e Tom no disco de mesmo nome, lançado em 1974\". UEM: \"Ele quase se transformou o maior disco não feito da história\".",
+  "obs": "(Short aguas)",
+  "conferido": false
+ },
+ {
+  "frase": "Elis Regina quis fazer as malas no meio do disco com Tom Jobim.",
+  "situacao": "Confirmado",
+  "fonte": "Universidade Estadual de Maringá, a história do álbum Elis & Tom (2024)",
+  "links": [
+   "https://uemfm.uem.br/index.php/2294-entre-os-conflitos-a-harmonia-conheca-a-historia-do-album-elis-tom#:~:text=quis%20desistir%20e%20fazer%20as%20malas"
+  ],
+  "trecho": "UEM: \"a cantora até quis desistir e fazer as malas para voltar para o Brasil\".",
+  "obs": "(Short elis)",
+  "conferido": false
+ },
+ {
+  "frase": "Los Angeles, 1974. No estúdio, nada agrada. Tom implica com o piano elétrico. Implica com a guitarra.",
+  "situacao": "Confirmado",
+  "fonte": "Universidade Estadual de Maringá, a história do álbum Elis & Tom (2024); Rolling Stone Brasil, \"Águas de Março\"",
+  "links": [
+   "https://uemfm.uem.br/index.php/2294-entre-os-conflitos-a-harmonia-conheca-a-historia-do-album-elis-tom#:~:text=desdenhado%20do%20marido%20de%20Elis",
+   "https://rollingstone.com.br/?p=10015"
+  ],
+  "trecho": "UEM: \"Tom ter desdenhado do marido de Elis, César Camargo Mariano, como arranjador das músicas do álbum\"; \"Tom criticou o uso da guitarra elétrica\". RS: \"Tom não queria o piano elétrico de Cesar na gravação\". RS: \"a versão que muitos consideram definitiva foi registrada por Elis e Tom no disco de mesmo nome, lançado em 1974\". UEM: \"Ele quase se transformou o maior disco não feito da história\".",
+  "obs": "(Short elis)",
+  "conferido": false
+ },
+ {
+  "frase": "E faz pouco do arranjador. Só tem um detalhe: o arranjador é o marido de Elis.",
+  "situacao": "Confirmado",
+  "fonte": "Universidade Estadual de Maringá, a história do álbum Elis & Tom (2024); Rolling Stone Brasil, \"Águas de Março\"",
+  "links": [
+   "https://uemfm.uem.br/index.php/2294-entre-os-conflitos-a-harmonia-conheca-a-historia-do-album-elis-tom#:~:text=desdenhado%20do%20marido%20de%20Elis",
+   "https://rollingstone.com.br/?p=10015"
+  ],
+  "trecho": "UEM: \"Tom ter desdenhado do marido de Elis, César Camargo Mariano, como arranjador das músicas do álbum\"; \"Tom criticou o uso da guitarra elétrica\". RS: \"Tom não queria o piano elétrico de Cesar na gravação\".",
+  "obs": "(Short elis)",
+  "conferido": false
+ },
+ {
+  "frase": "Ela pensa em largar tudo e voltar para o Brasil.",
+  "situacao": "Confirmado",
+  "fonte": "Universidade Estadual de Maringá, a história do álbum Elis & Tom (2024)",
+  "links": [
+   "https://uemfm.uem.br/index.php/2294-entre-os-conflitos-a-harmonia-conheca-a-historia-do-album-elis-tom#:~:text=quis%20desistir%20e%20fazer%20as%20malas"
+  ],
+  "trecho": "UEM: \"a cantora até quis desistir e fazer as malas para voltar para o Brasil\".",
+  "obs": "(Short elis)",
+  "conferido": false
+ },
+ {
+  "frase": "Não voltou. Os dois se entenderam ali mesmo, no estúdio.",
+  "situacao": "Confirmado",
+  "fonte": "Rolling Stone Brasil, \"Águas de Março\"",
+  "links": [
+   "https://rollingstone.com.br/?p=10015#:~:text=o%20registro%20inclui%20as%20risadas%20de%20Elis"
+  ],
+  "trecho": "RS: \"Elis e Jobim cantam juntos de forma descontraída, e o registro inclui as risadas de Elis\"; \"logo superado\".",
+  "obs": "(Short elis)",
+  "conferido": false
+ },
+ {
+  "frase": "E a prova está gravada. Na próxima vez, escute Águas de Março até o fim.",
+  "situacao": "Texto autoral",
+  "fonte": "Texto do canal",
+  "links": [],
+  "trecho": "",
+  "obs": "(Short elis)",
+  "conferido": false
+ },
+ {
+  "frase": "Lá no finalzinho, dá para ouvir a risada dela.",
+  "situacao": "Confirmado",
+  "fonte": "Rolling Stone Brasil, \"Águas de Março\"",
+  "links": [
+   "https://rollingstone.com.br/?p=10015#:~:text=o%20registro%20inclui%20as%20risadas%20de%20Elis"
+  ],
+  "trecho": "RS: \"Elis e Jobim cantam juntos de forma descontraída, e o registro inclui as risadas de Elis\"; \"logo superado\".",
+  "obs": "(Short elis)",
+  "conferido": false
+ },
+ {
+  "frase": "Pode existir um Tom Jobim que quase ninguém ouviu.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Diário do Rio, 12 músicas inéditas de Tom Jobim (20/11/2026)",
+  "links": [
+   "https://diariodorio.com/cultura/2026/11/20/pesquisador-encontra-12-musicas-ineditas-de-tom-jobim-guardadas-desde-1950-e-ja-tem-data-para-apresenta-las.html#:~:text=12%20can%C3%A7%C3%B5es%20descobertas%20pelo%20pesquisador"
+  ],
+  "trecho": "RIO: \"figuram 12 canções descobertas pelo pesquisador paulista Gabriel Gonzaga no acervo do Instituto Antônio Carlos Jobim\".",
+  "obs": "(Short ineditas)",
+  "conferido": false
+ },
+ {
+  "frase": "Ele morreu em 1994. E um pesquisador diz que ainda tem música nova dele.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "The New York Times, obituário de 9/12/1994, reproduzido por Art Music Theatre; O Povo, edição de dezembro de 1994, reproduzida em 2024; Diário do Rio, 12 músicas inéditas de Tom Jobim (20/11/2026)",
+  "links": [
+   "https://artmusictheatre.blogspot.com/1994/12#:~:text=The%20cause%20was%20heart%20failure",
+   "https://mais.opovo.com.br/colunistas/opovo-e-historia/2024/12/08/o-mundo-perde-tom-jobim.html",
+   "https://diariodorio.com/cultura/2026/11/20/pesquisador-encontra-12-musicas-ineditas-de-tom-jobim-guardadas-desde-1950-e-ja-tem-data-para-apresenta-las.html"
+  ],
+  "trecho": "NYT: \"The cause was heart failure\"; \"entered the hospital on Monday for treatment of blocked arteries\". POVO94: \"de parada cardíaca, após ter sido submetido a uma angioplastia, no Hospital Monte Sinai, em Nova York\". RIO: \"figuram 12 canções descobertas pelo pesquisador paulista Gabriel Gonzaga no acervo do Instituto Antônio Carlos Jobim\".",
+  "obs": "(Short ineditas)",
+  "conferido": false
+ },
+ {
+  "frase": "Gabriel Gonzaga foi mexer nos papéis guardados no instituto que leva o nome de Tom.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Diário do Rio, 12 músicas inéditas de Tom Jobim (20/11/2026)",
+  "links": [
+   "https://diariodorio.com/cultura/2026/11/20/pesquisador-encontra-12-musicas-ineditas-de-tom-jobim-guardadas-desde-1950-e-ja-tem-data-para-apresenta-las.html#:~:text=12%20can%C3%A7%C3%B5es%20descobertas%20pelo%20pesquisador"
+  ],
+  "trecho": "RIO: \"figuram 12 canções descobertas pelo pesquisador paulista Gabriel Gonzaga no acervo do Instituto Antônio Carlos Jobim\".",
+  "obs": "(Short ineditas)",
+  "conferido": false
+ },
+ {
+  "frase": "Comparou cada música com os discos. Comparou com as partituras já publicadas.",
+  "situacao": "Confirmado",
+  "fonte": "Diário do Rio, 12 músicas inéditas de Tom Jobim (20/11/2026)",
+  "links": [
+   "https://diariodorio.com/cultura/2026/11/20/pesquisador-encontra-12-musicas-ineditas-de-tom-jobim-guardadas-desde-1950-e-ja-tem-data-para-apresenta-las.html#:~:text=nenhuma%20das%20pe%C3%A7as%20aparecia%20nesses%20registros"
+  ],
+  "trecho": "RIO: \"O estudioso analisou tanto a discografia oficial quanto a coleção de livros Cancioneiro Jobim, e constatou que nenhuma das peças aparecia nesses registros\".",
+  "obs": "(Short ineditas)",
+  "conferido": false
+ },
+ {
+  "frase": "Doze não apareciam em nenhum dos dois.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Diário do Rio, 12 músicas inéditas de Tom Jobim (20/11/2026)",
+  "links": [
+   "https://diariodorio.com/cultura/2026/11/20/pesquisador-encontra-12-musicas-ineditas-de-tom-jobim-guardadas-desde-1950-e-ja-tem-data-para-apresenta-las.html#:~:text=nenhuma%20das%20pe%C3%A7as%20aparecia%20nesses%20registros"
+  ],
+  "trecho": "RIO: \"O estudioso analisou tanto a discografia oficial quanto a coleção de livros Cancioneiro Jobim, e constatou que nenhuma das peças aparecia nesses registros\". RIO: \"figuram 12 canções descobertas pelo pesquisador paulista Gabriel Gonzaga no acervo do Instituto Antônio Carlos Jobim\".",
+  "obs": "(Short ineditas)",
+  "conferido": false
+ },
+ {
+  "frase": "Uma delas só tinha saído na voz de outro cantor, em 1960. As outras podem ter ficado quase setenta anos no papel.",
+  "situacao": "Atribuído à fonte",
+  "fonte": "Jornal Opção, as 12 composições de Tom Jobim (11/2026)",
+  "links": [
+   "https://www.jornalopcao.com.br/ultimas-noticias/pesquisador-descobre-12-composicoes-ineditas-de-tom-jobim-as-vesperas-de-seu-centenario-886813/#:~:text=registrada%20por%20Agostinho%20dos%20Santos%20em%201960"
+  ],
+  "trecho": "OPCAO: \"A canção chegou a ser registrada por Agostinho dos Santos em 1960, mas com outro arranjo, e não integra a discografia oficial de Jobim\".",
+  "obs": "\"Na solidão da noite\". (Short ineditas)",
+  "conferido": false
+ },
+ {
+  "frase": "O pesquisador quer lançar o livro em 2027. O ano em que Tom faria cem anos.",
+  "situacao": "Confirmado",
+  "fonte": "Diário do Rio, 12 músicas inéditas de Tom Jobim (20/11/2026)",
+  "links": [
+   "https://diariodorio.com/cultura/2026/11/20/pesquisador-encontra-12-musicas-ineditas-de-tom-jobim-guardadas-desde-1950-e-ja-tem-data-para-apresenta-las.html#:~:text=previsto%20para%20ser%20lan%C3%A7ado%20em%20janeiro%20de%202027"
+  ],
+  "trecho": "RIO: \"previsto para ser lançado em janeiro de 2027, à época do centenário do maestro\".",
+  "obs": "(Short ineditas)",
+  "conferido": false
+ }
+]

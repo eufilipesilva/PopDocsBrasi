@@ -1,0 +1,798 @@
+[
+ {
+  "nome": "orelha",
+  "capa": {
+   "foto": "raoni_2013",
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "titulo": "ELE PUXOU|A ORELHA",
+   "faixa": "de um ministro",
+   "tam": 196
+  },
+  "titulo": "CACIQUE RAONI",
+  "nota": "",
+  "destaques": [
+   "orelha",
+   "ministro",
+   "balsa",
+   "ditadura",
+   "ouvir"
+  ],
+  "gigantes": [
+   "orelha"
+  ],
+  "cenas": [
+   {
+    "cena": 1,
+    "n": "Em plena ditadura, um cacique puxou a orelha de um ministro.",
+    "pre": 0.05,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "raoni_2013",
+      "leg": "FOTO DE 2013"
+     },
+     {
+      "foto": "raoni_2006",
+      "foco": [
+       0.2,
+       0.4
+      ],
+      "leg": "FOTO DE 2006"
+     },
+     {
+      "foto": "andreazza",
+      "leg": "FOTO DE 1969"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Era 1984. Uma estrada tinha cortado a terra do povo do cacique Raoni, e só dava para cruzar o rio Xingu de balsa.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "GUERRA DA BALSA",
+      "big": "1984",
+      "sub": "Rio Xingu, Mato Grosso",
+      "fundo": "xingu_rio",
+      "src": ""
+     },
+     {
+      "foto": "xingu_rio"
+     },
+     {
+      "foto": "raoni_2006",
+      "foco": [
+       0.2,
+       0.4
+      ],
+      "leg": "FOTO DE 2006"
+     },
+     {
+      "foto": "xingu_rio",
+      "foco": [
+       0.1,
+       0.5
+      ]
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "O cacique Raoni e indígenas de vários povos tomaram a balsa. Pararam tudo por cerca de quarenta dias.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "raoni_2006",
+      "foco": [
+       0.2,
+       0.4
+      ],
+      "leg": "FOTO DE 2006"
+     },
+     {
+      "foto": "kayapo_2005",
+      "foco": [
+       0.6,
+       0.4
+      ],
+      "leg": "FOTO DE 2005"
+     },
+     {
+      "tipo": "fato",
+      "kicker": "BLOQUEIO",
+      "big": "40 DIAS",
+      "sub": "Outras fontes contam 42",
+      "fundo": "kayapo_2007",
+      "src": ""
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "O governo cedeu. Na hora do acordo, o cacique Raoni deu uma borduna de presente ao ministro Mário Andreazza, puxou a orelha dele e disse: aceito ser seu amigo, mas você tem de ouvir índio.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "andreazza",
+      "leg": "FOTO DE 1969"
+     },
+     {
+      "foto": "raoni_2016",
+      "leg": "FOTO DE 2016"
+     },
+     {
+      "foto": "raoni_2013",
+      "leg": "FOTO DE 2013"
+     },
+     {
+      "foto": "andreazza",
+      "foco": [
+       0.5,
+       0.1
+      ],
+      "leg": "FOTO DE 1969"
+     },
+     {
+      "tipo": "citacao",
+      "q": "Aceito ser seu amigo, mas você tem de ouvir índio.",
+      "who": "CACIQUE RAONI, 1984",
+      "fundo": "raoni_2013"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quer saber o resto da história? O dossiê completo do cacique Raoni está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "paris_2010",
+      "foco": [
+       0.45,
+       0.4
+      ],
+      "leg": "FOTO DE 2010"
+     },
+     {
+      "foto": "protesto_belomonte",
+      "foco": [
+       0.9,
+       0.4
+      ],
+      "leg": "FOTO DE 2012"
+     },
+     {
+      "foto": "raoni_megaron",
+      "foco": [
+       0.75,
+       0.4
+      ],
+      "leg": "FOTO DE 2014"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "foto",
+  "capa": {
+   "foto": "raoni_close",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "titulo": "POR QUE ELE|CHOROU?",
+   "faixa": "a legenda estava errada",
+   "tam": 158
+  },
+  "titulo": "CACIQUE RAONI",
+  "nota": "",
+  "destaques": [
+   "ritual",
+   "lamentações",
+   "chorando",
+   "lutando"
+  ],
+  "gigantes": [],
+  "cenas": [
+   {
+    "cena": 1,
+    "n": "Você já viu a foto do cacique Raoni chorando? A legenda estava errada.",
+    "pre": 0.05,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "fato",
+      "kicker": "VOCÊ JÁ VIU?",
+      "big": "A FOTO",
+      "sub": "O cacique Raoni chorando",
+      "fundo": "raoni_close",
+      "src": ""
+     },
+     {
+      "foto": "raoni_close",
+      "leg": "FOTO DE 2023"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Em 2011, ela correu a internet com uma história pronta: ele teria acabado de saber da aprovação da usina de Belo Monte.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "A FOTO QUE VIRALIZOU",
+      "big": "2011",
+      "sub": "A legenda falava de Belo Monte",
+      "fundo": "belomonte_usina",
+      "src": ""
+     },
+     {
+      "foto": "belomonte_rio",
+      "leg": "FOTO DE 2023"
+     },
+     {
+      "foto": "belomonte_usina",
+      "leg": "FOTO DE 2023"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Não foi isso. A foto é de 2009. O cacique Raoni participava de um ritual de lamentações entre membros do povo Kayapó, que vieram de todo o país e não se viam havia muito tempo.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "raoni_2006",
+      "foco": [
+       0.2,
+       0.4
+      ],
+      "leg": "FOTO DE 2006"
+     },
+     {
+      "tipo": "fato",
+      "kicker": "2009",
+      "big": "RITUAL",
+      "sub": "de lamentações entre membros do povo Kayapó",
+      "fundo": "kayapo_2005",
+      "src": ""
+     },
+     {
+      "foto": "kayapo_2005",
+      "foco": [
+       0.6,
+       0.4
+      ],
+      "leg": "FOTO DE 2005"
+     },
+     {
+      "foto": "raoni_2013",
+      "leg": "FOTO DE 2013"
+     },
+     {
+      "foto": "kayapo_2007",
+      "foco": [
+       0.65,
+       0.4
+      ],
+      "leg": "FOTO DE 2007"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Ele mesmo explicou: eu não estava chorando por causa da decisão do governo. Vou continuar lutando.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "citacao",
+      "q": "Eu não estava chorando por causa da decisão do governo. Vou continuar lutando.",
+      "who": "CACIQUE RAONI METUKTIRE",
+      "fundo": "raoni_2016"
+     },
+     {
+      "foto": "protesto_belomonte",
+      "foco": [
+       0.9,
+       0.4
+      ],
+      "leg": "FOTO DE 2012"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quer saber o resto da história? O dossiê completo do cacique Raoni está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "paris_2010",
+      "foco": [
+       0.45,
+       0.4
+      ],
+      "leg": "FOTO DE 2010"
+     },
+     {
+      "foto": "protesto_belomonte",
+      "foco": [
+       0.9,
+       0.4
+      ],
+      "leg": "FOTO DE 2012"
+     },
+     {
+      "foto": "raoni_megaron",
+      "foco": [
+       0.75,
+       0.4
+      ],
+      "leg": "FOTO DE 2014"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "terra",
+  "capa": {
+   "foto": "raoni_2023",
+   "foco": [
+    0.5,
+    0.75
+   ],
+   "titulo": "A TERRA QUE|FICOU DE FORA",
+   "faixa": "o último pedido",
+   "tam": 140
+  },
+  "titulo": "CACIQUE RAONI",
+  "nota": "",
+  "destaques": [
+   "nasceu",
+   "fora",
+   "25",
+   "vinte",
+   "cinco",
+   "último"
+  ],
+  "gigantes": [],
+  "cenas": [
+   {
+    "cena": 1,
+    "n": "O cacique Raoni ajudou a proteger uma área maior que o estado do Rio de Janeiro.",
+    "pre": 0.05,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "raoni_close",
+      "leg": "FOTO DE 2023"
+     },
+     {
+      "tipo": "fato",
+      "kicker": "TERRA INDÍGENA MENKRAGNOTI",
+      "big": "4,9 MILHÕES",
+      "sub": "de hectares, homologados em 1993",
+      "fundo": "raoni_2016",
+      "src": ""
+     },
+     {
+      "foto": "raoni_2016",
+      "leg": "FOTO DE 2016"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Mas a terra onde ele nasceu ficou de fora. Ela se chama Kapôt Nhinore, a ponta do cerrado.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "xingu_rio"
+     },
+     {
+      "tipo": "fato",
+      "kicker": "ENTRE MATO GROSSO E PARÁ",
+      "big": "KAPÔT NHINORE",
+      "sub": "A ponta do cerrado",
+      "fundo": "xingu_rio",
+      "src": ""
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Em 2007, ele entregou uma carta ao presidente pedindo essa terra. A resposta demorou dezenove anos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "kayapo_2007",
+      "foco": [
+       0.65,
+       0.4
+      ],
+      "leg": "FOTO DE 2007"
+     },
+     {
+      "foto": "raoni_2006",
+      "foco": [
+       0.2,
+       0.4
+      ],
+      "leg": "FOTO DE 2006"
+     },
+     {
+      "tipo": "fato",
+      "kicker": "DE 2007 A 2026",
+      "big": "19 ANOS",
+      "sub": "Entre a carta e a assinatura",
+      "fundo": "posse_2023",
+      "src": ""
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "O governo assinou o reconhecimento dos limites em 19 de novembro de 2026. O cacique Raoni morreu vinte e cinco dias depois. E a demarcação ainda não tinha terminado.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "portaria_2026",
+      "foco": [
+       0.3,
+       0.4
+      ],
+      "leg": "FOTO DE 2026"
+     },
+     {
+      "tipo": "fato",
+      "kicker": "DEPOIS DA ASSINATURA",
+      "big": "25 DIAS",
+      "sub": "O cacique Raoni morreu em 14 de dezembro de 2026",
+      "fundo": "raoni_2006",
+      "src": ""
+     },
+     {
+      "foto": "raoni_2023",
+      "leg": "FOTO DE 2023"
+     },
+     {
+      "foto": "xingu_rio"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quer saber o resto da história? O dossiê completo do cacique Raoni está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "paris_2010",
+      "foco": [
+       0.45,
+       0.4
+      ],
+      "leg": "FOTO DE 2010"
+     },
+     {
+      "foto": "protesto_belomonte",
+      "foco": [
+       0.9,
+       0.4
+      ],
+      "leg": "FOTO DE 2012"
+     },
+     {
+      "foto": "raoni_megaron",
+      "foco": [
+       0.75,
+       0.4
+      ],
+      "leg": "FOTO DE 2014"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "dinheiro",
+  "capa": {
+   "foto": "senado_2019",
+   "foco": [
+    0.5,
+    0.2
+   ],
+   "zoom": 1.25,
+   "titulo": "FOLHAS|TRISTES",
+   "faixa": "o nosso dinheiro",
+   "tam": 214
+  },
+  "titulo": "CACIQUE RAONI",
+  "nota": "",
+  "destaques": [
+   "folhas",
+   "tristes",
+   "dinheiro",
+   "inglês"
+  ],
+  "gigantes": [
+   "tristes"
+  ],
+  "cenas": [
+   {
+    "cena": 1,
+    "n": "Sabe como o povo do cacique Raoni chama o nosso dinheiro? Folhas tristes.",
+    "pre": 0.05,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "raoni_2006",
+      "foco": [
+       0.2,
+       0.4
+      ],
+      "leg": "FOTO DE 2006"
+     },
+     {
+      "tipo": "citacao",
+      "q": "Nós chamamos o dinheiro de vocês de piu caprim, folhas tristes.",
+      "who": "CACIQUE RAONI, THE GUARDIAN, 2019",
+      "fundo": "raoni_close"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Ele contou isso em 2019, num artigo para o jornal inglês The Guardian, com a Amazônia pegando fogo.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "data",
+      "kicker": "THE GUARDIAN",
+      "big": "2019",
+      "sub": "Artigo assinado pelo cacique Raoni",
+      "fundo": "senado_2019",
+      "src": ""
+     },
+     {
+      "foto": "senado_2019",
+      "leg": "FOTO DE 2019"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "O cacique Raoni escreveu que esse dinheiro, quando chega às comunidades, muitas vezes separa as pessoas. E que nas nossas cidades é igual: os ricos vivem isolados, com medo de que alguém leve as folhas deles.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "raoni_2016",
+      "leg": "FOTO DE 2016"
+     },
+     {
+      "foto": "senado_2019b",
+      "leg": "FOTO DE 2019"
+     },
+     {
+      "foto": "raoni_2011",
+      "leg": "FOTO DE 2011"
+     },
+     {
+      "foto": "raoni_close",
+      "leg": "FOTO DE 2023"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "E avisou: nós todos respiramos o mesmo ar e bebemos a mesma água.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "citacao",
+      "q": "Nós todos respiramos o mesmo ar, nós todos bebemos a mesma água.",
+      "who": "CACIQUE RAONI METUKTIRE, 2019",
+      "fundo": "xingu_rio"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quer saber o resto da história? O dossiê completo do cacique Raoni está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "paris_2010",
+      "foco": [
+       0.45,
+       0.4
+      ],
+      "leg": "FOTO DE 2010"
+     },
+     {
+      "foto": "protesto_belomonte",
+      "foco": [
+       0.9,
+       0.4
+      ],
+      "leg": "FOTO DE 2012"
+     },
+     {
+      "foto": "raoni_megaron",
+      "foco": [
+       0.75,
+       0.4
+      ],
+      "leg": "FOTO DE 2014"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "sting",
+  "capa": {
+   "foto": "raoni_sting",
+   "inteira": true,
+   "titulo": "STING FICOU|ESQUECIDO",
+   "faixa": "Paris, 1989",
+   "tam": 170
+  },
+  "titulo": "CACIQUE RAONI",
+  "nota": "",
+  "destaques": [
+   "sting",
+   "esquecido",
+   "oscar",
+   "paris",
+   "1989"
+  ],
+  "gigantes": [
+   "esquecido"
+  ],
+  "cenas": [
+   {
+    "cena": 1,
+    "n": "Em 1989, um astro do rock ficou meio esquecido nas ruas de Paris. As pessoas vinham para abraçar o cacique que andava com ele, parabenizando o trabalho dele.",
+    "pre": 0.05,
+    "post": 0.2,
+    "fotos": [
+     "raoni_sting",
+     {
+      "foto": "raoni_sting",
+      "foco": [
+       0.02,
+       0.3
+      ],
+      "leg": "FOTO DE 1989"
+     },
+     {
+      "foto": "raoni_sting",
+      "foco": [
+       0.93,
+       0.3
+      ],
+      "leg": "FOTO DE 1989"
+     },
+     "raoni_sting"
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Fiquei meio esquecido, brincou o cantor Sting.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "tipo": "citacao",
+      "q": "Fiquei meio esquecido.",
+      "who": "STING, JUNHO DE 1989",
+      "fundo": "raoni_sting"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quem andava com ele era o cacique Raoni. Um filme sobre ele, com narração de Marlon Brando, já tinha concorrido ao Oscar.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "raoni_2016",
+      "leg": "FOTO DE 2016"
+     },
+     {
+      "tipo": "fato",
+      "kicker": "DOCUMENTÁRIO “RAONI”",
+      "big": "OSCAR 1979",
+      "sub": "Indicado, na versão narrada por Marlon Brando",
+      "fundo": "raoni_2013",
+      "src": ""
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Os dois viajaram por pelo menos treze países para arrecadar dinheiro e demarcar terra indígena no Brasil. Em 1993, saiu: quatro milhões e novecentos mil hectares.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     "raoni_sting",
+     {
+      "foto": "raoni_2011",
+      "leg": "FOTO DE 2011"
+     },
+     {
+      "foto": "raoni_2013",
+      "leg": "FOTO DE 2013"
+     },
+     {
+      "tipo": "fato",
+      "kicker": "TERRA INDÍGENA MENKRAGNOTI, 1993",
+      "big": "4,9 MILHÕES",
+      "sub": "de hectares",
+      "fundo": "xingu_rio",
+      "src": ""
+     },
+     {
+      "foto": "xingu_rio"
+     }
+    ]
+   },
+   {
+    "cena": 1,
+    "n": "Quer saber o resto da história? O dossiê completo do cacique Raoni está no canal PopDocsBrasil. Se inscreve e ativa o sininho para não perder os próximos.",
+    "pre": 0.1,
+    "post": 0.2,
+    "fotos": [
+     {
+      "foto": "paris_2010",
+      "foco": [
+       0.45,
+       0.4
+      ],
+      "leg": "FOTO DE 2010"
+     },
+     {
+      "foto": "protesto_belomonte",
+      "foco": [
+       0.9,
+       0.4
+      ],
+      "leg": "FOTO DE 2012"
+     },
+     {
+      "foto": "raoni_megaron",
+      "foco": [
+       0.75,
+       0.4
+      ],
+      "leg": "FOTO DE 2014"
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,45 @@
+{
+ "slug": "king",
+ "falas_conferidas": 82,
+ "achados": [
+  {
+   "onde": "[49]",
+   "gravidade": "ajuste",
+   "texto_atual": "Duas semanas depois, King voltou com a marcha. No último dia, eram 25 mil pessoas.",
+   "problema": "\"Voltou\" faz parecer que King estava na marcha reprimida. Na fonte, ele estava em Atlanta naquele dia.",
+   "prova": "While King was in Atlanta, his SCLC colleague Hosea Williams and SNCC leader John Lewis led the march",
+   "link": "https://kinginstitute.stanford.edu/selma-montgomery-march",
+   "sugestao": "Duas semanas depois, King liderou a marcha até a capital. No último dia, eram 25 mil pessoas."
+  },
+  {
+   "onde": "[63]",
+   "gravidade": "ajuste",
+   "texto_atual": "A própria família de King passou a defender que Ray era inocente. Em 2000, o Departamento de Justiça disse que não havia provas para reabrir o caso.",
+   "problema": "A fonte separa: membros da família apoiaram um novo julgamento; quem defendeu a inocência foi o filho Dexter.",
+   "prova": "In 1997 members of King's family publicly supported Ray's appeal for a new trial, and King's son Dexter Scott King supported Ray's claims of innocence",
+   "link": "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr",
+   "sugestao": "Parentes de King apoiaram um novo julgamento, e o filho Dexter defendeu que Ray era inocente. Em 2000, o Departamento de Justiça disse que não havia provas para reabrir o caso."
+  },
+  {
+   "onde": "Short memphis: descrição",
+   "gravidade": "ajuste",
+   "texto_atual": "A família de Martin Luther King passou a defender a inocência dele.",
+   "problema": "Mesma generalização da fala [63].",
+   "prova": "In 1997 members of King's family publicly supported Ray's appeal for a new trial, and King's son Dexter Scott King supported Ray's claims of innocence",
+   "link": "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr",
+   "sugestao": "James Earl Ray confessou, foi condenado e voltou atrás. Parentes de Martin Luther King apoiaram um novo julgamento."
+  },
+  {
+   "onde": "TELA antes de [70]",
+   "gravidade": "ajuste",
+   "texto_atual": "sub: \"o que vem depois ainda não foi anunciado\"; fonte na tela: Yahoo News, 2025",
+   "problema": "A frase é cautela do canal, mas a tela a credita ao Yahoo, que não diz isso. Outra fonte do próprio dossiê fala em divulgação prevista para 2027.",
+   "prova": "before their scheduled release in 2027",
+   "link": "https://amsterdamnews.com/news/2025/12/04/judge-blocks-early-release-fbi-surveillance-files-martin-luther-king-jr/",
+   "sugestao": "sub: \"fim do sigilo ordenado pela Justiça em 1977\""
+  }
+ ],
+ "nao_deu_para_conferir": [
+  "Datas e legendas das fotos de tela: as fontes de texto não tratam das fotos, não foram conferidas."
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "slug": "king",
+ "archive": "",
+ "brand": "POPDOCSBRASIL · DOSSIÊ MARTIN LUTHER KING",
+ "titleKick": "POPDOCSBRASIL · DOSSIÊ",
+ "title": "O QUE O FBI GRAVOU?",
+ "subtitle": "",
+ "endTitle": "Fontes no comentário fixado",
+ "endNote": "Todas as fontes estão no comentário fixado.",
+ "endCredits": "Música: “Lamento para King”, trilha original PopDocsBrasil. Fotos: créditos na tela e na descrição.",
+ "photoTag": "IMAGEM DE ARQUIVO",
+ "voice_id": "UNBIyLbtFB9k7FKW8wJv",
+ "voice_model": "eleven_v4",
+ "respiro": 0.2,
+ "voice_tag": "[serious] ",
+ "voice_settings": {
+  "stability": 0.35,
+  "similarity_boost": 0.75
+ },
+ "music": {
+  "file": "musica/lamento_violoncelo.mp3",
+  "credit": "“Lamento para King”, trilha original PopDocsBrasil"
+ },
+ "music_volume": 0.63,
+ "thumb": {
+  "photo": "capa_king2",
+  "face_x": 0.5,
+  "title": "O QUE O FBI GRAVOU?",
+  "band": "Martin Luther King",
+  "size": 140,
+  "kick": "O DOSSIÊ COMPLETO",
+  "stamp": ""
+ },
+ "cores": {
+  "fundo": "#15110C",
+  "texto": "#F1E6D0",
+  "destaque": "#D2A85A",
+  "papel": "#E9DFC8",
+  "fotos": "cor"
+ },
+ "musicas": [
+  {
+   "file": "musica/lamento_violoncelo.mp3",
+   "credit": "“Lamento para King”, trilha original PopDocsBrasil",
+   "cena": 1
+  }
+ ],
+ "voz_refaz": {
+  "Ele nasceu em Atlanta, no sul dos Estados Unidos, em 15 de janeiro de 1929. E não se chamava Martin. O nome era Michael, igual ao do pai. Em 1934, depois de uma viagem à Europa, o pai trocou o nome dos dois, em homenagem ao reformador alemão Martinho Lutero.": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  },
+  "No funeral, tocaram uma gravação em que ele dizia como queria ser lembrado: como alguém que tentou dar a vida servindo aos outros.": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  },
+  "Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos. Toda semana, um novo vídeo. Até mais!": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  },
+  "James Earl Ray, um foragido da prisão, confessou o crime e foi condenado a 99 anos. Pouco depois, voltou atrás. Um comitê da Câmara concluiu que foi ele quem atirou, talvez com cúmplices, e não achou prova de participação do governo. Parentes de King apoiaram um novo julgamento, e o filho Dexter defendeu que Ray era inocente. Em 1999, um júri civil deu razão à família e falou em conspiração. Em 2000, o Departamento de Justiça disse que não havia provas para reabrir o caso.": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  },
+  "Memphis, 1968. King sai na sacada do quarto 306 de um motel. Um único tiro. James Earl Ray, um foragido da prisão, confessa. Pega 99 anos. Caso encerrado? Pouco depois, ele volta atrás. Um comitê do Congresso conclui que foi ele quem atirou, talvez com cúmplices. E não acha prova contra o governo. Em 1999, um júri civil dá razão à família e fala em conspiração. Em 2000, o governo americano responde que não há provas para reabrir o caso. E você, reabriria?": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  },
+  "Quando ele nasceu, em 1929, o nome era outro: Michael. Igual ao do pai. Aí o pai fez uma viagem à Europa. E voltou com outro nome na cabeça. A explicação mais contada é a homenagem a um alemão que mexeu com a Igreja quatrocentos anos antes: Martinho Lutero. Em inglês, Martin Luther. O pai trocou o próprio nome. E trocou o do filho também. O menino cresceu num lugar onde a lei separava as pessoas pela cor. E, anos depois, foi aquele nome emprestado que o mundo inteiro aprendeu.": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  }
+ },
+ "music_cede": 1.5
+}

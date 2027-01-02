@@ -1,0 +1,444 @@
+[
+ {
+  "t": "fact",
+  "kicker": "MADRI, 1º DE NOVEMBRO DE 1700",
+  "big": "SEM HERDEIRO",
+  "sub": "Morre o rei Carlos II da Espanha, aos 38 anos",
+  "src": "Wikipédia",
+  "bg": "carlos2",
+  "n": "Em primeiro de novembro de 1700, morreu em Madri o rei Carlos II da Espanha. Tinha trinta e oito anos, dois casamentos e nenhum filho."
+ },
+ {
+  "t": "fact",
+  "kicker": "UM ESTUDO DE 2009",
+  "big": "0,254",
+  "sub": "Coeficiente de endogamia calculado para Carlos II",
+  "src": "PLOS ONE (2009)",
+  "bg": "carlos2",
+  "n": "Os pais dele eram tio e sobrinha. Em 2009, cientistas calcularam o grau de consanguinidade de Carlos II. Chegaram a zero vírgula duzentos e cinquenta e quatro."
+ },
+ {
+  "t": "fact",
+  "kicker": "1700",
+  "big": "FIM DE UM RAMO",
+  "sub": "Com ele acabou o ramo espanhol dos Habsburgo",
+  "src": "Wikipédia",
+  "bg": "testamento",
+  "n": "Com a morte dele, acabou o ramo espanhol de uma das famílias mais influentes da Europa. Mas a história dos Habsburgo não termina aqui. Mais de duzentos anos depois, o último imperador da família morreria no exílio, numa ilha portuguesa no Atlântico."
+ },
+ {
+  "t": "name",
+  "name": "OS HABSBURGO",
+  "role": "Família que reinou na Áustria, na Espanha e no Sacro Império",
+  "src": "Wikipédia",
+  "bg": "castelo_antigo",
+  "n": "E no meio do caminho, a família deixou um pedaço da sua história no Brasil. Este é o dossiê dos Habsburgo."
+ },
+ {
+  "t": "title",
+  "dur": 6,
+  "bg": "castelo_antigo",
+  "n": ""
+ },
+ {
+  "t": "chapter",
+  "num": "01",
+  "name": "Um castelo na Suíça",
+  "bg": "castelo_antigo",
+  "n": "Capítulo um. Um castelo na Suíça."
+ },
+ {
+  "t": "photo",
+  "bg": "castelo_antigo",
+  "cap": "Castelo de Habsburgo, cantão de Aargau (Suíça)",
+  "date": "gravura, 1860-1880",
+  "n": "Tudo começou num castelo. Por volta de 1020, no território da atual Suíça, um nobre chamado Radbot construiu uma fortaleza e deu a ela o nome de Habsburgo. O neto dele foi o primeiro a usar o nome do castelo como sobrenome."
+ },
+ {
+  "t": "timeline",
+  "kicker": "A SUBIDA",
+  "ev": [
+   [
+    "1273",
+    "Rodolfo I é eleito rei dos Romanos"
+   ],
+   [
+    "1282",
+    "Rodolfo dá a Áustria e a Estíria aos filhos"
+   ],
+   [
+    "1477",
+    "Maximiliano casa com Maria da Borgonha"
+   ]
+  ],
+  "cur": 0,
+  "src": "Wikipédia",
+  "bg": "castelo_antigo",
+  "n": "Em 1273, um conde da família, Rodolfo, foi eleito rei dos Romanos. Em 1282, deu aos filhos os ducados da Áustria e da Estíria. Segundo a Wikipédia, foi assim que ele lançou a base da casa de Habsburgo."
+ },
+ {
+  "t": "quote",
+  "q": "Que outros façam a guerra; tu, feliz Áustria, casa-te.",
+  "who": "Dito famoso sobre os Habsburgo, de autor incerto",
+  "src": "habsburger.net",
+  "bg": "carlos5",
+  "n": "A família cresceu muito por casamentos. Em 1477, o herdeiro Maximiliano casou com Maria da Borgonha, e os Habsburgo ganharam os Países Baixos. Sobre essa política de casamentos, existe um dito famoso, de autor incerto: que outros façam a guerra; tu, feliz Áustria, casa-te."
+ },
+ {
+  "t": "fact",
+  "kicker": "O OUTRO LADO",
+  "big": "SORTE E GUERRA",
+  "sub": "O habsburger.net, exposição feita com historiadores da Universidade de Viena, diz que o dito ignora a sorte e as guerras",
+  "src": "habsburger.net",
+  "bg": "carlos5",
+  "n": "Mas o habsburger ponto net, uma exposição virtual feita com historiadores da Universidade de Viena, avisa que essa frase ignora os muitos golpes de sorte. E que as guerras foram tão importantes quanto os casamentos."
+ },
+ {
+  "t": "chapter",
+  "num": "02",
+  "name": "O império onde o sol não se punha",
+  "bg": "carlos5",
+  "n": "Capítulo dois. O império onde o sol não se punha."
+ },
+ {
+  "t": "photo",
+  "bg": "carlos5",
+  "cap": "Carlos V em Mühlberg, por Ticiano (Museu do Prado)",
+  "date": "1548",
+  "n": "O auge veio com Carlos V, neto de Maximiliano. Ele herdou a Espanha, os Países Baixos e as terras austríacas. Em 1519, foi eleito imperador do Sacro Império."
+ },
+ {
+  "t": "fact",
+  "kicker": "CARLOS V",
+  "big": "ONDE O SOL NUNCA SE PÕE",
+  "sub": "A expressão foi usada pela primeira vez para os domínios dele, que incluíam terras na América",
+  "src": "Wikipédia",
+  "bg": "carlos5",
+  "n": "Com as terras na América, os domínios de Carlos V foram os primeiros a serem chamados de império onde o sol nunca se põe."
+ },
+ {
+  "t": "fact",
+  "kicker": "1556",
+  "big": "DIVIDIDO EM DOIS",
+  "sub": "Espanha para o filho Filipe II; Áustria para o irmão Fernando",
+  "src": "Wikipédia",
+  "bg": "carlos5",
+  "n": "Em 1556, Carlos V abdicou e dividiu a herança. A Espanha ficou com o filho, Filipe II. A Áustria, com o irmão, Fernando. Nasciam dois ramos da mesma família."
+ },
+ {
+  "t": "chapter",
+  "num": "03",
+  "name": "Casar dentro de casa",
+  "bg": "carlos2",
+  "n": "Capítulo três. Casar dentro de casa."
+ },
+ {
+  "t": "fact",
+  "kicker": "A REGRA DA FAMÍLIA",
+  "big": "TIO E SOBRINHA",
+  "sub": "Os pais de Carlos II: Filipe IV e Mariana da Áustria",
+  "src": "Wikipédia",
+  "bg": "carlos2",
+  "n": "Para manter as coroas na família, os Habsburgo casavam entre si. Segundo a Wikipédia, casar dentro da mesma família era comum entre os nobres, mas os Habsburgo da Espanha e da Áustria foram incomuns no quanto fizeram isso."
+ },
+ {
+  "t": "fact",
+  "kicker": "UM ESTUDO DE 2009",
+  "big": "0,025 → 0,254",
+  "sub": "Do primeiro rei Habsburgo da Espanha, Filipe I, ao último, Carlos II",
+  "src": "PLOS ONE (2009)",
+  "bg": "arvore",
+  "n": "O estudo de 2009 montou uma árvore com mais de três mil pessoas. O grau de consanguinidade dos reis subiu de geração em geração: de zero vírgula zero vinte e cinco, no primeiro rei, a zero vírgula duzentos e cinquenta e quatro, em Carlos II."
+ },
+ {
+  "t": "fact",
+  "kicker": "1527-1661",
+  "big": "10 DE 34",
+  "sub": "Crianças das famílias reais espanholas que morreram antes de 1 ano",
+  "src": "PLOS ONE (2009)",
+  "bg": "arvore",
+  "n": "O mesmo estudo contou as crianças nascidas nas famílias reais espanholas entre 1527 e 1661. Foram trinta e quatro. Dez morreram antes de completar um ano."
+ },
+ {
+  "t": "fact",
+  "kicker": "UM ESTUDO DE 2019",
+  "big": "O QUEIXO",
+  "sub": "10 cirurgiões analisaram 66 retratos de 15 membros da família",
+  "src": "ScienceDaily (2019)",
+  "bg": "carlos2",
+  "n": "Em 2019, outro estudo pediu a dez cirurgiões que analisassem sessenta e seis retratos de quinze membros da família. Os pesquisadores encontraram relação entre a consanguinidade e o famoso queixo Habsburgo."
+ },
+ {
+  "t": "fact",
+  "kicker": "AS HIPÓTESES",
+  "big": "SAÚDE FRÁGIL",
+  "sub": "As causas da saúde de Carlos II continuam em disputa",
+  "src": "Wikipédia · PLOS ONE (2009)",
+  "bg": "carlos2",
+  "n": "A saúde de Carlos II sempre foi frágil. As causas ainda são discutidas. Os autores do estudo de 2009 levantaram a hipótese de duas doenças genéticas, mas eles mesmos chamam a ideia de altamente especulativa."
+ },
+ {
+  "t": "photo",
+  "bg": "testamento",
+  "cap": "Testamento do rei Carlos II da Espanha",
+  "date": "02/10/1700",
+  "n": "Em outubro de 1700, já doente, Carlos II nomeou herdeiro um francês: Filipe de Anjou, neto do rei Luís XIV. Morreu em novembro. Logo depois veio uma guerra pela sucessão da Espanha."
+ },
+ {
+  "t": "chapter",
+  "num": "04",
+  "name": "A herdeira",
+  "bg": "maria_teresa",
+  "n": "Capítulo quatro. A herdeira."
+ },
+ {
+  "t": "fact",
+  "kicker": "1713",
+  "big": "SANÇÃO PRAGMÁTICA",
+  "sub": "Lei que permitiu a uma mulher herdar as terras austríacas",
+  "src": "Wikipédia · habsburger.net",
+  "bg": "maria_teresa",
+  "n": "O ramo austríaco também ficou sem herdeiro homem: em 1740, a linha masculina se extinguiu. O imperador Carlos VI não tinha filhos, e a lei da época impedia que uma mulher herdasse. Em 1713, ele assinou a Sanção Pragmática, que deixava as terras austríacas indivisíveis e abertas a uma herdeira mulher."
+ },
+ {
+  "t": "photo",
+  "bg": "maria_teresa",
+  "cap": "Maria Teresa e família, por Martin van Meytens",
+  "date": "1754",
+  "n": "Quando ele morreu, em 1740, a filha Maria Teresa assumiu. Outros reis contestaram, e houve guerra. Ela manteve a maior parte da herança. O marido dela, Francisco Estêvão de Lorena, foi reconhecido imperador, e a casa passou a se chamar Habsburgo-Lorena."
+ },
+ {
+  "t": "fact",
+  "kicker": "1806",
+  "big": "FIM DO SACRO IMPÉRIO",
+  "sub": "Dissolvido depois das vitórias de Napoleão na Alemanha",
+  "src": "Wikipédia",
+  "bg": "fj_1853",
+  "n": "Em 1806, depois das vitórias de Napoleão, o Sacro Império deixou de existir. Os Habsburgo seguiram como imperadores da Áustria."
+ },
+ {
+  "t": "chapter",
+  "num": "05",
+  "name": "Uma Habsburgo no Brasil",
+  "bg": "leopoldina",
+  "n": "Capítulo cinco. Uma Habsburgo no Brasil."
+ },
+ {
+  "t": "photo",
+  "bg": "leopoldina",
+  "cap": "Arquiduquesa Maria Leopoldina, por Joseph Kreutzinger",
+  "date": "1815",
+  "n": "É aqui que a família chega ao Brasil. Maria Leopoldina nasceu em Viena em 1797, filha do imperador Francisco I da Áustria. Segundo a Wikipédia, falava sete línguas e se interessava por botânica e geologia."
+ },
+ {
+  "t": "fact",
+  "kicker": "13 DE MAIO DE 1817",
+  "big": "CASAMENTO SEM NOIVO",
+  "sub": "Casou por procuração em Viena; um tio representou Dom Pedro",
+  "src": "Wikipédia · habsburger.net",
+  "bg": "leopoldina",
+  "n": "Em maio de 1817, ela se casou em Viena com Dom Pedro, herdeiro do trono português. O noivo não estava lá: quem o representou foi um tio dela, o arquiduque Carlos."
+ },
+ {
+  "t": "fact",
+  "kicker": "5 DE NOVEMBRO DE 1817",
+  "big": "RIO DE JANEIRO",
+  "sub": "Chegada da arquiduquesa, que conheceu o marido nesse dia",
+  "src": "Wikipédia",
+  "bg": "rio_1817",
+  "n": "Em novembro de 1817, Leopoldina chegou ao Rio de Janeiro e conheceu o marido. Com ela vieram cientistas, como o botânico Martius e o zoólogo Spix. As pesquisas deles resultaram em obras como a Flora Brasiliensis."
+ },
+ {
+  "t": "fact",
+  "kicker": "AGOSTO DE 1822",
+  "big": "REGENTE",
+  "sub": "Leopoldina governava no lugar de Pedro, que estava em viagem",
+  "src": "habsburger.net",
+  "bg": "leopoldina",
+  "n": "Em 1822, Pedro viajou e deixou Leopoldina como regente, com autoridade para tomar decisões políticas, segundo o habsburger ponto net."
+ },
+ {
+  "t": "fact",
+  "kicker": "2 DE SETEMBRO DE 1822",
+  "big": "O CONSELHO",
+  "sub": "Leopoldina presidiu a reunião que resultou na carta a Pedro",
+  "src": "Wikipédia",
+  "bg": "carta_leopoldina",
+  "n": "Em dois de setembro de 1822, Leopoldina presidiu uma reunião do Conselho de Estado no Rio. Dali saiu uma carta para Pedro, pedindo que ele declarasse a independência."
+ },
+ {
+  "t": "quote",
+  "q": "O pomo está maduro, colhe-o já, senão apodrece.",
+  "who": "Atribuído a Leopoldina, numa das cartas a Dom Pedro",
+  "src": "Agência Brasil (2022) · habsburger.net",
+  "bg": "carta_leopoldina",
+  "n": "Segundo a Agência Brasil, numa dessas cartas ela escreveu: o pomo está maduro, colhe-o já, senão apodrece. Cinco dias depois, em sete de setembro, Pedro declarou a independência."
+ },
+ {
+  "t": "fact",
+  "kicker": "11 DE DEZEMBRO DE 1826",
+  "big": "29 ANOS",
+  "sub": "Morte de Leopoldina no Palácio de São Cristóvão",
+  "src": "Wikipédia",
+  "bg": "funeral_leopoldina",
+  "n": "Leopoldina morreu em dezembro de 1826, no Palácio de São Cristóvão, aos vinte e nove anos. A causa ainda é discutida, e as fontes não concordam."
+ },
+ {
+  "t": "fact",
+  "kicker": "O FILHO",
+  "big": "PEDRO II",
+  "sub": "Primo-irmão do imperador Francisco José da Áustria",
+  "src": "Wikipédia",
+  "bg": "funeral_leopoldina",
+  "n": "Um ano antes, ela tinha dado à luz um menino: o futuro Dom Pedro II, imperador do Brasil. Pela mãe, ele era primo-irmão do imperador da Áustria, Francisco José."
+ },
+ {
+  "t": "chapter",
+  "num": "06",
+  "name": "O imperador que perdeu todos",
+  "bg": "fj_1910",
+  "n": "Capítulo seis. O imperador das perdas."
+ },
+ {
+  "t": "photo",
+  "bg": "fj_1853",
+  "cap": "Francisco José, litografia de Gabriel Decker",
+  "date": "1853",
+  "n": "Francisco José assumiu o trono da Áustria em 1848, aos dezoito anos. Reinou por quase sessenta e oito anos. Em 1867, criou o império duplo da Áustria-Hungria."
+ },
+ {
+  "t": "timeline",
+  "kicker": "AS PERDAS",
+  "ev": [
+   [
+    "1889",
+    "o filho e herdeiro, Rodolfo, morre em Mayerling"
+   ],
+   [
+    "1898",
+    "a imperatriz Elisabeth é esfaqueada em Genebra"
+   ],
+   [
+    "1914",
+    "o novo herdeiro, Franz Ferdinand, é assassinado em Sarajevo"
+   ]
+  ],
+  "cur": 2,
+  "src": "Wikipédia",
+  "bg": "fj_1910",
+  "n": "Foi um reinado de perdas. Em 1889, o único filho homem, Rodolfo, morreu no caso Mayerling. Em 1898, a imperatriz Elisabeth foi esfaqueada em Genebra por um anarquista italiano. Em 1914, o novo herdeiro, Franz Ferdinand, foi assassinado em Sarajevo."
+ },
+ {
+  "t": "fact",
+  "kicker": "JULHO DE 1914",
+  "big": "A GUERRA",
+  "sub": "O assassinato levou a Áustria-Hungria a declarar guerra à Sérvia",
+  "src": "Wikipédia",
+  "bg": "fj_1910",
+  "n": "O assassinato de Sarajevo levou a Áustria-Hungria a declarar guerra à Sérvia. As alianças entre os países arrastaram a Europa para a Primeira Guerra Mundial."
+ },
+ {
+  "t": "fact",
+  "kicker": "21 DE NOVEMBRO DE 1916",
+  "big": "86 ANOS",
+  "sub": "Francisco José morre no Palácio de Schönbrunn, em plena guerra",
+  "src": "Wikipédia",
+  "bg": "fj_1910",
+  "n": "Francisco José morreu em novembro de 1916, aos oitenta e seis anos, no meio da guerra. O trono passou ao herdeiro, Carlos, de vinte e nove anos."
+ },
+ {
+  "t": "chapter",
+  "num": "07",
+  "name": "O último imperador",
+  "bg": "karl_1917",
+  "n": "Capítulo sete. O último imperador."
+ },
+ {
+  "t": "photo",
+  "bg": "karl_1917",
+  "cap": "Carlos I da Áustria",
+  "date": "1917",
+  "n": "Carlos I reinou só dois anos. No fim de 1918, com a derrota na guerra, o império se desfez. Tchecos, eslavos do sul e húngaros romperam com Viena."
+ },
+ {
+  "t": "fact",
+  "kicker": "11 DE NOVEMBRO DE 1918",
+  "big": "SEM A PALAVRA",
+  "sub": "Ele renunciou a participar do governo, mas nunca escreveu \"abdicação\"",
+  "src": "Wikipédia · habsburger.net",
+  "bg": "karl_1917",
+  "n": "Em onze de novembro de 1918, Carlos assinou uma declaração renunciando a qualquer participação no governo. Mas a palavra abdicação nunca foi usada. Segundo o habsburger ponto net, ele se via imperador por direito divino."
+ },
+ {
+  "t": "fact",
+  "kicker": "3 DE ABRIL DE 1919",
+  "big": "LEI DOS HABSBURGO",
+  "sub": "Banimento da família e tomada dos seus bens pelo Estado austríaco",
+  "src": "Wikipédia",
+  "bg": "karl_1917",
+  "n": "Em março de 1919, a família foi para o exílio na Suíça. Em abril, a Áustria aprovou a Lei dos Habsburgo: a família foi banida e os bens passaram ao Estado."
+ },
+ {
+  "t": "fact",
+  "kicker": "1921",
+  "big": "DUAS TENTATIVAS",
+  "sub": "Carlos tentou duas vezes retomar o trono da Hungria",
+  "src": "Wikipédia · habsburger.net",
+  "bg": "karl_1917",
+  "n": "Em 1921, Carlos tentou duas vezes voltar ao trono da Hungria. As duas tentativas fracassaram. Os britânicos levaram ele e a mulher, Zita, para a ilha da Madeira, em Portugal."
+ },
+ {
+  "t": "photo",
+  "bg": "karl_zita",
+  "cap": "Carlos e Zita num jardim na Madeira (jornal americano)",
+  "date": "janeiro de 1922",
+  "n": "Na Madeira, a família teve dificuldade com dinheiro. Segundo o habsburger ponto net, as potências do Ocidente tinham previsto uma pensão anual de vinte mil libras para o ex-imperador. Ela nunca foi paga."
+ },
+ {
+  "t": "fact",
+  "kicker": "1º DE ABRIL DE 1922",
+  "big": "FUNCHAL",
+  "sub": "Morte de Carlos I: pneumonia, segundo a Wikipédia; gripe espanhola, segundo o habsburger.net",
+  "src": "Wikipédia · habsburger.net",
+  "bg": "karl_zita",
+  "n": "Em março de 1922, segundo a Wikipédia, Carlos pegou um resfriado que virou pneumonia; o habsburger ponto net fala em gripe espanhola. Morreu em primeiro de abril, na Madeira, aos trinta e quatro anos. A mulher estava grávida do oitavo filho."
+ },
+ {
+  "t": "chapter",
+  "num": "08",
+  "name": "O que sobrou",
+  "bg": "castelo_antigo",
+  "n": "Capítulo oito. O que sobrou."
+ },
+ {
+  "t": "fact",
+  "kicker": "1961-1966",
+  "big": "A RENÚNCIA",
+  "sub": "O filho Otto renunciou ao trono para poder entrar na Áustria",
+  "src": "Wikipédia",
+  "bg": "karl_1917",
+  "n": "O filho mais velho, Otto, assinou em 1961 uma renúncia ao trono para poder voltar à Áustria. A validade foi questionada, e ele só entrou no país em 1966. Zita só voltou em 1982."
+ },
+ {
+  "t": "fact",
+  "kicker": "2004",
+  "big": "BEATIFICADO",
+  "sub": "Carlos I foi beatificado pela Igreja Católica",
+  "src": "Wikipédia",
+  "bg": "karl_1917",
+  "n": "Em 2004, a Igreja Católica beatificou Carlos I."
+ },
+ {
+  "t": "fact",
+  "kicker": "DE 1273 A 1918",
+  "big": "645 ANOS",
+  "sub": "Da eleição de Rodolfo I à saída de Carlos I do governo (conta do canal)",
+  "src": "Wikipédia",
+  "bg": "castelo_antigo",
+  "n": "Da eleição de Rodolfo, em 1273, à declaração de Carlos, em 1918, foram seiscentos e quarenta e cinco anos. A família que nasceu num castelo na atual Suíça viu o último imperador morrer no exílio, numa ilha portuguesa. E deixou, do outro lado do oceano, o sangue de um imperador brasileiro."
+ },
+ {
+  "t": "end",
+  "n": "Este dossiê foi feito só com fontes públicas, listadas no comentário fixado. Onde as fontes não concordam, nós avisamos."
+ }
+]

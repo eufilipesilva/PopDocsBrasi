@@ -1,0 +1,425 @@
+{
+ "assunto": "Tim Maia",
+ "comeca": "2027-02-23",
+ "chamada": [
+  "diz",
+  "O dossiê completo está no canal PopDocsBrasil. Te vejo lá!"
+ ],
+ "ritmo": 1.0,
+ "reserva": [
+  "tim_1972",
+  "tim_1970",
+  "tim_1972b"
+ ],
+ "desce": {
+  "tim_1972b": 240,
+  "tim_1972": 150
+ },
+ "legenda": "faixa",
+ "focos": {},
+ "papel": [
+  "teatro_niteroi"
+ ],
+ "shorts": [
+  {
+   "nome": "racional",
+   "pergunta": "Você ouviria um disco que o artista renegou?",
+   "yt": [
+    "O disco que Tim Maia quis apagar",
+    "Tim Maia pediu para Marisa Monte esquecer esta música"
+   ],
+   "desc": "Tim Maia renegou os discos da fase Racional. Eles viraram peça de colecionador.",
+   "tags": "Tim Maia Racional, Marisa Monte, Racionais, vinil raro, música brasileira",
+   "voz": [
+    [
+     "diz",
+     "As músicas falavam de um livro. E o livro dizia que os seres humanos vieram de outro planeta. Tim acreditou. E ficou esperando um disco voador, que nunca veio. Aí ele quis apagar tudo. Vinte anos depois, Marisa Monte pediu para gravar uma das músicas. Ele insistiu tanto para ela esquecer que ela desistiu. Só que o plano deu errado. Quanto mais ele escondia, mais o disco valia. Sabe o maior grupo de rap do país, os Racionais? O nome vem daí."
+    ]
+   ],
+   "abre": {
+    "diz": "Tim Maia não queria que você ouvisse este disco.",
+    "socos": [
+     {
+      "em": "não queria",
+      "texto": "NÃO QUERIA|QUE VOCÊ OUVISSE",
+      "foto": "tim_1972b"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "tim_1972",
+    "titulo": "O DISCO|RENEGADO",
+    "faixa": "por Tim Maia"
+   },
+   "fontes_fala": [
+    "BBC",
+    "MEON",
+    "ESH"
+   ],
+   "fotos": {
+    "As músicas falavam": "tim_1972",
+    "Tim acreditou": "tim_1972b",
+    "Só que o plano": "tim_1972",
+    "E o livro": "@icone book-open",
+    "planeta.": "@icone planet",
+    "E ficou esperando": "@icone flying-saucer",
+    "Aí ele quis": "@icone vinyl-record>trash",
+    "Vinte anos": "@icone hourglass",
+    "mais o disco": "@icone vinyl-record>coins",
+    "Sabe o maior": "@icone microphone-stage"
+   }
+  },
+  {
+   "nome": "discovoador",
+   "pergunta": "O que você largaria por uma ideia?",
+   "yt": [
+    "Tim Maia largou tudo e esperou um disco voador",
+    "O livro que mudou a vida de Tim Maia"
+   ],
+   "desc": "Em 1974, Tim Maia leu \"Universo em Desencanto\", largou a bebida e jogou fora até a geladeira.",
+   "tags": "Universo em Desencanto, Cultura Racional, Tibério Gaspar, 1974, disco voador",
+   "voz": [
+    [
+     "diz",
+     "Tudo começou com um banho. Não o dele: o de um amigo. É uma das versões. O amigo entra no chuveiro. Em cima da mesa, tem um livro. O livro diz que os seres humanos vieram de outro planeta. E Tim acredita. Para de beber, de fumar, de usar drogas. Só se veste de branco. Lá se vão o fogão, a geladeira, até o carpete da sala. Só uma coisa ele não teve coragem de largar: a cama enorme. Dormir no chão já era demais."
+    ]
+   ],
+   "abre": {
+    "diz": "Tim Maia jogou fora a geladeira e ficou esperando um disco voador.",
+    "socos": [
+     {
+      "em": "ficou esperando",
+      "texto": "À ESPERA DO|DISCO VOADOR",
+      "foto": "tim_1970"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "tim_1972b",
+    "titulo": "À ESPERA DO|DISCO VOADOR",
+    "faixa": "Tim Maia, 1974"
+   },
+   "fontes_fala": [
+    "BBC",
+    "ESH"
+   ],
+   "fotos": {
+    "É uma das": "tim_1973",
+    "O amigo entra": "tim_1973",
+    "E Tim": "tim_1972b",
+    "Só uma coisa": "tim_1972",
+    "Dormir": "tim_1970",
+    "Tudo começou": "@icone shower",
+    "Em cima": "@icone book",
+    "O livro diz": "@icone planet",
+    "Para de": "@icone x:wine+x:cigarette",
+    "Só se veste": "@icone t-shirt",
+    "Lá se vão": "@icone oven>trash",
+    "a cama enorme": "@icone bed"
+   }
+  },
+  {
+   "nome": "janela",
+   "pergunta": "Em qual versão você acredita?",
+   "yt": [
+    "Tim Maia nu na janela: lenda ou verdade?",
+    "O guitarrista que desmente as lendas de Tim Maia"
+   ],
+   "desc": "O guitarrista Paulinho Guitarra estava lá e conta outra versão das lendas de Tim Maia.",
+   "tags": "Paulinho Guitarra, Nelson Motta, Vale Tudo, Serginho Trombone, lendas da música",
+   "voz": [
+    [
+     "diz",
+     "Ele tinha largado tudo para esperar um disco voador. O tempo passou, e nada. Um músico dele conta que Tim foi até a sede do grupo e gritou: cadê o disco voador? E um livro conta a cena mais famosa: ele na janela, nu, gritando que era tudo uma farsa. Só que tinha uma testemunha. O guitarrista dele estava no apartamento. Tim gritou? Gritou. Mas estava vestido. Tinha gente da família dele lá. Em quem você acredita: no livro ou no guitarrista?"
+    ]
+   ],
+   "abre": {
+    "diz": "Tim Maia apareceu nu na janela, gritando. Será?",
+    "socos": [
+     {
+      "em": "gritando",
+      "texto": "GRITANDO.|SERÁ?",
+      "foto": "tim_1972"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "tim_1970",
+    "titulo": "LENDA OU|VERDADE?",
+    "faixa": "as histórias de Tim Maia"
+   },
+   "fontes_fala": [
+    "ESH",
+    "BBC"
+   ],
+   "fotos": {
+    "Ele tinha largado": "tim_1972b",
+    "Um músico": "tim_1973",
+    "O guitarrista dele": "tim_1973",
+    "Tinha gente": "tim_bateria",
+    "Em quem": "tim_1970",
+    "O tempo passou": "@icone hourglass",
+    "cadê o disco": "@icone flying-saucer",
+    "E um livro": "@icone book-open",
+    "Só que tinha": "@icone eye",
+    "Tim gritou": "@icone megaphone",
+    "Mas estava": "@icone t-shirt",
+    "Em quem você": "@icone book-open?guitar"
+   },
+   "epocas": {
+    "Ele tinha": 0
+   }
+  },
+  {
+   "nome": "seroma",
+   "pergunta": "Que nome teria a sua gravadora?",
+   "yt": [
+    "O nome escondido na gravadora de Tim Maia",
+    "Dispensado, Tim Maia abriu a própria gravadora"
+   ],
+   "desc": "A gravadora dispensou Tim Maia. Ele comprou as fitas e abriu a Seroma.",
+   "tags": "Seroma, gravadora independente, Tim Maia Racional, 1975",
+   "voz": [
+    [
+     "diz",
+     "Achou? Sebastião Rodrigues Maia. Junte o começo de cada nome."
+    ]
+   ],
+   "abre": {
+    "diz": "Tim Maia escondeu o próprio nome numa palavra: Seroma. Tente achar.",
+    "socos": [
+     {
+      "em": "Seroma",
+      "texto": "SEROMA",
+      "foto": "tim_1972"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "tim_1972",
+    "titulo": "SE + RO + MA",
+    "faixa": "o código de Tim Maia"
+   },
+   "fontes_fala": [
+    "BBC",
+    "ESH"
+   ],
+   "fotos": {},
+   "pergunta_resposta": {
+    "pensa": 3.0,
+    "titulo": [
+     "TIM MAIA ESCONDEU",
+     "O PRÓPRIO NOME AQUI"
+    ],
+    "palavra": "SEROMA",
+    "soma": "SE + RO + MA",
+    "partes": [
+     [
+      "SE",
+      "BASTIÃO",
+      "Sebastião"
+     ],
+     [
+      "RO",
+      "DRIGUES",
+      "Rodrigues"
+     ],
+     [
+      "MA",
+      "IA",
+      "Maia"
+     ]
+    ],
+    "soma_em": "Junte",
+    "fotos": [
+     [
+      "tim_1972",
+      130,
+      62,
+      1600,
+      215
+     ],
+     [
+      "tim_1970",
+      100,
+      130,
+      1000,
+      60
+     ]
+    ],
+    "fonte": "BBC News Brasil, 2025"
+   }
+  },
+  {
+   "nome": "jim",
+   "pergunta": "E se ele tivesse ficado por lá?",
+   "yt": [
+    "Tim Maia foi deportado e voltou com um som novo",
+    "Quando Tim Maia se chamava Jim"
+   ],
+   "desc": "Tim Maia viveu perto de Nova York, aprendeu numa igreja o canto dos negros americanos e foi deportado em 1964.",
+   "tags": "Tarrytown, Nova York, soul music, The Ideals, deportado, 1964",
+   "voz": [
+    [
+     "diz",
+     "1959. O rapaz da Tijuca vai tentar a sorte perto de Nova York e vive de bicos. Ninguém consegue falar o nome dele. Vira Jim. Um colega contou que, aos sábados, ele ia a uma igreja. E que foi ali que aprendeu a cantar como os negros americanos. Entrou num grupo, gravou a primeira música. E se meteu em confusão. Preso. Deportado. Voltou sem fama. Mas trouxe uma coisa que ninguém pôde tomar. O som na cabeça: a soul music."
+    ]
+   ],
+   "abre": {
+    "diz": "Tim Maia já foi expulso dos Estados Unidos. E lá ele nem se chamava Tim.",
+    "socos": [
+     {
+      "em": "E lá ele",
+      "texto": "ELE NEM SE|CHAMAVA TIM",
+      "foto": "tim_1972"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "tim_1970",
+    "titulo": "ELE ERA|O JIM",
+    "faixa": "Tim Maia nos Estados Unidos"
+   },
+   "fontes_fala": [
+    "EBIO",
+    "BRJ"
+   ],
+   "fotos": {
+    "Um colega": "tim_1970",
+    "E que foi": "tim_1972b",
+    "E se meteu": "tim_1972",
+    "Voltou sem": "tim_1970",
+    "Mas trouxe": "tim_bateria",
+    "1959.": "@ano 1959",
+    "O rapaz da": "@rota Rio de Janeiro>Nova York",
+    "Ninguém consegue": "@icone x:identification-card",
+    "Vira Jim": "@troca SEBASTIÃO>JIM",
+    "aos sábados": "@icone church",
+    "Entrou num": "@icone microphone-stage",
+    "Preso": "@grades person",
+    "Deportado": "@icone airplane-takeoff",
+    "O som na": "@icone brain+music-notes"
+   },
+   "epocas": {
+    "O rapaz": 0,
+    "Um colega": 0,
+    "E que foi": 0,
+    "E se meteu": 0,
+    "Voltou sem": 0,
+    "Mas trouxe": 0
+   }
+  },
+  {
+   "nome": "amigos",
+   "pergunta": "Quem está certo nessa história?",
+   "yt": [
+    "Tim Maia e Roberto Carlos tiveram um grupo juntos",
+    "Tim Maia disse que Roberto Carlos o esnobou"
+   ],
+   "desc": "Em 1957, os Sputniks reuniam Tim Maia e Roberto Carlos na Tijuca.",
+   "tags": "Roberto Carlos, Erasmo Carlos, Sputniks, Tijuca, Jovem Guarda",
+   "voz": [
+    [
+     "diz",
+     "Rio, 1957. Os dois cantam nos Sputniks. O nome é de um satélite russo. Tim vai tentar a sorte nos Estados Unidos. Ele volta, e logo os velhos amigos viram astros da televisão. E ele? Dizia que foi esnobado, por Roberto e por Erasmo. Muita gente contesta. Aos poucos, a porta abriu. E quem gravou uma música dele? O próprio Roberto. Em 1970, saiu o primeiro LP de Tim. Ficou 24 semanas nas paradas do Rio. Agora eram dois astros da mesma turma."
+    ]
+   ],
+   "abre": {
+    "diz": "Tim Maia e Roberto Carlos já cantaram no mesmo grupo. Aí a fama chegou só para um.",
+    "socos": [
+     {
+      "em": "Aí a fama",
+      "texto": "A FAMA CHEGOU|SÓ PARA UM",
+      "foto": "roberto_1970"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "sputniks",
+    "titulo": "ANTES|DA FAMA",
+    "faixa": "Tim Maia e Roberto Carlos"
+   },
+   "fontes_fala": [
+    "BRJ",
+    "ROLL",
+    "EBIO",
+    "CRAVO"
+   ],
+   "fotos": {
+    "Os dois cantam": "sputniks",
+    "O nome é": "sputnik_1957",
+    "Ele volta": "roberto_1970",
+    "Dizia que": "tim_1972b",
+    "por Roberto": "erasmo_1972",
+    "O próprio": "roberto_1970",
+    "Em 1970": "tim_1970",
+    "Agora eram": "sputniks",
+    "Rio, 1957": "@mapa Rio|1957",
+    "Tim vai": "@rota Rio de Janeiro>Nova York|1959",
+    "os velhos amigos": "@icone television",
+    "Aos poucos": "@icone door-open",
+    "Ficou 24": "@conta 24||calendar"
+   },
+   "epocas": {
+    "Tim vai": 0,
+    "Ele volta": 0,
+    "Dizia que": 0,
+    "Aos poucos": 0,
+    "Agora eram": 0
+   }
+  },
+  {
+   "nome": "ultimo",
+   "pergunta": "Qual música de Tim Maia não sai da sua cabeça?",
+   "yt": [
+    "O último show de Tim Maia durou poucos versos",
+    "O sinal que Tim Maia fez antes de sair do palco"
+   ],
+   "desc": "Em 8 de março de 1998, em Niterói, Tim Maia não terminou os primeiros versos e saiu do palco.",
+   "tags": "Niterói, Teatro Municipal, 1998, síndico do Brasil, Jorge Ben Jor",
+   "voz": [
+    [
+     "diz",
+     "Niterói, 1998. As câmeras de TV estão gravando. Tim era famoso por faltar aos próprios shows. Naquela noite, ele foi. Começa a cantar. E não consegue terminar os primeiros versos. Pede com as mãos: esperem. E sai. Quem conhecia a fama dele podia achar que era só mais uma confusão. Ele não voltou. Uma semana depois, Tim Maia morreu. Tinha 55 anos."
+    ]
+   ],
+   "abre": {
+    "diz": "Tim Maia subiu ao palco, fez um sinal com as mãos e saiu. Para sempre.",
+    "socos": [
+     {
+      "em": "e saiu",
+      "texto": "E SAIU.|PARA SEMPRE",
+      "foto": "tim_1987"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "tim_1987",
+    "titulo": "O ÚLTIMO|SHOW",
+    "faixa": "Tim Maia, 8 de março de 1998"
+   },
+   "fontes_fala": [
+    "NOVA",
+    "BRJ",
+    "EBIO"
+   ],
+   "fotos": {
+    "As câmeras": "teatro_niteroi",
+    "Começa a": "tim_1987",
+    "Pede com": "tim_1987",
+    "Quem conhecia": "tim_1972",
+    "Niterói, 1998": "@mapa Niterói|1998",
+    "Tim era famoso": "@icone x:microphone-stage",
+    "E não consegue": "@icone microphone-slash",
+    "Pede com as": "@icone hand-palm",
+    "Uma semana": "@data 15 março 1998",
+    "Tinha 55": "@periodo 1942-1998"
+   },
+   "epocas": {
+    "As câmeras": 0,
+    "Tim era": 0,
+    "Quem conhecia": 0
+   }
+  }
+ ]
+}

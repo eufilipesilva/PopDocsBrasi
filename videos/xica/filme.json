@@ -1,0 +1,4675 @@
+{
+ "feito_por": "diretor.py",
+ "ate": 34,
+ "fotos": {
+  "sao_francisco": {
+   "cap": "Igreja de São Francisco de Assis, em Diamantina",
+   "date": "2017",
+   "credit": "Rodrigo.Argenton / Wikimedia Commons · CC BY-SA 4.0",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Igreja_de_S%C3%A3o_Francisco_de_Assis_(Diamantina,_Minas_Gerais).jpg",
+   "pagina": 68313009,
+   "obs": "Igreja de São Francisco de Assis em Diamantina, Minas Gerais",
+   "file": "Igreja de São Francisco de Assis (Diamantina, Minas Gerais).jpg",
+   "larg": 3840,
+   "alt": 3522
+  },
+  "sao_francisco2": {
+   "cap": "Igreja de São Francisco de Assis, em Diamantina",
+   "date": "2015",
+   "credit": "Jeff britto / Wikimedia Commons · CC BY-SA 4.0",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Igreja_de_S%C3%A3o_Francisco_de_Assis,_Diamantina,_MG.JPG",
+   "pagina": 43844504,
+   "obs": "This is a photo of a monument in Brazil identified by the ID",
+   "file": "Igreja de São Francisco de Assis, Diamantina, MG.JPG",
+   "larg": 3840,
+   "alt": 2560
+  },
+  "casa_2014": {
+   "cap": "A casa de Xica da Silva, em Diamantina",
+   "date": "2014",
+   "credit": "Giorgioglobe / Wikimedia Commons · CC BY-SA 4.0",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Casa_de_Chica_da_Silva,_Diamantina,_Minas_Gerais.jpg",
+   "pagina": 72781333,
+   "obs": "This is a photo of a monument in Brazil identified by the ID",
+   "file": "Casa de Chica da Silva, Diamantina, Minas Gerais.jpg",
+   "larg": 3840,
+   "alt": 2880
+  },
+  "casa2": {
+   "cap": "A casa de Xica da Silva, em Diamantina",
+   "date": "2015",
+   "credit": "Raquel Mendes Silva / Wikimedia Commons · CC BY-SA 4.0",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Casa_de_Chica_da_Silva.JPG",
+   "pagina": 43485165,
+   "obs": "This is a photo of a monument in Brazil identified by the ID",
+   "file": "Casa de Chica da Silva.JPG",
+   "larg": 3840,
+   "alt": 2518
+  },
+  "casa_2024": {
+   "cap": "A casa de Xica da Silva, em Diamantina",
+   "date": "2024",
+   "credit": "Mozart Souto / Wikimedia Commons · CC0",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Casa_de_Chica_da_Silva_em_Diamantina.jpg",
+   "pagina": 152395412,
+   "obs": "Casa de Chica da Silva com flores de Ipê amarelo",
+   "file": "Casa de Chica da Silva em Diamantina.jpg",
+   "larg": 3840,
+   "alt": 2160
+  },
+  "casa_janela": {
+   "cap": "Janelas da casa de Xica da Silva",
+   "date": "sem data",
+   "credit": "Centro de Memória - Unicamp / Wikimedia Commons · CC BY-SA 4.0",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Janelas_Chica_da_Silva,_diapositivo_de_Ant%C3%B4nio_Luiz_Dias_de_Andrade_(Janj%C3%A3o),_Centro_de_Mem%C3%B3ria_-_Unicamp_(ALA_1.1.3.2.09.034).tif",
+   "pagina": 144504320,
+   "obs": "Diapositivo de Antônio Luiz Dias de Andrade (Janjão). Parte da coleção do Centro de Memória - Unicamp (CMU).",
+   "file": "Janelas Chica da Silva, diapositivo de Antônio Luiz Dias de Andrade (Janjão), Centro de Memória - Unicamp (ALA 1.1.3.2.09.034).tif",
+   "larg": 1920,
+   "alt": 2948
+  },
+  "casa": {
+   "cap": "Por dentro da casa de Xica da Silva, hoje",
+   "date": "2018",
+   "credit": "MTur Destinos / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:PedroVilela_Casa_de_Chica_da_Silva_Diamantina_MG_(26995783168).jpg",
+   "pagina": 131995406,
+   "obs": "Crédito obrigatório: Pedro Vilela/MTur",
+   "file": "PedroVilela Casa de Chica da Silva Diamantina MG (26995783168).jpg",
+   "larg": 3840,
+   "alt": 2556
+  },
+  "casa3": {
+   "cap": "Por dentro da casa de Xica da Silva, hoje",
+   "date": "2018",
+   "credit": "MTur Destinos / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:PedroVilela_Casa_de_Chica_da_Silva_Diamantina_MG_(39056298090).jpg",
+   "pagina": 131995407,
+   "obs": "Crédito obrigatório: Pedro Vilela/MTur",
+   "file": "PedroVilela Casa de Chica da Silva Diamantina MG (39056298090).jpg",
+   "larg": 3840,
+   "alt": 2556
+  },
+  "casa_quintal": {
+   "cap": "O quintal da casa de Xica da Silva",
+   "date": "2017",
+   "credit": "Tissiana de A. de Souza / Wikimedia Commons · CC BY-SA 4.0",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Quintal_da_Casa_de_Chica_da_Silva.jpg",
+   "pagina": 95361469,
+   "obs": "Cultural property House of Chica da Silva , Diamantina , Minas Gerais , Brazil Q55763725 , iPatrimônio ID: diamantina-casa-da-chica-da-silva , HPIP ID: 698 ,",
+   "file": "Quintal da Casa de Chica da Silva.jpg",
+   "larg": 3840,
+   "alt": 2880
+  },
+  "casa_interna": {
+   "cap": "O pátio da casa de Xica da Silva",
+   "date": "2016",
+   "credit": "Sergio Jose Rossini Ferreira / Wikimedia Commons · CC BY-SA 4.0",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%C3%81rea_interna_da_Casa_de_Chica_da_Silva.jpg",
+   "pagina": 51768711,
+   "obs": "This is a photo of a monument in Brazil identified by the ID",
+   "file": "Área interna da Casa de Chica da Silva.jpg",
+   "larg": 3840,
+   "alt": 1628
+  },
+  "carmo": {
+   "cap": "Igreja do Carmo, em Diamantina",
+   "date": "2015",
+   "credit": "Raquel Mendes Silva / Wikimedia Commons · CC BY-SA 4.0",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Igreja_da_Ordem_Terceira_de_Nossa_Senhora_do_Monte_do_Carmo.JPG",
+   "pagina": 43483953,
+   "obs": "This is a photo of a monument in Brazil identified by the ID",
+   "file": "Igreja da Ordem Terceira de Nossa Senhora do Monte do Carmo.JPG",
+   "larg": 3840,
+   "alt": 2556
+  },
+  "carmo2": {
+   "cap": "Igreja do Carmo, em Diamantina",
+   "date": "2018",
+   "credit": "MTur Destinos / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:PedroVilela_Igreja_N.S._do_Carmo_Diamantina_MG_(40157643384).jpg",
+   "pagina": 131995390,
+   "obs": "Crédito obrigatório: Pedro Vilela/MTur",
+   "file": "PedroVilela Igreja N.S. do Carmo Diamantina MG (40157643384).jpg",
+   "larg": 3840,
+   "alt": 2550
+  },
+  "milho_verde": {
+   "cap": "Milho Verde, no Serro, Minas Gerais",
+   "date": "2014",
+   "credit": "Josue Marinho / Wikimedia Commons · CC BY 3.0",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Milho_Verde,_Serro_MG_Brasil_-_Vista_do_povoado_%C3%A1_partir_da_estrada_de_Capivari_-_panoramio.jpg",
+   "pagina": 57119471,
+   "obs": "Milho Verde, Serro MG Brasil - Vista do povoado á partir da estrada de Capivari",
+   "file": "Milho Verde, Serro MG Brasil - Vista do povoado á partir da estrada de Capivari - panoramio.jpg",
+   "larg": 3840,
+   "alt": 2880
+  },
+  "milho_capela": {
+   "cap": "Capela do Rosário, em Milho Verde",
+   "date": "2014",
+   "credit": "Josue Marinho / Wikimedia Commons · CC BY 3.0",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Milho_Verde,_Serro_MG_Brasil_-_Capela_do_Ros%C3%A1rio_-_panoramio.jpg",
+   "pagina": 57119495,
+   "obs": "Milho Verde, Serro MG Brasil - Capela do Rosário",
+   "file": "Milho Verde, Serro MG Brasil - Capela do Rosário - panoramio.jpg",
+   "larg": 3840,
+   "alt": 2880
+  },
+  "itambe": {
+   "cap": "Pico do Itambé, visto de Milho Verde",
+   "date": "2014",
+   "credit": "Josue Marinho / Wikimedia Commons · CC BY 3.0",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Milho_Verde,_Serro_MG_Brasil_-_Pico_do_Itamb%C3%A9,_visto_da_estrada_para_Capivari_-_panoramio.jpg",
+   "pagina": 57119465,
+   "obs": "Milho Verde, Serro MG Brasil - Pico do Itambé, visto da estrada para Capivari",
+   "file": "Milho Verde, Serro MG Brasil - Pico do Itambé, visto da estrada para Capivari - panoramio.jpg",
+   "larg": 3840,
+   "alt": 2880
+  },
+  "serro": {
+   "cap": "Igreja matriz do Serro, Minas Gerais",
+   "date": "2016",
+   "credit": "Demetrio Jereissati / Wikimedia Commons · CC BY-SA 4.0",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Igreja_de_Nossa_Senhora_da_Concei%C3%A7%C3%A3o_(Matriz).jpg",
+   "pagina": 123222465,
+   "obs": "Igreja Matriz de Nossa Senhora da Conceição",
+   "file": "Igreja de Nossa Senhora da Conceição (Matriz).jpg",
+   "larg": 3000,
+   "alt": 2005
+  },
+  "serro2": {
+   "cap": "Igreja matriz do Serro, Minas Gerais",
+   "date": "2013",
+   "credit": "Josue Marinho / Wikimedia Commons · CC BY 3.0",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Serro_MG_Brasil_-_Igreja_Matriz_N._S._da_Concei%C3%A7%C3%A3o,_vista_anterior_-_panoramio.jpg",
+   "pagina": 56177838,
+   "obs": "Serro MG Brasil - Igreja Matriz N. S. da Conceição, vista anterior",
+   "file": "Serro MG Brasil - Igreja Matriz N. S. da Conceição, vista anterior - panoramio.jpg",
+   "larg": 3296,
+   "alt": 2472
+  },
+  "diamantes1": {
+   "cap": "Mineração de diamantes no Serro, desenho de Carlos Julião",
+   "date": "c. 1770",
+   "credit": "Carlos Julião (XVIII) / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Juliao05.JPG",
+   "pagina": 3036467,
+   "obs": "Diamond Washing, Serro Frio, Brazil",
+   "file": "Juliao05.JPG",
+   "larg": 640,
+   "alt": 900
+  },
+  "diamantes2": {
+   "cap": "Mineração de diamantes no Serro, desenho de Carlos Julião",
+   "date": "c. 1770",
+   "credit": "Carlos Julião (XVIII) / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Juliao06.JPG",
+   "pagina": 3036474,
+   "obs": "Diamond Mining, Brazil, ca. 1770s",
+   "file": "Juliao06.JPG",
+   "larg": 640,
+   "alt": 900
+  },
+  "diamantes3": {
+   "cap": "Mineração de diamantes no Serro, desenho de Carlos Julião",
+   "date": "c. 1770",
+   "credit": "Carlos Julião (XVIII) / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Juliao13.JPG",
+   "pagina": 3036481,
+   "obs": "Diamond Mining, Serro Frio, Brazil, ca. 1770s",
+   "file": "Juliao13.JPG",
+   "larg": 640,
+   "alt": 900
+  },
+  "diamantes4": {
+   "cap": "Mineração de diamantes no Serro, desenho de Carlos Julião",
+   "date": "c. 1770",
+   "credit": "Carlos Julião (XVIII) / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Juliao14.JPG",
+   "pagina": 3036530,
+   "obs": "Whipping an Enslaved Male, Serro Frio, Brazil",
+   "file": "Juliao14.JPG",
+   "larg": 633,
+   "alt": 900
+  },
+  "mulheres": {
+   "cap": "Mulheres no Brasil, desenho de Carlos Julião",
+   "date": "c. 1770",
+   "credit": "Carlos Julião / Wikimedia Commons · CC0",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Trajes_das_mulheres_do_Brasil._Obra_de_Carlos_Juli%C3%A3o.png",
+   "pagina": 90101369,
+   "obs": "Mulher vestida de quimão (quimono, robe), 2 mulheres usando vestidos à moda européia e mulher de vestido e manta.",
+   "file": "Trajes das mulheres do Brasil. Obra de Carlos Julião.png",
+   "larg": 1024,
+   "alt": 423
+  },
+  "mulheres2": {
+   "cap": "Mulheres no Rio de Janeiro, desenho de Carlos Julião",
+   "date": "c. 1770",
+   "credit": "Carlos Julião / Wikimedia Commons · CC0",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Negras_Mucamas._Obra_de_Carlos_Juli%C3%A3o.png",
+   "pagina": 90101364,
+   "obs": "Mucamas negras do Rio de Janeiro usando casaco e manta.",
+   "file": "Negras Mucamas. Obra de Carlos Julião.png",
+   "larg": 749,
+   "alt": 572
+  },
+  "pessoas": {
+   "cap": "Mulher e homem no Rio de Janeiro, desenho de Carlos Julião",
+   "date": "c. 1770",
+   "credit": "Carlos Julião / Wikimedia Commons · CC0",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mulher_e_homem_do_Brasil_colonial._Obra_de_Carlos_Juli%C3%A3o.png",
+   "pagina": 90101358,
+   "obs": "Mulher com roupas de ficar em casa e Homem de casaco e chapéu. Rio de Janeiro. século XVIII.",
+   "file": "Mulher e homem do Brasil colonial. Obra de Carlos Julião.png",
+   "larg": 768,
+   "alt": 631
+  },
+  "soldado": {
+   "cap": "Soldado se despede de uma moça, desenho de Carlos Julião",
+   "date": "c. 1770",
+   "credit": "Carlos Julião / Wikimedia Commons · CC0",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Soldado_se_despede_da_mo%C3%A7a._Obra_de_Carlos_Juli%C3%A3o.jpg",
+   "pagina": 90103684,
+   "obs": "Soldado do regimento de infantaria de Moura (1767) despedindo-se- de moça que chora.",
+   "file": "Soldado se despede da moça. Obra de Carlos Julião.jpg",
+   "larg": 1038,
+   "alt": 1504
+  },
+  "mawe_1822": {
+   "cap": "Escravizados procuram diamantes, gravura do livro de John Mawe",
+   "date": "1822",
+   "credit": "John Mawe / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Escravos_procurando_diamantes_e_ouro_no_Brasil_Mawe_1822_(page_346_crop).jpg",
+   "pagina": 88502430,
+   "obs": "",
+   "file": "Escravos procurando diamantes e ouro no Brasil Mawe 1822 (page 346 crop).jpg",
+   "larg": 2043,
+   "alt": 3083
+  },
+  "riedel_1869": {
+   "cap": "Mineração de diamantes em Minas, foto de Augusto Riedel",
+   "date": "1869",
+   "credit": "Riedel, Augusto (1836-1877?) / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Mining_of_Diamonds_of_Mr._Felisberto_D%27Andrade_Brant_WDL2019.png",
+   "pagina": 31390036,
+   "obs": "The Thereza Christina Maria collection is composed of 21,742 photos assembled by Emperor Pedro II (1825-91) throughout his life and donated by him to the National Library of Brazil. The collection covers a wide variety of subjects. It documents the achievements of Brazil and Brazilians in the 19th c",
+   "file": "Mining of Diamonds of Mr. Felisberto D'Andrade Brant WDL2019.png",
+   "larg": 1159,
+   "alt": 1024
+  },
+  "museu": {
+   "cap": "Museu do Diamante, em Diamantina",
+   "date": "2018",
+   "credit": "MTur Destinos / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:PedroVilela_Museu_do_Diamante_Diamantina_MG_(40157650194).jpg",
+   "pagina": 131995400,
+   "obs": "Crédito obrigatório: Pedro Vilela/MTur",
+   "file": "PedroVilela Museu do Diamante Diamantina MG (40157650194).jpg",
+   "larg": 3840,
+   "alt": 2556
+  },
+  "passadico": {
+   "cap": "Passadiço da Casa da Glória, em Diamantina",
+   "date": "2019",
+   "credit": "Weverton henrique / Wikimedia Commons · CC BY-SA 4.0",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Passadi%C3%A7o,_Diamantina_MG.jpg",
+   "pagina": 81826609,
+   "obs": "Passadiço, Diamantina MG",
+   "file": "Passadiço, Diamantina MG.jpg",
+   "larg": 3840,
+   "alt": 2160
+  },
+  "casarao": {
+   "cap": "Diamantina, o antigo arraial do Tejuco",
+   "date": "2012",
+   "credit": "Geraldo D F Calzá / Wikimedia Commons · CC BY-SA 4.0",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:DSC_0834_Vista_de_Casar%C3%B5es.jpg",
+   "pagina": 72705294,
+   "obs": "This is a photo of a monument in Brazil identified by the ID",
+   "file": "DSC 0834 Vista de Casarões.jpg",
+   "larg": 3840,
+   "alt": 2560
+  },
+  "lisboa": {
+   "cap": "O porto de Lisboa, gravura francesa do século 18",
+   "date": "séc. 18",
+   "credit": "autor desconhecido / Wikimedia Commons · domínio público",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Vue_du_port_de_Lisbonne,_vue_de_l%27embouchure_du_Tage_et_du_port_de_Lisbonne_(gravura_francesa,_s%C3%A9c._XVIII).png",
+   "pagina": 74852124,
+   "obs": "18th-century French intaglio engraving, hand coloured, depicting a fanciful and imaginary view of the port of Lisbon.",
+   "file": "Vue du port de Lisbonne, vue de l'embouchure du Tage et du port de Lisbonne (gravura francesa, séc. XVIII).png",
+   "larg": 1772,
+   "alt": 974
+  },
+  "diamantina": {
+   "cap": "Diamantina, o antigo arraial do Tejuco",
+   "date": "2010",
+   "credit": "Leandro Neumann Ciuffo / Wikimedia Commons · CC BY 2.0",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Diamantina_vista_do_Cruzeiro.jpg",
+   "pagina": 14813433,
+   "obs": "Diamantina (MG), Brazil.",
+   "file": "Diamantina vista do Cruzeiro.jpg",
+   "larg": 2896,
+   "alt": 1944
+  },
+  "salg_1965": {
+   "cap": "Desfile do Salgueiro, no Rio",
+   "date": "1965",
+   "credit": "Geraldo Viola / Wikimedia Commons · CC BY 2.0",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Acad%C3%AAmicos_do_Salgueiro,_Carnaval_do_Rio_de_Janeiro,_1965.jpg",
+   "pagina": 79529986,
+   "obs": "Acadêmicos do Salgueiro, Carnaval do Rio de Janeiro, 1965 (photo Geraldo Viola)",
+   "file": "Acadêmicos do Salgueiro, Carnaval do Rio de Janeiro, 1965.jpg",
+   "larg": 1280,
+   "alt": 1732
+  },
+  "salg_1965b": {
+   "cap": "Desfile do Salgueiro, no Rio",
+   "date": "1965",
+   "credit": "Paulo Namorado / Wikimedia Commons · CC BY-SA 2.0",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Acad%C3%AAmicos_do_Salgueiro,_1965_(2).jpg",
+   "pagina": 79525430,
+   "obs": "Acadêmicos do Salgueiro, 1965",
+   "file": "Acadêmicos do Salgueiro, 1965 (2).jpg",
+   "larg": 1024,
+   "alt": 1429
+  },
+  "salg_1965c": {
+   "cap": "Carnaval no Rio",
+   "date": "1965",
+   "credit": "Rodolpho Machado / Wikimedia Commons · CC BY-SA 2.0",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Carnival_1965.jpg",
+   "pagina": 68088748,
+   "obs": "Carnival at Rio de Janeiro in 1965 - Salgueiro",
+   "file": "Carnival 1965.jpg",
+   "larg": 1404,
+   "alt": 2048
+  },
+  "salg_1968": {
+   "cap": "Desfile do Salgueiro, no Rio",
+   "date": "1968",
+   "credit": "Geraldo Viola / Wikimedia Commons · CC BY 2.0",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Acad%C3%AAmicos_do_Salgueiro,_Carnaval_do_Rio_de_Janeiro,_1968.jpg",
+   "pagina": 79531013,
+   "obs": "Acadêmicos do Salgueiro, Carnaval do Rio de Janeiro, 1968 (photo Geraldo Viola)",
+   "file": "Acadêmicos do Salgueiro, Carnaval do Rio de Janeiro, 1968.jpg",
+   "larg": 1280,
+   "alt": 1965
+  },
+  "salgueiro1": {
+   "cap": "Desfile do Salgueiro, no Rio",
+   "date": "2024",
+   "credit": "Viniciusmarvin / Wikimedia Commons · CC BY-SA 4.0",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Desfile_do_Salgueiro_no_Carnaval_de_2024,_Rio_de_Janeiro,_Brasil_01.jpg",
+   "pagina": 152267256,
+   "obs": "Desfile do Salgueiro no Carnaval de 2024 por Marvin Brandão.",
+   "file": "Desfile do Salgueiro no Carnaval de 2024, Rio de Janeiro, Brasil 01.jpg",
+   "larg": 1848,
+   "alt": 2201
+  },
+  "salgueiro2": {
+   "cap": "Desfile do Salgueiro, no Rio",
+   "date": "2024",
+   "credit": "Viniciusmarvin / Wikimedia Commons · CC BY-SA 4.0",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Desfile_do_Salgueiro_no_Carnaval_de_2024,_Rio_de_Janeiro,_Brasil_08.jpg",
+   "pagina": 152267263,
+   "obs": "Desfile do Salgueiro no Carnaval de 2024 por Marvin Brandão.",
+   "file": "Desfile do Salgueiro no Carnaval de 2024, Rio de Janeiro, Brasil 08.jpg",
+   "larg": 2855,
+   "alt": 1848
+  },
+  "salgueiro3": {
+   "cap": "Desfile do Salgueiro, no Rio",
+   "date": "2024",
+   "credit": "Aline Gomes / Wikimedia Commons · CC BY-SA 2.0",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Desfile_da_Salgueiro_de_2024._(53559061689).jpg",
+   "pagina": 145982047,
+   "obs": "Desfile da Salgueiro de 2024.",
+   "file": "Desfile da Salgueiro de 2024. (53559061689).jpg",
+   "larg": 1440,
+   "alt": 1670
+  },
+  "macaubas": {
+   "cap": "O antigo Recolhimento de Macaúbas, em Santa Luzia",
+   "date": "2017",
+   "credit": "Ailtonjx / Wikimedia Commons · CC BY-SA 4.0",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Convento_Macaubas.jpg",
+   "pagina": 62994309,
+   "obs": "This is a photo of a monument in Brazil identified by the ID",
+   "file": "Convento Macaubas.jpg",
+   "larg": 3840,
+   "alt": 2160
+  },
+  "macaubas2": {
+   "cap": "O antigo Recolhimento de Macaúbas, em Santa Luzia",
+   "date": "2017",
+   "credit": "Ailtonjx / Wikimedia Commons · CC BY-SA 4.0",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Entra_Convento_macaubas.jpg",
+   "pagina": 62994305,
+   "obs": "This is a photo of a monument in Brazil identified by the ID",
+   "file": "Entra Convento macaubas.jpg",
+   "larg": 1920,
+   "alt": 803
+  },
+  "macaubas3": {
+   "cap": "O pátio do antigo Recolhimento de Macaúbas",
+   "date": "2017",
+   "credit": "Ailtonjx / Wikimedia Commons · CC BY-SA 4.0",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Patio_Convento_Macaubas.jpg",
+   "pagina": 62994313,
+   "obs": "This is a photo of a monument in Brazil identified by the ID",
+   "file": "Patio Convento Macaubas.jpg",
+   "larg": 1920,
+   "alt": 911
+  },
+  "zeze_2025": {
+   "cap": "Zezé Motta",
+   "date": "2025",
+   "credit": "Lula Oficial / Wikimedia Commons · CC BY-SA 2.0",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:20.05.2025_-_Cerim%C3%B4nia_de_Entrega_da_Ordem_do_M%C3%A9rito_Cultural_(54534551801)_(Zez%C3%A9_Motta).jpg",
+   "pagina": 181084826,
+   "obs": "20.05.2025 - A Atriz, Zezé Motta e o Presidente da República, Luiz Inácio Lula da Silva, durante a cerimônia de Entrega da Ordem do Mérito Cultural, no Palácio Gustavo Capanema. Rio de Janeiro - RJ. Foto: Ricardo Stuckert / PR",
+   "file": "20.05.2025 - Cerimônia de Entrega da Ordem do Mérito Cultural (54534551801) (Zezé Motta).jpg",
+   "larg": 1500,
+   "alt": 2000
+  }
+ },
+ "bases": {
+  "casa_2014": {
+   "recorte": [
+    0,
+    0.05,
+    0.83,
+    1
+   ]
+  },
+  "casa2": {
+   "recorte": [
+    0,
+    0,
+    0.6,
+    1
+   ]
+  },
+  "casa_2024": {
+   "recorte": [
+    0,
+    0.35,
+    0.6,
+    1
+   ]
+  },
+  "milho_verde": {
+   "recorte": [
+    0,
+    0.1,
+    1,
+    0.8
+   ],
+   "niveis": [
+    10,
+    190
+   ]
+  },
+  "milho_capela": {
+   "recorte": [
+    0,
+    0,
+    1,
+    0.8
+   ]
+  },
+  "itambe": {
+   "recorte": [
+    0,
+    0.1,
+    1,
+    0.8
+   ],
+   "niveis": [
+    10,
+    190
+   ]
+  },
+  "serro2": {
+   "recorte": [
+    0,
+    0.05,
+    1,
+    0.84
+   ]
+  },
+  "soldado": {
+   "recorte": [
+    0.12,
+    0.3,
+    0.88,
+    0.78
+   ]
+  },
+  "mawe_1822": {
+   "recorte": [
+    0.03,
+    0.02,
+    0.97,
+    0.95
+   ]
+  },
+  "riedel_1869": {
+   "recorte": [
+    0.25,
+    0.21,
+    0.745,
+    0.66
+   ]
+  },
+  "lisboa": {
+   "recorte": [
+    0.01,
+    0.05,
+    0.99,
+    0.88
+   ]
+  },
+  "macaubas2": {
+   "niveis": [
+    5,
+    190
+   ]
+  },
+  "macaubas3": {
+   "niveis": [
+    5,
+    190
+   ]
+  }
+ },
+ "planos": [
+  {
+   "q": [
+    0,
+    0
+   ],
+   "peca": {
+    "doc": "sao_francisco",
+    "w": 2335,
+    "c": 0,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Uma mulher\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    0,
+    "Um livro",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O QUE ESCREVERAM DELA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 0,
+    "semente": 20,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "SEM BELEZA",
+     "tx": "segundo um livro de 1868",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      0,
+      0.3
+     ]
+    },
+    {
+     "faixa": "CRUEL",
+     "tx": "segundo um romance",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      0,
+      "mulher cruel"
+     ]
+    }
+   ],
+   "pq": "detalhe da mesma imagem",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    1,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "12 DE NOVEMBRO DE 1770",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 1,
+    "semente": 21,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "O TESTAMENTO",
+     "tx": "quatro folhas, linha vermelha e lacre",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      1,
+      0,
+      1.2
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    2,
+    0
+   ],
+   "peca": {
+    "doc": "sao_francisco",
+    "w": 2000,
+    "c": 2,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.4925,
+     0.5457,
+     0.985
+    ],
+    [
+     null,
+     0.4925,
+     0.6675,
+     0.985
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "casa_2014",
+     "recorte": [
+      0.1976,
+      0.0,
+      0.8844,
+      1
+     ],
+     "x": 590,
+     "y": 520,
+     "w": 544,
+     "giro": 1.0,
+     "cor": 1
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "XICA DA SILVA",
+     "tx": "Francisca da Silva de Oliveira · Minas Gerais, século 18",
+     "x": 1345,
+     "y": 510,
+     "alt": 118,
+     "tam": 34,
+     "larg": 880,
+     "q": [
+      2,
+      "Xica da"
+     ]
+    }
+   ],
+   "dur": 0.8,
+   "trans": "fusao",
+   "pq": "fundo do retrato"
+  },
+  {
+   "q": [
+    3,
+    0
+   ],
+   "peca": {
+    "doc": "casa_2014",
+    "w": 2280,
+    "c": 3,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5355,
+     0.5713,
+     0.8582
+    ],
+    [
+     null,
+     0.5075,
+     0.5784,
+     0.985
+    ]
+   ],
+   "sobre": [
+    {
+     "titulo": "MENTIRAM SOBRE XICA",
+     "kick": "POPDOCSBRASIL · DOSSIÊ",
+     "mi": "",
+     "y": 640,
+     "q": [
+      3,
+      0.5
+     ],
+     "alt": 170
+    }
+   ],
+   "dur": 1.2,
+   "trans": "fusao",
+   "pq": "fundo do título",
+   "cards": [],
+   "mao": 1
+  },
+  {
+   "q": [
+    4,
+    0
+   ],
+   "capitulo": 4,
+   "pq": ""
+  },
+  {
+   "q": [
+    5,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "NOS DOCUMENTOS",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 5,
+    "semente": 25,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "FRANCISCA",
+     "tx": "da Silva de Oliveira",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      5,
+      0,
+      1.2
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    5,
+    "Xica da Silva é",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O APELIDO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 5,
+    "semente": 25,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "XICA DA SILVA",
+     "tx": "aparece num livro de 1868",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      5,
+      "Xica da Silva é",
+      1.08
+     ]
+    }
+   ],
+   "pq": "detalhe da mesma imagem",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    6,
+    0
+   ],
+   "peca": {
+    "doc": "milho_verde",
+    "w": 2501,
+    "c": 6,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.9193333333333333
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.8549800000000001
+    ]
+   ],
+   "pq": "fala em \"Ela nasceu\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    6,
+    "A mãe",
+    -0.12
+   ],
+   "peca": {
+    "doc": "mulheres2",
+    "w": 2010,
+    "c": 6,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"A mãe\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "mulheres2",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "DA ÁFRICA",
+     "tx": "de onde a mãe foi trazida, escravizada",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      6,
+      "África"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    6,
+    "O pai era",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O PAI",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 6,
+    "semente": 26,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "NUNCA RECONHECEU",
+     "tx": "era um militar branco",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      6,
+      "O pai era",
+      1.08
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    6,
+    "Da mãe",
+    -0.12
+   ],
+   "peca": {
+    "doc": "milho_capela",
+    "w": 2335,
+    "c": 6,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Da mãe\"",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    7,
+    0
+   ],
+   "peca": {
+    "doc": "itambe",
+    "w": 2501,
+    "c": 7,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.9193333333333333
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.8549800000000001
+    ]
+   ],
+   "pq": "fala em \"Perto dali\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    7,
+    "No século",
+    -0.12
+   ],
+   "peca": {
+    "doc": "diamantes1",
+    "w": 2010,
+    "c": 7,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"No século\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "diamantes1",
+     "x": 590,
+     "y": 530,
+     "w": 476,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "DIAMANTES",
+     "tx": "um dos maiores centros do mundo",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      7,
+      "maiores centros"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    7,
+    "Ainda adolescente",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O PRIMEIRO FILHO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 7,
+    "semente": 27,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "SIMÃO",
+     "tx": "filho de um dos donos dela, um médico português",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      7,
+      "Ainda adolescente",
+      1.08
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    7,
+    "Uma historiadora",
+    -0.12
+   ],
+   "peca": {
+    "doc": "museu",
+    "w": 2335,
+    "c": 7,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42119718309859155,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Uma historiadora\"",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "museu",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    8,
+    0
+   ],
+   "capitulo": 8,
+   "pq": ""
+  },
+  {
+   "q": [
+    9,
+    0
+   ],
+   "peca": {
+    "doc": "diamantina",
+    "w": 2335,
+    "c": 9,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Em agosto\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    9,
+    "João Fernandes de Oliveira",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "AGOSTO DE 1753",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 9,
+    "semente": 29,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "JOÃO FERNANDES",
+     "tx": "26 anos, formado em Coimbra",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      9,
+      0.3
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    9,
+    "João Fernandes comprou",
+    -0.12
+   ],
+   "peca": {
+    "doc": "pessoas",
+    "w": 2010,
+    "c": 9,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "pessoas",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    10,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A CARTA DE ALFORRIA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 10,
+    "semente": 30,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "LIVRE",
+     "tx": "25 de dezembro de 1753",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      10,
+      0,
+      1.2
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    10,
+    "Naquele tempo",
+    -0.12
+   ],
+   "peca": {
+    "doc": "mulheres",
+    "w": 2737,
+    "c": 10,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4975,
+     0.723359375
+    ],
+    [
+     null,
+     0.5,
+     0.4630250000000001,
+     0.6727242187500001
+    ]
+   ],
+   "pq": "",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "mulheres",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    10,
+    "Em abril",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "ABRIL DE 1754",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 10,
+    "semente": 30,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "A PRIMEIRA FILHA",
+     "tx": "dos dois",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      10,
+      "Em abril",
+      1.08
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    11,
+    0
+   ],
+   "capitulo": 11,
+   "pq": ""
+  },
+  {
+   "q": [
+    12,
+    0
+   ],
+   "peca": {
+    "doc": "casa_2024",
+    "w": 2304,
+    "c": 12,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45961538461538465,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42779230769230775,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Os dois\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "casa_2024",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    12,
+    "Tiveram treze",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A FAMÍLIA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 12,
+    "semente": 32,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "9 MENINAS",
+     "tx": "",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      12,
+      "Tiveram treze",
+      1.08
+     ]
+    },
+    {
+     "faixa": "4 MENINOS",
+     "tx": "",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      12,
+      "quatro meninos"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    12,
+    "E ele reconheceu",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "JOÃO FERNANDES",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 12,
+    "semente": 32,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "RECONHECEU TODOS",
+     "tx": "os treze filhos",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      12,
+      0.3
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    13,
+    0
+   ],
+   "peca": {
+    "doc": "casa_2014",
+    "w": 2335,
+    "c": 13,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"A casa\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    13,
+    "No censo",
+    -0.12
+   ],
+   "peca": {
+    "doc": "casa2",
+    "w": 2304,
+    "c": 13,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "casa2",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "A DONA",
+     "tx": "no censo de 1774",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      13,
+      "dona registrada"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    13,
+    "Na chácara",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "NA CHÁCARA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 13,
+    "semente": 33,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "TEATRO",
+     "tx": "",
+     "x": 386.66666666666663,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      13,
+      "teatro"
+     ]
+    },
+    {
+     "faixa": "ÓPERA",
+     "tx": "",
+     "x": 960.0,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      13,
+      "ópera"
+     ]
+    },
+    {
+     "faixa": "BANDA",
+     "tx": "de músicos",
+     "x": 1533.3333333333335,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      13,
+      "banda"
+     ]
+    }
+   ],
+   "pq": "fala em \"Na chácara\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    13,
+    "Ela entrou",
+    -0.12
+   ],
+   "peca": {
+    "doc": "sao_francisco2",
+    "w": 2335,
+    "c": 13,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "descansa o plano longo",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    14,
+    0
+   ],
+   "peca": {
+    "doc": "carmo",
+    "w": 2335,
+    "c": 14,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42119718309859155,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.4,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Existe uma\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    14,
+    "Não se",
+    -0.12
+   ],
+   "peca": {
+    "doc": "carmo2",
+    "w": 2335,
+    "c": 14,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42217647058823526,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Não se\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "carmo2",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    14,
+    "A casa ficava",
+    -0.12
+   ],
+   "peca": {
+    "doc": "casa_quintal",
+    "w": 2335,
+    "c": 14,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "casa_quintal",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    15,
+    0
+   ],
+   "capitulo": 15,
+   "pq": ""
+  },
+  {
+   "q": [
+    16,
+    0
+   ],
+   "peca": {
+    "doc": "mulheres",
+    "w": 2737,
+    "c": 16,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4975,
+     0.723359375
+    ],
+    [
+     null,
+     0.5,
+     0.4630250000000001,
+     0.6727242187500001
+    ]
+   ],
+   "pq": "fala em \"Elas viveram\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "mulheres",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "9 FILHAS",
+     "tx": "todas alfabetizadas",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      16,
+      "alfabetizadas"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    16,
+    "Elas viveram",
+    -0.12
+   ],
+   "peca": {
+    "doc": "macaubas",
+    "w": 2335,
+    "c": 16,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4975,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.463025,
+     0.91605
+    ]
+   ],
+   "pq": "detalhe da mesma imagem",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "macaubas",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "MACAÚBAS",
+     "tx": "o principal colégio da época para moças",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      16,
+      "Macaúbas"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    16,
+    "E, para visitar",
+    -0.12
+   ],
+   "peca": {
+    "doc": "macaubas2",
+    "w": 2703,
+    "c": 16,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4975,
+     0.7323657407407407
+    ],
+    [
+     null,
+     0.5,
+     0.463025,
+     0.6811001388888889
+    ]
+   ],
+   "pq": "fala em \"E, para\"",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "macaubas2",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "UMA CASA",
+     "tx": "bem ao lado do colégio",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      16,
+      "uma casa"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    17,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "SETEMBRO DE 1770",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 17,
+    "semente": 37,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "PORTUGAL",
+     "tx": "uma herança para disputar",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      17,
+      0,
+      1.2
+     ]
+    }
+   ],
+   "pq": "painel",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    17,
+    "Levou três",
+    -0.12
+   ],
+   "peca": {
+    "doc": "soldado",
+    "w": 2010,
+    "c": 17,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "soldado",
+     "x": 960,
+     "y": 530,
+     "w": 462,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    17,
+    "E levou também",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "JOÃO FERNANDES LEVOU",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 17,
+    "semente": 37,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "SIMÃO",
+     "tx": "que não era filho dele",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      17,
+      "Simão"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    17,
+    "Para a historiadora",
+    -0.12
+   ],
+   "peca": {
+    "doc": "pessoas",
+    "w": 2010,
+    "c": 17,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "pessoas",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    17,
+    "João Fernandes não",
+    -0.12
+   ],
+   "peca": {
+    "doc": "lisboa",
+    "w": 2428,
+    "c": 17,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4975,
+     0.815193972246536
+    ],
+    [
+     null,
+     0.5,
+     0.463025,
+     0.7581303941892785
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "lisboa",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "1779",
+     "tx": "ele morre sem reencontrar Francisca",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      17,
+      "1779"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    18,
+    0
+   ],
+   "capitulo": 18,
+   "pq": ""
+  },
+  {
+   "q": [
+    19,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "12 DE NOVEMBRO DE 1770",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 19,
+    "semente": 39,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "ELA DITA",
+     "tx": "o testamento",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      19,
+      0.4
+     ]
+    },
+    {
+     "faixa": "“NUNCA FUI CASADA”",
+     "tx": "está escrito nele",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      19,
+      "nunca foi"
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    19,
+    "deu o nome",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "A HERANÇA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 19,
+    "semente": 39,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "14 FILHOS",
+     "tx": "pelo nome",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      19,
+      0.1
+     ]
+    },
+    {
+     "faixa": "PARTES IGUAIS",
+     "tx": "sem diferença alguma",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      19,
+      "partes iguais"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    19,
+    "Às filhas",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "TAMBÉM DEIXOU",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 19,
+    "semente": 39,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "JOIAS E OURO",
+     "tx": "para as filhas",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      19,
+      "Às filhas",
+      1.08
+     ]
+    },
+    {
+     "faixa": "UMA CASA",
+     "tx": "para Simão",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      19,
+      "uma casa"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    20,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "PARA A MÃE",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 20,
+    "semente": 40,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "300 OITAVAS DE OURO",
+     "tx": "“por estar muito pobre”",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      20,
+      0,
+      1.2
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    20,
+    "Muita gente",
+    -0.12
+   ],
+   "peca": {
+    "doc": "mulheres2",
+    "w": 2010,
+    "c": 20,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "mulheres2",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    20,
+    "O testamento mostra",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "NO TESTAMENTO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 20,
+    "semente": 40,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "JOIAS",
+     "tx": "",
+     "x": 386.66666666666663,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      20,
+      "O testamento mostra",
+      1.08
+     ]
+    },
+    {
+     "faixa": "CASAS",
+     "tx": "",
+     "x": 960.0,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      20,
+      "casas"
+     ]
+    },
+    {
+     "faixa": "PESSOAS",
+     "tx": "escravizadas",
+     "x": 1533.3333333333335,
+     "topo": 360,
+     "alt": 92,
+     "tam": 34,
+     "larg": 520,
+     "q": [
+      20,
+      "pessoas"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    21,
+    0
+   ],
+   "capitulo": 21,
+   "pq": ""
+  },
+  {
+   "q": [
+    22,
+    0
+   ],
+   "peca": {
+    "doc": "mawe_1822",
+    "w": 2010,
+    "c": 22,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Depois de\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "mawe_1822",
+     "x": 960,
+     "y": 530,
+     "w": 443,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    22,
+    "O testamento diz",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "NO TESTAMENTO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 22,
+    "semente": 42,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "“A MAIOR PARTE”",
+     "tx": "dos bens dela",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      22,
+      "O testamento diz",
+      1.08
+     ]
+    }
+   ],
+   "pq": "fala em \"O testamento\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    22,
+    "Ao longo",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "AO LONGO DA VIDA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 22,
+    "semente": 42,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "104 PESSOAS",
+     "tx": "pelo menos",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      22,
+      "Ao longo",
+      1.08
+     ]
+    },
+    {
+     "faixa": "POUCAS",
+     "tx": "ela libertou",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      22,
+      "poucas"
+     ]
+    }
+   ],
+   "pq": "fala em \"Ao longo\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    23,
+    0
+   ],
+   "peca": {
+    "doc": "diamantes2",
+    "w": 2010,
+    "c": 23,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"A historiadora\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "diamantes2",
+     "x": 960,
+     "y": 530,
+     "w": 476,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    23,
+    "Isso explica",
+    -0.12
+   ],
+   "peca": {
+    "doc": "diamantes3",
+    "w": 2010,
+    "c": 23,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "diamantes3",
+     "x": 960,
+     "y": 530,
+     "w": 476,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    23,
+    "Em 1774",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "TEJUCO, 1774",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 23,
+    "semente": 43,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "QUASE 200 CASAS",
+     "tx": "de 511, chefiadas por mulheres negras ou mestiças",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      23,
+      "Em 1774",
+      1.08
+     ]
+    }
+   ],
+   "pq": "fala em \"Em 1774\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    23,
+    "O historiador",
+    -0.12
+   ],
+   "peca": {
+    "doc": "mulheres",
+    "w": 2737,
+    "c": 23,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4975,
+     0.723359375
+    ],
+    [
+     null,
+     0.5,
+     0.4630250000000001,
+     0.6727242187500001
+    ]
+   ],
+   "pq": "fala em \"O historiador\"",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "mulheres",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "“MUITAS CHICAS”",
+     "tx": "ela foi a mais conhecida",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      23,
+      "são muitas"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    24,
+    0
+   ],
+   "capitulo": 24,
+   "pq": ""
+  },
+  {
+   "q": [
+    25,
+    0
+   ],
+   "peca": {
+    "doc": "sao_francisco2",
+    "w": 2335,
+    "c": 25,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Francisca morreu\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    25,
+    "Foi enterrada",
+    -0.12
+   ],
+   "peca": {
+    "doc": "sao_francisco",
+    "w": 2335,
+    "c": 25,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Foi enterrada\"",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    26,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "1868, O LIVRO DE JOAQUIM FELÍCIO DOS SANTOS",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 26,
+    "semente": 46,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "DUAS PÁGINAS",
+     "tx": "sobre Xica da Silva",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      26,
+      0,
+      1.2
+     ]
+    }
+   ],
+   "pq": "painel",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    26,
+    "Escreveu que",
+    -0.12
+   ],
+   "peca": {
+    "doc": "riedel_1869",
+    "w": 2010,
+    "c": 26,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "riedel_1869",
+     "x": 960,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    26,
+    "Segundo Júnia",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "JÚNIA FURTADO, HISTORIADORA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 26,
+    "semente": 46,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "SEM DOCUMENTOS",
+     "tx": "o livro não se baseou neles",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      26,
+      "Segundo Júnia",
+      1.08
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    26,
+    "Em 1966",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "1966, O ROMANCE",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 26,
+    "semente": 46,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "CHICA QUE MANDA",
+     "tx": "de Agripa Vasconcelos",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      26,
+      "Em 1966",
+      1.08
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    27,
+    0
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O ROMANCE DE 1966",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 27,
+    "semente": 47,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "OS DENTES NA BANDEJA",
+     "tx": "uma cena de ficção",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      27,
+      0,
+      1.2
+     ]
+    }
+   ],
+   "pq": "abre a cena",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    27,
+    "A cena foi",
+    -0.12
+   ],
+   "peca": {
+    "doc": "mulheres2",
+    "w": 2010,
+    "c": 27,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "mulheres2",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "INVENTADA",
+     "tx": "pelo escritor",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      27,
+      "inventada"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    28,
+    0
+   ],
+   "capitulo": 28,
+   "pq": ""
+  },
+  {
+   "q": [
+    29,
+    0
+   ],
+   "peca": {
+    "doc": "salg_1965",
+    "w": 2010,
+    "c": 29,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"No Carnaval\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "salg_1965",
+     "x": 590,
+     "y": 530,
+     "w": 495,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "SALGUEIRO",
+     "tx": "com Xica da Silva, em 1963",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      29,
+      "Salgueiro"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    29,
+    "Isabel Valença",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "ISABEL VALENÇA",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 29,
+    "semente": 49,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "PÉROLAS",
+     "tx": "na peruca",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      29,
+      "Isabel Valença",
+      1.08
+     ]
+    },
+    {
+     "faixa": "+ DE 25 QUILOS",
+     "tx": "a fantasia",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      29,
+      "fantasia"
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    29,
+    "E a escola",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "SALGUEIRO, 1963",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 29,
+    "semente": 49,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "CAMPEÃ",
+     "tx": "o primeiro título só dela",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      29,
+      "primeiro"
+     ]
+    }
+   ],
+   "pq": "fala em \"E a\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    29,
+    "Depois vieram",
+    -0.12
+   ],
+   "peca": {
+    "doc": "zeze_2025",
+    "w": 2010,
+    "c": 29,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "",
+   "trans": "fusao",
+   "dur": 0.8,
+   "cards": [
+    {
+     "foto": "zeze_2025",
+     "x": 590,
+     "y": 530,
+     "w": 502,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "ZEZÉ MOTTA",
+     "tx": "a Xica do cinema",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      29,
+      "Zezé"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    30,
+    0
+   ],
+   "peca": {
+    "doc": "serro",
+    "w": 2335,
+    "c": 30,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Júnia Furtado\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    30,
+    "O testamento, ela",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O TESTAMENTO",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 30,
+    "semente": 50,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "NÃO ENCONTROU",
+     "tx": "a historiadora procurou",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      30,
+      "O testamento, ela",
+      1.08
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    30,
+    "Quem achou",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "ANOS 1980",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 30,
+    "semente": 50,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "JOÃO BOSCO",
+     "tx": "tabelião",
+     "x": 564.4,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      30,
+      "Quem achou",
+      1.08
+     ]
+    },
+    {
+     "faixa": "MARIA EREMITA",
+     "tx": "professora",
+     "x": 1355.6,
+     "topo": 360,
+     "alt": 136,
+     "tam": 44,
+     "larg": 780,
+     "q": [
+      30,
+      "Maria Eremita"
+     ]
+    }
+   ],
+   "pq": "do mesmo capítulo",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    30,
+    "Durante anos",
+    -0.12
+   ],
+   "peca": {
+    "doc": "serro2",
+    "w": 2335,
+    "c": 30,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.47256329113924056,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Durante anos\"",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    30,
+    "Depois, com medo",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "COM MEDO DE QUE SUMISSE",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 30,
+    "semente": 50,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "UM COFRE",
+     "tx": "em casa",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      30,
+      "Depois, com medo",
+      1.08
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    30,
+    "Em 2023",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "TRIBUNAL DE JUSTIÇA DE MINAS GERAIS",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 30,
+    "semente": 50,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "2023",
+     "tx": "a descoberta é anunciada",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      30,
+      0.3
+     ]
+    }
+   ],
+   "pq": "",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    31,
+    0
+   ],
+   "peca": {
+    "doc": "salgueiro1",
+    "w": 2010,
+    "c": 31,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.42,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.42,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"E o\"",
+   "trans": "corte",
+   "cards": [
+    {
+     "foto": "salgueiro1",
+     "x": 590,
+     "y": 530,
+     "w": 540,
+     "giro": 1.0
+    }
+   ],
+   "placas": [
+    {
+     "faixa": "XICA DE NOVO",
+     "tx": "no Carnaval de 2027",
+     "x": 1345,
+     "y": 510,
+     "alt": 110,
+     "tam": 34,
+     "larg": 820,
+     "q": [
+      31,
+      "outra vez"
+     ]
+    }
+   ],
+   "mao": 1
+  },
+  {
+   "q": [
+    31,
+    "Agora",
+    -0.12
+   ],
+   "peca": {
+    "doc": "salgueiro2",
+    "w": 2335,
+    "c": 31,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.45,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.45,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Agora, com\"",
+   "trans": "fusao",
+   "dur": 0.8,
+   "mao": 1
+  },
+  {
+   "q": [
+    32,
+    0
+   ],
+   "peca": {
+    "doc": "diamantina",
+    "w": 2335,
+    "c": 32,
+    "lapis": [],
+    "grade": 1
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     0.985
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.91605
+    ]
+   ],
+   "pq": "fala em \"Por mais\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    32,
+    "No testamento",
+    -0.12
+   ],
+   "peca": {
+    "quadro": [
+     [
+      "txt",
+      130,
+      104,
+      "O TESTAMENTO, 1770",
+      26,
+      {
+       "f": "mono",
+       "cor": "ouro",
+       "anc": "l"
+      }
+     ]
+    ],
+    "c": 32,
+    "semente": 52,
+    "tam": [
+     1920,
+     1080
+    ],
+    "janela": false
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "parado": true,
+   "cards": [],
+   "placas": [
+    {
+     "faixa": "“SEM DIFERENÇA ALGUMA”",
+     "tx": "quem fala é ela",
+     "x": 960,
+     "topo": 360,
+     "alt": 176,
+     "tam": 44,
+     "larg": 980,
+     "q": [
+      32,
+      0.4
+     ]
+    }
+   ],
+   "pq": "fala em \"No testamento\"",
+   "trans": "corte",
+   "mao": 1
+  },
+  {
+   "q": [
+    33,
+    0
+   ],
+   "peca": {
+    "mural": [
+     "sao_francisco",
+     "casa_2014",
+     "itambe",
+     "milho_verde",
+     "mulheres2",
+     "milho_capela",
+     "diamantes1",
+     "diamantes2",
+     "diamantes3",
+     "museu",
+     "passadico",
+     "casarao",
+     "casa_2024",
+     "pessoas",
+     "casa",
+     "casa_quintal",
+     "casa2",
+     "sao_francisco2",
+     "carmo",
+     "carmo2",
+     "macaubas",
+     "macaubas2",
+     "lisboa",
+     "macaubas3",
+     "mawe_1822",
+     "diamantes4",
+     "mulheres",
+     "diamantina",
+     "riedel_1869",
+     "salg_1965",
+     "salg_1965b",
+     "zeze_2025",
+     "serro",
+     "serro2",
+     "salgueiro1",
+     "salgueiro3",
+     "salgueiro2"
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.44,
+     0.3,
+     0.6
+    ],
+    [
+     null,
+     0.56,
+     0.46,
+     0.6
+    ]
+   ],
+   "placas": [
+    {
+     "faixa": "FONTES NO COMENTÁRIO FIXADO",
+     "mi": "",
+     "x": 960,
+     "y": 500,
+     "alt": 92,
+     "tam": 34,
+     "q": [
+      33,
+      0.8
+     ]
+    }
+   ],
+   "dur": 1.2,
+   "trans": "fusao",
+   "pq": ""
+  },
+  {
+   "q": [
+    34,
+    0
+   ],
+   "peca": {
+    "mural": [
+     "sao_francisco",
+     "casa_2014",
+     "itambe",
+     "milho_verde",
+     "mulheres2",
+     "milho_capela",
+     "diamantes1",
+     "diamantes2",
+     "diamantes3",
+     "museu",
+     "passadico",
+     "casarao",
+     "casa_2024",
+     "pessoas",
+     "casa",
+     "casa_quintal",
+     "casa2",
+     "sao_francisco2",
+     "carmo",
+     "carmo2",
+     "macaubas",
+     "macaubas2",
+     "lisboa",
+     "macaubas3",
+     "mawe_1822",
+     "diamantes4",
+     "mulheres",
+     "diamantina",
+     "riedel_1869",
+     "salg_1965",
+     "salg_1965b",
+     "zeze_2025",
+     "serro",
+     "serro2",
+     "salgueiro1",
+     "salgueiro3",
+     "salgueiro2"
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.56,
+     0.46,
+     0.6
+    ],
+    [
+     null,
+     0.44,
+     0.62,
+     0.6
+    ]
+   ],
+   "placas": [
+    {
+     "faixa": "TODA SEMANA, UM NOVO VÍDEO",
+     "tx": "Música: “Viola do Tejuco”, trilha original PopDocsBrasil. Fotos: créditos na tela e na descrição.",
+     "x": 960,
+     "topo": 330,
+     "alt": 84,
+     "tam": 25,
+     "larg": 1180,
+     "q": [
+      34,
+      0.6
+     ]
+    }
+   ],
+   "dur": 1.2,
+   "trans": "fusao",
+   "pq": ""
+  }
+ ]
+}

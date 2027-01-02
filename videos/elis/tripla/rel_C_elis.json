@@ -1,0 +1,132 @@
+{
+ "slug": "elis",
+ "falas_conferidas": 83,
+ "achados": [
+  {
+   "onde": "[24]",
+   "gravidade": "duvida",
+   "texto_atual": "Numa entrevista de 1969, disse que o Brasil era governado por gorilas.",
+   "problema": "Dado como fato, mas Elis negou por escrito ao Exército, em 22/11/1971, ter feito as declarações publicadas. A frase dos 'gorilas' circula a partir da biografia de Regina Echeverria (que ouviu de Ronaldo Bôscoli) e do ECO, um artigo de opinião português. Historiadores (Lunardi, Pacheco) leem a negativa como estratégia de defesa, então o certo é contar as duas partes. Entra também no Short guitarra se a cena 3 do capítulo 03 for usada.",
+   "prova": "Carta de Elis transcrita no documento do Centro de Informações do Exército: 'Declaro que li a tradução de uma entrevista publicada na revista holandesa “Tros-Nederland”, edição de 23 de maio, atribuída à minha p[essoa]' [...] 'Nego terminantemente ter feito as declarações publicadas naquela revista.'",
+   "link": "https://documentosrevelados.com.br/documento-confidencial-do-exercito-sobre-elis-regina/",
+   "sugestao": "Na Europa, ela falou demais para os padrões da época. Atribuíram a ela, numa entrevista de 1969, a frase de que o Brasil era governado por gorilas."
+  },
+  {
+   "onde": "TELA antes de [24]",
+   "gravidade": "duvida",
+   "texto_atual": "Governado por gorilas. | Elis Regina sobre o Brasil, em entrevista de 1969",
+   "problema": "Citação entre aspas assinada por Elis, que negou por escrito as declarações. Cartão com a frase como fala direta é o ponto mais fácil de contestar do vídeo.",
+   "prova": "Carta de Elis, 22/11/1971: 'Nego terminantemente ter feito as declarações publicadas naquela revista.'",
+   "link": "https://documentosrevelados.com.br/documento-confidencial-do-exercito-sobre-elis-regina/",
+   "sugestao": "Governado por gorilas. | Frase atribuída a Elis, em entrevista de 1969. Ela negou."
+  },
+  {
+   "onde": "[25]",
+   "gravidade": "ajuste",
+   "texto_atual": "A frase não ficou na Europa. No fim de 1971, o Exército chamou Elis para depor.",
+   "problema": "Falta o que ela respondeu, que é o fato mais importante do depoimento e dá justiça à personagem.",
+   "prova": "Documento do CIE: 'tendo, inclusive, negado terminantemente ter recebido, durante a entrevista concedida na Holanda, qualquer pergunta sobre Cuba ou outro assunto político'",
+   "link": "https://documentosrevelados.com.br/documento-confidencial-do-exercito-sobre-elis-regina/",
+   "sugestao": "A entrevista não ficou na Europa. No fim de 1971, o Exército chamou Elis para depor. Ela negou tudo, por escrito."
+  },
+  {
+   "onde": "[57]",
+   "gravidade": "duvida",
+   "texto_atual": "O apelido veio na hora: hino da anistia.",
+   "problema": "As duas fontes do próprio dossiê discordam. O Cravo Albin diz 'imediatamente'; João Bosco, autor da música, diz que foi um processo.",
+   "prova": "BOSCO: 'É natural – e não foi da noite para o dia, foi um processo, algo que ganhou corpo e presença com o tempo.' CRAVO: 'foi imediatamente apelidado de “Hino da Anistia”'",
+   "link": "https://outraspalavras.net/outrasmidias/o-feitico-de-elis-que-hoje-chegaria-aos-80/",
+   "sugestao": "O disco saiu em maio, no meio da campanha pela volta dos exilados. E a canção ganhou um apelido: hino da anistia."
+  },
+  {
+   "onde": "[29]",
+   "gravidade": "ajuste",
+   "texto_atual": "A resposta veio no jornal O Pasquim.",
+   "problema": "A ordem das falas faz supor que as duas charges responderam ao show de 2 de maio. A primeira (coral de mortos-vivos) saiu na edição de 25 de abril a 1º de maio, antes do show, por causa da aparição na TV. Só a segunda, a do túmulo, trata do show.",
+   "prova": "UFU: 'No nº 147 de O Pasquim, referente a 25 de abril-1º de maio [...] são formuladas outras duas críticas mais diretas à aparição da artista na televisão no dia do encontro. Em um de seus cartuns, Henfil representa Elis “Regente” à frente de um coral de mortos-vivos'",
+   "link": "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640",
+   "sugestao": "A resposta ao comercial e ao show veio no jornal O Pasquim. Henfil tinha um personagem, o Cabôco Mamadô, dono de um cemitério."
+  },
+  {
+   "onde": "Short tumulo [77]",
+   "gravidade": "ajuste",
+   "texto_atual": "Enterraram Elis Regina dez anos antes de ela morrer.",
+   "problema": "A observação do dossiê diz que 'a frase seguinte do Short já explica', mas a frase seguinte é a [27] ('Meses depois, em maio de 1972...'). O desenho só aparece quatro falas depois. Fora de contexto, choca sem explicar, e o 'Meses depois' fica sem referência.",
+   "prova": "Dossiê: SHORT tumulo | cenas [('04', 1, 2)]; [27] 'Meses depois, em maio de 1972, ela subiu ao palco da Olimpíada do Exército'; o túmulo só em [31].",
+   "link": "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640",
+   "sugestao": "Enterraram Elis Regina dez anos antes de ela morrer. Num desenho."
+  },
+  {
+   "onde": "Short hino [79]",
+   "gravidade": "ajuste",
+   "texto_atual": "Primeiro ele a enterrou. Depois fez as pazes.",
+   "problema": "'Ele' não tem nome, e a fala seguinte é 'No Natal de 1977, morreu Charlie Chaplin'. Sozinho, o Short parece dizer que Chaplin (ou João Bosco) enterrou Elis.",
+   "prova": "Dossiê: SHORT hino | cenas [('07', 1, 3)], que começa em [54] 'No Natal de 1977, morreu Charlie Chaplin.'",
+   "link": "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640",
+   "sugestao": "Primeiro o cartunista Henfil enterrou Elis Regina num desenho. Depois fez as pazes. Entre uma coisa e outra, houve esta canção."
+  },
+  {
+   "onde": "Short camiseta: descrição",
+   "gravidade": "ajuste",
+   "texto_atual": "No velório, Elis vestia a bandeira do Brasil com o nome dela no lugar de \"Ordem e Progresso\".",
+   "problema": "Vestia uma camiseta com a bandeira estampada, não a bandeira.",
+   "prova": "CRAVO: 'Estava vestida com a camiseta que não pôde ser usada no show “Saudade do Brasil”, dois anos antes: a bandeira brasileira, com seu nome no lugar de “Ordem e Progresso”'",
+   "link": "https://dicionariompb.com.br/artista/elis-regina/",
+   "sugestao": "No velório, Elis vestia uma camiseta com a bandeira do Brasil e o nome dela no lugar de \"Ordem e Progresso\"."
+  },
+  {
+   "onde": "[54]",
+   "gravidade": "ajuste",
+   "texto_atual": "Em Minas, João Bosco sentou para tocar uma música dele, \"Smile\".",
+   "problema": "'Sentou' é gesto que a fonte não conta.",
+   "prova": "BOSCO: 'comecei a tocar uma música dele, em Minas Gerais, na casa dos meus pais.'",
+   "link": "https://outraspalavras.net/outrasmidias/o-feitico-de-elis-que-hoje-chegaria-aos-80/",
+   "sugestao": "Em Minas, na casa dos pais, João Bosco começou a tocar uma música dele, \"Smile\"."
+  },
+  {
+   "onde": "[60]",
+   "gravidade": "ajuste",
+   "texto_atual": "Então Henfil fez outro cartum.",
+   "problema": "O 'então', logo depois de Betinho, e a [62] sugerem que a paz foi feita nesse cartum. A fonte diz que em 1979 as tensões já estavam apaziguadas; o cartum mostra o perdão, não o inaugura. A [62] está marcada como Interpretação, e pode continuar assim se for atribuída.",
+   "prova": "UFU: 'Como se percebe, em 1979 as tensões entre Elis Regina e Henfil já haviam sido apaziguadas.'",
+   "link": "https://seer.ufu.br/index.php/artcultura/article/download/80231/42219/376640",
+   "sugestao": "Ainda em 1979, Henfil fez outro cartum. Nele, os personagens escutam a canção na voz de Elis."
+  }
+ ],
+ "nao_deu_para_conferir": [
+  "[66] Os 11 minutos de aplausos em Montreux só aparecem no Cravo Albin; não achei relato da época nem crítica que confirme ou negue.",
+  "[71] A proibição da camiseta: Cravo Albin e imprensa posterior confirmam, mas não achei o documento da censura."
+ ],
+ "fontes_avaliadas": [
+  {
+   "chave": "CRAVO",
+   "confianca": "alta",
+   "motivo": "Dicionário de referência da MPB. Mas erra a data da Olimpíada (setembro), como o próprio dossiê viu, e dá Phono 73 em 12 e 13 de maio, contra 11 na UFU."
+  },
+  {
+   "chave": "UFU",
+   "confianca": "alta",
+   "motivo": "Artigo acadêmico revisado por pares, com jornais da época. É a melhor fonte do dossiê. Cita a revista como 'Troes Nederland'; o documento do Exército escreve 'Tros-Nederland'."
+  },
+  {
+   "chave": "ECO",
+   "confianca": "baixa",
+   "motivo": "Artigo de opinião de António Araújo num jornal português de economia (22/10/2017), sem notas. É o único apoio direto da frase dos gorilas, sem mencionar que Elis negou. Para a data de nascimento e a citação de Rita Lee serve, porque transcreve o livro."
+  },
+  {
+   "chave": "OPOVO",
+   "confianca": "alta",
+   "motivo": "Jornal de 20/1/1982, republicado. Notícia do dia seguinte, antes do laudo: usada só para idade e data, uso correto."
+  },
+  {
+   "chave": "BOSCO",
+   "confianca": "alta",
+   "motivo": "Testemunho em primeira pessoa do compositor (entrevista a Carolina Azevedo, Cult). A história do presente [44] é lembrança dele, bem marcada como atribuída."
+  },
+  {
+   "chave": "UEM",
+   "confianca": "media",
+   "motivo": "Nota curta de rádio universitária baseada no documentário 'Elis & Tom, só tinha de ser com você'. Fonte de segunda mão para as brigas em estúdio."
+  }
+ ]
+}

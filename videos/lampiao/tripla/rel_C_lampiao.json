@@ -1,0 +1,134 @@
+{
+ "slug": "lampiao",
+ "falas_conferidas": 80,
+ "achados": [
+  {
+   "onde": "[36]",
+   "gravidade": "erro",
+   "texto_atual": "Na fuga, cruzou o rio São Francisco com apenas cinco homens.",
+   "problema": "A travessia não fez parte da fuga de Mossoró (13/6/1927). Foi em 21 de agosto de 1928, mais de um ano depois. O texto da Tribuna do Sertão resume os dois fatos na mesma frase, e o roteiro herdou a confusão. A frase entra também no Short mossoro.",
+   "prova": "O POVO+ (Ceará, 2020): 'Em 21 de agosto de 1928, numa canoa, ele cruzou o São Francisco. A região ao sul do Rio se tornaria a base de suas operações dali em diante.' TS: 'Depois desta derrota, Lampião passaria a ser perseguido pela polícia de três estados [...] Em fuga, atravessou o rio São Francisco com apenas 5 cabras'",
+   "link": "https://mais.opovo.com.br/reportagens-especiais/lampiao-e-a-violencia-no-cangaco/2020/07/27/lampiao-e-o-ceara--o-estado-que-ele-poupava-da-violencia.html",
+   "sugestao": "Perseguido pela polícia de três estados, cruzou o rio São Francisco no ano seguinte, com apenas cinco homens."
+  },
+  {
+   "onde": "TELA antes de [59]",
+   "gravidade": "erro",
+   "texto_atual": "PROIBIDO / pela censura, antes de estrear",
+   "problema": "A fonte da tela (O Povo, 1938) não diz 'antes de estrear'. E o filme chegou a ser mostrado numa sessão especial para autoridades e jornalistas, em Fortaleza, em 1937.",
+   "prova": "POVO38: 'cuja exibição foi proibida depois pela censura'. FUNDAJ: 'As imagens registradas pelo libanês foram exibidas em uma sessão especial para algumas autoridades e jornalistas no Cine Moderno, em Fortaleza.'",
+   "link": "https://fundaj.emnuvens.com.br/CAD/article/download/1456/1176/1520",
+   "sugestao": "O FILME / PROIBIDO / pela censura do governo, em 1937"
+  },
+  {
+   "onde": "[60]",
+   "gravidade": "ajuste",
+   "texto_atual": "As imagens sobreviveram aos dois.",
+   "problema": "Só uma parte sobreviveu. A própria fonte do capítulo diz que quase tudo se perdeu.",
+   "prova": "FENIX: 'Do trabalho de Abrahão, poucas fotografias restaram, sendo que a maior parte do material foi destruído pela ação do tempo.'",
+   "link": "https://revistafenix.emnuvens.com.br/revistafenix/article/download/654/624/1274",
+   "sugestao": "Só uma parte das imagens sobreviveu aos dois."
+  },
+  {
+   "onde": "[23]",
+   "gravidade": "ajuste",
+   "texto_atual": "A oferta era boa: perdão pelos crimes e patente de capitão.",
+   "problema": "O roteiro não diz quem fez a oferta. As fontes dizem: o deputado Floro Bartolomeu convidou, e o Padre Cícero recebeu Lampião e intermediou a patente. O vídeo só cita o padre como referência da cidade; quem conhece a história vai apontar a omissão do ponto mais discutido do episódio.",
+   "prova": "O POVO+: 'Havia recebido convite do deputado federal cearense Floro Bartolomeu para integrar os Batalhões Patrióticos [...]. Foi recebido pelo Padre Cícero [...]. A pedido do sacerdote, Pedro de Albuquerque Uchôa, inspetor agrônomo [...] assinou numa folha de papel almaço documento dando a Virgolino a patente de capitão'",
+   "link": "https://mais.opovo.com.br/reportagens-especiais/lampiao-e-a-violencia-no-cangaco/2020/07/27/lampiao-e-o-ceara--o-estado-que-ele-poupava-da-violencia.html",
+   "sugestao": "O convite partiu de um deputado, Floro Bartolomeu, e o Padre Cícero recebeu Lampião. A oferta: perdão pelos crimes e patente de capitão."
+  },
+  {
+   "onde": "Short capitao: título",
+   "gravidade": "ajuste",
+   "texto_atual": "Quando o governo chamou Lampião",
+   "problema": "Ouvido junto da abertura [76], sugere um ato oficial do governo. A fonte diz que o convite foi 'por intermédio do Padre Cícero' e que patente e anistia não tinham valor oficial.",
+   "prova": "TS: 'Lampião foi convidado a colaborar com o governo por intermédio do Padre Cícero' e 'descobriu que nem a anistia nem a patente tinham valor oficial'",
+   "link": "https://www.tribunadosertao.com.br/brasil/2021/07/28/390726-a-saga-de-lampiao-e-maria-bonita-83-anos-apos-a-chacina-de-angicos",
+   "sugestao": "Quando chamaram Lampião para lutar pelo governo"
+  },
+  {
+   "onde": "[32]",
+   "gravidade": "ajuste",
+   "texto_atual": "O prefeito não pagou. Aí Lampião pegou a caneta e escreveu ele mesmo.",
+   "problema": "'Pegou a caneta' é gesto que a fonte não descreve.",
+   "prova": "TN: 'O prefeito Rodolfo não atendeu ao pedido do coronel Gurgel. Tem muita coisa para se ler nessa história até chegar ao bilhete de Lampião, na sua linguagem e caligrafia'",
+   "link": "https://tribunadonorte.com.br/colunas/jornal-de-wm/o-bilhete-de-lampiao/",
+   "sugestao": "O prefeito não pagou. Aí Lampião escreveu ele mesmo."
+  },
+  {
+   "onde": "TELA antes de [49]",
+   "gravidade": "ajuste",
+   "texto_atual": "No batismo | 17 de janeiro de 1910",
+   "problema": "Dá a entender que o batismo foi nesse dia. Foi em 7 de setembro de 1910; 17 de janeiro é a data de nascimento anotada no registro. Além disso, o registro diz só 'Maria, filha natural de Maria Joaquina da Conceição'; a identificação com Maria Bonita é conclusão dos pesquisadores.",
+   "prova": "POVO25: 'Aos sete dias do mez de setembro de mil nove centos e dez, baptisei solemnemente a Maria nascida a dissete de janeiro de mil nove centos e dez, filha natural de Maria Joaquina da Conceição'",
+   "link": "https://www.opovo.com.br/noticias/brasil/2025/11/17/descoberta-no-interior-da-bahia-muda-a-historia-de-maria-bonita.html",
+   "sugestao": "No registro de batismo | Nascida em 17 de janeiro de 1910"
+  },
+  {
+   "onde": "[50]",
+   "gravidade": "ajuste",
+   "texto_atual": "O registro de batismo, achado no interior da Bahia, mostra outra data: 17 de janeiro de 1910.",
+   "problema": "Mesma razão: o documento não traz sobrenome nem o nome Maria Gomes de Oliveira. Atribuir aos pesquisadores protege o canal.",
+   "prova": "POVO25: 'O batistério original de Maria Bonita confirma seu nascimento em 17 de janeiro de 1910”, valida Robério'",
+   "link": "https://www.opovo.com.br/noticias/brasil/2025/11/17/descoberta-no-interior-da-bahia-muda-a-historia-de-maria-bonita.html",
+   "sugestao": "Um registro de batismo achado no interior da Bahia, que os pesquisadores dizem ser o dela, mostra outra data: 17 de janeiro de 1910."
+  },
+  {
+   "onde": "[66]",
+   "gravidade": "ajuste",
+   "texto_atual": "A família só conseguiu enterrar os restos em 1969. 31 anos depois.",
+   "problema": "Correto, mas incompleto: a mesma fonte diz que os crânios saíram do cemitério em torno de 2000, ficaram com a família e foram reconstituídos na USP. Terminando no enterro, o vídeo faz supor que ainda estão enterrados. (Item 'A RECONFERIR': não achei notícia de 2026 que mude o que a CNN disse em 8/2025, ou seja, acervo do Museu de Arte Sacra de São Paulo. Não citar o museu na voz é prudente.)",
+   "prova": "CNN: 'Ali a ossada foi mantida até 2000' e 'se encontram hoje no acervo do Museu de Arte Sacra de São Paulo'",
+   "link": "https://www.cnnbrasil.com.br/tecnologia/cranios-de-lampiao-e-maria-bonita-seguem-conservados-em-museu-entenda-como/",
+   "sugestao": "A família só conseguiu enterrar os restos em 1969. 31 anos depois. Mais tarde, os crânios foram retirados e reconstituídos por pesquisadores da USP."
+  },
+  {
+   "onde": "Lista de fontes: POVO25",
+   "gravidade": "ajuste",
+   "texto_atual": "O Povo, a certidão de batismo de Maria Bonita (17/11/2025)",
+   "problema": "A reportagem é do jornal Correio, da Bahia, assinada por Moyses Suzart, republicada pela Rede Nordeste.",
+   "prova": "POVO25: 'Por Moyses Suzart, do Correio Via Rede Nordeste'",
+   "link": "https://www.opovo.com.br/noticias/brasil/2025/11/17/descoberta-no-interior-da-bahia-muda-a-historia-de-maria-bonita.html",
+   "sugestao": "Moyses Suzart, Correio (Bahia), no O Povo (17/11/2025)"
+  }
+ ],
+ "nao_deu_para_conferir": [],
+ "fontes_avaliadas": [
+  {
+   "chave": "POVO20",
+   "confianca": "alta",
+   "motivo": "Reportagem assinada (Érico Firmo) apoiada em Billy Jaynes Chandler, o biógrafo de referência. É a base das acusações de assassinato e estupro; a fala [42] está bem atribuída."
+  },
+  {
+   "chave": "POVO38",
+   "confianca": "media",
+   "motivo": "Jornal da época. Ótimo para o que se dizia em 1938, mas traz telegramas errados (dá Angelo Roque como morto, Lampião como alagoano, 58 homens). O que o roteiro tira dela confere com as outras."
+  },
+  {
+   "chave": "FENIX",
+   "confianca": "alta",
+   "motivo": "Artigo acadêmico com notas (Marcos Clemente, UFT). O número de 4 mil pessoas vem do escritor Nertan Macedo, como diz a ficha."
+  },
+  {
+   "chave": "TN",
+   "confianca": "alta",
+   "motivo": "Coluna de Woden Madruga que transcreve o bilhete a partir do livro de Raul Fernandes, filho do prefeito. Boa para os textos; vale lembrar que é a versão da família do prefeito."
+  },
+  {
+   "chave": "TS",
+   "confianca": "baixa",
+   "motivo": "Compilação sem autor claro, que mistura trechos de vários textos e traz versões que se contradizem (entrada no cangaço aos 17 anos ou em 1920; olho extraído em hospital). Sustenta sozinha a origem do apelido [9], a passagem do comando [11] e a defesa de Mossoró [34]-[36]; daí saiu o erro da travessia. O endereço antigo redireciona para o novo e abre."
+  },
+  {
+   "chave": "CNN",
+   "confianca": "alta",
+   "motivo": "Entrevista com os pesquisadores da USP que reconstituíram os crânios."
+  },
+  {
+   "chave": "POVO25",
+   "confianca": "media",
+   "motivo": "Reportagem que ouve quase só os pesquisadores que divulgaram o documento; não há análise independente. Tem a transcrição do registro."
+  }
+ ]
+}

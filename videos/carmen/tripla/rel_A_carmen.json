@@ -1,0 +1,63 @@
+{
+ "slug": "carmen",
+ "falas_conferidas": 82,
+ "achados": [
+  {
+   "onde": "[34]",
+   "gravidade": "ajuste",
+   "texto_atual": "Em maio, ela embarcou com os músicos para Nova York.",
+   "problema": "Logo depois de \"sem eles, não vou\", a frase sugere que o grupo inteiro foi. O grupo tinha sete músicos e, na fonte citada, embarcaram quatro.",
+   "prova": "Embarcou para os Estados Unidos ao lado de quatro integrantes do Bando da Lua",
+   "link": "https://dicionariompb.com.br/artista/carmen-miranda/",
+   "sugestao": "Em maio, ela embarcou para Nova York com quatro músicos do Bando da Lua."
+  },
+  {
+   "onde": "[56]",
+   "gravidade": "ajuste",
+   "texto_atual": "Em 1943, um diretor pôs bananas e morangos na cabeça dela e cercou a cena de bananas gigantes.",
+   "problema": "A fonte diz que ela foi cercada de dançarinas com bananas altas na cabeça.",
+   "prova": "surrounded her with scantily clad dancers wearing tall bananas on their heads",
+   "link": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/miranda-carmen-1909-1955",
+   "sugestao": "Em 1943, um diretor pôs bananas e morangos na cabeça dela e a cercou de dançarinas com bananas enormes."
+  },
+  {
+   "onde": "[78]",
+   "gravidade": "ajuste",
+   "texto_atual": "O povo a carregou nos braços. A elite virou a cara.",
+   "problema": "Em 1940 ela desfilou em carro aberto. A frase confunde com São Paulo, 1937, quando foi de fato carregada (fala [20]).",
+   "prova": "em carro aberto, teve uma triunfal acolhida pelas ruas do Rio de Janeiro",
+   "link": "https://www.al.sp.gov.br/noticia/?id=270370",
+   "sugestao": "O povo foi para a rua receber Carmen Miranda. A elite virou a cara."
+  },
+  {
+   "onde": "[39], TELA do capítulo 05 e Short gelo: primeiro título",
+   "gravidade": "ajuste",
+   "texto_atual": "Por que o Brasil virou a cara para ela? / O dia em que o Brasil virou a cara para Carmen Miranda",
+   "problema": "Quem foi frio foi a plateia seleta do cassino; dias antes, o povo a recebeu em triunfo. O próprio Short diz isso.",
+   "prova": "sendo então recebida com frieza por uma platéia seleta",
+   "link": "https://dicionariompb.com.br/artista/carmen-miranda/",
+   "sugestao": "Por que a elite virou a cara para ela? / O dia em que a elite do Rio virou a cara para Carmen Miranda"
+  },
+  {
+   "onde": "Short tai: descrição",
+   "gravidade": "ajuste",
+   "texto_atual": "\"Taí\" vendeu 35 mil cópias em 1930 e fez de Carmen Miranda a cantora de rádio mais cara do Brasil.",
+   "problema": "A fonte dá os dois fatos separados e não liga um ao outro.",
+   "prova": "Primeira artista a decolar para o sucesso por meio dos discos foi também a cantora de Rádio mais cara do Brasil",
+   "link": "https://dicionariompb.com.br/artista/carmen-miranda/",
+   "sugestao": "\"Taí\" vendeu 35 mil cópias em 1930. Carmen Miranda ainda seria a cantora de rádio mais cara do Brasil."
+  },
+  {
+   "onde": "[62]",
+   "gravidade": "duvida",
+   "texto_atual": "Em 1953, a depressão a levou a uma clínica, onde recebeu choques elétricos.",
+   "problema": "A Encyclopedia.com diz fim de 1953; o Cravo Albin, início de 1954.",
+   "prova": "No início de 1954, depois de outras temporadas de “shows”, teve um colapso nervoso e foi internada no Hospital Saint Jones, em Palm Springs",
+   "link": "https://dicionariompb.com.br/artista/carmen-miranda/",
+   "sugestao": "Tomava remédio para acordar e remédio para dormir. A depressão a levou a uma clínica, onde recebeu choques elétricos."
+  }
+ ],
+ "nao_deu_para_conferir": [
+  "Datas e legendas das fotos de tela: as fontes de texto não tratam das fotos, não foram conferidas."
+ ]
+}

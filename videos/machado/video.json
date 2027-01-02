@@ -1,0 +1,121 @@
+{
+ "slug": "machado",
+ "archive": "",
+ "brand": "POPDOCSBRASIL · DOSSIÊ MACHADO DE ASSIS",
+ "titleKick": "POPDOCSBRASIL · DOSSIÊ",
+ "title": "O BRUXO DO COSME VELHO",
+ "subtitle": "A vida e as histórias de Machado de Assis",
+ "endTitle": "Fontes no comentário fixado",
+ "endNote": "Todas as fontes estão no comentário fixado.",
+ "endCredits": "Música: “Gnossienne nº 1” e “Gymnopédie nº 1”, Erik Satie, gravações de La Pianista e Robin Alciatore (Musopen), domínio público, via Wikimedia Commons. Fotos: créditos na tela e na descrição.",
+ "photoTag": "IMAGEM DE ARQUIVO",
+ "voice_id": "UNBIyLbtFB9k7FKW8wJv",
+ "voice_model": "eleven_v4",
+ "respiro": 0.2,
+ "voice_tag": "[serious] ",
+ "voice_settings": {
+  "stability": 0.35,
+  "similarity_boost": 0.75
+ },
+ "music": {
+  "file": "musica/gnossienne1.mp3",
+  "credit": "“Gnossienne nº 1”, Erik Satie (1890), gravação La Pianista · Wikimedia Commons · domínio público"
+ },
+ "trilhas": [
+  {
+   "file": "musica/gnossienne1.mp3",
+   "credit": "“Gnossienne nº 1”, Erik Satie (1890), gravação La Pianista · Wikimedia Commons · domínio público"
+  },
+  {
+   "file": "musica/gymnopedie1.mp3",
+   "credit": "“Gymnopédie nº 1”, Erik Satie (1888), gravação Robin Alciatore (Musopen) · Wikimedia Commons · domínio público"
+  }
+ ],
+ "music_volume": 0.2,
+ "thumb": {
+  "photo": "machado_1890",
+  "cheia": false,
+  "face_x": 0.5,
+  "pos": "center 38%",
+  "title": "MACHADO DE ASSIS",
+  "band": "A vida e as histórias do Bruxo do Cosme Velho",
+  "size": 130,
+  "band_size": 42,
+  "kick": "",
+  "stamp": "",
+  "v": "0c36fcfd"
+ },
+ "cores": {
+  "fundo": "#15110C",
+  "texto": "#F1E6D0",
+  "destaque": "#D2A85A",
+  "papel": "#E9DFC8",
+  "fotos": "cor"
+ },
+ "musicas": [
+  {
+   "file": "musica/gnossienne1.mp3",
+   "credit": "“Gnossienne nº 1”, Erik Satie (1890), gravação La Pianista · Wikimedia Commons · domínio público",
+   "cena": 1
+  },
+  {
+   "file": "musica/gymnopedie1.mp3",
+   "credit": "“Gymnopédie nº 1”, Erik Satie (1888), gravação Robin Alciatore (Musopen) · Wikimedia Commons · domínio público",
+   "cena": 9
+  },
+  {
+   "file": "musica/gnossienne1.mp3",
+   "credit": "“Gnossienne nº 1”, Erik Satie (1890), gravação La Pianista · Wikimedia Commons · domínio público",
+   "cena": 16
+  },
+  {
+   "file": "musica/gymnopedie1.mp3",
+   "credit": "“Gymnopédie nº 1”, Erik Satie (1888), gravação Robin Alciatore (Musopen) · Wikimedia Commons · domínio público",
+   "cena": 24
+  },
+  {
+   "file": "musica/gnossienne1.mp3",
+   "credit": "“Gnossienne nº 1”, Erik Satie (1890), gravação La Pianista · Wikimedia Commons · domínio público",
+   "cena": 33
+  },
+  {
+   "file": "musica/gymnopedie1.mp3",
+   "credit": "“Gymnopédie nº 1”, Erik Satie (1888), gravação Robin Alciatore (Musopen) · Wikimedia Commons · domínio público",
+   "cena": 41
+  }
+ ],
+ "checagem": {
+  "url": "https://claude.ai/artifact/UrvFcTxqsxWSU2GjQXEthg",
+  "ok": true
+ },
+ "voz_refaz": {
+  "Ele abre um hospício, a Casa Verde, e começa a internar gente. Tanta gente que a vila se revolta, no que ficou conhecido como a revolta dos Canjicas, puxada pelo barbeiro Porfírio. Até que quatro quintos da população estão lá dentro.": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  },
+  "Ele seguiu escrevendo contos que o Brasil lê até hoje. A Cartomante começa com uma frase de Hamlet: há mais coisas no céu e na terra do que sonha a nossa filosofia. É a história de Rita, casada com Vilela, e de Camilo, amigo de infância dele.": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  },
+  "Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos. Toda semana, um novo vídeo. Até mais!": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  },
+  "Todas essas histórias saíram da cabeça de um menino criado no Morro do Livramento, neto de escravizados, que estudou como pôde.": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  },
+  "Quem ensinou as primeiras letras a ele, segundo a biógrafa, foi a madrasta, Maria Inês, antes da escola pública. A Academia Brasileira de Letras resume assim: ele estudou como pôde.": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  },
+  "Ele aprendeu as primeiras letras com a madrasta. E virou o primeiro presidente da Academia Brasileira de Letras.": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  },
+  "Como o menino do morro virou escritor?": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  }
+ }
+}

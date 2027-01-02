@@ -1,0 +1,72 @@
+[
+ {
+  "id": "",
+  "nome": "PopDocs",
+  "para": "o padrão do canal",
+  "fundo": "#15110C",
+  "texto": "#F1E6D0",
+  "destaque": "#D2A85A",
+  "papel": "#E9DFC8",
+  "luz": "quente"
+ },
+ {
+  "id": "espaco",
+  "nome": "Espaço",
+  "para": "Apollo 11, foguetes, ciência",
+  "fundo": "#0A1020",
+  "texto": "#EEF2F7",
+  "destaque": "#FF8A3D",
+  "papel": "#E3E9F1",
+  "luz": "neutra"
+ },
+ {
+  "id": "lua",
+  "nome": "Lua",
+  "para": "Apollo 11 mais sóbrio, tecnologia",
+  "fundo": "#101214",
+  "texto": "#F2F3F2",
+  "destaque": "#C9D3DB",
+  "papel": "#E6E8E9",
+  "luz": "neutra"
+ },
+ {
+  "id": "oceano",
+  "nome": "Oceano",
+  "para": "navios, naufrágios, expedições",
+  "fundo": "#071A1E",
+  "texto": "#E9F3F0",
+  "destaque": "#4EC5B8",
+  "papel": "#DEEAE7",
+  "luz": "fria"
+ },
+ {
+  "id": "alerta",
+  "nome": "Alerta",
+  "para": "guerra, crimes, desastres",
+  "fundo": "#140C0C",
+  "texto": "#F4EBE4",
+  "destaque": "#F0603F",
+  "papel": "#EBDFD6",
+  "luz": "neutra"
+ },
+ {
+  "id": "brasil",
+  "nome": "Brasil",
+  "para": "Copa, datas nacionais",
+  "fundo": "#0A1810",
+  "texto": "#F3F1DF",
+  "destaque": "#F5C82E",
+  "papel": "#E8E6CF",
+  "luz": "neutra"
+ },
+ {
+  "id": "noite",
+  "nome": "Noite",
+  "para": "música, cinema, mistério",
+  "fundo": "#130E1E",
+  "texto": "#F1ECF6",
+  "destaque": "#B794F6",
+  "papel": "#E5DEEE",
+  "luz": "neutra"
+ }
+]

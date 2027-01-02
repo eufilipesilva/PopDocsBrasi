@@ -1,0 +1,164 @@
+{
+ "slug": "jobim",
+ "falas_conferidas": 90,
+ "achados": [
+  {
+   "onde": "[21]",
+   "gravidade": "erro",
+   "texto_atual": "No violão estava um baiano que gravava pela primeira vez: João Gilberto.",
+   "problema": "João Gilberto já tinha gravado discos em 1951 (com os Garotos da Lua) e em 1952 (solo). A frase do Cravo Albin diz que ele aparece pela primeira vez em gravação tocando no violão a batida da bossa nova, não que gravava pela primeira vez.",
+   "prova": "Dicionário Cravo Albin, João Gilberto: 'conjunto vocal Garotos da Lua, com o qual gravou, em 1951, dois discos 78 rpm, lançados pela gravadora Todamérica. Em 1952, iniciou sua carreira solo, gravando um disco 78 rpm para a gravadora Copacabana.'",
+   "link": "https://dicionariompb.com.br/artista/joao-gilberto/",
+   "sugestao": "Quem cantava era Elizeth Cardoso. No violão, um baiano gravava pela primeira vez uma batida nova: João Gilberto."
+  },
+  {
+   "onde": "[76]",
+   "gravidade": "ajuste",
+   "texto_atual": "o pesquisador Gabriel Gonzaga achou 12 músicas inéditas.",
+   "problema": "O ineditismo é conclusão do próprio pesquisador, e a família Jobim, dona dos direitos, ainda não tinha sido procurada. Afirmar como fato consumado pode gerar contestação da família às vésperas do centenário. Vale também para [4], a TELA '12 MÚSICAS INÉDITAS' e o Short ineditas.",
+   "prova": "Folhapress, 8/11/2026: 'O pesquisador Gabriel Gonzaga diz ter encontrado 12 músicas inéditas' e 'Gonzaga ainda não levou as músicas descobertas à família de Tom Jobim, que detém os direitos da obra do músico.'",
+   "link": "https://www.bemparana.com.br/cultura/pesquisador-descobre-12-musicas-ineditas-ineditas-em-acervo/",
+   "sugestao": "Nos papéis guardados pelo Instituto Antonio Carlos Jobim, o pesquisador Gabriel Gonzaga diz ter achado 12 músicas inéditas."
+  },
+  {
+   "onde": "[90]",
+   "gravidade": "ajuste",
+   "texto_atual": "Existem 12 músicas de Tom Jobim que o público nunca ouviu.",
+   "problema": "A fonte diz que não há registro delas em disco nem em partitura publicada. Parte do material foi feita para cantores e para um programa de TV dos anos 50; ninguém garante que nunca foram tocadas.",
+   "prova": "RIO: 'nenhuma das peças aparecia nesses registros'; 'canções criadas para nomes como Lúcio Alves, Dalva de Oliveira, Orlando Silva e Billy Blanco, além de programas de televisão'. Folhapress: 'melodias, harmonias e letras prontas, mas nunca gravadas, afirma o estudioso'",
+   "link": "https://diariodorio.com/cultura/2026/11/20/pesquisador-encontra-12-musicas-ineditas-de-tom-jobim-guardadas-desde-1950-e-ja-tem-data-para-apresenta-las.html",
+   "sugestao": "Um pesquisador diz que existem 12 músicas de Tom Jobim que nunca foram gravadas."
+  },
+  {
+   "onde": "[77]",
+   "gravidade": "ajuste",
+   "texto_atual": "Estima-se que sejam dos anos 50, de antes da bossa nova.",
+   "problema": "Contradiz o próprio vídeo: a estimativa vai até 1959, e a [20] e a [22] põem o começo da bossa nova em 1958.",
+   "prova": "RIO: 'datem de 1952 a 1959, período bem anterior à consolidação da Bossa Nova'. Folhapress: 'muitas do período anterior à consolidação da bossa nova'.",
+   "link": "https://www.bemparana.com.br/cultura/pesquisador-descobre-12-musicas-ineditas-ineditas-em-acervo/",
+   "sugestao": "Estima-se que sejam dos anos 50, a maioria de antes de a bossa nova pegar."
+  },
+  {
+   "onde": "[31]",
+   "gravidade": "ajuste",
+   "texto_atual": "É a música brasileira mais gravada de todos os tempos.",
+   "problema": "O presente vale para 2027, mas o dado é de 2023 e a liderança já trocou de mãos três vezes em um ano. Não achei ranking do Ecad mais novo. O mesmo na TELA 'A BRASILEIRA MAIS GRAVADA' e nos títulos do Short garota.",
+   "prova": "Ecad, 17/2/2022: 'O último levantamento tinha sido realizado em outubro do ano passado e, na ocasião, a primeira colocada era \"Aquarela do Brasil\"'; '1 – Garota de Ipanema – 423 gravações; 2 – Aquarela do Brasil – 416 gravações'.",
+   "link": "https://www4.ecad.org.br/noticias/garota-de-ipanema-assume-a-lideranca-das-musicas-brasileiras-mais-gravadas",
+   "sugestao": "Naquele levantamento, era a música brasileira mais gravada de todos os tempos."
+  },
+  {
+   "onde": "Short vaia [84]",
+   "gravidade": "ajuste",
+   "texto_atual": "Ganhou o primeiro lugar e saiu de lá chorando.",
+   "problema": "Pela fonte, não saiu chorando do ginásio: foi ao estacionamento, pegou o carro e chorou no túnel, 'um pouquinho só'. A própria [57] conta certo.",
+   "prova": "CORREIO: 'Quando entrou no Rebouças, túnel que liga a Zona Norte à Zona Sul, chorou: “Um pouquinho só”, admitiu, certa ocasião.'",
+   "link": "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html",
+   "sugestao": "Ganhou o primeiro lugar e chorou no caminho de casa."
+  },
+  {
+   "onde": "Short vaia: título",
+   "gravidade": "ajuste",
+   "texto_atual": "Tom Jobim ganhou o festival e levou a maior vaia",
+   "problema": "'A maior vaia' precisa de limite e de dono: é opinião de Ruy Castro, e só sobre o Maracanãzinho.",
+   "prova": "CORREIO: 'Ruy Castro descreve a vaia do dia 29 de setembro de 1968 como “a maior da história do Maracanãzinho”'",
+   "link": "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html",
+   "sugestao": "Tom Jobim ganhou o festival e levou uma vaia ensurdecedora"
+  },
+  {
+   "onde": "Título do longo e títulos do Short sinatra",
+   "gravidade": "ajuste",
+   "texto_atual": "Tom Jobim: o brasileiro que Sinatra procurou num bar / Frank Sinatra ligou para um bar de Ipanema atrás de Tom Jobim",
+   "problema": "O roteiro avisa que a história 'é contada como lenda, e pode ter sido enfeitada' ([43]), mas título, capa e a abertura [85] a afirmam como fato.",
+   "prova": "BRAZZIL: 'The story of this album is the thing of legend, whether it is true or not.'",
+   "link": "https://www.brazzil.com/8214-brazilian-sound-sinatra-jobim-encounter-resisted-these-40-years/",
+   "sugestao": "Tom Jobim: a lenda do telefonema de Sinatra e a vaia do Maracanãzinho"
+  },
+  {
+   "onde": "Lista de fontes: POVO23, UEM, CORREIO, NYT",
+   "gravidade": "ajuste",
+   "texto_atual": "O Povo, \"Garota de Ipanema\", um hino mundial (2023)",
+   "problema": "O texto é da agência AFP, só reproduzido por O Povo; o do Correio Braziliense é de André Bernardo, da BBC News Brasil. Crédito certo reforça a fonte. O mesmo vale para as TELAS 'O Povo, 2023'.",
+   "prova": "POVO23: 'Autor AFP'. CORREIO: 'André Bernardo - Do Rio de Janeiro para a BBC News Brasil'.",
+   "link": "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html",
+   "sugestao": "AFP, no O Povo (6/6/2023); André Bernardo, BBC News Brasil, no Correio Braziliense (8/12/2024)"
+  }
+ ],
+ "nao_deu_para_conferir": [
+  "[79] O livro 'Na solidão da noite' continua só 'previsto' para janeiro de 2027. Não achei página de editora, data de lançamento nem notícia de que já saiu.",
+  "[50] As 28 semanas na parada: a uDiscover recusou acesso automático (403); conferido só no texto guardado.",
+  "[38] Os 120 dólares: conferidos pela AFP, que cita Ruy Castro; não abri o livro."
+ ],
+ "fontes_avaliadas": [
+  {
+   "chave": "CRAVO",
+   "confianca": "alta",
+   "motivo": "Dicionário de referência; cita o livro de Helena Jobim. Lido com pressa na [21]."
+  },
+  {
+   "chave": "CORREIO",
+   "confianca": "alta",
+   "motivo": "Reportagem da BBC News Brasil (André Bernardo) com biógrafos, jurados e testemunhas. Melhor fonte do dossiê."
+  },
+  {
+   "chave": "NYT",
+   "confianca": "media",
+   "motivo": "Obituário assinado por William Grimes, bom, mas lido num blog (artmusictheatre.blogspot.com), não no site do jornal. O link aponta para o arquivo do mês, não para o texto."
+  },
+  {
+   "chave": "POVO94",
+   "confianca": "alta",
+   "motivo": "Jornal de 9/12/1994 republicado. Traz erros próprios da pressa (diz 'Sabiá' de 1963); usado só para a morte."
+  },
+  {
+   "chave": "JC",
+   "confianca": "alta",
+   "motivo": "Juarez Fonseca entrevistou Tom em 1994. Informa ainda um tumor na bexiga, que o roteiro deixou de fora; omissão aceitável."
+  },
+  {
+   "chave": "POVO23",
+   "confianca": "media",
+   "motivo": "Texto da AFP. Repassa Ruy Castro e o Ecad; data a gravação de Getz/Gilberto como 1964, o roteiro acertou em usar 1963."
+  },
+  {
+   "chave": "GRAMMY",
+   "confianca": "alta",
+   "motivo": "Site oficial do prêmio, fonte primária."
+  },
+  {
+   "chave": "BRAZZIL",
+   "confianca": "baixa",
+   "motivo": "Resenha de um colaborador que abre dizendo que a história é lenda. É o único apoio do capítulo 05 inteiro e do Short sinatra; está bem atribuída na narração, mas não no título."
+  },
+  {
+   "chave": "UDIS",
+   "confianca": "media",
+   "motivo": "Site da Universal Music, dona do catálogo: material de divulgação, confiável para datas de gravação. Bloqueou o acesso automático (403)."
+  },
+  {
+   "chave": "USP",
+   "confianca": "alta",
+   "motivo": "Ensaio de Arthur Nestrovski em revista acadêmica; avisa que ordena versões diferentes."
+  },
+  {
+   "chave": "RS",
+   "confianca": "media",
+   "motivo": "Lista da revista (9/11/2009). A frase de Chico é citada sem dizer onde; 'chegou a dizer' é a forma certa."
+  },
+  {
+   "chave": "UEM",
+   "confianca": "media",
+   "motivo": "Nota curta de rádio universitária baseada em documentário. Segunda mão para a briga no estúdio."
+  },
+  {
+   "chave": "LEI",
+   "confianca": "alta",
+   "motivo": "Texto oficial do Planalto."
+  },
+  {
+   "chave": "RIO",
+   "confianca": "media",
+   "motivo": "Reescreve a reportagem da Folha (Guilherme Luis, 8/11/2026) e perde duas ressalvas: 'diz ter encontrado' e a família ainda não consultada. Melhor citar a Folha."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+[
+ {
+  "t": "fact",
+  "kicker": "BOSTON, 1920",
+  "big": "US$ 15 MILHÕES",
+  "sub": "Recebidos em cerca de oito meses, segundo o Arquivo Nacional dos EUA",
+  "src": "Arquivo Nacional dos EUA, Prologue (2010)",
+  "bg": "ponzi_mug",
+  "n": "Em 1920, em Boston, um imigrante italiano recebeu cerca de quinze milhões de dólares em oito meses. Prometia lucro de cinquenta por cento a quem lhe confiasse dinheiro."
+ },
+ {
+  "t": "fact",
+  "kicker": "RIO DE JANEIRO, 1949",
+  "big": "US$ 75",
+  "sub": "O que ele deixou ao morrer, segundo a revista Life",
+  "src": "Time (2017) (citando a Life, 1949)",
+  "bg": "rio_1940",
+  "n": "Vinte e nove anos depois, ele morreu numa ala de caridade de um hospital no Rio de Janeiro. Segundo a revista Life, deixou setenta e cinco dólares."
+ },
+ {
+  "t": "name",
+  "name": "CHARLES PONZI",
+  "role": "Italiano, nascido em 1882 · morreu no Rio em 1949",
+  "src": "Time, 31/01/1949 · Wikipédia",
+  "bg": "ponzi_mug",
+  "n": "O dossiê completo de Charles Ponzi está no canal. Me conta o que você achou."
+ }
+]

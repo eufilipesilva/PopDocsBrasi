@@ -1,0 +1,1786 @@
+{
+ "paula_brito": {
+  "desenho": 1
+ },
+ "rio_1874": {
+  "cenas": [
+   13
+  ],
+  "chama": [
+   "Em 1869"
+  ]
+ },
+ "faustino": {
+  "desenho": 1,
+  "arquivo": "Faustino Xavier de Novaes.jpg",
+  "cap": "Faustino Xavier de Novais",
+  "cenas": [
+   13
+  ],
+  "chama": [
+   "Faustino Xavier"
+  ],
+  "jeito": "cartao",
+  "placa": [
+   "FAUSTINO XAVIER DE NOVAIS",
+   "amigo de Machado, irmão de Carolina"
+  ]
+ },
+ "carolina": {
+  "cenas": [
+   13
+  ],
+  "chama": [
+   "a irmã dele"
+  ]
+ },
+ "casal": {
+  "arquivo": "Machado de Assis and wife Carolina.jpg",
+  "cap": "Machado de Assis e Carolina",
+  "cenas": [
+   13
+  ],
+  "chama": [
+   "Nas palavras da"
+  ]
+ },
+ "ressurreicao": {
+  "cap": "Ressurreição, primeira edição",
+  "date": "1872",
+  "coluna": {
+   "14": 1
+  },
+  "cenas": []
+ },
+ "mao_luva": {
+  "cap": "A mão e a luva, primeira edição",
+  "coluna": {
+   "14": 2
+  },
+  "cenas": []
+ },
+ "helena": {
+  "coluna": {
+   "14": 3
+  },
+  "cenas": []
+ },
+ "iaia_garcia": {
+  "arquivo": "Iaia garcia 1a edicao.png",
+  "cap": "Iaiá Garcia, primeira edição",
+  "date": "1878",
+  "coluna": {
+   "14": 4
+  },
+  "cenas": []
+ },
+ "machado_1874": {
+  "cenas": [
+   14
+  ],
+  "chama": [
+   "Ele já era"
+  ]
+ },
+ "casa": {
+  "cenas": []
+ },
+ "caricatura": {
+  "cenas": []
+ },
+ "revista_1880": {
+  "arquivo": "Revista Brazileira, Tomo 03 (1880).pdf#352",
+  "cap": "A primeira página de Brás Cubas, na Revista Brasileira",
+  "date": "1880",
+  "jeito": "pagina",
+  "cenas": [
+   16
+  ],
+  "chama": [
+   "Em 1880"
+  ],
+  "recorte": [
+   0.05,
+   0.1,
+   0.9,
+   0.985
+  ],
+  "grifa": [
+   [
+    [
+     [
+      0.091,
+      0.0983,
+      0.8737,
+      0.1318
+     ]
+    ],
+    "um romance",
+    "capítulos"
+   ]
+  ]
+ },
+ "bc_titulo": {
+  "jeito": "pagina",
+  "cenas": [
+   16
+  ],
+  "chama": [
+   "Em 1881"
+  ],
+  "grifa": [
+   [
+    [
+     [
+      0.0768,
+      0.2709,
+      0.9232,
+      0.3391
+     ]
+    ],
+    "Brás",
+    "Brás"
+   ]
+  ]
+ },
+ "bc_defunto": {
+  "jeito": "pagina",
+  "cenas": [
+   16
+  ],
+  "chama": [
+   "Logo no começo"
+  ],
+  "grifa": [
+   [
+    [
+     [
+      0.7404,
+      0.7156,
+      0.9054,
+      0.737
+     ],
+     [
+      0.0733,
+      0.7473,
+      0.5929,
+      0.775
+     ]
+    ],
+    "um defunto",
+    "defunto autor"
+   ]
+  ]
+ },
+ "bc_franqueza": {
+  "jeito": "pagina",
+  "cenas": [
+   16
+  ],
+  "chama": [
+   "Nas palavras dele"
+  ],
+  "grifa": [
+   [
+    [
+     [
+      0.0842,
+      0.4219,
+      0.8488,
+      0.4451
+     ]
+    ],
+    "a franqueza",
+    "defunto#3"
+   ]
+  ]
+ },
+ "bc_dedicatoria": {
+  "jeito": "pagina",
+  "cenas": [
+   17
+  ],
+  "chama": [
+   "O livro é"
+  ],
+  "grifa": [
+   [
+    [
+     [
+      0.4171,
+      0.2248,
+      0.5821,
+      0.2463
+     ],
+     [
+      0.4592,
+      0.3122,
+      0.5304,
+      0.3333
+     ],
+     [
+      0.2454,
+      0.3975,
+      0.7596,
+      0.419
+     ],
+     [
+      0.36,
+      0.4899,
+      0.6396,
+      0.5118
+     ]
+    ],
+    "ao verme",
+    "cadáver"
+   ]
+  ]
+ },
+ "bc_miseria": {
+  "jeito": "pagina",
+  "cenas": [
+   17
+  ],
+  "chama": [
+   "E termina"
+  ],
+  "grifa": [
+   [
+    [
+     [
+      0.2933,
+      0.3225,
+      0.9012,
+      0.3593
+     ],
+     [
+      0.0842,
+      0.3768,
+      0.6554,
+      0.4053
+     ]
+    ],
+    "não tive",
+    "miséria"
+   ]
+  ]
+ },
+ "machado_1890": {
+  "cenas": [
+   18,
+   43
+  ],
+  "chama": [
+   "Machado entrou",
+   "a reivindicação"
+  ]
+ },
+ "bras_frances": {
+  "arquivo": "Machado de Assis - Mémoires posthumes de Bras Cubas.djvu#11",
+  "cap": "Brás Cubas em francês, edição de Paris",
+  "date": "1911",
+  "jeito": "pagina",
+  "cenas": [
+   19
+  ],
+  "chama": [
+   "Mais de cem"
+  ]
+ },
+ "strand_1": {
+  "arquivo": "Strand Bookstore shelves.jpg",
+  "cap": "Livraria Strand, Nova York",
+  "coluna": {
+   "19": 1
+  },
+  "cenas": []
+ },
+ "tiktok": {
+  "arquivo": "TikTok app.jpg",
+  "cap": "Aplicativo TikTok no celular",
+  "coluna": {
+   "19": 2
+  },
+  "cenas": []
+ },
+ "strand_2": {
+  "arquivo": "Inside Strand Bookstore.jpg",
+  "cap": "Livraria Strand, Nova York",
+  "cenas": [
+   19
+  ],
+  "chama": [
+   "disse que"
+  ]
+ },
+ "vanitas": {
+  "arquivo": "StillLifeWithASkull.jpg",
+  "cap": "Vanitas, por Philippe de Champaigne",
+  "date": "c. 1671",
+  "cenas": [
+   16
+  ],
+  "chama": [
+   "O narrador é"
+  ]
+ },
+ "qb_titulo": {
+  "jeito": "pagina",
+  "cenas": [
+   21
+  ],
+  "chama": [
+   "Em 1891"
+  ],
+  "grifa": [
+   [
+    [
+     [
+      0.0529,
+      0.2828,
+      0.9271,
+      0.3472
+     ]
+    ],
+    "Quincas",
+    "Quincas"
+   ]
+  ]
+ },
+ "filosofo": {
+  "arquivo": "Rembrandt - The Philosopher in Meditation.jpg",
+  "cap": "O filósofo em meditação, por Rembrandt",
+  "date": "1632",
+  "cenas": [
+   21
+  ],
+  "chama": [
+   "Quincas Borba é um"
+  ]
+ },
+ "rio_1889b": {
+  "cenas": [
+   21
+  ],
+  "chama": [
+   "e se acha"
+  ]
+ },
+ "qb_batatas": {
+  "jeito": "pagina",
+  "cenas": [
+   22
+  ],
+  "chama": [
+   "E vem a"
+  ],
+  "grifa": [
+   [
+    [
+     [
+      0.4692,
+      0.8263,
+      0.9313,
+      0.8657
+     ],
+     [
+      0.0679,
+      0.8881,
+      0.1804,
+      0.9173
+     ]
+    ],
+    "ao vencido",
+    "compaixão"
+   ],
+   [
+    [
+     [
+      0.1954,
+      0.8878,
+      0.5979,
+      0.9181
+     ]
+    ],
+    "ao vencedor",
+    "batatas#3"
+   ]
+  ]
+ },
+ "qb_rubiao": {
+  "jeito": "pagina",
+  "cenas": [
+   22
+  ],
+  "chama": [
+   "No fim do"
+  ],
+  "grifa": [
+   [
+    [
+     [
+      0.2592,
+      0.2051,
+      0.6417,
+      0.2446
+     ]
+    ],
+    "imperador",
+    "imperador"
+   ],
+   [
+    [
+     [
+      0.6658,
+      0.2141,
+      0.9521,
+      0.2446
+     ],
+     [
+      0.0946,
+      0.254,
+      0.2387,
+      0.292
+     ]
+    ],
+    "ao vencedor#2",
+    "batatas#4"
+   ]
+  ]
+ },
+ "napoleao": {
+  "arquivo": "Hippolyte Paul Delaroche (1797-1856) - Napoleon at Fontainebleau, 31 March 1814 - RCIN 405838 - Royal Collection.jpg",
+  "cap": "Napoleão derrotado, por Paul Delaroche",
+  "date": "1846",
+  "cenas": [
+   22
+  ],
+  "chama": [
+   "A regra dos"
+  ]
+ },
+ "papeis": {
+  "jeito": "pagina",
+  "cenas": [
+   24
+  ],
+  "chama": [
+   "Em 1882"
+  ],
+  "grifa": [
+   [
+    "Papéis Avulsos",
+    "Papéis Avulsos",
+    "Avulsos"
+   ]
+  ]
+ },
+ "pa_inicio": {
+  "jeito": "pagina",
+  "cenas": [
+   24
+  ],
+  "chama": [
+   "Ali está"
+  ],
+  "grifa": [
+   [
+    [
+     [
+      0.7508,
+      0.5187,
+      0.8942,
+      0.5402
+     ],
+     [
+      0.1029,
+      0.5496,
+      0.465,
+      0.5785
+     ]
+    ],
+    "doutor",
+    "médico"
+   ],
+   [
+    [
+     [
+      0.5058,
+      0.4734,
+      0.7033,
+      0.5099
+     ]
+    ],
+    "vila",
+    "Itaguaí"
+   ]
+  ]
+ },
+ "itaguai_graham": {
+  "arquivo": "Maria graham itaguai.jpg",
+  "cap": "Itaguaí, por Maria Graham",
+  "recorte": [
+   0.065,
+   0.12,
+   0.925,
+   0.855
+  ],
+  "cenas": [
+   25
+  ],
+  "chama": [
+   "Tanta gente que"
+  ]
+ },
+ "barbeiros": {
+  "arquivo": "Jean Baptiste Debret - Loja de barbeiros, 1821.jpg",
+  "cap": "Loja de barbeiros no Rio de Janeiro, por Debret",
+  "date": "1821",
+  "cenas": [
+   25
+  ],
+  "chama": [
+   "no que ficou"
+  ],
+  "jeito": "pequena"
+ },
+ "hospicio_1856": {
+  "desenho": 1,
+  "arquivo": "Bertichem 1856 hospicio pedro ii praia vermelha.jpg",
+  "cap": "Hospício Pedro II, Rio de Janeiro",
+  "date": "1856",
+  "recorte": [
+   0.08,
+   0.135,
+   0.91,
+   0.835
+  ],
+  "cenas": [
+   25
+  ],
+  "chama": [
+   "Ele abre"
+  ]
+ },
+ "hospicio_a": {
+  "arquivo": "Hospício Nacional de Alienados, também Hospício D. Pedro II, atual UFRJ (014GLAS064).jpg",
+  "cap": "Hospício Nacional de Alienados, Rio de Janeiro",
+  "recorte": [
+   0.035,
+   0.035,
+   0.965,
+   0.965
+  ],
+  "cenas": [
+   26
+  ],
+  "chama": [
+   "No fim a"
+  ]
+ },
+ "hospicio_b": {
+  "arquivo": "Hospício Nacional de Alienados, também Hospício D. Pedro II, atual UFRJ (014GLAS066).jpg",
+  "cap": "Hospício Nacional de Alienados, Rio de Janeiro",
+  "recorte": [
+   0.035,
+   0.04,
+   0.965,
+   0.96
+  ],
+  "cenas": [
+   26
+  ],
+  "chama": [
+   "e se fecha"
+  ]
+ },
+ "pa_virada": {
+  "jeito": "pagina",
+  "cenas": [
+   26
+  ],
+  "chama": [
+   "Aí o doutor"
+  ],
+  "grifa": [
+   [
+    [
+     [
+      0.2779,
+      0.6611,
+      0.9075,
+      0.6807
+     ],
+     [
+      0.0658,
+      0.6954,
+      0.7712,
+      0.7152
+     ]
+    ],
+    "quatro",
+    "dentro"
+   ],
+   [
+    [
+     [
+      0.0658,
+      0.9323,
+      0.91,
+      0.958
+     ]
+    ],
+    "a teoria",
+    "oposta"
+   ]
+  ]
+ },
+ "machado_1896": {
+  "cenas": [
+   26,
+   37
+  ],
+  "chama": [
+   "Quem é o louco",
+   "Em 28 de"
+  ]
+ },
+ "dc_titulo": {
+  "jeito": "pagina",
+  "cenas": [
+   28,
+   31,
+   43
+  ],
+  "chama": [
+   "Em 1899",
+   "o primeiro livro",
+   "E a pergunta"
+  ],
+  "grifa": [
+   [
+    [
+     [
+      0.0372,
+      0.059,
+      0.8928,
+      0.131
+     ]
+    ],
+    "Dom Casmurro",
+    "Dom Casmurro"
+   ]
+  ]
+ },
+ "dc_apelido": {
+  "jeito": "pagina",
+  "cenas": [
+   28,
+   31
+  ],
+  "chama": [
+   "O narrador Bento",
+   "Ela mostrou"
+  ],
+  "grifa": [
+   [
+    [
+     [
+      0.3554,
+      0.6187,
+      0.9363,
+      0.6449
+     ]
+    ],
+    "homem",
+    "consigo"
+   ],
+   [
+    [
+     [
+      0.0846,
+      0.6592,
+      0.465,
+      0.678
+     ]
+    ],
+    "dom por",
+    "ironia"
+   ],
+   [
+    "Não consultes diccionarios",
+    "não é confiável",
+    "Bento"
+   ]
+  ]
+ },
+ "dc_pontas": {
+  "jeito": "pagina",
+  "cenas": [
+   28
+  ],
+  "chama": [
+   "Ele escreve"
+  ],
+  "grifa": [
+   [
+    [
+     [
+      0.5396,
+      0.4275,
+      0.9387,
+      0.4568
+     ],
+     [
+      0.0846,
+      0.4727,
+      0.8267,
+      0.4989
+     ]
+    ],
+    "atar",
+    "adolescência"
+   ]
+  ]
+ },
+ "dc_cigana": {
+  "jeito": "pagina",
+  "cenas": [
+   29
+  ],
+  "chama": [
+   "a vizinha de"
+  ],
+  "grifa": [
+   [
+    [
+     [
+      0.3271,
+      0.355,
+      0.9771,
+      0.3797
+     ],
+     [
+      0.1058,
+      0.392,
+      0.2462,
+      0.4259
+     ]
+    ],
+    "olhos de cigana",
+    "dissimulada"
+   ]
+  ]
+ },
+ "dc_ressaca": {
+  "jeito": "pagina",
+  "cenas": [
+   29
+  ],
+  "chama": [
+   "Para Bento"
+  ],
+  "grifa": [
+   [
+    [
+     [
+      0.5842,
+      0.3431,
+      0.8967,
+      0.3782
+     ]
+    ],
+    "olhos de ressaca",
+    "ressaca"
+   ],
+   [
+    [
+     [
+      0.2387,
+      0.486,
+      0.895,
+      0.512
+     ]
+    ],
+    "uma força",
+    "dentro"
+   ]
+  ]
+ },
+ "dc_otelo": {
+  "jeito": "pagina",
+  "cenas": [
+   30
+  ],
+  "chama": [
+   "E conclui"
+  ],
+  "grifa": [
+   [
+    [
+     [
+      0.3367,
+      0.3472,
+      0.9137,
+      0.3756
+     ]
+    ],
+    "não eu",
+    "morrer"
+   ]
+  ]
+ },
+ "moca_livro": {
+  "arquivo": "Almeida Júnior - Moça com Livro.jpg",
+  "cap": "Moça com livro, por Almeida Júnior",
+  "date": "",
+  "cenas": [
+   29
+  ],
+  "chama": [
+   "A adolescência dele"
+  ]
+ },
+ "ressaca_1": {
+  "arquivo": "Ressaca na Avenida Beira-Mar (002095RJ001012).jpg",
+  "cap": "Ressaca na Avenida Beira-Mar, Rio de Janeiro",
+  "date": "1925",
+  "recorte": [
+   0.035,
+   0.04,
+   0.96,
+   0.925
+  ],
+  "cenas": [
+   29
+  ],
+  "chama": [
+   "com uma força"
+  ]
+ },
+ "otelo_1": {
+  "arquivo": "Die Gartenlaube (1894) 121.jpg",
+  "cap": "Otelo e Desdêmona, gravura da pintura de Muñoz Degrain",
+  "date": "1894",
+  "recorte": [
+   0.11,
+   0.125,
+   0.87,
+   0.82
+  ],
+  "cenas": [
+   30
+  ],
+  "chama": [
+   "ele assiste a"
+  ]
+ },
+ "otelo_2": {
+  "arquivo": "Theodor von Holst - Othello and Desdemona - 1986.124.5 - Yale University Art Gallery.jpg",
+  "cap": "Otelo e Desdêmona, por Theodor von Holst",
+  "recorte": [
+   0.05,
+   0.06,
+   0.95,
+   0.905
+  ],
+  "cenas": [
+   30
+  ],
+  "chama": [
+   "que mata a"
+  ]
+ },
+ "otelo_3": {
+  "arquivo": "Othello and Desdemona in Venice by Théodore Chassériau.jpg",
+  "cap": "Otelo e Desdêmona, por Théodore Chassériau",
+  "cenas": [
+   31
+  ],
+  "chama": [
+   "Em 1960"
+  ]
+ },
+ "varias": {
+  "jeito": "pagina",
+  "cenas": [
+   33
+  ],
+  "chama": [
+   "Ele seguiu"
+  ]
+ },
+ "hamlet": {
+  "arquivo": "Hamlet et Horatio au cimetière - Eugène Delacroix - Musée du Louvre Peintures RF 1942.jpg",
+  "cap": "Hamlet e Horácio, por Eugène Delacroix",
+  "date": "1839",
+  "cenas": [
+   33
+  ],
+  "chama": [
+   "há mais coisas"
+  ]
+ },
+ "cartomante": {
+  "arquivo": "Fortune teller, Albert Anker, 1880.png",
+  "cap": "A cartomante, por Albert Anker",
+  "date": "1880",
+  "cenas": [
+   33
+  ],
+  "chama": [
+   "A Cartomante começa"
+  ]
+ },
+ "missa": {
+  "cenas": [
+   34
+  ],
+  "chama": [
+   "Em 20 de"
+  ]
+ },
+ "lei_aurea": {
+  "arquivo": "Lei Áurea.jpg",
+  "cap": "A Lei Áurea, assinada em 13 de maio de 1888",
+  "date": "1888",
+  "jeito": "pagina",
+  "cenas": [
+   34
+  ],
+  "chama": [
+   "depois da Lei"
+  ]
+ },
+ "povo_paco": {
+  "arquivo": "Povo paço 1888.jpg",
+  "cap": "O povo no Paço, no dia da Abolição",
+  "date": "1888",
+  "recorte": [
+   0.05,
+   0.055,
+   0.95,
+   0.94
+  ],
+  "cenas": [
+   34
+  ],
+  "chama": [
+   "no cortejo"
+  ]
+ },
+ "rc_escravidao": {
+  "jeito": "pagina",
+  "cenas": [
+   34
+  ],
+  "chama": [
+   "Anos depois"
+  ],
+  "grifa": [
+   [
+    [
+     [
+      0.2589,
+      0.2349,
+      0.7611,
+      0.2771
+     ]
+    ],
+    "Pai",
+    "Pai"
+   ],
+   [
+    [
+     [
+      0.0908,
+      0.424,
+      0.9492,
+      0.4484
+     ]
+    ],
+    "a escravidão",
+    "aparelhos"
+   ]
+  ]
+ },
+ "capitao_mato": {
+  "arquivo": "Capitao-mato.jpg",
+  "cap": "Capitão do mato, por Rugendas",
+  "date": "1823",
+  "cenas": [
+   35
+  ],
+  "chama": [
+   "O personagem"
+  ]
+ },
+ "roda": {
+  "arquivo": "Santa Casa de Misericórdia Salvador Bahia Roda Dos Expostos 2019-0517.jpg",
+  "cap": "Roda dos expostos da Santa Casa, Salvador",
+  "cenas": [
+   35
+  ],
+  "chama": [
+   "Sem dinheiro"
+  ]
+ },
+ "rc_gravida": {
+  "jeito": "pagina",
+  "cenas": [
+   35
+  ],
+  "chama": [
+   "captura uma"
+  ],
+  "grifa": [
+   [
+    [
+     [
+      0.1046,
+      0.2465,
+      0.3196,
+      0.2758
+     ]
+    ],
+    "Arminda",
+    "Arminda"
+   ],
+   [
+    [
+     [
+      0.1046,
+      0.6839,
+      0.6658,
+      0.7061
+     ]
+    ],
+    "estou grávida",
+    "senhor"
+   ]
+  ]
+ },
+ "cafe_1885": {
+  "cenas": [
+   35
+  ],
+  "chama": [
+   "Ela perde"
+  ]
+ },
+ "rc_vingam": {
+  "jeito": "pagina",
+  "cenas": [
+   35
+  ],
+  "chama": [
+   "O conto termina"
+  ],
+  "grifa": [
+   [
+    [
+     [
+      0.1571,
+      0.5819,
+      0.7229,
+      0.6066
+     ]
+    ],
+    "nem todas",
+    "vingam"
+   ]
+  ]
+ },
+ "silogeu": {
+  "arquivo": "Prédio do Silogeu Brasileiro (0072430cx067-03).jpg",
+  "cap": "Silogeu Brasileiro, sede da Academia, Rio de Janeiro",
+  "recorte": [
+   0.035,
+   0.04,
+   0.965,
+   0.955
+  ],
+  "cenas": [
+   18,
+   37
+  ],
+  "chama": [
+   "Para a Academia",
+   "Machado foi eleito"
+  ]
+ },
+ "alencar": {
+  "arquivo": "José de Alencar.jpg",
+  "cap": "José de Alencar",
+  "cenas": [
+   37
+  ],
+  "chama": [
+   "José de Alencar"
+  ],
+  "jeito": "cartao",
+  "placa": [
+   "JOSÉ DE ALENCAR",
+   "autor de O Guarani, patrono da cadeira 23"
+  ]
+ },
+ "panelinha": {
+  "cenas": [
+   37
+  ],
+  "chama": [
+   "E presidiu"
+  ]
+ },
+ "alencar_monumento": {
+  "arquivo": "Monumento a José de Alencar.jpg",
+  "cap": "Monumento a José de Alencar, no Rio de Janeiro",
+  "date": "2010",
+  "cenas": [
+   37
+  ],
+  "chama": [
+   "Ele fundou"
+  ]
+ },
+ "guarany_1857": {
+  "arquivo": "O Guarani.djvu#7",
+  "cap": "O Guarani, primeira edição",
+  "date": "1857",
+  "cenas": [
+   37
+  ],
+  "chama": [
+   "O Guarani"
+  ],
+  "jeito": "cartao"
+ },
+ "carolina_retrato": {
+  "cenas": [
+   38
+  ],
+  "chama": [
+   "Em 1904"
+  ]
+ },
+ "cosme_velho": {
+  "cenas": [
+   38
+  ],
+  "chama": [
+   "Em 1904"
+  ]
+ },
+ "memorial": {
+  "cap": "Memorial de Aires, primeira edição",
+  "date": "1908",
+  "jeito": "pagina",
+  "cenas": [
+   38
+  ],
+  "chama": [
+   "Memorial de Aires"
+  ]
+ },
+ "casa_foto": {
+  "cenas": [
+   39
+  ],
+  "chama": [
+   "Machado morreu"
+  ]
+ },
+ "enterro2": {
+  "cenas": [
+   39
+  ],
+  "chama": [
+   "Como ele tinha"
+  ]
+ },
+ "enterro": {
+  "cenas": [
+   39
+  ],
+  "chama": [
+   "na mesma sepultura"
+  ],
+  "usa": false
+ },
+ "certidao_obito": {
+  "jeito": "pagina",
+  "cenas": [
+   41
+  ],
+  "chama": [
+   "Na certidão"
+  ],
+  "lapis": [
+   [
+    "volta",
+    0.2381818,
+    0.53348,
+    0.1527,
+    0.020476,
+    "branca",
+    {
+     "mais": -0.12,
+     "dur": 0.8,
+     "esp": 20,
+     "cor": "ambar"
+    }
+   ]
+  ],
+  "cam": [
+   [
+    0.5,
+    0.42,
+    0.985
+   ],
+   [
+    [
+     "a nona",
+     0.2
+    ],
+    0.36,
+    0.5,
+    0.7
+   ],
+   [
+    0.33,
+    0.52,
+    0.6
+   ]
+  ]
+ },
+ "machado_nabuco": {
+  "cenas": [
+   41
+  ],
+  "chama": [
+   "Joaquim Nabuco"
+  ]
+ },
+ "ticotico": {
+  "arquivo": "O Tico-tico, semanário das crianças, Rio de Janeiro, Brasil 01 (page 1 crop).jpg",
+  "cap": "O Tico-Tico, revista infantil",
+  "date": "1921",
+  "cenas": [
+   42
+  ],
+  "chama": [
+   "Em 1939"
+  ]
+ },
+ "machado_1904": {
+  "cenas": [
+   42,
+   31
+  ],
+  "chama": [
+   "desenhou um",
+   "a dúvida virou"
+  ]
+ },
+ "cedula": {
+  "arquivo": "Billetemachadodeassis.JPG",
+  "cap": "Cédula de mil cruzados com Machado de Assis",
+  "date": "1987",
+  "cenas": [
+   43
+  ],
+  "chama": [
+   "o escritor maior"
+  ]
+ },
+ "livramento": {
+  "cenas": [
+   43
+  ],
+  "chama": [
+   "O neto de"
+  ]
+ },
+ "jovem": {
+  "cenas": []
+ },
+ "leitura": {
+  "arquivo": "Almeida Júnior - Reading - Google Art Project.jpg",
+  "cap": "Leitura, por Almeida Júnior",
+  "date": "1892",
+  "cenas": [
+   30,
+   43
+  ],
+  "chama": [
+   "O leitor só",
+   "Quem decide é"
+  ]
+ },
+ "rc_carolina": {
+  "jeito": "pagina",
+  "cenas": [
+   38
+  ],
+  "chama": [
+   "Carolina morreu"
+  ]
+ },
+ "real_gabinete": {
+  "arquivo": "Interior do Real Gabinete Português de Leitura.jpg",
+  "cap": "Real Gabinete Português de Leitura, Rio de Janeiro",
+  "date": "2024",
+  "cenas": [
+   31
+  ],
+  "chama": [
+   "o maior lugar-comum"
+  ]
+ },
+ "sao_joao_batista": {
+  "arquivo": "Rio de janeiro cemiterio san joao baptista entrance gate inscriptions.jpg",
+  "cap": "Portão do Cemitério São João Batista, Rio de Janeiro",
+  "date": "2025",
+  "recorte": [
+   0.004,
+   0.018,
+   0.996,
+   0.492
+  ],
+  "cenas": [
+   39
+  ],
+  "chama": [
+   "na mesma sepultura"
+  ]
+ },
+ "_anos": {
+  "13": 1869
+ },
+ "_esquemas": {
+  "22": {
+   "quadro": [
+    [
+     "batata",
+     1130,
+     520,
+     92,
+     12,
+     {
+      "q": "batatas",
+      "mais": 0.0,
+      "cor": "ouro",
+      "esp": 16
+     }
+    ],
+    [
+     "batata",
+     1330,
+     480,
+     98,
+     -18,
+     {
+      "q": "batatas",
+      "mais": 0.07,
+      "cor": "ouro",
+      "esp": 16
+     }
+    ],
+    [
+     "batata",
+     1530,
+     530,
+     90,
+     24,
+     {
+      "q": "batatas",
+      "mais": 0.14,
+      "cor": "ouro",
+      "esp": 16
+     }
+    ],
+    [
+     "batata",
+     1030,
+     700,
+     90,
+     -8,
+     {
+      "q": "batatas",
+      "mais": 0.21000000000000002,
+      "cor": "ouro",
+      "esp": 16
+     }
+    ],
+    [
+     "batata",
+     1235,
+     690,
+     100,
+     30,
+     {
+      "q": "batatas",
+      "mais": 0.28,
+      "cor": "ouro",
+      "esp": 16
+     }
+    ],
+    [
+     "batata",
+     1440,
+     710,
+     94,
+     -26,
+     {
+      "q": "batatas",
+      "mais": 0.35000000000000003,
+      "cor": "ouro",
+      "esp": 16
+     }
+    ],
+    [
+     "batata",
+     1640,
+     700,
+     86,
+     6,
+     {
+      "q": "batatas",
+      "mais": 0.42000000000000004,
+      "cor": "ouro",
+      "esp": 16
+     }
+    ],
+    [
+     "batata",
+     1140,
+     880,
+     94,
+     20,
+     {
+      "q": "batatas",
+      "mais": 0.49000000000000005,
+      "cor": "ouro",
+      "esp": 16
+     }
+    ],
+    [
+     "batata",
+     1345,
+     900,
+     96,
+     -14,
+     {
+      "q": "batatas",
+      "mais": 0.56,
+      "cor": "ouro",
+      "esp": 16
+     }
+    ],
+    [
+     "batata",
+     1550,
+     880,
+     90,
+     16,
+     {
+      "q": "batatas",
+      "mais": 0.6300000000000001,
+      "cor": "ouro",
+      "esp": 16
+     }
+    ],
+    [
+     "pessoa",
+     300,
+     470,
+     115,
+     {
+      "q": "duas tribos",
+      "mais": 0,
+      "esp": 17
+     }
+    ],
+    [
+     "pessoa",
+     600,
+     470,
+     115,
+     {
+      "q": "duas tribos",
+      "mais": 0.15,
+      "esp": 17
+     }
+    ],
+    [
+     "pessoa",
+     450,
+     830,
+     115,
+     {
+      "q": "duas tribos",
+      "mais": 0.3,
+      "esp": 17
+     }
+    ],
+    [
+     "pessoa",
+     2000,
+     470,
+     115,
+     {
+      "q": "tribos",
+      "mais": 0.2,
+      "esp": 17
+     }
+    ],
+    [
+     "pessoa",
+     2300,
+     470,
+     115,
+     {
+      "q": "tribos",
+      "mais": 0.35,
+      "esp": 17
+     }
+    ],
+    [
+     "pessoa",
+     2150,
+     830,
+     115,
+     {
+      "q": "tribos",
+      "mais": 0.5,
+      "esp": 17
+     }
+    ],
+    [
+     "txt",
+     1300,
+     195,
+     "O EXEMPLO DE QUINCAS BORBA",
+     62,
+     {
+      "f": "mono",
+      "cor": "ouro"
+     }
+    ],
+    [
+     "txt",
+     450,
+     1140,
+     "UMA TRIBO",
+     92,
+     {
+      "q": "tribos",
+      "mais": 0.3
+     }
+    ],
+    [
+     "txt",
+     2150,
+     1140,
+     "OUTRA TRIBO",
+     92,
+     {
+      "q": "tribos",
+      "mais": 0.6
+     }
+    ],
+    [
+     "linha",
+     930,
+     700,
+     740,
+     700,
+     {
+      "q": "dividirem",
+      "esp": 14,
+      "cor": "apagado"
+     }
+    ],
+    [
+     "linha",
+     1760,
+     700,
+     1880,
+     700,
+     {
+      "q": "dividirem",
+      "esp": 14,
+      "cor": "apagado",
+      "mais": 0.2
+     }
+    ],
+    [
+     "mao",
+     1285,
+     1090,
+     "não dá para as duas",
+     92,
+     {
+      "q": "só dão",
+      "mais": 0.5,
+      "cor": "ouro"
+     }
+    ],
+    [
+     "circ",
+     450,
+     645,
+     370,
+     {
+      "q": "vencer",
+      "cor": "vivo",
+      "esp": 26,
+      "ry": 395,
+      "dur": 0.8
+     }
+    ],
+    [
+     "x",
+     2150,
+     650,
+     330,
+     {
+      "q": "a outra",
+      "cor": "vivo",
+      "esp": 30
+     }
+    ]
+   ],
+   "tam": [
+    2600,
+    1560
+   ],
+   "de": "imagine um",
+   "ate": "E vem a"
+  },
+  "25": {
+   "conta": [
+    80,
+    100
+   ],
+   "diz": [
+    "quatro quintos",
+    "população"
+   ],
+   "figura": "pessoa",
+   "faixa": "QUATRO EM CADA CINCO",
+   "tx": "moradores dentro da Casa Verde",
+   "de": "Até que"
+  },
+  "30": {
+   "pessoas": [
+    {
+     "nome": "BENTO",
+     "tx": "o narrador"
+    },
+    {
+     "nome": "CAPITU",
+     "tx": "casada com Bento"
+    },
+    {
+     "nome": "ESCOBAR",
+     "tx": "amigo de Bento",
+     "q": "Escobar"
+    }
+   ],
+   "liga": [
+    {
+     "de": 1,
+     "para": 2,
+     "diz": "casam-se",
+     "q": "se casam"
+    },
+    {
+     "de": 2,
+     "para": 3,
+     "diz": "a suspeita",
+     "q": "desconfiar de"
+    }
+   ],
+   "ate": "Numa noite"
+  },
+  "33": {
+   "pessoas": [
+    {
+     "nome": "VILELA",
+     "tx": "o marido",
+     "q": "Vilela"
+    },
+    {
+     "nome": "RITA",
+     "tx": "",
+     "q": "Rita"
+    },
+    {
+     "nome": "CAMILO",
+     "tx": "amigo de infância de Vilela",
+     "q": "Camilo"
+    }
+   ],
+   "liga": [
+    {
+     "de": 2,
+     "para": 1,
+     "diz": "casada com",
+     "q": "casada com"
+    }
+   ],
+   "de": "É a história"
+  },
+  "43": {
+   "fila": [
+    [
+     "jovem",
+     "1864"
+    ],
+    [
+     "machado_1874",
+     "1874"
+    ],
+    [
+     "machado_1890",
+     "1890"
+    ],
+    [
+     "machado_1896",
+     "1896"
+    ],
+    [
+     "machado_1904",
+     "1904"
+    ]
+   ],
+   "ate": "a reivindicação"
+  }
+ },
+ "_placas": {
+  "31": [
+   {
+    "q": "Helen Caldwell",
+    "faixa": "HELEN CALDWELL",
+    "tx": "autora de O Otelo brasileiro de Machado de Assis"
+   }
+  ]
+ },
+ "_colunas": {
+  "14": [
+   "",
+   null,
+   null,
+   null
+  ],
+  "19": [
+   "Em 2020",
+   "Em 2024"
+  ],
+  "26": [
+   "",
+   "Solta todo mundo"
+  ]
+ }
+}

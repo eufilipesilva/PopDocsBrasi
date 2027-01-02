@@ -1,0 +1,81 @@
+{
+ "slug": "jobim",
+ "falas_conferidas": 90,
+ "achados": [
+  {
+   "onde": "[21]",
+   "gravidade": "erro",
+   "texto_atual": "No violão estava um baiano que gravava pela primeira vez: João Gilberto.",
+   "problema": "A fonte diz que foi a primeira vez que ele gravou a BATIDA da bossa nova. João Gilberto já tinha gravado em 1951, com os Garotos da Lua, e em 1952, solo.",
+   "prova": "Fonte citada (Cravo Albin): \"Nesse disco, João Gilberto aparece pela primeira vez em gravação, tocando, no violão, a batida que caracterizaria a bossa nova\". Discografia Brasileira: \"Em agosto de 1952, saem pela gravadora Copacabana mais dois registros do João Gilberto pré-bossa nova\".",
+   "link": "https://discografiabrasileira.com.br/posts/241993/antes-da-bossa-nova-o-vozeirao-de-joao-gilberto-em-seis-gravacoes",
+   "sugestao": "Quem cantava era Elizeth Cardoso. No violão estava um baiano, João Gilberto. Era a primeira vez que aquela batida aparecia num disco."
+  },
+  {
+   "onde": "[35]",
+   "gravidade": "ajuste",
+   "texto_atual": "Durante o ensaio veio um pedido inesperado: que Astrud, a mulher de João, cantasse em inglês \"Garota de Ipanema\".",
+   "problema": "É relato da própria Astrud. A situação deveria ser \"Atribuído à fonte\" e a voz deveria dizer quem conta.",
+   "prova": "Astrud dizia que sua popularidade se devia a um pedido inesperado de Gilberto, durante um ensaio com Getz, para que cantasse em inglês",
+   "link": "https://www.opovo.com.br/noticias/mundo/2023/06/06/garota-de-ipanema-um-hino-mundial-made-in-brasil.html",
+   "sugestao": "Astrud, a mulher de João, contava que o pedido veio de surpresa, no ensaio: que ela cantasse em inglês \"Garota de Ipanema\"."
+  },
+  {
+   "onde": "[77]",
+   "gravidade": "ajuste",
+   "texto_atual": "Estima-se que sejam dos anos 50, de antes da bossa nova.",
+   "problema": "A fonte vai até 1959 e fala em período anterior à consolidação. O próprio roteiro põe o começo da bossa nova em 1958.",
+   "prova": "datem de 1952 a 1959, período bem anterior à consolidação da Bossa Nova",
+   "link": "https://diariodorio.com/cultura/2026/11/20/pesquisador-encontra-12-musicas-ineditas-de-tom-jobim-guardadas-desde-1950-e-ja-tem-data-para-apresenta-las.html",
+   "sugestao": "Estima-se que sejam dos anos 50, de antes de a bossa nova se firmar."
+  },
+  {
+   "onde": "[90]",
+   "gravidade": "ajuste",
+   "texto_atual": "Existem 12 músicas de Tom Jobim que o público nunca ouviu.",
+   "problema": "A fonte chama de inéditas por não estarem na discografia oficial nem no Cancioneiro. Diz também que eram feitas para cantores e programas de televisão, então alguém pode ter ouvido. O mesmo vale, em grau menor, para a fala [4].",
+   "prova": "além de programas de televisão",
+   "link": "https://diariodorio.com/cultura/2026/11/20/pesquisador-encontra-12-musicas-ineditas-de-tom-jobim-guardadas-desde-1950-e-ja-tem-data-para-apresenta-las.html",
+   "sugestao": "Existem 12 músicas de Tom Jobim que nunca entraram na discografia dele."
+  },
+  {
+   "onde": "Short ineditas: capa e segundo título",
+   "gravidade": "ajuste",
+   "texto_atual": "12 MÚSICAS|QUE NINGUÉM OUVIU / As 12 músicas de Tom Jobim que ninguém ouviu",
+   "problema": "A fonte chama de inéditas por não estarem na discografia oficial nem no Cancioneiro. Diz também que eram feitas para cantores e programas de televisão, então alguém pode ter ouvido. O mesmo vale, em grau menor, para a fala [4].",
+   "prova": "além de programas de televisão",
+   "link": "https://diariodorio.com/cultura/2026/11/20/pesquisador-encontra-12-musicas-ineditas-de-tom-jobim-guardadas-desde-1950-e-ja-tem-data-para-apresenta-las.html",
+   "sugestao": "Capa: 12 MÚSICAS|INÉDITAS. Título: As 12 músicas de Tom Jobim que ficaram fora dos discos"
+  },
+  {
+   "onde": "[84]",
+   "gravidade": "ajuste",
+   "texto_atual": "Ganhou o primeiro lugar e saiu de lá chorando.",
+   "problema": "Ele não saiu do ginásio chorando: chorou depois, sozinho no carro, dentro do túnel, como a própria fala [57] conta.",
+   "prova": "pegou seu fusca e seguiu, sozinho [...] Quando entrou no Rebouças [...] chorou: \"Um pouquinho só\", admitiu",
+   "link": "https://www.correiobraziliense.com.br/mundo/2024/12/7006822-o-dia-em-que-o-maracanazinho-fez-tom-jobim-chorar.html",
+   "sugestao": "Ganhou o primeiro lugar e chorou sozinho no carro."
+  },
+  {
+   "onde": "YT: título",
+   "gravidade": "ajuste",
+   "texto_atual": "Tom Jobim: o brasileiro que Sinatra procurou num bar",
+   "problema": "O título (e o do Short sinatra) dá como fato uma história que a fonte trata como lenda.",
+   "prova": "The story of this album is the thing of legend, whether it is true or not",
+   "link": "https://www.brazzil.com/8214-brazilian-sound-sinatra-jobim-encounter-resisted-these-40-years/",
+   "sugestao": "Tom Jobim: o brasileiro que gravou um disco com Sinatra"
+  },
+  {
+   "onde": "[60]",
+   "gravidade": "duvida",
+   "texto_atual": "Dessa vez, só houve aplausos, e \"Sabiá\" ganhou de novo.",
+   "problema": "O Correio diz só aplausos; o Cravo Albin fala em vaias também na fase internacional.",
+   "prova": "tirando o primeiro lugar na fase nacional e na fase internacional (sob vaias do público",
+   "link": "https://dicionariompb.com.br/artista/tom-jobim/",
+   "sugestao": "Chico pegou o primeiro avião para dividir as vaias. E \"Sabiá\" ganhou de novo."
+  }
+ ],
+ "nao_deu_para_conferir": [
+  "Datas e legendas das fotos de tela: as fontes de texto não tratam das fotos, não foram conferidas."
+ ]
+}

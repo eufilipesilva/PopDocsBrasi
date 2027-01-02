@@ -1,0 +1,31 @@
+{
+ "machado": {
+  "data": "2027-01-01",
+  "pasta": "Machado de Assis (nova)",
+  "link": "https://youtu.be/L4CDgA7SRoI",
+  "shorts": {
+   "capitu": "agendado",
+   "batatas": "agendado",
+   "alienista": "agendado",
+   "esgotou": "agendado",
+   "branco": "agendado",
+   "defunto": "agendado",
+   "tipografo": "agendado"
+  },
+  "situacao": "agendado"
+ },
+ "casper": {
+  "nome": "São Silvestre",
+  "pasta": "São Silvestre (nova)",
+  "situacao": "agendado"
+ },
+ "raoni": {
+  "situacao": "arquivo"
+ },
+ "garrincha": {
+  "situacao": "fora"
+ },
+ "tancredo": {
+  "situacao": "fora"
+ }
+}

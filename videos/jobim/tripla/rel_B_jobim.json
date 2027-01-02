@@ -1,0 +1,79 @@
+{
+ "slug": "jobim",
+ "falas_conferidas": 59,
+ "achados": [
+  {
+   "onde": "[21]",
+   "gravidade": "erro",
+   "texto_atual": "Quem cantava era Elizeth Cardoso. No violão estava um baiano que gravava pela primeira vez: João Gilberto.",
+   "problema": "João Gilberto já tinha gravado antes de 1958, com os Garotos da Lua e um disco solo em 1952. A novidade era a batida.",
+   "prova": "Nesse entremeio, chegou a gravar um disco de 78 RPM com o conjunto e, em 1952, um solo para a gravadora Copacabana",
+   "link": "https://www.opovo.com.br/vidaearte/2019/07/06/um-mito-chamado-joao.html",
+   "sugestao": "Quem cantava era Elizeth Cardoso. No violão, um baiano mostrava em disco, pela primeira vez, uma batida nova: João Gilberto."
+  },
+  {
+   "onde": "[73]",
+   "gravidade": "duvida",
+   "texto_atual": "Dois anos depois, em 8 de dezembro de 1994, Tom Jobim morreu em Nova York, aos 67 anos. Estava internado para tratar as artérias, e o coração parou.",
+   "problema": "Outras fontes dizem que ele se recuperava de uma cirurgia de tumor na bexiga. O motivo da internação é divergente.",
+   "prova": "após sofrer uma parada cardíaca, enquanto se recuperava de uma cirurgia para retirada de um câncer na bexiga",
+   "link": "https://rollingstone.com.br/noticia/tom-jobim-morreu-ha-15-anos/",
+   "sugestao": "Dois anos depois, em 8 de dezembro de 1994, Tom Jobim morreu em Nova York, aos 67 anos. Estava internado, e o coração parou."
+  },
+  {
+   "onde": "[31]",
+   "gravidade": "ajuste",
+   "texto_atual": "É a música brasileira mais gravada de todos os tempos.",
+   "problema": "A liderança do Ecad muda: em outubro de 2021 a primeira era Aquarela do Brasil, com uma gravação a mais. Vale prender a frase à data.",
+   "prova": "\"Aquarela do Brasil\", de autoria de Ary Barroso, voltou ao topo, com 414 gravações. \"Garota de Ipanema\", de Vinicius de Moraes e Tom Jobim, agora ocupa a segunda posição com 413 gravações",
+   "link": "https://www4.ecad.org.br/noticias/dia-da-mpb-aquarela-do-brasil-volta-ao-topo-das-mais-gravadas",
+   "sugestao": "Naquele ano, era a música brasileira mais gravada. Ela disputa o topo com Aquarela do Brasil."
+  }
+ ],
+ "nao_deu_para_conferir": [
+  "[2] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[14] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[17] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[18] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[19] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[20] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[22] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[23] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[30] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[33] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[34] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[35] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[36] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[37] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[41] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[46] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[47] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[53] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[54] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[56] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[57] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[58] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[59] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[60] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[66] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[69] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[70] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[75] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[80] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[84] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[89] sem segunda fonte aberta que diga o mesmo; só a do dossiê"
+ ],
+ "fontes_independentes": [
+  "https://www.ebiografia.com/antonio_jobim/",
+  "https://www.congressoemfoco.com.br/noticia/68902/o-canto-do-cisne-dos-grandes-festivais",
+  "https://observador.pt/opiniao/se-num-fim-de-tarde-em-ipanema/",
+  "https://www.cbsnews.com/news/astrud-gilberto-girl-from-ipanema-singer-dead",
+  "https://novabrasilfm.com.br/musica/historia-da-musica-aguas-de-marco-de-tom-jobim",
+  "https://www.cartacapital.com.br/?p=373366",
+  "https://www.bemparana.com.br/cultura/pesquisador-descobre-12-musicas-ineditas-ineditas-em-acervo/",
+  "https://rollingstone.com.br/noticia/tom-jobim-morreu-ha-15-anos/",
+  "https://www.folhavitoria.com.br/cultura/sempre-soberano/",
+  "https://www.opovo.com.br/vidaearte/2019/07/06/um-mito-chamado-joao.html",
+  "https://www4.ecad.org.br/noticias/dia-da-mpb-aquarela-do-brasil-volta-ao-topo-das-mais-gravadas"
+ ]
+}

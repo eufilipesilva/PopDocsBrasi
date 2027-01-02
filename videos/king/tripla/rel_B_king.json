@@ -1,0 +1,84 @@
+{
+ "slug": "king",
+ "falas_conferidas": 65,
+ "achados": [
+  {
+   "onde": "[15]",
+   "gravidade": "duvida",
+   "texto_atual": "Outras duas passageiras já tinham sido presas naquele ano pelo mesmo motivo. Desta vez, a cidade reagiu.",
+   "problema": "Muitas fontes citam só duas (Colvin e Smith), mas houve mais. A enciclopédia do estado cita Claudette Colvin em março e, depois, Browder, Reese, McDonald e Mary Louise Smith.",
+   "prova": "Throughout the remainder of the year, five other Black women were arrested for similar actions",
+   "link": "https://encyclopediaofalabama.org/article/embrowder-v-gayle-em/",
+   "sugestao": "Outras passageiras já tinham sido presas naquele ano pelo mesmo motivo. Desta vez, a cidade reagiu."
+  },
+  {
+   "onde": "[59]",
+   "gravidade": "duvida",
+   "texto_atual": "Em 4 de abril de 1968, às seis e cinco da tarde, ele saiu na sacada do quarto 306 do Lorraine Motel e foi atingido por um único tiro.",
+   "problema": "A comissão da Câmara dos EUA dá 18h01; o Instituto King dá 18h05. O minuto exato é disputado.",
+   "prova": "it was on a balcony in front of that room, at 6:01 p.m. on April 4, 1968, that Dr. King was struck by a bullet and mortally wounded",
+   "link": "https://www.archives.gov/research/jfk/select-committee-report/part-2a.html",
+   "sugestao": "Em 4 de abril de 1968, pouco depois das seis da tarde, ele saiu na sacada do quarto 306 do Lorraine Motel e foi atingido por um único tiro."
+  },
+  {
+   "onde": "TELA antes de [59]",
+   "gravidade": "duvida",
+   "texto_atual": "18H05",
+   "problema": "Mesma divergência: o relatório oficial da comissão da Câmara diz 18h01.",
+   "prova": "at 6:01 p.m. on April 4, 1968, that Dr. King was struck by a bullet and mortally wounded",
+   "link": "https://www.archives.gov/research/jfk/select-committee-report/part-2a.html",
+   "sugestao": "18H01 (com a fonte: Comissão da Câmara dos EUA, 1979) ou POUCO DEPOIS DAS 18H"
+  },
+  {
+   "onde": "[68]",
+   "gravidade": "ajuste",
+   "texto_atual": "Em 2025, o governo americano pediu para abrir antes da hora. A família foi contra, e o juiz negou.",
+   "problema": "Em julho de 2025, mais de 240 mil páginas sobre o caso King foram divulgadas. Sem essa informação, quem ouve pensa que nada saiu.",
+   "prova": "The release involves more than 240,000 pages of records that had been under a court-imposed seal since 1977",
+   "link": "https://www.yahoo.com/news/trump-administration-releases-fbi-records-210653612.html",
+   "sugestao": "Em 2025, o governo americano divulgou mais de 240 mil páginas sobre o caso King. Mas uma parte dos registros continuou trancada."
+  },
+  {
+   "onde": "[1]",
+   "gravidade": "ajuste",
+   "texto_atual": "Há cinquenta anos, a Justiça americana trancou os registros que o FBI fez espionando este homem.",
+   "problema": "Correto sobre 1977, mas pode induzir a pensar que tudo segue trancado. Stanford diz que, depois da liberação de 2025, só uma parte continua sob sigilo.",
+   "prova": "Even after this early release, some records will remain sealed for two more years",
+   "link": "https://humsci.stanford.edu/feature/three-things-know-about-recently-released-mlk-records",
+   "sugestao": "Há cinquenta anos, a Justiça americana trancou os registros que o FBI fez espionando este homem. Uma parte ainda está fechada."
+  }
+ ],
+ "nao_deu_para_conferir": [
+  "[26] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[28] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[29] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[30] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[32] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[33] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[38] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[39] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[41] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[42] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[57] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[58] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[65] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[69] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[70] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[72] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[68] a divulgação de 2025 foi confirmada; a oposição da família e a negativa do juiz, só na fonte do dossiê"
+ ],
+ "fontes_independentes": [
+  "https://www.archives.gov/files/foia/lee-sclc-v.-kelley-1977-sealing-order-re-fbi-tapes-of-martin-luther-king-mlk.pdf",
+  "https://www.archives.gov/milestone-documents/official-program-for-the-march-on-washington",
+  "https://www.archives.gov/research/jfk/select-committee-report/part-2a.html",
+  "https://www.archives.gov/research/jfk/select-committee-report/part-2e.html",
+  "https://www.nobelprize.org/prizes/peace/1964/king/biographical/",
+  "https://www.nps.gov/articles/montgomery-bus-boycott.htm",
+  "https://encyclopediaofalabama.org/article/embrowder-v-gayle-em/",
+  "https://www.justice.gov/crt/united-states-department-justice-investigation-recent-allegations-regarding-assassination-dr",
+  "https://www.facingsouth.org/1984/03/helms-attack-king",
+  "https://www.wesleyan.edu/mlk/posters/voting_rights.html",
+  "https://www.americanrhetoric.com/speeches/mlkatimetobreaksilence.htm",
+  "https://humsci.stanford.edu/feature/three-things-know-about-recently-released-mlk-records"
+ ]
+}

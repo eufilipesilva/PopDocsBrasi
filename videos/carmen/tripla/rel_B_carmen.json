@@ -1,0 +1,100 @@
+{
+ "slug": "carmen",
+ "falas_conferidas": 52,
+ "achados": [
+  {
+   "onde": "Short paga: título 2",
+   "gravidade": "erro",
+   "texto_atual": "A lista oficial que desmente uma lenda de Carmen Miranda",
+   "problema": "Não é só lenda: outra lista oficial do Tesouro, publicada antes, pôs Carmen em primeiro entre as mulheres, com os mesmos 201 mil dólares. A lista seguinte é que trouxe outras acima.",
+   "prova": "And another industry figure, Carmen Miranda, led all of the women money-makers with a salary of $201,458",
+   "link": "https://archive.org/stream/motionpictureher163unse/motionpictureher163unse_djvu.txt",
+   "sugestao": "Carmen Miranda foi a mais bem paga dos EUA? Depende da lista"
+  },
+  {
+   "onde": "[50]",
+   "gravidade": "duvida",
+   "texto_atual": "Só que a revista Time publicou a lista oficial do Tesouro. No topo das mulheres estava a atriz Ginger Rogers, com 292 mil.",
+   "problema": "A fala está certa sobre a Time, mas falta dizer que a primeira lista do Tesouro tinha Carmen na frente. Uma lista suplementar de 1947 passou Deanna Durbin à frente dela (https://deannadurbincentral.blogspot.com/2012/03/deanna-durbin-highest-paid-woman-1947.html).",
+   "prova": "led the recently published list of persons receiving income of more than $75,000 for 1944 [...] Carmen Miranda, led all of the women money-makers with a salary of $201,458",
+   "link": "https://archive.org/stream/motionpictureher163unse/motionpictureher163unse_djvu.txt",
+   "sugestao": "Na primeira lista do Tesouro, ela estava mesmo na frente das mulheres. Mas, numa lista seguinte, publicada pela Time, o topo era da atriz Ginger Rogers, com 292 mil."
+  },
+  {
+   "onde": "[49]",
+   "gravidade": "duvida",
+   "texto_atual": "Quase todo mundo repete que, em 1945, ela foi a mulher mais bem paga dos Estados Unidos, com 201 mil dólares.",
+   "problema": "A imprensa da época atribui os mesmos 201.458 dólares à lista de 1944, não à de 1945.",
+   "prova": "persons receiving income of more than $75,000 for 1944 [...] Carmen Miranda, led all of the women money-makers with a salary of $201,458",
+   "link": "https://archive.org/stream/motionpictureher163unse/motionpictureher163unse_djvu.txt",
+   "sugestao": "Quase todo mundo repete que ela foi a mulher mais bem paga dos Estados Unidos, com 201 mil dólares num ano."
+  },
+  {
+   "onde": "TELA antes de [49]",
+   "gravidade": "duvida",
+   "texto_atual": "QUEM GANHOU MAIS EM 1945? Ginger Rogers 292 mil / Carmen Miranda 201 mil",
+   "problema": "Os dois números podem ser de listas e anos diferentes: o de Carmen aparece na lista relativa a 1944.",
+   "prova": "list of persons receiving income of more than $75,000 for 1944 [...] Carmen Miranda [...] $201,458",
+   "link": "https://archive.org/stream/motionpictureher163unse/motionpictureher163unse_djvu.txt",
+   "sugestao": "NAS LISTAS DO TESOURO: Carmen Miranda, 201 mil dólares / Ginger Rogers, 292 mil dólares (lista seguinte)"
+  },
+  {
+   "onde": "TELA antes de [68]",
+   "gravidade": "duvida",
+   "texto_atual": "RIO, 12 DE AGOSTO DE 1955 / MEIO MILHÃO de pessoas no cortejo",
+   "problema": "Outra fonte liga o meio milhão ao enterro, no dia 13, e não à chegada do corpo, no dia 12.",
+   "prova": "13 de agosto de 1955: Sepultamento de Carmen no Cemitério de São João Batista [...] O acompanhamento — entre 500.000 a um milhão de pessoas",
+   "link": "https://www.portalsaofrancisco.com.br/biografias/carmen-miranda",
+   "sugestao": "RIO, AGOSTO DE 1955 / MEIO MILHÃO de pessoas no cortejo, na estimativa mais repetida"
+  },
+  {
+   "onde": "[78]",
+   "gravidade": "ajuste",
+   "texto_atual": "O povo a carregou nos braços. A elite virou a cara.",
+   "problema": "Força de expressão que pode ser entendida ao pé da letra: a chegada de 1940 foi em carro aberto, como diz a fala [40].",
+   "prova": "em carro aberto, teve uma triunfal acolhida pelas ruas do Rio de Janeiro",
+   "link": "https://www.al.sp.gov.br/noticia/?id=270370",
+   "sugestao": "O povo a recebeu com festa. A elite virou a cara."
+  }
+ ],
+ "nao_deu_para_conferir": [
+  "[9] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[10] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[12] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[13] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[18] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[21] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[22] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[25] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[26] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[27] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[29] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[35] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[36] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[37] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[47] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[48] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[52] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[53] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[54] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[55] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[56] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[57] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[61] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[62] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[63] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[64] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[70] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[71] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[77] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[81] sem segunda fonte aberta que diga o mesmo; só a do dossiê"
+ ],
+ "fontes_independentes": [
+  "https://archive.org/stream/motionpictureher163unse/motionpictureher163unse_djvu.txt",
+  "https://deannadurbincentral.blogspot.com/2012/03/deanna-durbin-highest-paid-woman-1947.html",
+  "https://www.portalsaofrancisco.com.br/biografias/carmen-miranda",
+  "https://revistapesquisa.fapesp.br/en/more-notable-than-small/",
+  "https://ebsco.com/research-starters/history/carmen-miranda",
+  "https://literalmagazine.com/?p=13010"
+ ]
+}

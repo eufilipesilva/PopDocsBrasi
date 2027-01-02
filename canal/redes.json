@@ -1,0 +1,21 @@
+{
+ "tiktok": {
+  "nome": "PopDocsBrasil",
+  "usuario": "popdocsbrasil",
+  "alternativas": "popdocsbr, popdocs_brasil, popdocsbrasil.oficial",
+  "bio": "Dossiês sobre vidas que marcaram a história. Fatos checados, fontes citadas.",
+  "link": "https://www.youtube.com/@PopDocsBrasil",
+  "conta": "Conta pessoal (padrão). Ver o guia sobre link no perfil.",
+  "situacao": "ainda não criada"
+ },
+ "instagram": {
+  "nome": "PopDocsBrasil",
+  "usuario": "popdocsbrasil",
+  "alternativas": "popdocsbr, popdocs.brasil, popdocsbrasil.oficial",
+  "bio": "Dossiês em vídeo sobre vidas que marcaram a história.\nFatos checados, fontes citadas.\nDossiê completo toda semana no YouTube 👇",
+  "link": "https://www.youtube.com/@PopDocsBrasil",
+  "conta": "Conta profissional, tipo Criador de conteúdo",
+  "situacao": "ainda não criada"
+ },
+ "notas": "Criar as duas contas com o e-mail do canal (o mesmo da conta Google do YouTube), nunca com a conta pessoal.\nConfira se o link do YouTube é mesmo @PopDocsBrasil antes de colar.\nOrdem: vídeo completo no YouTube primeiro, depois o Short no YouTube, TikTok e Instagram.\nHorário: ainda não há dados do canal para escolher. Anote o horário de cada post aqui e compare nas estatísticas depois de umas 4 semanas."
+}

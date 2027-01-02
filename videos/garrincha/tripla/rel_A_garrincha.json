@@ -1,0 +1,72 @@
+{
+ "slug": "garrincha",
+ "falas_conferidas": 77,
+ "achados": [
+  {
+   "onde": "[38]",
+   "gravidade": "erro",
+   "texto_atual": "Garrincha driblava o marcador, esperava ele voltar e driblava de novo.",
+   "problema": "O trecho citado foi cortado no meio. A fonte diz que, depois de ser alcançado, ele chutava para o gol; não fala em driblar de novo.",
+   "prova": "Driblava um marcador, depois deixava que ele o alcançasse antes de chutar zombeteiramente para o gol.",
+   "link": "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf",
+   "sugestao": "Garrincha driblava o marcador, deixava ele chegar perto outra vez e só então chutava para o gol, zombando."
+  },
+  {
+   "onde": "[16]",
+   "gravidade": "ajuste",
+   "texto_atual": "Um jogador do Botafogo apitou uma pelada em Pau Grande e viu o ponta marcar cinco gols.",
+   "problema": "A fonte diz que o time do Pau Grande jogou, mas não onde foi a partida.",
+   "prova": "foi convidado para apitar uma partida entre o Pau Grande e a União dos Bancários de Cavalcante",
+   "link": "https://www.jb.com.br/esportes/noticias/2013/01/19/amp/ha-30-anos-o-futebol-perdia-garrincha-o-anjo-das-pernas-tortas.html",
+   "sugestao": "Um jogador do Botafogo apitou uma pelada do time de Pau Grande e viu o ponta marcar cinco gols. Mandou ele aparecer no clube. Ele não foi."
+  },
+  {
+   "onde": "[30]",
+   "gravidade": "ajuste",
+   "texto_atual": "Garrincha, o brincalhão, ficou sério. Fez até o que nunca fazia: gol de cabeça e de pé esquerdo.",
+   "problema": "É opinião do jornalista Sandro Moreyra, dita como fato. A Al Jazeera, também fonte do dossiê, traz um rival dizendo que ele era igual com os dois pés. A situação deveria ser \"Atribuído à fonte\".",
+   "prova": "he was as comfortable on his left foot as his right",
+   "link": "https://www.aljazeera.com/features/2022/12/13/football-portraits-manuel-francisco-dos-santos-aka-garrincha",
+   "sugestao": "O jornalista Sandro Moreyra contou assim: Garrincha parou de brincar, ficou sério e fez o que nunca tinha feito. Gol de cabeça e de pé esquerdo."
+  },
+  {
+   "onde": "[35]",
+   "gravidade": "ajuste",
+   "texto_atual": "Conta-se que os dirigentes brasileiros pagaram uma viagem para ele. Nunca se provou.",
+   "problema": "\"Nunca se provou\" não está na fonte. Ela diz que ex-jogadores não confirmam, mas ouviram algo a respeito.",
+   "prova": "Ex-jogadores da Seleção não confirmam a história, mas dizem terem ouvido algo do tema no dia da final.",
+   "link": "https://www.lance.com.br/copa-do-mundo/caras-das-copas-garrincha-genio-que-chamou-responsa.html",
+   "sugestao": "Conta-se que os dirigentes brasileiros pagaram uma viagem para ele. Ex-jogadores ouviram falar disso, mas não confirmam."
+  },
+  {
+   "onde": "[41]",
+   "gravidade": "ajuste",
+   "texto_atual": "Pelé era admirado. Garrincha era amado. Quem escreveu isso foi Alex Bellos.",
+   "problema": "\"Quem escreveu isso\" apresenta um resumo como se fossem as palavras do autor. O texto dele é outro.",
+   "prova": "Enquanto os brasileiros colocam Pelé em um pedestal, eles não o amam da mesma forma que amam Garrincha",
+   "link": "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf",
+   "sugestao": "O escritor Alex Bellos resumiu: o brasileiro põe Pelé num pedestal, mas não o ama como ama Garrincha."
+  },
+  {
+   "onde": "[48]",
+   "gravidade": "ajuste",
+   "texto_atual": "Não guardou dinheiro. Parte ele gastou, parte outros levaram.",
+   "problema": "A fonte dá duas possibilidades (\"ou\"), não uma divisão certa.",
+   "prova": "either because he had spent them or been taken advantage of by others",
+   "link": "https://www.aljazeera.com/features/2022/12/13/football-portraits-manuel-francisco-dos-santos-aka-garrincha",
+   "sugestao": "Não guardou dinheiro. Ou gastou, ou se aproveitaram dele."
+  },
+  {
+   "onde": "Short ole: capa",
+   "gravidade": "ajuste",
+   "texto_atual": "O PRIMEIRO|OLÉ",
+   "problema": "A capa afirma o que a fonte só registra como crédito frequente, e o que a fala [75] diz com \"pode ter\".",
+   "prova": "Garrincha é frequentemente creditado por inspirar os primeiros gritos de \"Olé\" no futebol",
+   "link": "https://bresserpereira.org.br/images/26.07-Garrincha_heroi_alegria_do_povo.pdf",
+   "sugestao": "O PRIMEIRO|OLÉ?"
+  }
+ ],
+ "nao_deu_para_conferir": [
+  "Datas e legendas das fotos de tela: as fontes de texto não tratam das fotos, não foram conferidas."
+ ]
+}

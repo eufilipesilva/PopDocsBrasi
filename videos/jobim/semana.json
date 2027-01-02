@@ -1,0 +1,383 @@
+{
+ "assunto": "Tom Jobim",
+ "comeca": "2027-01-19",
+ "chamada": [
+  "diz",
+  "O dossiê completo está no canal PopDocsBrasil. Te vejo lá!"
+ ],
+ "desce": {
+  "astrud_1970": 260,
+  "sinatra_1962": 230
+ },
+ "shorts": [
+  {
+   "nome": "vaia",
+   "pergunta": "O júri acertou ou o público tinha razão?",
+   "yt": [
+    "Tom Jobim ganhou o festival e levou uma vaia ensurdecedora",
+    "O dia em que Tom Jobim chorou no túnel Rebouças"
+   ],
+   "desc": "Em 1968, \"Sabiá\", de Tom Jobim e Chico Buarque, venceu o Festival Internacional da Canção por três pontos. O público queria Geraldo Vandré.",
+   "tags": "Sabiá, Chico Buarque, Geraldo Vandré, Festival Internacional da Canção, 1968",
+   "voz": [
+    [
+     "diz",
+     "Rio, 1968. Tom Jobim vai para a final do festival com uma certeza: vai perder. Tanta certeza que fez uma aposta com Vinicius. Se ganhasse, pagava uma caixa de uísque. O público já tinha outro favorito: uma música que incomodava os generais da ditadura. Só que o júri escolheu Sabiá, de Tom e Chico Buarque. Por três pontos. E o ginásio veio abaixo em vaias. Tom foi embora sozinho, no fusca. Dentro do túnel, chorou. Ganhou o festival. E perdeu a aposta."
+    ]
+   ],
+   "abre": {
+    "diz": "Ele ganhou o primeiro lugar. E saiu debaixo de vaia.",
+    "socos": [
+     {
+      "em": "E saiu",
+      "texto": "SAIU DEBAIXO|DE VAIA",
+      "foto": "jobim_1965"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "jobim_chico_fic",
+    "titulo": "GANHOU E|FOI VAIADO",
+    "faixa": "Tom Jobim, 1968"
+   },
+   "fontes_fala": [
+    "CORREIO"
+   ],
+   "fotos": {
+    "Tom Jobim vai": "jobim_1965b",
+    "Tanta certeza": "vinicius_1973",
+    "O público já": "vandre_1968",
+    "uma música que": "vandre_1968b",
+    "Só que o júri": "jobim_chico_fic",
+    "Dentro do túnel": "tunel",
+    "Ganhou o festival": "jobim_1965b",
+    "Rio, 1968": "@mapa Rio|1968",
+    "Se ganhasse": "@icone trophy>brandy",
+    "Por três pontos": "@icone trophy|+3",
+    "E o ginásio": "@icone megaphone",
+    "Tom foi embora": "@passa car-profile",
+    "E perdeu": "@icone x:brandy"
+   }
+  },
+  {
+   "nome": "sinatra",
+   "pergunta": "Qual cantor de hoje deveria ligar para o Brasil?",
+   "yt": [
+    "Frank Sinatra ligou mesmo para um bar atrás de Tom Jobim?",
+    "O brasileiro que fez Sinatra cantar baixinho"
+   ],
+   "desc": "Como nasceu o disco de Frank Sinatra com Tom Jobim, gravado em três dias em 1967.",
+   "tags": "Frank Sinatra, bossa nova, bar Veloso, Ipanema, 1967",
+   "voz": [
+    [
+     "diz",
+     "Parece mentira. Muita gente conta como lenda, e a história pode mesmo ter ganhado enfeite. Ele procurava um freguês do bar: Tom Jobim. Queria gravar um disco de bossa nova com ele. O pessoal da bossa nova ficou com medo. Sinatra cantava com orquestra grande, barulhenta. Ia estragar tudo. E aí, o que ele fez? Cantou quase sussurrando. Ele mesmo brincou: não canto tão baixinho desde que tive laringite. O disco ficou 28 semanas na parada americana. Tudo por causa de um telefonema."
+    ]
+   ],
+   "abre": {
+    "diz": "Toca o telefone de um bar no Rio. Do outro lado da linha, Frank Sinatra.",
+    "socos": [
+     {
+      "em": "Do outro lado",
+      "texto": "FRANK|SINATRA",
+      "foto": "sinatra_1960"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "sinatra_1964",
+    "titulo": "SINATRA LIGOU|PARA UM BAR",
+    "faixa": "procurando Tom Jobim"
+   },
+   "fontes_fala": [
+    "BRAZZIL",
+    "UDIS"
+   ],
+   "fotos": {
+    "e a história pode": "@icone question",
+    "Ele procurava": "jobim_1972",
+    "Tom Jobim.": "jobim_1965",
+    "Queria gravar": "sinatra_1964",
+    "O pessoal da": "joao_getz",
+    "Sinatra cantava": "sinatra_1962",
+    "E aí, o que": "jobim_1965b",
+    "Ele mesmo brincou": "sinatra_1960",
+    "desde que tive": "sinatra_1964",
+    "barulhenta": "@som alto",
+    "Cantou quase": "@som baixo",
+    "O disco ficou": "@conta 28||calendar",
+    "Tudo por causa": "@icone phone"
+   },
+   "epocas": {
+    "Ele procurava": 0
+   }
+  },
+  {
+   "nome": "astrud",
+   "pergunta": "Isso foi justo com ela?",
+   "yt": [
+    "Ela cantou Garota de Ipanema e recebeu 120 dólares",
+    "A voz de Garota de Ipanema ficou fora dos créditos"
+   ],
+   "desc": "Astrud Gilberto cantou \"Garota de Ipanema\" em inglês no disco que ganhou o Grammy. Segundo Ruy Castro, recebeu 120 dólares.",
+   "tags": "Astrud Gilberto, Garota de Ipanema, Stan Getz, João Gilberto, Grammy",
+   "voz": [
+    [
+     "diz",
+     "Nova York, 1963. Astrud Gilberto está no ensaio do marido, João Gilberto, com Tom Jobim no piano. Ela contava que foi de surpresa: pediram que cantasse em inglês. A música? Garota de Ipanema. Segundo ela, o saxofonista avisou: esta canção vai te deixar famosa. Acertou em cheio. O disco vendeu milhões, e a gravação ganhou o Grammy. E o pagamento? Segundo o escritor Ruy Castro, 120 dólares. O preço de uma noite de trabalho. E o nome dela nem saiu na primeira versão do disco."
+    ]
+   ],
+   "abre": {
+    "diz": "Ela cantou um sucesso mundial. Quanto você acha que ela recebeu?",
+    "socos": [
+     {
+      "em": "Quanto você",
+      "texto": "QUANTO ELA|RECEBEU?",
+      "foto": "astrud_1970"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "astrud_1966",
+    "titulo": "120 DÓLARES|POR UM HINO",
+    "faixa": "a voz da Garota de Ipanema"
+   },
+   "fontes_fala": [
+    "POVO23",
+    "CRAVO",
+    "NYT",
+    "GRAMMY"
+   ],
+   "fotos": {
+    "Astrud Gilberto está": "astrud_1966",
+    "com Tom Jobim": "jobim_1965",
+    "Ela contava": "astrud_1970",
+    "Segundo ela": "getz_1959",
+    "esta canção": "astrud_1970",
+    "Acertou em cheio": "getz_1958",
+    "E o pagamento": "astrud_1966",
+    "E o nome dela": "astrud_1970",
+    "Nova York, 1963": "@mapa Nova York|1963",
+    "Garota de Ipanema.": "@icone music-notes",
+    "O disco vendeu": "@icone vinyl-record>users-three",
+    "e a gravação": "@icone trophy",
+    "120 dólares": "@conta 120|US$|money"
+   }
+  },
+  {
+   "nome": "garota",
+   "pergunta": "O nome antigo teria feito o mesmo sucesso?",
+   "yt": [
+    "Garota de Ipanema tinha outro nome",
+    "Garota de Ipanema quase se chamou assim"
+   ],
+   "desc": "\"Menina que Passa\" foi o primeiro título da música brasileira mais gravada em 2023, segundo o Ecad.",
+   "tags": "Garota de Ipanema, Vinicius de Moraes, Helô Pinheiro, Ecad, bossa nova",
+   "voz": [
+    [
+     "diz",
+     "Num bar de Ipanema, dois amigos viam uma moça passar. Os amigos eram Tom Jobim e Vinicius de Moraes. A moça era Heloísa Pinheiro, moradora do bairro. E virou música. Só que o título não era Garota de Ipanema. Era Menina que Passa. Agora imagina o mundo inteiro cantando Menina que Passa. O nome mudou. E a estreia foi num restaurante de Copacabana, em 1962. Em 2023, já eram 442 gravações. E ela só estava passando."
+    ]
+   ],
+   "abre": {
+    "diz": "A música brasileira mais gravada de todas tinha outro nome.",
+    "socos": [
+     {
+      "em": "tinha outro",
+      "texto": "TINHA|OUTRO NOME",
+      "foto": "vinicius_1960"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "jobim_1965",
+    "titulo": "ELA TINHA|OUTRO NOME",
+    "faixa": "Garota de Ipanema"
+   },
+   "fontes_fala": [
+    "POVO23",
+    "CRAVO"
+   ],
+   "fotos": {
+    "Os amigos eram": "jobim_1965b",
+    "Vinicius de Moraes": "vinicius_1960",
+    "Era Menina": "#MENINA|QUE PASSA",
+    "já eram": "astrud_1970",
+    "E ela só": "jobim_1965b",
+    "viam uma moça": "@pessoa mulher anda",
+    "A moça era": "@mapa Ipanema",
+    "Agora imagina": "@icone globe-hemisphere-west",
+    "O nome mudou": "@troca MENINA QUE PASSA>GAROTA DE IPANEMA",
+    "E a estreia": "@ano 1962",
+    "Em 2023,": "@conta 442||vinyl-record"
+   },
+   "epocas": {
+    "Agora imagina": 0,
+    "já eram": 0
+   }
+  },
+  {
+   "nome": "aguas",
+   "pergunta": "É mesmo o samba mais bonito do mundo?",
+   "yt": [
+    "Águas de Março foi escrita em papel de pão",
+    "Como nasceu Águas de Março, de Tom Jobim"
+   ],
+   "desc": "No verão de 1972, num sítio no interior do Rio, Tom Jobim escreveu os versos em papel de embrulhar pão.",
+   "tags": "Águas de Março, O Pasquim, Chico Buarque, 1972",
+   "voz": [
+    [
+     "diz",
+     "1972. Tom Jobim está num sítio, num barraco provisório, enquanto constroem a casa dele. No fim de um dia de trabalho, a ideia vem inteira: letra e melodia, de uma vez. E ele escreve ali mesmo, no papel de pão. Já descobriu qual é? Chico Buarque chegou a dizer que é o samba mais bonito do mundo. Águas de Março. E sabe onde saiu a primeira gravação? Dentro de um jornal. Dois anos depois, veio o dueto com Elis Regina. E aí ninguém esqueceu mais."
+    ]
+   ],
+   "abre": {
+    "diz": "Um dos maiores clássicos do Brasil foi escrito em papel de embrulhar pão.",
+    "socos": [
+     {
+      "em": "foi escrito",
+      "texto": "EM PAPEL|DE PÃO",
+      "foto": "jobim_1965b"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "jobim_1972",
+    "titulo": "ESCRITA EM|PAPEL DE PÃO",
+    "faixa": "Águas de Março"
+   },
+   "fontes_fala": [
+    "USP",
+    "RS",
+    "CRAVO",
+    "UEM"
+   ],
+   "fotos": {
+    "Tom Jobim está": "jobim_1972",
+    "Chico Buarque chegou": "jobim_chico_fic",
+    "Águas de Março": "#ÁGUAS|DE MARÇO",
+    "E sabe onde": "jobim_1972",
+    "Dois anos depois": "elis_1970",
+    "E aí ninguém": "jobim_1972",
+    "1972.": "@ano 1972",
+    "No fim de": "@icone lightbulb",
+    "E ele escreve": "@icone pencil+scroll",
+    "Dentro de um": "@icone newspaper+vinyl-record"
+   },
+   "epocas": {
+    "E aí ninguém": 0
+   }
+  },
+  {
+   "nome": "elis",
+   "pergunta": "Qual dueto brasileiro é melhor que este?",
+   "yt": [
+    "Elis Regina quase abandonou o disco com Tom Jobim",
+    "A briga por trás de Elis e Tom"
+   ],
+   "desc": "Tom implicou com o piano elétrico, a guitarra e o arranjador. Elis pensou em voltar para o Brasil.",
+   "tags": "Elis Regina, Elis e Tom, César Camargo Mariano, Águas de Março, 1974",
+   "voz": [
+    [
+     "diz",
+     "Los Angeles, 1974. No estúdio, nada agrada. Tom implica com o piano elétrico. Implica com a guitarra. E faz pouco do arranjador. Só tem um detalhe: o arranjador é o marido de Elis. Ela pensa em largar tudo e voltar para o Brasil. Não voltou. Os dois se entenderam ali mesmo, no estúdio. E a prova está gravada. Na próxima vez, escute Águas de Março até o fim. Lá no finalzinho, dá para ouvir a risada dela."
+    ]
+   ],
+   "abre": {
+    "diz": "Elis Regina quis fazer as malas no meio do disco com Tom Jobim.",
+    "socos": [
+     {
+      "em": "quis fazer",
+      "texto": "FAZER|AS MALAS",
+      "foto": "elis_praia"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "elis_1970",
+    "titulo": "ELA QUASE|FOI EMBORA",
+    "faixa": "Elis e Tom, 1974"
+   },
+   "fontes_fala": [
+    "UEM",
+    "RS"
+   ],
+   "fotos": {
+    "No estúdio, nada": "jobim_1972",
+    "Implica com": "jobim_1965",
+    "Os dois se": "jobim_1972",
+    "Na próxima vez": "elis_praia",
+    "Los Angeles, 1974": "@mapa Los Angeles|1974",
+    "Tom implica": "@icone x:piano-keys",
+    "Implica com a guitarra": "@icone x:guitarra",
+    "Só tem um": "@icone user+heart+user",
+    "Ela pensa": "@icone airplane-takeoff",
+    "Não voltou": "@icone x:airplane-takeoff",
+    "Lá no finalzinho": "@icone ear"
+   }
+  },
+  {
+   "nome": "ineditas",
+   "pergunta": "Você quer ouvir uma música nova de Tom Jobim?",
+   "yt": [
+    "As 12 músicas de Tom Jobim que ficaram fora dos discos",
+    "Acharam 12 músicas inéditas de Tom Jobim"
+   ],
+   "desc": "Um pesquisador diz ter encontrado 12 composições inéditas no acervo do Instituto Antonio Carlos Jobim. Ele quer lançar o livro em 2027.",
+   "tags": "músicas inéditas, Gabriel Gonzaga, Instituto Antonio Carlos Jobim, centenário",
+   "voz": [
+    [
+     "diz",
+     "Ele morreu em 1994. E um pesquisador diz que ainda tem música nova dele. Gabriel Gonzaga foi mexer nos papéis guardados no instituto que leva o nome de Tom. Comparou cada música com os discos. Comparou com as partituras já publicadas. Doze não apareciam em nenhum dos dois. Estima-se que sejam dos anos 50, de antes de a bossa nova se firmar. Uma delas só tinha saído na voz de outro cantor, em 1960. As outras podem ter ficado quase setenta anos no papel. O pesquisador quer lançar o livro em 2027. O ano em que Tom faria cem anos."
+    ]
+   ],
+   "abre": {
+    "diz": "Pode existir um Tom Jobim que quase ninguém ouviu.",
+    "socos": [
+     {
+      "em": "que quase",
+      "texto": "QUASE NINGUÉM|OUVIU",
+      "foto": "jobim_1965b"
+     }
+    ]
+   },
+   "capa": {
+    "foto": "jobim_1965",
+    "titulo": "12 MÚSICAS|FORA DOS DISCOS",
+    "faixa": "Tom Jobim, 100 anos"
+   },
+   "fontes_fala": [
+    "RIO",
+    "NYT",
+    "POVO94",
+    "OPCAO"
+   ],
+   "fotos": {
+    "E um pesquisador": "jobim_1965",
+    "Gabriel Gonzaga foi": "jobim_1972",
+    "Ele morreu em": "@ano 1994",
+    "Comparou cada": "@icone file-text>vinyl-record",
+    "Comparou com": "@icone file-text>books",
+    "Doze não": "@gente 12/12 music-notes",
+    "Estima-se": "@periodo 1950-1959",
+    "Uma delas": "@icone microphone-stage",
+    "As outras": "@icone hourglass",
+    "O pesquisador quer": "@icone book-open",
+    "O ano em": "@periodo 1927-2027|CENTENÁRIO"
+   },
+   "epocas": {
+    "E um pesquisador": 0,
+    "O pesquisador quer": 0
+   }
+  }
+ ],
+ "ritmo": 1.0,
+ "legenda": "faixa",
+ "reserva": [
+  "jobim_1965",
+  "jobim_1965b",
+  "jobim_1972",
+  "jobim_chico_fic"
+ ],
+ "focos": {}
+}

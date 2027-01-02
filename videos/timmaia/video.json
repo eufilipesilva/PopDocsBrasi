@@ -1,0 +1,83 @@
+{
+ "slug": "timmaia",
+ "archive": "",
+ "brand": "POPDOCSBRASIL · DOSSIÊ TIM MAIA",
+ "titleKick": "POPDOCSBRASIL · DOSSIÊ",
+ "title": "CADÊ O DISCO VOADOR?",
+ "subtitle": "",
+ "endTitle": "Fontes no comentário fixado",
+ "endNote": "Todas as fontes estão no comentário fixado.",
+ "endCredits": "Música: “Madrugada na Tijuca”, trilha original PopDocsBrasil. Fotos: créditos na tela e na descrição.",
+ "photoTag": "IMAGEM DE ARQUIVO",
+ "voice_id": "UNBIyLbtFB9k7FKW8wJv",
+ "voice_model": "eleven_v4",
+ "respiro": 0.2,
+ "voice_tag": "[serious] ",
+ "voice_settings": {
+  "stability": 0.35,
+  "similarity_boost": 0.75
+ },
+ "music": {
+  "file": "musica/trilha_timmaia.mp3",
+  "credit": "“Madrugada na Tijuca”, trilha original PopDocsBrasil"
+ },
+ "music_volume": 0.691,
+ "thumb": {
+  "photo": "capa_tim",
+  "face_x": 0.45,
+  "title": "CADÊ O DISCO VOADOR?",
+  "band": "Tim Maia",
+  "size": 150,
+  "kick": "O DOSSIÊ COMPLETO",
+  "stamp": ""
+ },
+ "cores": {
+  "fundo": "#15110C",
+  "texto": "#F1E6D0",
+  "destaque": "#D2A85A",
+  "papel": "#E9DFC8",
+  "fotos": "cor"
+ },
+ "musicas": [
+  {
+   "file": "musica/trilha_timmaia.mp3",
+   "credit": "“Madrugada na Tijuca”, trilha original PopDocsBrasil",
+   "cena": 1
+  }
+ ],
+ "voz_refaz": {
+  "Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos. Toda semana, um novo vídeo. Até mais!": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  },
+  "Tim Maia lançou dois discos e passou o resto da vida tentando sumir com eles. Na época, ele largou a bebida, jogou fora a geladeira e ficou à espera de um disco voador.": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  },
+  "No Brasil, os velhos amigos da Tijuca logo viraram astros da televisão. Tim dizia que foi esnobado por Roberto e Erasmo Carlos. Muita gente contesta. Aos poucos, as portas abriram. Roberto gravou uma música dele. E ele foi convidado para um dueto com Elis Regina.": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  },
+  "Hoje, qualquer pessoa pode ouvir o que ele tentou esconder. Tim Maia procurou no céu uma coisa de outro mundo. Ela estava no disco.": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  },
+  "Tim Maia e Roberto Carlos já cantaram no mesmo grupo. Aí a fama chegou só para um.": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  },
+  "1959. O rapaz da Tijuca vai tentar a sorte perto de Nova York e vive de bicos. Ninguém consegue falar o nome dele. Vira Jim. Um colega contou que, aos sábados, ele ia a uma igreja. E que foi ali que aprendeu a cantar como os negros americanos. Entrou num grupo, gravou a primeira música. E se meteu em confusão. Preso. Deportado. Voltou sem fama. Mas trouxe uma coisa que ninguém pôde tomar. O som na cabeça: a soul music.": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  },
+  "Rio, 1957. Os dois cantam nos Sputniks. O nome é de um satélite russo. Tim vai tentar a sorte nos Estados Unidos. Ele volta, e logo os velhos amigos viram astros da televisão. E ele? Dizia que foi esnobado, por Roberto e por Erasmo. Muita gente contesta. Aos poucos, a porta abriu. E quem gravou uma música dele? O próprio Roberto. Em 1970, saiu o primeiro LP de Tim. Ficou 24 semanas nas paradas do Rio. Agora eram dois astros da mesma turma.": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  },
+  "Voltou sem fama, mas com um som na cabeça: a soul music, a música negra americana.": {
+   "voice_lang": "pt",
+   "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
+  }
+ },
+ "music_cede": 1.5
+}

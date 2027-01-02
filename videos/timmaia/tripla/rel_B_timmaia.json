@@ -1,0 +1,81 @@
+{
+ "slug": "timmaia",
+ "falas_conferidas": 51,
+ "achados": [
+  {
+   "onde": "[44]",
+   "gravidade": "duvida",
+   "texto_atual": "No fim de 1976, o disco voador ainda não tinha pousado. A paciência acabou.",
+   "problema": "A biografia de Nelson Motta, segundo o Observador, marca o fim da fase em 25 de setembro de 1975; o Jornal da Paraíba, também citando a biografia, diz fim de 1975 (https://jornaldaparaiba.com.br/_/189012). Só a BBC fala em fim de 1976.",
+   "prova": "O biógrafo do músico aponta o dia 25 de setembro de 1975 como o último da Fase Racional",
+   "link": "https://observador.pt/especiais/a-seita-os-alienigenas-e-o-profeta-soul-funk-brasileiro-o-racional-tim-maia-esta-outra-vez-no-meio-de-nos/",
+   "sugestao": "O tempo passou, e o disco voador não pousou. A paciência acabou."
+  },
+  {
+   "onde": "[24]",
+   "gravidade": "duvida",
+   "texto_atual": "Dois anos antes de lançar o próprio LP, ele tinha produzido o disco de outro cantor, Eduardo Araújo. É considerado o primeiro disco de soul brasileiro.",
+   "problema": "A Rolling Stone, em matéria com o próprio Eduardo Araújo, data o disco de junho de 1969: um ano antes do LP de Tim, não dois. 'Primeiro disco de soul' só achei na fonte do dossiê.",
+   "prova": "os dois começaram a arquitetar A Onda É Boogaloo, que saiu em junho de 1969",
+   "link": "https://rollingstone.com.br/artigo/o-bom-de-ontem-e-de-hoje/",
+   "sugestao": "Antes de lançar o próprio LP, ele tinha trabalhado no disco de outro cantor, Eduardo Araújo. Há quem o considere o primeiro disco de soul brasileiro."
+  },
+  {
+   "onde": "TELA antes de [24]",
+   "gravidade": "duvida",
+   "texto_atual": "1968 / ele produziu o primeiro disco de soul do Brasil",
+   "problema": "Mesma divergência de ano, e o superlativo tem uma fonte só.",
+   "prova": "A Onda É Boogaloo, que saiu em junho de 1969",
+   "link": "https://rollingstone.com.br/artigo/o-bom-de-ontem-e-de-hoje/",
+   "sugestao": "A ONDA É BOOGALOO / com Eduardo Araújo, um dos primeiros discos de soul do Brasil"
+  },
+  {
+   "onde": "[51]",
+   "gravidade": "ajuste",
+   "texto_atual": "Jackson não quis. Para ele, aquilo fazia sentido. Ainda gravou quatro músicas sobre o grupo.",
+   "problema": "As quatro existem, mas 'ainda gravou' sugere que todas vieram depois da saída de Tim. A primeira é de 1974.",
+   "prova": "Em 1974, no disco 'Nossas Raízes', Jackson lançou 'Mundo de paz e amor', primeira música com influência da Cultura Racional",
+   "link": "https://jornaldaparaiba.com.br/_/189111",
+   "sugestao": "Jackson não quis. Para ele, aquilo fazia sentido. Ao todo, gravou quatro músicas sobre o grupo."
+  }
+ ],
+ "nao_deu_para_conferir": [
+  "[10] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[14] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[19] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[20] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[21] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[30] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[31] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[32] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[33] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[34] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[36] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[42] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[45] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[46] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[47] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[48] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[49] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[50] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[54] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[59] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[62] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[71] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[75] sem segunda fonte aberta que diga o mesmo; só a do dossiê",
+  "[57] CD de 2006 confirmado; fitas perdidas e restauro a partir de cópia, só na fonte do dossiê"
+ ],
+ "fontes_independentes": [
+  "https://observador.pt/especiais/a-seita-os-alienigenas-e-o-profeta-soul-funk-brasileiro-o-racional-tim-maia-esta-outra-vez-no-meio-de-nos/",
+  "https://rollingstone.com.br/artigo/o-bom-de-ontem-e-de-hoje/",
+  "https://jornaldaparaiba.com.br/_/189012",
+  "https://jornaldaparaiba.com.br/_/189111",
+  "https://magazine.waxpoetics.com/article/tim-maia-soul-searching/",
+  "https://www.luakabop.com/artists/tim-maia",
+  "https://novabrasilfm.com.br/2021/09/28/10-curiosidades-sobre-o-sindico-do-brasil-tim-maia/",
+  "https://novabrasilfm.com.br/musica/a-parceria-historica-de-tim-maia-e-roberto-carlos",
+  "https://rollingstone.com.br/noticia/tim-maia-relembre-confusoes-meteu-fantastica-musica-deixou/",
+  "https://rollingstone.com.br/artigo/um-sindico-faz-falta-tim-maia/",
+  "https://caras.com.br/atualidades/voce-sabia-tim-maia-desempenhava-outra-profissao-alem-da-musica.phtml"
+ ]
+}

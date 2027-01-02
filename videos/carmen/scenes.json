@@ -1,0 +1,305 @@
+[
+ {
+  "t": "photo",
+  "bg": "carmen_1943",
+  "cap": "Carmen Miranda",
+  "date": "1943",
+  "n": "Diante das câmeras de TV, Carmen Miranda perdeu o ar e dobrou os joelhos. O apresentador a segurou. Ela brincou e foi até o fim. Horas depois, morreu em casa."
+ },
+ {
+  "t": "photo",
+  "bg": "carmen_1935",
+  "cap": "Carmen Miranda",
+  "date": "1935",
+  "n": "Durante 25 anos, ela foi a alegria do Brasil. Primeiro aqui, depois no mundo inteiro. E nem tinha nascido no Brasil."
+ },
+ {
+  "t": "name",
+  "name": "CARMEN MIRANDA",
+  "role": "Cantora e atriz · 1909-1955",
+  "src": "Encyclopedia.com",
+  "bg": "carmen_1938",
+  "n": "Este é o dossiê de Carmen Miranda."
+ },
+ {
+  "t": "title",
+  "dur": 6,
+  "bg": "rio_1930",
+  "n": ""
+ },
+ {
+  "t": "chapter",
+  "num": "01",
+  "name": "Quem foi Carmen Miranda?",
+  "bg": "rio_1930",
+  "n": "Quem foi Carmen Miranda?"
+ },
+ {
+  "t": "photo",
+  "bg": "marco_canaveses",
+  "cap": "Marco de Canaveses, em Portugal",
+  "date": "",
+  "n": "Maria do Carmo Miranda da Cunha nasceu em Marco de Canaveses, Portugal, em 9 de fevereiro de 1909. Veio para o Rio de Janeiro ainda bebê. O pai era barbeiro. O apelido Carmen veio de um tio, fã da ópera de Bizet."
+ },
+ {
+  "t": "photo",
+  "bg": "chapeus",
+  "cap": "",
+  "date": "",
+  "n": "Aos 15 anos, já trabalhava em loja. Vendeu gravata e aprendeu a fazer chapéu. Anos depois, o mundo ia copiar o que ela punha na cabeça."
+ },
+ {
+  "t": "fact",
+  "kicker": "O NOME ARTÍSTICO",
+  "big": "5 DE MARÇO DE 1929",
+  "sub": "a primeira vez como Carmen Miranda",
+  "src": "Dicionário Cravo Albin",
+  "bg": "radio",
+  "n": "Em 1929, cantou no rádio com outro nome: Carmen Miranda. Era para o pai não descobrir. Um dia, ele descobriu. Ficou furioso. Mas a filha já era famosa demais para parar."
+ },
+ {
+  "t": "chapter",
+  "num": "02",
+  "name": "Como ela virou a voz do Brasil?",
+  "bg": "carmen_1930",
+  "n": "Como ela virou a voz do Brasil?"
+ },
+ {
+  "t": "fact",
+  "kicker": "\"TAÍ\"",
+  "big": "35 MIL DISCOS",
+  "sub": "gravado em 27 de janeiro de 1930",
+  "src": "Assembleia Legislativa de São Paulo",
+  "bg": "carmen_1930",
+  "n": "Em janeiro de 1930, ela gravou uma marchinha chamada \"Pra você gostar de mim\". O povo chamou de \"Taí\". Vendeu 35 mil discos em um mês. Para a época, um número gigante."
+ },
+ {
+  "t": "photo",
+  "bg": "mayrink_1932",
+  "cap": "Rádio Mayrink Veiga, no Rio",
+  "date": "",
+  "n": "Vieram o rádio, o cinema e as viagens: oito vezes a Buenos Aires. Ela virou a cantora de rádio mais cara do Brasil. Foi um locutor, César Ladeira, quem criou o apelido: a Pequena Notável. Carmen tinha um metro e cinquenta e poucos."
+ },
+ {
+  "t": "photo",
+  "bg": "sp_1937",
+  "cap": "São Paulo",
+  "date": "",
+  "n": "Em São Paulo, em 1937, o público a carregou nos ombros do teatro até a sacada da rádio Record. Dali, ela cantou para a multidão."
+ },
+ {
+  "t": "fact",
+  "kicker": "NO RÁDIO, ANOS 30",
+  "big": "O MESMO CACHÊ DOS HOMENS",
+  "sub": "e contrato de exclusividade",
+  "src": "DW, no O Povo, 2025",
+  "bg": "carmen_1935",
+  "n": "Assinou contrato de exclusividade com uma rádio e ganhava o mesmo que os homens. Falava palavrão, contava piada e usava maiô. Na época, chamavam isso de mulher avançada."
+ },
+ {
+  "t": "chapter",
+  "num": "03",
+  "name": "De onde veio a roupa de baiana?",
+  "bg": "carmen_1938",
+  "n": "De onde veio a roupa de baiana?"
+ },
+ {
+  "t": "photo",
+  "bg": "baianas",
+  "cap": "Baianas",
+  "date": "",
+  "n": "A roupa mais famosa de Carmen não era dela. Era das mulheres negras da Bahia. E a canção que ela cantou vestida assim entrou no filme por causa de um preço."
+ },
+ {
+  "t": "photo",
+  "bg": "caymmi",
+  "cap": "Dorival Caymmi",
+  "date": "",
+  "n": "Em \"Banana da Terra\", ela ia cantar músicas de Ary Barroso. Ele cobrou caro demais, e a produção pediu outro compositor. Aí se lembraram de um jovem que tinha uma canção sobre a Bahia. Era Dorival Caymmi. A música era \"O que é que a baiana tem?\". Para cantar, ela se vestiu de baiana."
+ },
+ {
+  "t": "fact",
+  "kicker": "O FIGURINO",
+  "big": "QUASE 3 QUILOS",
+  "sub": "só de turbante",
+  "src": "DW, no O Povo, 2025",
+  "bg": "carmen_1938",
+  "n": "Com o tempo, a roupa cresceu: turbante de quase três quilos e salto altíssimo. A Pequena Notável ficava enorme."
+ },
+ {
+  "t": "chapter",
+  "num": "04",
+  "name": "Como ela conquistou a América?",
+  "bg": "navio_ny",
+  "n": "Como ela conquistou a América?"
+ },
+ {
+  "t": "quote",
+  "q": "Sem eles, não vou!",
+  "who": "Carmen ao empresário Lee Shubert",
+  "src": "DW, no O Povo, 2025",
+  "bg": "bando_da_lua",
+  "n": "Em fevereiro de 1939, um empresário da Broadway, Lee Shubert, viu Carmen no Cassino da Urca e fez um convite. Só para ela. E os meus rapazes, ela perguntou. Era o Bando da Lua, o grupo que a acompanhava. Não posso levar, ele disse. E ela: sem eles, não vou!"
+ },
+ {
+  "t": "quote",
+  "q": "Não entendem patavinas do que canto.",
+  "who": "Carmen, em carta ao amigo Almirante",
+  "src": "DW, no O Povo, 2025",
+  "bg": "broadway",
+  "n": "Em maio, ela embarcou para Nova York com quatro músicos do grupo. Cantava em português, por poucos minutos, e virou a sensação do espetáculo. Escreveu a um amigo: não entendem patavinas do que canto, mas dizem que sou a artista estrangeira mais sensacional que apareceu aqui."
+ },
+ {
+  "t": "photo",
+  "bg": "vitrine_ny",
+  "cap": "",
+  "date": "",
+  "n": "As grandes lojas americanas copiaram as roupas, os sapatos e os turbantes dela. A moça que fazia chapéu para as freguesas do Rio agora ditava moda em Nova York."
+ },
+ {
+  "t": "chapter",
+  "num": "05",
+  "name": "Por que a elite virou a cara para ela?",
+  "bg": "cassino_urca",
+  "n": "Por que a elite virou a cara para ela?"
+ },
+ {
+  "t": "photo",
+  "bg": "carmen_rio_1940",
+  "cap": "Rio de Janeiro",
+  "date": "1940",
+  "n": "Em julho de 1940, Carmen voltou ao Rio em triunfo. Desfilou em carro aberto, com o povo na rua. Dias depois, foi cantar no Cassino da Urca, para a elite da cidade. Cumprimentou a plateia em inglês. A plateia gelou. Diziam que ela tinha voltado americanizada."
+ },
+ {
+  "t": "quote",
+  "q": "Disseram que eu voltei americanizada.",
+  "who": "Título do samba que ela levou ao mesmo palco",
+  "src": "Dicionário Cravo Albin",
+  "bg": "cassino_urca",
+  "n": "Uma biografia conta que Carmen saiu do palco chorando e cancelou os outros shows. A resposta veio no mesmo cassino, com um samba novo. O título já dizia tudo: \"Disseram que eu voltei americanizada\". Foi um sucesso. Mas doeu. Ela só voltaria ao Brasil 14 anos depois."
+ },
+ {
+  "t": "chapter",
+  "num": "06",
+  "name": "Ela foi a mulher mais bem paga dos Estados Unidos?",
+  "bg": "hollywood",
+  "n": "Ela foi a mulher mais bem paga dos Estados Unidos?"
+ },
+ {
+  "t": "photo",
+  "bg": "carmen_1941",
+  "cap": "Carmen Miranda em \"Uma Noite no Rio\"",
+  "date": "1941",
+  "n": "Hollywood precisava dela. Em plena Segunda Guerra, os Estados Unidos queriam a América Latina por perto, e os filmes ajudavam. Em março de 1941, Carmen deixou as mãos e os sapatos no cimento do Teatro Chinês. Foi a primeira latino-americana a receber essa honra."
+ },
+ {
+  "t": "cols",
+  "kicker": "NAS LISTAS DA ÉPOCA",
+  "cols": [
+   [
+    "Renda de 1944",
+    "Carmen Miranda, 201 mil dólares"
+   ],
+   [
+    "Salários de 1945",
+    "Ginger Rogers, 292 mil dólares"
+   ]
+  ],
+  "src": "Motion Picture Herald, 1946; TIME",
+  "bg": "hollywood",
+  "n": "Quase todo mundo repete que ela foi a mulher mais bem paga dos Estados Unidos, com 201 mil dólares num ano. E uma revista de cinema da época diz isso mesmo, na lista de 1944. Já a revista Time dá outro nome para aquele ano: Betty Grable. E, em 1945, a primeira era a atriz Ginger Rogers, com 292 mil. A lista da Time só contava salário pago por empresa. Então o certo é dizer: uma das mais bem pagas."
+ },
+ {
+  "t": "fact",
+  "kicker": "O CONTRATO COM LEE SHUBERT",
+  "big": "50%",
+  "sub": "era a parte do empresário",
+  "src": "Encyclopedia.com",
+  "bg": "carmen_1943",
+  "n": "E nem sempre o dinheiro ficou com ela. No começo da carreira americana, metade ia para o empresário Lee Shubert. Em 1942, ela pagou para se livrar do contrato."
+ },
+ {
+  "t": "photo",
+  "bg": "cartaz_filme",
+  "cap": "",
+  "date": "",
+  "n": "No primeiro filme americano, a confusão era total: uma brasileira, vestida de baiana, cantando em português, no papel de argentina. Hollywood não ligou. Nem o público americano, que adorou."
+ },
+ {
+  "t": "fact",
+  "kicker": "UM FILME DE 1943",
+  "big": "BANANAS DEMAIS",
+  "sub": "para a censura do governo Vargas",
+  "src": "Encyclopedia.com",
+  "bg": "carmen_1943",
+  "n": "Em 1943, um diretor pôs bananas e morangos na cabeça dela e a cercou de dançarinas com bananas enormes. Os americanos amaram. No Brasil, o filme irritou a censura de Getúlio Vargas."
+ },
+ {
+  "t": "chapter",
+  "num": "07",
+  "name": "Qual foi o preço do sorriso?",
+  "bg": "carmen_1943",
+  "n": "Qual foi o preço do sorriso?"
+ },
+ {
+  "t": "photo",
+  "bg": "carmen_1943",
+  "cap": "Carmen Miranda",
+  "date": "1943",
+  "n": "As frutas na cabeça foram virando caricatura. E a guerra acabou. Hollywood já não precisava tanto da América Latina. Os papéis bons rarearam."
+ },
+ {
+  "t": "photo",
+  "bg": "londres_1948",
+  "cap": "Carmen Miranda em Londres",
+  "date": "1948",
+  "n": "Carmen não parou. Fez shows na Inglaterra, no Havaí e pela Europa, da Itália à Escandinávia. Tomava remédio para acordar e remédio para dormir. A depressão a levou a uma clínica, onde recebeu choques elétricos."
+ },
+ {
+  "t": "photo",
+  "bg": "congonhas_1954",
+  "cap": "Aeroporto de Congonhas",
+  "date": "",
+  "n": "Em dezembro de 1954, enfim, o Brasil. Ela desceu do avião em São Paulo, viu os velhos amigos do rádio e não conseguiu falar. Passou quatro meses entre a família, os teatros e as festas. Melhorou. E voltou para o trabalho, nos Estados Unidos."
+ },
+ {
+  "t": "chapter",
+  "num": "08",
+  "name": "Como foi a última noite de Carmen?",
+  "bg": "estudio_tv",
+  "n": "Como foi a última noite de Carmen?"
+ },
+ {
+  "t": "photo",
+  "bg": "estudio_tv",
+  "cap": "",
+  "date": "",
+  "n": "Na noite de 4 de agosto de 1955, ela gravou o programa do comediante Jimmy Durante. Foi ali que o ar faltou. Não consigo respirar, ela disse, sorrindo. Depois ainda recebeu amigos em casa e lembrou coisas do Brasil. De madrugada, o coração parou. Tinha 46 anos."
+ },
+ {
+  "t": "fact",
+  "kicker": "RIO, AGOSTO DE 1955",
+  "big": "MEIO MILHÃO",
+  "sub": "de pessoas no cortejo, na estimativa mais repetida",
+  "src": "Dicionário Cravo Albin",
+  "bg": "cortejo",
+  "n": "Uma semana depois, o corpo dela chegou ao Rio de avião. Cruzou a cidade num caminhão dos bombeiros, coberto pela bandeira do Brasil. Fala-se em meio milhão de pessoas na rua. O velho amigo Almirante tentou ler o adeus e não conseguiu. Quem o amparou foi Dorival Caymmi, o rapaz da canção da baiana."
+ },
+ {
+  "t": "photo",
+  "bg": "carmen_1935",
+  "cap": "Carmen Miranda",
+  "date": "1935",
+  "n": "Enquanto o cortejo passava, uma chuva de papel picado caiu sobre a avenida. Era agosto, mas parecia Carnaval. Disseram que ela tinha voltado americanizada. No fim, o Brasil a cobriu com a própria bandeira."
+ },
+ {
+  "t": "end",
+  "n": "Este dossiê foi feito só com fontes públicas, listadas no comentário fixado."
+ },
+ {
+  "t": "end",
+  "credits": true,
+  "bg": "carmen_1938",
+  "n": "Se essa história te fez pensar, inscreva-se no canal e compartilhe com os amigos. Toda semana, um novo vídeo. Até mais!"
+ }
+]

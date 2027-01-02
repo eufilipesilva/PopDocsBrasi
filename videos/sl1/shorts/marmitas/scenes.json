@@ -1,0 +1,97 @@
+[
+ {
+  "t": "fact",
+  "kicker": "DENTRO DO PRÉDIO",
+  "big": "TRÊS MARMITAS",
+  "sub": "Numa das salas, três marmitas sobre a mesa. Nenhum dos três homens",
+  "src": "Stacy, Proving the Principle (DOE, 2000), cap. 15",
+  "bg": "escada_1958",
+  "n": "Ficaram três marmitas sobre uma mesa. E uma pergunta que, mais de sessenta anos depois, ninguém conseguiu responder.",
+  "pre": 0.05,
+  "post": 0.2
+ },
+ {
+  "t": "fact",
+  "kicker": "IDAHO, 3 DE JANEIRO DE 1961 · 21H01",
+  "big": "ALARME DE CALOR",
+  "sub": "O sinal chega a três postos de bombeiros",
+  "src": "Stacy, Proving the Principle (DOE, 2000), cap. 15",
+  "bg": "aerea_1958",
+  "n": "Três de janeiro de 1961, nove e um da noite, em Idaho, nos Estados Unidos. Um alarme de calor dispara em três postos de bombeiros.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "fact",
+  "kicker": "DENTRO DO PRÉDIO",
+  "big": "TRÊS MARMITAS",
+  "sub": "Numa das salas, três marmitas sobre a mesa. Nenhum dos três homens",
+  "src": "Stacy, Proving the Principle (DOE, 2000), cap. 15",
+  "bg": "escada_1958",
+  "n": "Quando chegam perto da escada que leva ao reator, o medidor de radiação dispara. Eles recuam.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "fact",
+  "kicker": "21H01",
+  "big": "4 MILISSEGUNDOS",
+  "sub": "O reator ficou \"pronto-crítico\" e liberou calor de uma vez",
+  "src": "Stacy, Proving the Principle (DOE, 2000), cap. 15",
+  "bg": "corte",
+  "n": "O reator ficou pronto-crítico. Em quatro milissegundos, liberou tanto calor que a água em volta do combustível virou vapor.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "fact",
+  "kicker": "O PISTÃO",
+  "big": "2,7 METROS",
+  "sub": "O vaso do reator pulou nove pés, bateu no teto e voltou",
+  "src": "Stacy, Proving the Principle (DOE, 2000), cap. 15",
+  "bg": "corte",
+  "n": "O vaso inteiro do reator pulou nove pés, quase três metros, bateu no teto e caiu de volta no lugar.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "fact",
+  "kicker": "3 DE JANEIRO DE 1961",
+  "big": "LEGG, BYRNES E McKINLEY",
+  "sub": "26, 22 e 27 anos",
+  "src": "Time, 13/01/1961",
+  "bg": "cemiterio",
+  "n": "Richard Legg, John Byrnes e Richard McKinley tinham vinte e seis, vinte e dois e vinte e sete anos.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "fact",
+  "kicker": "O LIMITE",
+  "big": "4 x 26",
+  "sub": "Limite do procedimento escrito x polegadas que a barra subiu",
+  "src": "Relatório do Conselho de Investigação da AEC (1961) · Stacy, Proving the Principle (DOE, 2000), cap. 15",
+  "bg": "esquema",
+  "n": "As barras controlam a reação nuclear. O procedimento proibia levantar a barra mais de quatro polegadas. A barra subiu mais de vinte e seis.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "quote",
+  "q": "É possível que nunca saibamos.",
+  "who": "Conselho de Investigação da AEC, sobre o que iniciou a explosão, 1961",
+  "src": "Relatório do Conselho de Investigação da AEC (1961)",
+  "bg": "interior_81",
+  "n": "Em 1961, o Conselho de Investigação da Comissão de Energia Atômica escreveu: não podemos dizer, com nenhuma certeza, o que iniciou a explosão do SL-1, e é possível que nunca saibamos.",
+  "pre": 0.1,
+  "post": 0.2
+ },
+ {
+  "t": "title",
+  "dur": 6,
+  "bg": "reator_1957",
+  "n": "O dossiê completo do reator SL-1 está no canal.",
+  "pre": 0.1,
+  "post": 0.2
+ }
+]
