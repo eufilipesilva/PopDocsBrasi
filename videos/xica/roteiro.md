@@ -1,4 +1,4 @@
-# Roteiro: Xica da Silva: a verdade que a lenda escondeu
+# Roteiro: Mentiram sobre Xica da Silva: o que diz o testamento dela
 
 Longo: 35 cenas, 6157 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de voz nova.
 

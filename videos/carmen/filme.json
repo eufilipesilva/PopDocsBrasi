@@ -828,7 +828,8 @@
    ],
    "sobre": [
     {
-     "titulo": "A PEQUENA NOTÁVEL",
+     "titulo": "A ELITE VIROU A CARA",
+     "alt": 180,
      "kick": "POPDOCSBRASIL · DOSSIÊ",
      "mi": "",
      "y": 640,
@@ -1893,7 +1894,7 @@
   {
    "q": [
     15,
-    "Carmen se",
+    "Aí se",
     -0.12
    ],
    "peca": {
@@ -1921,7 +1922,7 @@
      0.91605
     ]
    ],
-   "pq": "",
+   "pq": "detalhe da mesma imagem",
    "trans": "corte",
    "cards": [
     {
@@ -2111,9 +2112,9 @@
    "cam": [
     [
      null,
-     0.5365,
-     0.3278,
-     0.854
+     0.5388,
+     0.3242,
+     0.8446
     ],
     [
      null,
@@ -2131,27 +2132,13 @@
       0.7511,
       0.7487
      ],
-     "x": 620,
+     "x": 960,
      "y": 520,
      "w": 499,
-     "giro": -1.0
-    },
-    {
-     "foto": "sapato",
-     "recorte": [
-      0.0,
-      0.0,
-      1.0,
-      0.7342
-     ],
-     "x": 1300,
-     "y": 520,
-     "w": 499,
-     "giro": 1.1,
-     "cor": 1,
+     "giro": -1.0,
      "q": [
       16,
-      "salto"
+      "turbante"
      ]
     }
    ],
@@ -2184,18 +2171,60 @@
    "cam": [
     [
      null,
-     0.58,
+     0.4278,
      0.62,
      0.8
     ],
     [
      null,
-     0.4,
+     0.5442,
      0.62,
      0.8
     ]
    ],
    "pq": "fala em \"no Cassino\""
+  },
+  {
+   "q": [
+    18,
+    "viu Carmen",
+    -0.12
+   ],
+   "peca": {
+    "doc": "bando_1934",
+    "w": 2000,
+    "c": 18,
+    "lapis": [],
+    "tom": [
+     214,
+     207,
+     192
+    ]
+   },
+   "cam": [
+    [
+     null,
+     0.5,
+     0.4,
+     0.96
+    ],
+    [
+     null,
+     0.5,
+     0.5,
+     0.9
+    ]
+   ],
+   "cards": [
+    {
+     "foto": "bando_1934",
+     "x": 960,
+     "y": 538,
+     "w": 1012,
+     "giro": -0.8
+    }
+   ],
+   "pq": "do mesmo capítulo"
   },
   {
    "q": [
@@ -2237,8 +2266,6 @@
      "giro": -0.8
     }
    ],
-   "dur": 0.8,
-   "trans": "fusao",
    "pq": "fala em \"Era o\""
   },
   {
@@ -2248,7 +2275,7 @@
    ],
    "peca": {
     "doc": "bando_1942",
-    "w": 2318,
+    "w": 2448,
     "c": 19,
     "lapis": [],
     "tom": [
@@ -2260,15 +2287,15 @@
    "cam": [
     [
      null,
-     0.5075,
-     0.613,
-     0.985
+     0.58,
+     0.3143,
+     0.8
     ],
     [
      null,
-     0.5,
-     0.3318,
-     0.8446
+     0.4,
+     0.3143,
+     0.8
     ]
    ],
    "cards": [
@@ -2303,6 +2330,8 @@
     }
    ],
    "mao": 1,
+   "dur": 0.8,
+   "trans": "fusao",
    "pq": "fala em \"Em maio\""
   },
   {
@@ -2313,7 +2342,7 @@
    ],
    "peca": {
     "doc": "bando_1942",
-    "w": 3376,
+    "w": 3592,
     "c": 19,
     "lapis": [],
     "tom": [
@@ -2325,15 +2354,15 @@
    "cam": [
     [
      null,
-     0.4092,
-     0.2279,
-     0.58
+     0.5,
+     0.2436,
+     0.62
     ],
     [
      null,
-     0.5556,
-     0.2279,
-     0.58
+     0.5569,
+     0.2141,
+     0.545
     ]
    ],
    "placas": [
@@ -3062,7 +3091,7 @@
   {
    "q": [
     26,
-    6.02
+    6.48
    ],
    "peca": {
     "quadro": [
@@ -3073,7 +3102,7 @@
       1292.0,
       452,
       {
-       "q": 17.87,
+       "q": 18.38,
        "cor": "ouro",
        "esp": 9,
        "dur": 0.6,
@@ -3122,7 +3151,7 @@
      "larg": 600,
      "q": [
       26,
-      6.67
+      7.13
      ]
     },
     {
@@ -3135,7 +3164,7 @@
      "larg": 600,
      "q": [
       26,
-      18.12
+      18.63
      ]
     }
    ],
@@ -3306,7 +3335,7 @@
      0.91605
     ]
    ],
-   "pq": "abre a cena",
+   "pq": "",
    "trans": "fusao",
    "dur": 0.8,
    "cards": [
@@ -4574,11 +4603,9 @@
      "bando_1934",
      "bando_1942",
      "ary_1939",
-     "caymmi_1941",
      "caymmi_1938",
      "copacabana_1947",
      "argentina_1940",
-     "sapato",
      "carmen_1939",
      "argentina_1940c",
      "chines",
@@ -4586,7 +4613,8 @@
      "carmen_1944",
      "assis_1954",
      "cortejo_1955",
-     "scena_1955"
+     "scena_1955",
+     "caymmi_1941"
     ]
    },
    "cam": [
@@ -4647,11 +4675,9 @@
      "bando_1934",
      "bando_1942",
      "ary_1939",
-     "caymmi_1941",
      "caymmi_1938",
      "copacabana_1947",
      "argentina_1940",
-     "sapato",
      "carmen_1939",
      "argentina_1940c",
      "chines",
@@ -4659,7 +4685,8 @@
      "carmen_1944",
      "assis_1954",
      "cortejo_1955",
-     "scena_1955"
+     "scena_1955",
+     "caymmi_1941"
     ]
    },
    "cam": [
@@ -4679,7 +4706,7 @@
    "placas": [
     {
      "faixa": "TODA SEMANA, UM NOVO VÍDEO",
-     "tx": "Música: “Gnossienne nº 1” e “Gymnopédie nº 1”, Erik Satie, gravações de La Pianista e Robin Alciatore (Musopen), domínio público, via Wikimedia Commons. Fotos: créditos na tela e na descrição.",
+     "tx": "Música: “A Última Noite de Carmen”, trilha original PopDocsBrasil. Fotos: créditos na tela e na descrição.",
      "x": 960,
      "topo": 330,
      "alt": 84,

@@ -218,7 +218,7 @@ SEMANA = dict(comeca='2027-02-23', shorts=[
       desc='Em 8 de março de 1998, em Niterói, Tim Maia não terminou os primeiros versos e saiu do palco.', tags='Niterói, Teatro Municipal, 1998, síndico do Brasil, Jorge Ben Jor'),
 ])
 
-YT = dict(titulo='Tim Maia: o disco que ele tentou apagar até o fim da vida',
+YT = dict(titulo='Tim Maia largou tudo para esperar um disco voador',
  descricao='''Ele largou a bebida, jogou fora a geladeira e esperou um disco voador. Lançou dois discos sobre isso e depois tentou sumir com eles. Este dossiê conta o grupo com Roberto Carlos, a deportação dos Estados Unidos, a fase Racional, as lendas que dividem os próprios músicos e o último show, em 1998. As fontes estão no comentário fixado. Vídeo jornalístico e biográfico, sem uso de músicas do artista.''',
  hashtags='#PopDocsBrasil #TimMaia #MúsicaBrasileira', hashtags_shorts='#shorts #timmaia #musicabrasileira',
  tags='Tim Maia, Tim Maia Racional, PopDocsBrasil, soul music, música brasileira, Universo em Desencanto',

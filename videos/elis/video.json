@@ -3,11 +3,11 @@
  "archive": "",
  "brand": "POPDOCSBRASIL · DOSSIÊ ELIS REGINA",
  "titleKick": "POPDOCSBRASIL · DOSSIÊ",
- "title": "DO TÚMULO AO HINO",
+ "title": "CANCELADA EM 1972",
  "subtitle": "",
  "endTitle": "Fontes no comentário fixado",
  "endNote": "Todas as fontes estão no comentário fixado.",
- "endCredits": "Música: “Gnossienne nº 1” e “Gymnopédie nº 1”, Erik Satie, gravações de La Pianista e Robin Alciatore (Musopen), domínio público, via Wikimedia Commons. Fotos: créditos na tela e na descrição.",
+ "endCredits": "Música: “Carta para Elis”, trilha original PopDocsBrasil. Fotos: créditos na tela e na descrição.",
  "photoTag": "IMAGEM DE ARQUIVO",
  "voice_id": "UNBIyLbtFB9k7FKW8wJv",
  "voice_model": "eleven_v4",
@@ -18,26 +18,16 @@
   "similarity_boost": 0.75
  },
  "music": {
-  "file": "musica/gnossienne1.mp3",
-  "credit": "“Gnossienne nº 1”, Erik Satie (1890), gravação La Pianista · Wikimedia Commons · domínio público"
+  "file": "musica/trilha_elis.mp3",
+  "credit": "“Carta para Elis”, trilha original PopDocsBrasil"
  },
- "trilhas": [
-  {
-   "file": "musica/gnossienne1.mp3",
-   "credit": "“Gnossienne nº 1”, Erik Satie (1890), gravação La Pianista · Wikimedia Commons · domínio público"
-  },
-  {
-   "file": "musica/gymnopedie1.mp3",
-   "credit": "“Gymnopédie nº 1”, Erik Satie (1888), gravação Robin Alciatore (Musopen) · Wikimedia Commons · domínio público"
-  }
- ],
- "music_volume": 0.2,
+ "music_volume": 0.436,
  "thumb": {
-  "photo": "capa_elis",
+  "photo": "capa_elis2",
   "face_x": 0.5,
-  "title": "DO TÚMULO AO HINO",
+  "title": "CANCELADA EM 1972",
   "band": "Elis Regina",
-  "size": 150,
+  "size": 134,
   "kick": "O DOSSIÊ COMPLETO",
   "stamp": ""
  },
@@ -50,29 +40,9 @@
  },
  "musicas": [
   {
-   "file": "musica/gnossienne1.mp3",
-   "credit": "“Gnossienne nº 1”, Erik Satie (1890), gravação La Pianista · Wikimedia Commons · domínio público",
+   "file": "musica/trilha_elis.mp3",
+   "credit": "“Carta para Elis”, trilha original PopDocsBrasil",
    "cena": 1
-  },
-  {
-   "file": "musica/gymnopedie1.mp3",
-   "credit": "“Gymnopédie nº 1”, Erik Satie (1888), gravação Robin Alciatore (Musopen) · Wikimedia Commons · domínio público",
-   "cena": 8
-  },
-  {
-   "file": "musica/gnossienne1.mp3",
-   "credit": "“Gnossienne nº 1”, Erik Satie (1890), gravação La Pianista · Wikimedia Commons · domínio público",
-   "cena": 16
-  },
-  {
-   "file": "musica/gymnopedie1.mp3",
-   "credit": "“Gymnopédie nº 1”, Erik Satie (1888), gravação Robin Alciatore (Musopen) · Wikimedia Commons · domínio público",
-   "cena": 23
-  },
-  {
-   "file": "musica/gnossienne1.mp3",
-   "credit": "“Gnossienne nº 1”, Erik Satie (1890), gravação La Pianista · Wikimedia Commons · domínio público",
-   "cena": 30
   }
  ],
  "voz_refaz": {
@@ -100,5 +70,6 @@
    "voice_lang": "pt",
    "voice_tag": "[Brazilian Portuguese accent, serious documentary narration] "
   }
- }
+ },
+ "music_cede": 1.5
 }

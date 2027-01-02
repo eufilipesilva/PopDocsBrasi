@@ -237,7 +237,7 @@ SEMANA = dict(comeca='2027-01-12', shorts=[
       desc='Ele nasceu Michael. Em 1934, depois de uma viagem à Europa, o pai trocou o nome dos dois.', tags='Michael King, Martinho Lutero, Atlanta, infância'),
 ])
 
-YT = dict(titulo='Martin Luther King: o segredo do FBI trancado por 50 anos',
+YT = dict(titulo='Martin Luther King: o que o FBI gravou e a Justiça trancou por 50 anos',
           descricao='A Justiça trancou por cinquenta anos as gravações que o FBI fez de Martin Luther King, e o prazo vence em 2027. A história do sonho que não estava no papel, do espirro que quase o matou, da carta anônima e das dúvidas sobre a morte dele, só com fontes públicas.',
           hashtags='#PopDocsBrasil #MartinLutherKing #História', hashtags_shorts='#shorts #martinlutherking #historia',
           tags='Martin Luther King, direitos civis, FBI, PopDocsBrasil, dossiê, história dos Estados Unidos',

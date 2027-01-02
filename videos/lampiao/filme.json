@@ -653,7 +653,7 @@
    "cards": [],
    "sobre": [
     {
-     "titulo": "O DONO DA PRÓPRIA LENDA",
+     "titulo": "NÃO ERA UM ROBIN HOOD",
      "kick": "POPDOCSBRASIL · DOSSIÊ",
      "mi": "",
      "y": 640,
@@ -1382,7 +1382,7 @@
   {
    "q": [
     11,
-    6.46
+    6.18
    ],
    "peca": {
     "quadro": [
@@ -1393,7 +1393,7 @@
       1292.0,
       452,
       {
-       "q": 9.73,
+       "q": 12.59,
        "cor": "ouro",
        "esp": 9,
        "dur": 0.6,
@@ -1442,7 +1442,7 @@
      "larg": 600,
      "q": [
       11,
-      7.11
+      6.83
      ]
     },
     {
@@ -1455,7 +1455,7 @@
      "larg": 600,
      "q": [
       11,
-      9.98
+      12.84
      ]
     }
    ],
@@ -2420,7 +2420,7 @@
     ],
     [
      null,
-     0.5404,
+     0.54,
      0.3692,
      0.8
     ]
@@ -2461,9 +2461,9 @@
     ],
     [
      null,
-     0.4511,
-     0.3927,
-     0.8695
+     0.451,
+     0.3926,
+     0.8693
     ]
    ],
    "placas": [
@@ -2478,7 +2478,7 @@
      "lado": 1,
      "q": [
       20,
-      7.8
+      7.78
      ]
     }
    ],
@@ -4019,7 +4019,7 @@
    "placas": [
     {
      "faixa": "1969",
-     "tx": "31 anos depois",
+     "tx": "mais de 30 anos depois",
      "x": 960,
      "topo": 360,
      "alt": 176,
@@ -4418,7 +4418,7 @@
    "placas": [
     {
      "faixa": "TODA SEMANA, UM NOVO VÍDEO",
-     "tx": "Música: “Gnossienne nº 1” e “Gymnopédie nº 1”, Erik Satie, gravações de La Pianista e Robin Alciatore (Musopen), domínio público, via Wikimedia Commons. Fotos: créditos na tela e na descrição.",
+     "tx": "Música: “Toada do Sertão”, trilha original PopDocsBrasil. Fotos: créditos na tela e na descrição.",
      "x": 960,
      "topo": 330,
      "alt": 84,

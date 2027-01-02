@@ -1,4 +1,4 @@
-# Roteiro: Lampião: o bandido que deu exclusividade a um cineasta
+# Roteiro: Lampião não era um Robin Hood: o que a lenda esconde
 
 Longo: 41 cenas, 6263 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de voz nova.
 

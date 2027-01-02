@@ -1,4 +1,4 @@
-# Roteiro: Tom Jobim: a vaia do Maracanãzinho, Sinatra e 12 músicas inéditas
+# Roteiro: Tom Jobim venceu o festival e foi vaiado pelo ginásio lotado
 
 Longo: 42 cenas, 6650 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de voz nova.
 

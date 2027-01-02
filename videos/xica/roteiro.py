@@ -217,8 +217,8 @@ SEMANA = dict(comeca='2027-02-16', shorts=[
       desc='Em 1963, o Salgueiro ganhou o primeiro título só seu com Xica da Silva. Em 2027, a escola voltou ao enredo, com o testamento como base.', tags='Salgueiro, Carnaval, Isabel Valença, samba-enredo'),
 ])
 
-YT = dict(titulo='Xica da Silva: a verdade que a lenda escondeu',
-          descricao='Ela nasceu escravizada, ganhou a liberdade, criou catorze filhos e foi enterrada na igreja da elite. Depois, um livro e um romance inventaram outra mulher. A história de Francisca da Silva de Oliveira contada pela carta de alforria e pelo testamento que ela ditou, só com fontes públicas.',
+YT = dict(titulo='Mentiram sobre Xica da Silva: o que diz o testamento dela',
+          descricao='Ela nasceu escravizada, ganhou a liberdade, criou catorze filhos e foi enterrada na igreja da elite. Depois, um livro e um romance inventaram outra mulher. A história de Francisca da Silva de Oliveira contada pela carta de alforria e pelo testamento que ela ditou, só com fontes públicas. A figura da capa é uma ilustração de Carlos Julião, do século 18, e não um retrato dela.',
           hashtags='#PopDocsBrasil #XicaDaSilva #História', hashtags_shorts='#shorts #xicadasilva #historia',
           tags='Xica da Silva, Chica da Silva, Diamantina, PopDocsBrasil, dossiê, história do Brasil',
           tags_longo='documentário, biografia, Francisca da Silva de Oliveira, João Fernandes de Oliveira, contratador de diamantes, Minas Gerais, Tejuco, testamento, Salgueiro, escravidão')

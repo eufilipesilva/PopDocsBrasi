@@ -6,5 +6,13 @@
   "file": "Martin Luther King press conference 01269u edit.jpg",
   "cap": "Martin Luther King",
   "date": "1964"
+ },
+ "capa_king2": {
+  "credit": "Rowland Scherman / Adam Cuerden / Wikimedia Commons · domínio público",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Civil_Rights_March_on_Washington,_D.C._(Dr._Martin_Luther_King,_Jr._and_Mathew_Ahmann_in_a_crowd.)_-_NARA_-_542015_-_Restoration.jpg",
+  "file": "Civil Rights March on Washington, D.C. (Dr. Martin Luther King, Jr. and Mathew Ahmann in a crowd.) - NARA - 542015 - Restoration.jpg",
+  "cap": "Martin Luther King na Marcha sobre Washington",
+  "date": "1963"
  }
 }

@@ -46,7 +46,7 @@ def faz(V, nome, link):
         os.makedirs(d, exist_ok=True); copia(f"{S}/{arq}.mp4", f"{d}/1 video.mp4"); copia(f"{S}/{arq}-capa.jpg", f"{d}/2 capa.jpg"); R.append((k, data, tit))
         for m, n in zip(M, ("3 titulo (escolha um)", "4 descricao", "5 tags", "6 comentario fixado")): esc(f"{d}/{n}.txt", troca(B[m]))
     esc(f"{D}/LEIA PRIMEIRO.txt", "COMO PUBLICAR\n\n1. Suba primeiro o vídeo longo (pasta 0) e copie o link dele.\n" + (f"2. Os textos dos Shorts já estão com o link {link}.\n" if link else f"2. Nos textos dos Shorts, troque {FALTA} por esse link. Ou mande o link para o Claude, que ele troca em todos.\n") +
-        '3. Suba os Shorts. Em "Vídeo relacionado", escolha o vídeo longo.\n4. Em "Uso de IA", marque NÃO.\n5. Depois que cada vídeo estiver no ar, cole o comentário e fixe.\n\nCALENDÁRIO SUGERIDO\n' + "\n".join(f"{k}. {a}: {t}" for k, a, t in R))
+        '3. Suba os Shorts. Em "Vídeo relacionado", escolha o vídeo longo.\n4. Em "Uso de IA", marque SIM (a trilha é feita com IA; marcar não diminui o alcance).\n5. Depois que cada vídeo estiver no ar, cole o comentário e fixe.\n\nCALENDÁRIO SUGERIDO\n' + "\n".join(f"{k}. {a}: {t}" for k, a, t in R))
     print(D); [print("  ", x) for x in sorted(os.listdir(D))]
 
 

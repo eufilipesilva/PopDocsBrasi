@@ -245,7 +245,7 @@ SEMANA = dict(comeca='2027-01-19', shorts=[
 ])
 
 # ---------------------------------------------------------------- textos do YouTube
-YT = dict(titulo='Tom Jobim: a vaia do Maracanãzinho, Sinatra e 12 músicas inéditas',
+YT = dict(titulo='Tom Jobim venceu o festival e foi vaiado pelo ginásio lotado',
           descricao='Ele foi vaiado por um ginásio lotado no dia em que ganhou o festival. Gravou com Frank Sinatra, escreveu "Águas de Março" em papel de pão e, no centenário, ainda tem música inédita. O dossiê de Tom Jobim, só com fontes públicas.',
           hashtags='#PopDocsBrasil #TomJobim #BossaNova', hashtags_shorts='#shorts #tomjobim #bossanova',
           tags='Tom Jobim, bossa nova, PopDocsBrasil, dossiê, Garota de Ipanema, música brasileira',

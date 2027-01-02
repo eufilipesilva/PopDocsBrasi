@@ -232,7 +232,7 @@
      0.91605
     ]
    ],
-   "pq": "fala em \"Tim Maia\"",
+   "pq": "abre a cena",
    "trans": "corte",
    "cards": [
     {
@@ -507,7 +507,7 @@
    "cards": [],
    "sobre": [
     {
-     "titulo": "O DISCO QUE ELE QUIS APAGAR",
+     "titulo": "CADÊ O DISCO VOADOR?",
      "kick": "POPDOCSBRASIL · DOSSIÊ",
      "mi": "",
      "y": 640,
@@ -4109,8 +4109,8 @@
    "cards": [],
    "placas": [
     {
-     "faixa": "OS DOIS DISCOS",
-     "tx": "para qualquer pessoa ouvir",
+     "faixa": "O DISCO RENEGADO",
+     "tx": "qualquer pessoa pode ouvir",
      "x": 960,
      "topo": 360,
      "alt": 176,
@@ -4122,7 +4122,7 @@
      ]
     }
    ],
-   "pq": "fala em \"Hoje os\"",
+   "pq": "abre a cena",
    "trans": "corte",
    "mao": 1
   },
@@ -4264,7 +4264,7 @@
    "placas": [
     {
      "faixa": "TODA SEMANA, UM NOVO VÍDEO",
-     "tx": "Música: “Gnossienne nº 1” e “Gymnopédie nº 1”, Erik Satie, gravações de La Pianista e Robin Alciatore (Musopen), domínio público, via Wikimedia Commons. Fotos: créditos na tela e na descrição.",
+     "tx": "Música: “Madrugada na Tijuca”, trilha original PopDocsBrasil. Fotos: créditos na tela e na descrição.",
      "x": 960,
      "topo": 330,
      "alt": 84,

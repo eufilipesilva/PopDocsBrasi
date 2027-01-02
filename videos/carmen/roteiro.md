@@ -1,4 +1,4 @@
-# Roteiro: Carmen Miranda: a noite em que o ar faltou, e ela não parou
+# Roteiro: Carmen Miranda: por que a elite virou a cara para ela?
 
 Longo: 40 cenas, 6294 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de voz nova.
 

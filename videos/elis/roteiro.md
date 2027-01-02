@@ -1,4 +1,4 @@
-# Roteiro: Elis Regina: enterrada viva num desenho, ela gravou o hino da anistia
+# Roteiro: Elis Regina: cancelada em 1972, ela gravou o hino da anistia
 
 Longo: 40 cenas, 6320 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de voz nova.
 

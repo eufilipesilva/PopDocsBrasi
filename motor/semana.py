@@ -643,12 +643,21 @@ def confere(X, P):
 def grava(X, P, out):
     c = P.c; tmp = f"{X.WD}/{c.nome}"; (np.clip(c.som, -1, 1) * 32767).astype(np.int16).tofile(tmp + ".pcm"); T = X.cfg.get("musicas") or [X.cfg["music"]]; mus = os.path.join(X.V, T[c.d.get("musica", 0) % len(T)]["file"]); e = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-f", "s16le", "-ar", "48000", "-ac", "1", "-i", tmp + ".pcm", "-af", "loudnorm=print_format=json", "-f", "null", "-"], capture_output=True, text=True, encoding="utf-8", errors="replace").stderr; g = -14.5 - float(re.search(r'"input_i" : "([-\d.]+)"', e)[1]); vol = float(X.cfg.get("music_volume", .2)); lim = "alimiter=limit=0.86:attack=5:release=250:asc=1:level=false"
     af = f"[1:a]volume={g}dB,{lim},aformat=channel_layouts=stereo,asplit=2[n][sc];[2:a]aformat=sample_rates=48000:channel_layouts=stereo,volume={vol * 1.25}[mu];[mu][sc]sidechaincompress=threshold=0.02:ratio=5:attack=40:release=700{getattr(c, "sobe", "")}[d];[n][d]amix=inputs=2:normalize=0:duration=first,{lim},afade=t=out:st={c.dur - .45:.3f}:d=0.45[a]"
-    p = subprocess.Popen(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-f", "s16le", "-ar", "48000", "-ac", "1", "-i", tmp + ".pcm", "-stream_loop", "-1", "-i", mus, "-filter_complex", af, "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-vf", "scale=out_color_matrix=bt709", "-c:a", "aac", "-b:a", "192k", "-t", f"{c.dur:.3f}", "-movflags", "+faststart", out + ".parte.mp4"], stdin=subprocess.PIPE)
-    for i in range(n := int(c.dur * FPS)):
-        p.stdin.write(P.quadro(i / FPS).tobytes())
-        if i % 150 == 0: print(f"{c.nome} {i}/{n} quadros", flush=True)
-    p.stdin.close()
-    if p.wait(): raise SystemExit("o ffmpeg falhou")
+    # AJUSTE PONTUAL: o corpo e o fim (a miniatura do longo) são desenhados em separado e guardados; o som entra por cima, sem redesenhar nada
+    n = int(c.dur * FPS); fim = c.planos[-1]; corte = min(n, math.ceil(fim["t0"] * FPS - 1e-6)) if fim.get("tipo") == "fim" else n; d = f"{X.WD}/pedacos"; os.makedirs(d, exist_ok=True); h = assina(X, c, P, True); hf = hashlib.sha1((h + mini_do_fim(X)).encode()).hexdigest()[:16]
+    L = [(f"{d}/{c.nome}-corpo-{h}.mp4", 0, corte)] + ([(f"{d}/{c.nome}-fim-{hf}.mp4", corte, n)] if corte < n else [])
+    for f, a, b in L:
+        if os.path.exists(f): print(f"{c.nome}: {'corpo' if a == 0 else 'fim'} aproveitado", flush=True); continue
+        p = subprocess.Popen(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-vf", "scale=out_color_matrix=bt709", "-video_track_timescale", "90000", f + ".parte.mp4"], stdin=subprocess.PIPE)
+        for i in range(a, b):
+            p.stdin.write(P.quadro(i / FPS).tobytes())
+            if i % 150 == 0: print(f"{c.nome} {i}/{n} quadros", flush=True)
+        p.stdin.close()
+        if p.wait(): raise SystemExit("o ffmpeg falhou")
+        os.replace(f + ".parte.mp4", f)
+    usa = {os.path.basename(f) for f, _, _ in L}; [os.remove(f"{d}/{x}") for x in os.listdir(d) if re.match(re.escape(c.nome) + r"-(corpo|fim)-[0-9a-f]{16}\.mp4$", x) and x not in usa]
+    open(tmp + ".txt", "w", encoding="utf-8").write("".join("file '" + os.path.abspath(f).replace(os.sep, "/") + "'\n" for f, _, _ in L))
+    subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", tmp + ".txt", "-f", "s16le", "-ar", "48000", "-ac", "1", "-i", tmp + ".pcm", "-stream_loop", "-1", "-i", mus, "-filter_complex", af, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{c.dur:.3f}", "-movflags", "+faststart", out + ".parte.mp4"], check=True); os.remove(tmp + ".txt")
     os.replace(out + ".parte.mp4", out); os.remove(tmp + ".pcm"); salva(P.quadro(0), out[:-4] + "-capa.jpg", 93)
 
 
@@ -691,10 +700,19 @@ def pintor(X, c):
     import pergunta; return pergunta.Pergunta(X, c)          # pergunta, tempo para pensar e resposta
 
 
-def assina(X, c, P):
-    """muda quando muda qualquer coisa que se vê ou se ouve no Short: a direção dele, os tempos, a voz, a música, as imagens e os créditos"""
+def mini_do_fim(X):
+    """a impressão digital da miniatura do longo, que fecha todos os Shorts"""
+    f = f"{X.V}/saidas/{X.slug}-thumbnail.jpg"; return hashlib.sha1(open(f, "rb").read()).hexdigest()[:16] if os.path.exists(f) else ""
+
+
+def CODIGO(): return hashlib.sha1("".join(open(f"{AQUI}/{x}.py", encoding="utf-8").read() for x in ("semana", "filme", "graficos", "tipografia", "mesa")).encode()).hexdigest()
+
+
+def assina(X, c, P, so_imagem=False):
+    """muda quando muda qualquer coisa que se vê ou se ouve no Short: a direção dele, os tempos, a voz, a música, as imagens e os créditos. so_imagem: sem a voz e a música, para saber se o desenho guardado ainda serve"""
     ims = sorted({k for p in c.planos for k in p["ks"]} | set(getattr(c, "usadas", [])) | {k for k in (c.d.get("capa", {}).get("foto"),) if k in X.pc.F}); T = X.cfg.get("musicas") or [X.cfg["music"]]; tira = ("shorts", "comeca", "assunto")
-    x = json.dumps([{k: v for k, v in c.d.items() if k not in ("yt", "desc", "tags")}, {k: v for k, v in X.E.items() if k not in tira and not isinstance(v, dict)}, {k: {i: j for i, j in v.items() if i in ims} for k, v in X.E.items() if k not in tira and isinstance(v, dict)}, c.planos, c.ws, P.ls if hasattr(P, "ls") else 0, [(k, X.pc.credito(k), X.B.get(k), os.path.getsize(X.pc.arquivo(k))) for k in ims], T[c.d.get("musica", 0) % len(T)]["file"], X.cfg.get("music_volume", .2), *([X.cfg["thumb"]["v"]] if (X.cfg.get("thumb") or {}).get("v") else []), *([cores.marca()] if cores.KIT else [])], ensure_ascii=False, sort_keys=True, default=str)
+    x = json.dumps([{k: v for k, v in c.d.items() if k not in ("yt", "desc", "tags")}, {k: v for k, v in X.E.items() if k not in tira and not isinstance(v, dict)}, {k: {i: j for i, j in v.items() if i in ims} for k, v in X.E.items() if k not in tira and isinstance(v, dict)}, c.planos, c.ws, P.ls if hasattr(P, "ls") else 0, [(k, X.pc.credito(k), X.B.get(k), os.path.getsize(X.pc.arquivo(k))) for k in ims], *([] if so_imagem else [T[c.d.get("musica", 0) % len(T)]["file"], X.cfg.get("music_volume", .2), mini_do_fim(X)]), *([X.cfg["thumb"]["v"]] if (X.cfg.get("thumb") or {}).get("v") else []), *([cores.marca()] if cores.KIT else [])], ensure_ascii=False, sort_keys=True, default=str)
+    if so_imagem: return hashlib.sha1((x + CODIGO()).encode()).hexdigest()[:16]
     return hashlib.sha1(x.encode() + (np.clip(c.som, -1, 1) * 32767).astype(np.int16).tobytes()).hexdigest()[:16]
 
 

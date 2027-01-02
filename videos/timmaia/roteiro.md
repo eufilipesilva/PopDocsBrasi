@@ -1,4 +1,4 @@
-# Roteiro: Tim Maia: o disco que ele tentou apagar até o fim da vida
+# Roteiro: Tim Maia largou tudo para esperar um disco voador
 
 Longo: 41 cenas, 5783 caracteres, cerca de 7 minutos. Shorts: 0, 0 caracteres de voz nova.
 

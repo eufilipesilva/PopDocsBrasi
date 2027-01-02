@@ -228,7 +228,7 @@ SEMANA = dict(comeca='2027-02-02', shorts=[
       desc='Pelo menos oito vezes correu a notícia falsa da morte de Lampião, antes de 28 de julho de 1938.', tags='Angico, Sergipe, 1938, cangaço, notícias falsas'),
 ])
 
-YT = dict(titulo='Lampião: o bandido que deu exclusividade a um cineasta',
+YT = dict(titulo='Lampião não era um Robin Hood: o que a lenda esconde',
  descricao='''Lampião matou, roubou e cuidou da própria imagem. Este dossiê separa a lenda do registro: a vingança pela metade, a patente de capitão que não valia nada, a derrota em Mossoró, Maria Bonita, o filme proibido e o fim na Grota do Angico. As fontes estão no comentário fixado.''',
  hashtags='#PopDocsBrasil #Lampião #HistóriaDoBrasil', hashtags_shorts='#shorts #lampião #cangaço',
  tags='Lampião, cangaço, Maria Bonita, PopDocsBrasil, história do Brasil, Nordeste',

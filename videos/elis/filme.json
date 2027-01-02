@@ -647,13 +647,13 @@
     [
      null,
      0.4925,
-     0.3999,
+     0.3296,
      0.985
     ],
     [
      null,
      0.4925,
-     0.3296,
+     0.3999,
      0.985
     ]
    ],
@@ -667,24 +667,28 @@
     0
    ],
    "peca": {
-    "doc": "elis_1979",
-    "w": 2000,
+    "doc": "censura_1968",
+    "w": 2242,
     "c": 2,
     "lapis": [],
-    "grade": 1
+    "tom": [
+     214,
+     207,
+     192
+    ]
    },
    "cam": [
     [
      null,
-     0.5,
-     0.4,
-     0.96
+     0.4752,
+     0.4925,
+     0.9503
     ],
     [
      null,
-     0.5,
-     0.5,
-     0.9
+     0.4525,
+     0.4621,
+     0.8734
     ]
    ],
    "cards": [
@@ -752,7 +756,7 @@
    "cards": [],
    "sobre": [
     {
-     "titulo": "DO TÚMULO AO HINO",
+     "titulo": "CANCELADA EM 1972",
      "kick": "POPDOCSBRASIL · DOSSIÊ",
      "mi": "",
      "y": 640,
@@ -997,13 +1001,13 @@
    "cam": [
     [
      null,
-     0.4904,
+     0.4,
      0.5,
      0.8
     ],
     [
      null,
-     0.4,
+     0.4904,
      0.5,
      0.8
     ]
@@ -1028,15 +1032,15 @@
    "cam": [
     [
      null,
-     0.4456,
-     0.5,
-     0.5645
-    ],
-    [
-     null,
      0.4525,
      0.5,
      0.62
+    ],
+    [
+     null,
+     0.4456,
+     0.5,
+     0.5645
     ]
    ],
    "placas": [
@@ -3983,7 +3987,7 @@
   {
    "q": [
     31,
-    "O homem",
+    "Os dois já",
     -0.12
    ],
    "peca": {
@@ -4021,8 +4025,8 @@
    "cards": [],
    "placas": [
     {
-     "faixa": "O PERDÃO",
-     "tx": "do mesmo jeito: desenhando",
+     "faixa": "AS PAZES",
+     "tx": "do jeito dele: desenhando",
      "x": 960,
      "topo": 360,
      "alt": 176,
@@ -4030,8 +4034,7 @@
      "larg": 980,
      "q": [
       31,
-      "O homem",
-      1.08
+      "as pazes"
      ]
     }
    ],
@@ -4519,8 +4522,8 @@
    "cards": [],
    "placas": [
     {
-     "faixa": "PROIBIDA NO PALCO",
-     "tx": "dois anos antes",
+     "faixa": "NÃO PÔDE USAR",
+     "tx": "no palco, dois anos antes",
      "x": 960,
      "topo": 360,
      "alt": 176,
@@ -4700,6 +4703,7 @@
     "mural": [
      "henfil_1971b",
      "elis_1972",
+     "capa_elis2",
      "censura_1968",
      "elis_1979",
      "elis_1965",
@@ -4769,6 +4773,7 @@
     "mural": [
      "henfil_1971b",
      "elis_1972",
+     "capa_elis2",
      "censura_1968",
      "elis_1979",
      "elis_1965",
@@ -4814,7 +4819,7 @@
    "placas": [
     {
      "faixa": "TODA SEMANA, UM NOVO VÍDEO",
-     "tx": "Música: “Gnossienne nº 1” e “Gymnopédie nº 1”, Erik Satie, gravações de La Pianista e Robin Alciatore (Musopen), domínio público, via Wikimedia Commons. Fotos: créditos na tela e na descrição.",
+     "tx": "Música: “Carta para Elis”, trilha original PopDocsBrasil. Fotos: créditos na tela e na descrição.",
      "x": 960,
      "topo": 330,
      "alt": 84,

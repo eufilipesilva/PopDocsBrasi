@@ -878,7 +878,7 @@
    ],
    "sobre": [
     {
-     "titulo": "A MULHER QUE A LENDA ESCONDEU",
+     "titulo": "MENTIRAM SOBRE XICA",
      "kick": "POPDOCSBRASIL · DOSSIÊ",
      "mi": "",
      "y": 640,
@@ -3304,8 +3304,8 @@
    "cards": [],
    "placas": [
     {
-     "faixa": "METADE DAS CASAS",
-     "tx": "chefiada por mulheres que não eram brancas",
+     "faixa": "QUASE 200 CASAS",
+     "tx": "de 511, chefiadas por mulheres negras ou mestiças",
      "x": 960,
      "topo": 360,
      "alt": 176,
@@ -3881,8 +3881,8 @@
    "cards": [],
    "placas": [
     {
-     "faixa": "+ DE 1 METRO",
-     "tx": "a peruca",
+     "faixa": "PÉROLAS",
+     "tx": "na peruca",
      "x": 564.4,
      "topo": 360,
      "alt": 136,
@@ -3895,8 +3895,8 @@
      ]
     },
     {
-     "faixa": "7 METROS",
-     "tx": "a cauda",
+     "faixa": "+ DE 25 QUILOS",
+     "tx": "a fantasia",
      "x": 1355.6,
      "topo": 360,
      "alt": 136,
@@ -3904,7 +3904,7 @@
      "larg": 780,
      "q": [
       29,
-      "cauda"
+      "fantasia"
      ]
     }
    ],
@@ -4655,7 +4655,7 @@
    "placas": [
     {
      "faixa": "TODA SEMANA, UM NOVO VÍDEO",
-     "tx": "Música: “Gnossienne nº 1” e “Gymnopédie nº 1”, Erik Satie, gravações de La Pianista e Robin Alciatore (Musopen), domínio público, via Wikimedia Commons. Fotos: créditos na tela e na descrição.",
+     "tx": "Música: “Viola do Tejuco”, trilha original PopDocsBrasil. Fotos: créditos na tela e na descrição.",
      "x": 960,
      "topo": 330,
      "alt": 84,

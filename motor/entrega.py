@@ -86,7 +86,7 @@ def entrega(E, destino=None):
         B = f'{i} - SHORT {s["pasta"]}/'; liga(sho(s['nome'], 'vertical.mp4'), B + '1 video.mp4'); liga(sho(s['nome'], 'capa.jpg'), B + '2 capa.jpg')
         txt(B + '3 titulo (escolha um).txt', '\n'.join(s['titulos'])); txt(B + '4 descricao.txt', s['descricao']); txt(B + '5 tags.txt', s['tags'])
     txt('LEIA PRIMEIRO.txt', '\n'.join(['COMO PUBLICAR', '', *(['ANTES DE TUDO, CONFIRA DE NOVO:', *[f'- {x}' for x in M.RECONFERIR], ''] if M.RECONFERIR else []),
-        '1. Suba o vídeo longo (pasta 1). Em "Uso de IA", marque NÃO.', '2. Depois de publicado, cole o texto "6 comentario fixado" num comentário e fixe.',
+        '1. Suba o vídeo longo (pasta 1). Em "Uso de IA", marque SIM (por causa da trilha).', '2. Depois de publicado, cole o texto "6 comentario fixado" num comentário e fixe.',
         *([] if M.LINK else [f'3. Copie o link do vídeo longo e cole na descrição de cada Short, no lugar de {SEM_LINK}.']),
         '4. Poste um Short por dia, na ordem das pastas. Se o canal já tiver o campo "Vídeo relacionado", escolha o vídeo longo.', '5. Capa do Short: no YouTube Studio pelo computador, em Conteúdo > Shorts > Miniatura. O vídeo já abre com ela.']))
     velha = D + '.velha'; shutil.rmtree(velha, ignore_errors=True)

@@ -227,7 +227,7 @@ SEMANA = dict(comeca='2027-01-26', shorts=[
 ])
 
 YT = dict(
- titulo='Elis Regina: enterrada viva num desenho, ela gravou o hino da anistia',
+ titulo='Elis Regina: cancelada em 1972, ela gravou o hino da anistia',
  descricao='''Em 1972, Elis Regina cantou para o Exército em plena ditadura, e o cartunista Henfil a enterrou num desenho. Sete anos depois, ela gravou "O bêbado e a equilibrista", o hino da anistia. Este dossiê conta a vaia e o grito de Caetano, a marcha contra a guitarra elétrica, o disco com Tom Jobim, os 257 espetáculos de "Falso Brilhante" e a despedida de 1982. As fontes estão no comentário fixado.''',
  hashtags='#PopDocsBrasil #ElisRegina #MPB', hashtags_shorts='#shorts #PopDocsBrasil #ElisRegina',
  tags='Elis Regina, MPB, Henfil, O Pasquim, O bêbado e a equilibrista, hino da anistia, ditadura militar',

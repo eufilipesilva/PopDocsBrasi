@@ -227,7 +227,7 @@ SEMANA = dict(comeca='2027-02-09', shorts=[
       desc='"Taí" vendeu 35 mil cópias em 1930 e lançou Carmen Miranda, que se tornaria a cantora de rádio mais cara do Brasil.', tags='Taí, marchinha, Carnaval, César Ladeira, rádio, 1930'),
 ])
 
-YT = dict(titulo='Carmen Miranda: a noite em que o ar faltou, e ela não parou',
+YT = dict(titulo='Carmen Miranda: por que a elite virou a cara para ela?',
  descricao='''Nasceu em Portugal, fez chapéu para outras mulheres e virou a cara do Brasil no mundo. Este dossiê conta a canção da baiana que entrou no filme porque outra saiu cara, o "sem eles, não vou" para a Broadway, o gelo no Cassino da Urca, a conta da mulher mais bem paga dos Estados Unidos e a última noite, em 1955. As fontes estão no comentário fixado.''',
  hashtags='#PopDocsBrasil #CarmenMiranda #Carnaval', hashtags_shorts='#shorts #carmenmiranda #carnaval',
  tags='Carmen Miranda, Pequena Notável, PopDocsBrasil, Carnaval, música brasileira, Hollywood',

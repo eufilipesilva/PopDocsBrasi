@@ -1,4 +1,4 @@
-# Roteiro: Martin Luther King: o segredo do FBI trancado por 50 anos
+# Roteiro: Martin Luther King: o que o FBI gravou e a Justiça trancou por 50 anos
 
 Longo: 36 cenas, 6652 caracteres, cerca de 8 minutos. Shorts: 0, 0 caracteres de voz nova.
 
